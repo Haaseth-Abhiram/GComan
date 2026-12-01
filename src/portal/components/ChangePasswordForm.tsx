@@ -6,9 +6,11 @@ import { Label } from '@/components/ui/label';
 import { changeMyPassword, isValidPassword, PASSWORD_RULE } from '@/portal/lib/access';
 
 /** Current + new + confirm. Used for the forced first-login change and from the profile menu. */
-export const ChangePasswordForm = ({ currentLabel = 'Current password', submitLabel = 'Change password', onDone }: {
+export const ChangePasswordForm = ({ currentLabel = 'Current password', submitLabel = 'Change password', horizontal = false, onDone }: {
   currentLabel?: string;
   submitLabel?: string;
+  /** Fields side by side on wide screens (they stack on phones). */
+  horizontal?: boolean;
   onDone: () => void;
 }) => {
   const [current, setCurrent] = useState('');
@@ -43,22 +45,49 @@ export const ChangePasswordForm = ({ currentLabel = 'Current password', submitLa
     </div>
   );
 
-  return (
-    <form onSubmit={submit} className="space-y-4">
+  const fields = (
+    <>
       {field('pw-current', currentLabel, current, setCurrent, 'current-password')}
       {field('pw-new', 'New password', next, setNext, 'new-password')}
       {field('pw-confirm', 'Confirm new password', confirm, setConfirm, 'new-password')}
-      <div className="flex items-center justify-between gap-2">
-        <p className="text-xs text-muted-foreground">{PASSWORD_RULE}</p>
-        <button type="button" onClick={() => setShow(!show)} className="text-xs text-muted-foreground inline-flex items-center gap-1 shrink-0">
-          {show ? <EyeOff className="h-3.5 w-3.5" /> : <Eye className="h-3.5 w-3.5" />}{show ? 'Hide' : 'Show'}
-        </button>
-      </div>
-      {error && <p role="alert" className="text-sm text-destructive">{error}</p>}
-      <Button type="submit" className="w-full" disabled={saving}>
-        {saving && <Loader2 className="h-4 w-4 mr-2 animate-spin" />}
-        {submitLabel}
-      </Button>
+    </>
+  );
+  const rule = (
+    <div className="flex items-center justify-between gap-2">
+      <p className="text-xs text-muted-foreground">{PASSWORD_RULE}</p>
+      <button type="button" onClick={() => setShow(!show)} className="text-xs text-muted-foreground inline-flex items-center gap-1 shrink-0">
+        {show ? <EyeOff className="h-3.5 w-3.5" /> : <Eye className="h-3.5 w-3.5" />}{show ? 'Hide' : 'Show'}
+      </button>
+    </div>
+  );
+  const problem = error && <p role="alert" className="text-sm text-destructive">{error}</p>;
+  const button = (className: string) => (
+    <Button type="submit" className={className} disabled={saving}>
+      {saving && <Loader2 className="h-4 w-4 mr-2 animate-spin" />}
+      {submitLabel}
+    </Button>
+  );
+
+  if (horizontal) {
+    // One straight line on wide screens: three fields, then the button.
+    return (
+      <form onSubmit={submit} className="space-y-3">
+        <div className="grid items-end gap-4 md:grid-cols-3 xl:grid-cols-[1fr_1fr_1fr_auto]">
+          {fields}
+          {button('w-full md:col-span-3 md:w-auto md:justify-self-end xl:col-span-1')}
+        </div>
+        {rule}
+        {problem}
+      </form>
+    );
+  }
+
+  return (
+    <form onSubmit={submit} className="space-y-4">
+      {fields}
+      {rule}
+      {problem}
+      {button('w-full')}
     </form>
   );
 };

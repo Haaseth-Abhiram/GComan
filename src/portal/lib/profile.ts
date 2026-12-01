@@ -75,6 +75,15 @@ export async function removeDocument(id: string) {
   await supabase.storage.from(BUCKET).remove([path]);
 }
 
+export const isImageDocument = (doc: EmployeeDocument) => !!TYPES[extension(doc.file_name)]?.startsWith('image/');
+
+/** A link that works for 5 minutes and shows the file in the browser (no download). */
+export async function previewLink(doc: EmployeeDocument) {
+  const { data, error } = await supabase.storage.from(BUCKET).createSignedUrl(doc.storage_path, 300);
+  if (error || !data?.signedUrl) throw new Error('Could not open the file.');
+  return data.signedUrl;
+}
+
 /** A link that works for 5 minutes and downloads the file under its name. */
 export async function documentLink(doc: EmployeeDocument) {
   const { data, error } = await supabase.storage.from(BUCKET).createSignedUrl(doc.storage_path, 300, { download: doc.file_name });

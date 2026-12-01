@@ -106,23 +106,23 @@ const RolesTab = ({ ov }: { ov: RbacOverview }) => {
     const open = pg.items.filter((p) => !lockReason(p));
     const allOn = pg.items.every((p) => has(p.key));
     return (
-      <tr key={`${moduleName}-${pg.page}`} className="border-b border-[#eef1f7] align-top last:border-0 hover:bg-[#fafbff]">
-        <th scope="row" className="px-5 py-3 text-left font-semibold text-[#101a3a]">{pg.page}</th>
+      <tr key={`${moduleName}-${pg.page}`} className="border-b border-border align-top last:border-0 hover:bg-muted/50">
+        <th scope="row" className="px-5 py-3 text-left font-semibold text-foreground">{pg.page}</th>
         <td className="px-2 py-3 text-center">
-          <Switch className="data-[state=checked]:bg-[#223f96]" aria-label={`${pg.page}: all actions`} checked={allOn}
+          <Switch className="data-[state=checked]:bg-secondary" aria-label={`${pg.page}: all actions`} checked={allOn}
             disabled={!open.length || save.isPending} onCheckedChange={(on) => setPerms(pg.items, on, `everything on ${pg.page}`)} />
         </td>
         {COLUMNS.map(([col]) => {
           const items = pg.items.filter((p) => columnOf(p) === col);
           return (
             <td key={col} className="px-2 py-3 text-center">
-              {!items.length ? <span className="text-[#c9ceda]" aria-label="Not available">—</span> : (
+              {!items.length ? <span className="text-muted-foreground" aria-label="Not available">—</span> : (
                 <div className="flex flex-col items-center gap-2">
                   {items.map((p) => {
                     const lock = lockReason(p);
                     return (
                       <div key={p.key} className="flex flex-col items-center gap-1" title={lock ?? p.description}>
-                        <Switch className="data-[state=checked]:bg-[#223f96]" aria-label={`${pg.page}: ${actionName(p)}`}
+                        <Switch className="data-[state=checked]:bg-secondary" aria-label={`${pg.page}: ${actionName(p)}`}
                           checked={has(p.key)} disabled={!!lock || save.isPending}
                           onCheckedChange={(on) => setPerms([p], on, `“${pg.page}: ${actionName(p)}”`)} />
                         {(col === 'other' || actionName(p).toLowerCase() !== col) && (
@@ -156,21 +156,21 @@ const RolesTab = ({ ov }: { ov: RbacOverview }) => {
               aria-checked={on}
               disabled={save.isPending}
               onClick={() => setParams({ tab: 'roles', role: r.key }, { replace: true })}
-              className={`flex flex-col rounded-2xl border p-4 text-left transition-all ${on
-                ? 'border-transparent bg-gradient-to-br from-[#223f96] to-[#3f63c9] text-white shadow-[0_10px_24px_-12px_rgba(34,63,150,0.7)]'
-                : 'border-[#e7e9ee] bg-white shadow-sm hover:border-[#223f96]/30'}`}
+              className={`flex flex-col rounded-lg border p-4 text-left transition-all ${on
+                ? 'border-transparent bg-secondary text-white shadow-sm'
+                : 'border-border bg-white shadow-sm hover:border-primary/30'}`}
             >
               <span className="flex items-center gap-2">
                 {r.key === 'super_admin'
-                  ? <Crown className={`h-4 w-4 ${on ? 'text-[#ffd0bd]' : 'text-[#f1592a]'}`} aria-hidden="true" />
-                  : <ShieldCheck className={`h-4 w-4 ${on ? 'text-white' : 'text-[#223f96]'}`} aria-hidden="true" />}
-                <span className={`text-sm font-bold ${on ? 'text-white' : 'text-[#101a3a]'}`}>{r.name}</span>
+                  ? <Crown className={`h-4 w-4 ${on ? 'text-white' : 'text-secondary'}`} aria-hidden="true" />
+                  : <ShieldCheck className={`h-4 w-4 ${on ? 'text-white' : 'text-secondary'}`} aria-hidden="true" />}
+                <span className={`text-sm font-bold ${on ? 'text-white' : 'text-foreground'}`}>{r.name}</span>
                 <span className={`ml-auto inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-semibold ${on ? 'bg-white/15' : 'bg-slate-100 text-slate-600'}`}>
                   <Users className="h-3 w-3" aria-hidden="true" />{r.users}
                 </span>
               </span>
               <span className={`mt-1.5 block text-xs leading-relaxed ${on ? 'text-white/85' : 'text-muted-foreground'}`}>{ABOUT[r.key]?.who ?? r.description}</span>
-              <span className={`mt-auto block pt-2 text-[11px] font-semibold ${on ? 'text-white/70' : 'text-[#223f96]'}`}>{ABOUT[r.key]?.how}</span>
+              <span className={`mt-auto block pt-2 text-[11px] font-semibold ${on ? 'text-white/90' : 'text-secondary'}`}>{ABOUT[r.key]?.how}</span>
             </button>
           );
         })}
@@ -183,9 +183,9 @@ const RolesTab = ({ ov }: { ov: RbacOverview }) => {
       )}
 
       <Card className="overflow-hidden">
-        <CardHeader className="flex flex-row items-center justify-between gap-3 space-y-0 border-b border-[#eef0f4] py-4">
+        <CardHeader className="flex flex-row items-center justify-between gap-3 space-y-0 border-b border-border py-4">
           <div>
-            <CardTitle className="text-[15px] font-bold text-[#101a3a]">{role.name} — permissions</CardTitle>
+            <CardTitle className="text-[15px] font-bold text-foreground">{role.name} — permissions</CardTitle>
             <CardDescription className="text-xs">Switch each action on or off. “All” turns the whole page on or off. Changes apply immediately.</CardDescription>
           </div>
           {save.isPending && <span className="inline-flex items-center gap-2 text-xs text-muted-foreground" role="status"><Loader2 className="h-4 w-4 animate-spin" />Saving…</span>}
@@ -193,7 +193,7 @@ const RolesTab = ({ ov }: { ov: RbacOverview }) => {
         <div className="overflow-x-auto">
           <table className="w-full min-w-[860px] border-collapse text-[13px]">
             <thead>
-              <tr className="bg-[#223f96] text-white">
+              <tr className="border-b bg-muted/50 text-muted-foreground">
                 <th scope="col" className="px-5 py-3 text-left text-[11px] font-bold uppercase tracking-wider">Page</th>
                 <th scope="col" className="w-16 px-2 py-3 text-center text-[11px] font-bold uppercase tracking-wider">All</th>
                 {COLUMNS.map(([k, label]) => (
@@ -204,13 +204,13 @@ const RolesTab = ({ ov }: { ov: RbacOverview }) => {
             <tbody>
               {areas.map(([area, title]) => (
                 <Fragment key={area}>
-                  <tr className="bg-[#101a3a] text-white">
+                  <tr className="border-y bg-muted text-foreground">
                     <th colSpan={COLUMNS.length + 2} scope="colgroup" className="px-5 py-2.5 text-left text-xs font-bold uppercase tracking-wider">{title}</th>
                   </tr>
                   {modules.filter((m) => m.area === area).map((m) => (
                     <Fragment key={m.module}>
-                      <tr className="bg-[#f4f6fc]">
-                        <th colSpan={COLUMNS.length + 2} scope="colgroup" className="px-5 py-2 text-left text-[11px] font-bold uppercase tracking-wider text-[#45548a]">{m.module}</th>
+                      <tr className="bg-muted/50">
+                        <th colSpan={COLUMNS.length + 2} scope="colgroup" className="px-5 py-2 text-left text-[11px] font-bold uppercase tracking-wider text-muted-foreground">{m.module}</th>
                       </tr>
                       {m.pages.map((pg) => row(m.module, pg))}
                     </Fragment>

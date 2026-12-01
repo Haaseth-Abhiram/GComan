@@ -150,7 +150,7 @@ const EmployeeForm = ({ mode, form, setForm, list, editingId, assignable, canPer
               {PASSWORD_CHECKS.map(({ text, ok }) => {
                 const met = ok(form.password);
                 return (
-                  <li key={text} className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-medium transition-colors ${met ? 'bg-emerald-50 text-emerald-700' : 'bg-[#f1f3f8] text-muted-foreground'}`}>
+                  <li key={text} className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-medium transition-colors ${met ? 'bg-emerald-50 text-emerald-700' : 'bg-muted text-muted-foreground'}`}>
                     {met ? <Check className="h-3 w-3" aria-hidden="true" /> : <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-current opacity-50" />}
                     {text}<span className="sr-only">{met ? ' (met)' : ' (not met)'}</span>
                   </li>
@@ -207,7 +207,7 @@ const EmployeeForm = ({ mode, form, setForm, list, editingId, assignable, canPer
         </p>
         {assignable.map((r) => (
           <Label key={r.key} htmlFor={`role-${r.key}`}
-            className={`flex cursor-pointer items-start gap-3 rounded-xl border p-3 font-normal leading-normal transition-colors sm:col-span-2 ${form.roles.includes(r.key) ? 'border-[#f1592a] bg-[#fff7f3]' : 'hover:border-[#223f96]/40'}`}>
+            className={`flex cursor-pointer items-start gap-3 rounded-xl border p-3 font-normal leading-normal transition-colors sm:col-span-2 ${form.roles.includes(r.key) ? 'border-primary bg-primary/5' : 'hover:border-primary/40'}`}>
             <Checkbox id={`role-${r.key}`} aria-label={r.name} checked={form.roles.includes(r.key)} onCheckedChange={(c) => toggleRole(r.key, c === true)} className="mt-0.5" />
             <span>
               <span className="block text-sm font-medium">{r.name}</span>
@@ -215,7 +215,7 @@ const EmployeeForm = ({ mode, form, setForm, list, editingId, assignable, canPer
             </span>
           </Label>
         ))}
-        <div className={`space-y-3 rounded-xl border p-3 transition-colors sm:col-span-2 ${form.proposal_access ? 'border-[#f1592a] bg-[#fff7f3]' : ''}`}>
+        <div className={`space-y-3 rounded-xl border p-3 transition-colors sm:col-span-2 ${form.proposal_access ? 'border-primary bg-primary/5' : ''}`}>
           <div className="flex items-start justify-between gap-4">
             <div>
               <Label htmlFor="emp-proposal">Proposal Tracker access</Label>
@@ -377,7 +377,7 @@ const EmployeesAdmin = () => {
                 </TableHeader>
                 <TableBody>
                   {shown.map((e) => (
-                    <TableRow key={e.id} className={e.active ? '' : 'opacity-60'}>
+                    <TableRow key={e.id} className={e.active ? '' : 'bg-muted'}>
                       <TableCell className="font-medium whitespace-nowrap">{e.employee_code}</TableCell>
                       <TableCell>
                         <div className="font-medium">{e.full_name}</div>

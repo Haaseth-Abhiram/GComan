@@ -15,7 +15,8 @@ import { Badge } from '@/components/ui/badge';
 import { useToast } from '@/hooks/use-toast';
 import { supabase } from '@/integrations/supabase/client';
 import { signOutAndReload } from '@/lib/signOut';
-import { can, fetchMyAccess, type MyAccess, type MyEmployee } from '@/portal/lib/access';
+import { can, fetchMyAccess, type MyAccess, type MyEmployee, type RoleKey } from '@/portal/lib/access';
+import { isPortalRole, useRoleView, type PortalView } from '@/portal/lib/roleView';
 import { ChangePasswordForm } from '@/portal/components/ChangePasswordForm';
 import { ForcedPasswordChange } from '@/portal/components/ForcedPasswordChange';
 import { AttendancePage, PunchInGate, TodayAttendanceCard, useAttendanceMe } from '@/portal/components/Attendance';
@@ -27,14 +28,18 @@ import { NoticeList, NotificationsPage } from '@/portal/components/Notifications
 import { MyProjectsPage, ProjectPage, Progress, TaskLine } from '@/portal/components/Projects';
 import { MyProfileCards } from '@/portal/components/ProfileCards';
 import { PROJECTS_KEY, fetchMyProjects } from '@/portal/lib/projects';
-import { REPORTS_KEY, REPORT_STATUS_TEXT, fetchMyReport } from '@/portal/lib/reports';
+import { REPORTS_KEY, REPORT_STATUS_TEXT, fetchMyReport, fetchTeamReports } from '@/portal/lib/reports';
 import { Hero, KpiCard, LoadingScreen, RoleChip } from '@/portal/theme/ui';
 import { fmtMinutes, fmtTime } from '@/portal/lib/attendance';
-import { fetchLeaveOverview, fmtDays, isPending } from '@/portal/lib/leave';
+import { fetchLeaveOverview, fetchTeamLeave, fmtDays, isPending } from '@/portal/lib/leave';
 
 // ---- Access context ----------------------------------------------------------
 
-interface PortalCtx { access: MyAccess; employee: MyEmployee; signOut: () => Promise<void> }
+interface PortalCtx {
+  access: MyAccess; employee: MyEmployee; signOut: () => Promise<void>;
+  /** The chosen role, when the person has more than one. */
+  view: PortalView | null; switchRole: (role: RoleKey) => void;
+}
 const PortalContext = createContext<PortalCtx | null>(null);
 const usePortal = () => {
   const ctx = useContext(PortalContext);
@@ -155,7 +160,7 @@ const HomePanels = () => {
             {(lv.data?.balances ?? []).filter((b) => b.active && b.entitled !== null).map((b) => (
               <div key={b.id}>
                 <div className="flex justify-between text-sm"><span>{b.name}</span><span className="font-semibold">{fmtDays(b.remaining)} of {fmtDays(b.entitled)} left</span></div>
-                <div className="mt-1 h-2 overflow-hidden rounded-full bg-[#e9edf7]">
+                <div className="mt-1 h-2 overflow-hidden rounded-full bg-muted">
                   <div className="h-full rounded-full bg-gradient-to-r from-[#8b5cf6] to-[#6d28d9]" style={{ width: `${b.entitled ? Math.max(0, Number(b.remaining) / Number(b.entitled)) * 100 : 0}%` }} />
                 </div>
               </div>
@@ -197,8 +202,36 @@ const HomePanels = () => {
   );
 };
 
-const HomePage = () => {
+/** The dashboard in the Manager role: the team and what is waiting for you. */
+const ManagerHome = () => {
   const { access, employee } = usePortal();
+  const leaveOn = can(access, 'team.leave.view');
+  const reportsOn = can(access, 'team.reports.view');
+  const leave = useQuery({ queryKey: ['portal', 'leave', 'team'], queryFn: fetchTeamLeave, enabled: leaveOn });
+  const reports = useQuery({ queryKey: [...REPORTS_KEY, 'team'], queryFn: fetchTeamReports, enabled: reportsOn });
+  const leaveWaiting = leave.data?.filter((r) => r.my_turn).length;
+  const reportsWaiting = reports.data?.filter((r) => r.can_review).length;
+  return (
+    <div className="space-y-6">
+      <Hero eyebrow="Manager" title={`Welcome, ${employee.full_name.split(' ')[0]}`} subtitle="Your team and what is waiting for you" />
+      <div className="grid gap-4 sm:grid-cols-2">
+        {leaveOn && <KpiCard icon={Plane} accent="violet" label="Leave requests waiting for you" to="/portal/leave" value={leaveWaiting ?? '…'} hint="Open Team leave" />}
+        {reportsOn && <KpiCard icon={NotebookPen} accent="orange" label="Daily reports to review" to="/portal/reports" value={reportsWaiting ?? '…'} hint="Open Team reports" />}
+      </div>
+      <div className="grid items-start gap-6 md:grid-cols-2">
+        {can(access, 'team.members.view') && <MyTeam managerId={employee.id} />}
+        <Card>
+          <CardHeader className="flex flex-row items-center justify-between gap-3 space-y-0"><CardTitle className="text-base">Recent notifications</CardTitle><PanelLink to="/portal/notifications" /></CardHeader>
+          <CardContent><NoticeList limit={4} /></CardContent>
+        </Card>
+      </div>
+    </div>
+  );
+};
+
+const HomePage = () => {
+  const { access, employee, view } = usePortal();
+  if (view === 'manager') return <ManagerHome />;
   // People who may see everyone's attendance get the company overview for today.
   if (can(access, 'portal.attendance.view')) return <TeamOverview access={access} />;
   const hour = new Date().getHours();
@@ -254,10 +287,10 @@ const ProfilePage = () => {
   return (
     <div className="space-y-6">
       <MyProfileCards employeeId={employee.id} roles={access.roles} canEdit={can(access, 'emp.profile.edit')} canUpload={can(access, 'emp.documents.create')} />
-      <Card className="max-w-xl">
+      <Card>
         <CardHeader><CardTitle className="text-base">Change password</CardTitle></CardHeader>
         <CardContent>
-          <ChangePasswordForm key={formKey} onDone={() => {
+          <ChangePasswordForm key={formKey} horizontal onDone={() => {
             setFormKey((k) => k + 1);
             toast({ title: 'Password changed', description: 'Use your new password next time you sign in.' });
           }} />
@@ -270,7 +303,7 @@ const ProfilePage = () => {
 // ---- Shell -----------------------------------------------------------------------
 
 const Shell = () => {
-  const { access, employee, signOut } = usePortal();
+  const { access, employee, signOut, view, switchRole } = usePortal();
   const showLeave = can(access, 'emp.leave.create') || can(access, 'team.leave.view');
   const showReports = can(access, 'emp.reports.create') || can(access, 'team.reports.view');
   const routes = (
@@ -278,7 +311,7 @@ const Shell = () => {
       <Route index element={<HomePage />} />
       {can(access, 'emp.attendance.create') && <Route path="attendance" element={<AttendancePage />} />}
       {showLeave && (
-        <Route path="leave" element={<LeavePage canApply={can(access, 'emp.leave.create')} isManager={can(access, 'team.leave.view')} />} />
+        <Route path="leave" element={<LeavePage canApply={can(access, 'emp.leave.create')} isManager={can(access, 'team.leave.view')} teamOnly={view === 'manager'} />} />
       )}
       {can(access, 'emp.projects.view') && <Route path="projects" element={<MyProjectsPage />} />}
       {can(access, 'emp.projects.view') && <Route path="projects/:projectId" element={<ProjectPage />} />}
@@ -290,7 +323,7 @@ const Shell = () => {
       <Route path="*" element={<Navigate to="/portal" replace />} />
     </Routes>
   );
-  const portal = <PortalShell access={access} employee={employee} signOut={signOut}>{routes}</PortalShell>;
+  const portal = <PortalShell access={access} employee={employee} signOut={signOut} view={view} onSwitchRole={switchRole}>{routes}</PortalShell>;
   if (!can(access, 'emp.attendance.create')) return portal;
   return (
     <PunchInGate name={employee.full_name} onSignOut={() => void signOut()} adminPages={!!access.admin_pages}>{portal}</PunchInGate>
@@ -332,6 +365,14 @@ const PortalApp = () => {
 
   const signOut = useCallback(() => signOutAndReload('/login'), []);
 
+  // Someone with two or more roles sees the screens of the role chosen in the top bar.
+  const roleView = useRoleView(load.state === 'ready' ? load.access : null);
+  const switchRole = (role: RoleKey) => {
+    if (!isPortalRole(role)) return navigate('/admin');
+    roleView.setView(role);
+    navigate('/portal');   // the open page may not belong to the new role
+  };
+
   useEffect(() => {
     if (load.state !== 'disabled') return;
     toast({ title: 'Account disabled', description: 'Please contact your administrator.', variant: 'destructive' });
@@ -364,7 +405,7 @@ const PortalApp = () => {
   }
 
   return (
-    <PortalContext.Provider value={{ access, employee, signOut }}>
+    <PortalContext.Provider value={{ access: roleView.access ?? access, employee, signOut, view: roleView.view, switchRole }}>
       {head}
       <Shell />
     </PortalContext.Provider>

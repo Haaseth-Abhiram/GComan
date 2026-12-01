@@ -1,7 +1,7 @@
 /** My profile: personal details, emergency contacts and documents. The admin reuses the documents card. */
 import { useState } from 'react';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
-import { Download, FileText, Loader2, Pencil, Plus, Trash2, Upload } from 'lucide-react';
+import { Download, Eye, FileText, Loader2, Pencil, Plus, Trash2, Upload } from 'lucide-react';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
@@ -14,6 +14,7 @@ import { fmtDate } from '@/portal/lib/attendance';
 import { Checkbox } from '@/components/ui/checkbox';
 import { EMPLOYMENT_TYPES } from '@/portal/lib/employees';
 import { Hero, RoleChip } from '@/portal/theme/ui';
+import { DocumentPreview } from '@/portal/components/DocumentPreview';
 import {
   BLOOD_GROUPS, DOC_ACCEPT, DOC_CATEGORIES, GENDERS, MARITAL, PROFILE_KEY, documentLink, fetchProfile, fileProblem, fileSize,
   removeDocument, saveContacts, savePersonal, uploadDocument, PERSONAL_FIELDS, type Contact, type DocCategory, type EmployeeDocument, type Personal,
@@ -47,7 +48,7 @@ export const ContactFacts = ({ contacts }: { contacts: Contact[] }) => (
     {contacts.map((c, i) => (
       <li key={i} className="rounded-xl border p-3 text-sm">
         <span className="font-semibold">{c.name}</span> <span className="text-muted-foreground">({c.relationship})</span>
-        {i === 0 && <Badge variant="outline" className="ml-2 border-[#223f96]/40 text-[#223f96]">Primary</Badge>}
+        {i === 0 && <Badge variant="outline" className="ml-2 border-secondary/40 text-secondary">Primary</Badge>}
         <span className="block">{c.phone}{c.alternate_phone ? ` · ${c.alternate_phone}` : ''}</span>
       </li>
     ))}
@@ -64,6 +65,7 @@ export const DocumentsCard = ({ employeeId, canAdd, title = 'My documents' }: { 
   const [name, setName] = useState('');
   const [round, setRound] = useState(0);   // new file input after an upload
   const [removing, setRemoving] = useState<EmployeeDocument | null>(null);
+  const [previewing, setPreviewing] = useState<EmployeeDocument | null>(null);
   const refresh = () => qc.invalidateQueries({ queryKey: PROFILE_KEY });
   const fail = (e: Error) => toast({ title: 'That did not work', description: e.message, variant: 'destructive' });
 
@@ -86,12 +88,13 @@ export const DocumentsCard = ({ employeeId, canAdd, title = 'My documents' }: { 
           <ul className="divide-y">
             {data.documents.map((d) => (
               <li key={d.id} className="flex flex-wrap items-center gap-3 py-2.5">
-                <FileText className="h-5 w-5 shrink-0 text-[#223f96]" />
+                <FileText className="h-5 w-5 shrink-0 text-secondary" />
                 <span className="min-w-0 flex-1">
                   <span className="block truncate text-sm font-medium">{d.title}</span>
                   <span className="block truncate text-xs text-muted-foreground">{label(DOC_CATEGORIES, d.category)} · {fileSize(d.file_size)} · {fmtDate(d.uploaded_at.slice(0, 10))}</span>
                 </span>
                 {d.by_company && <Badge variant="outline" className="border-sky-300 text-sky-700">From the company</Badge>}
+                <Button size="sm" variant="outline" aria-label={`Preview ${d.title}`} onClick={() => setPreviewing(d)}><Eye className="mr-1 h-4 w-4" />Preview</Button>
                 <Button size="sm" variant="outline" aria-label={`Download ${d.title}`} onClick={() => void open(d)}><Download className="mr-1 h-4 w-4" />Download</Button>
                 {d.can_delete && <Button size="icon" variant="ghost" className="text-destructive" aria-label={`Delete ${d.title}`} onClick={() => setRemoving(d)}><Trash2 className="h-4 w-4" /></Button>}
               </li>
@@ -115,6 +118,7 @@ export const DocumentsCard = ({ employeeId, canAdd, title = 'My documents' }: { 
           </form>
         )}
       </CardContent>
+      <DocumentPreview doc={previewing} onClose={() => setPreviewing(null)} onDownload={(d) => void open(d)} />
       <Dialog open={!!removing} onOpenChange={(o) => !o && setRemoving(null)}>
         <DialogContent>
           <DialogHeader><DialogTitle>Delete this document?</DialogTitle><DialogDescription>{removing?.title}</DialogDescription></DialogHeader>
@@ -195,11 +199,11 @@ export const MyProfileCards = ({ employeeId, roles, canEdit, canUpload }: {
   return (
     <div className="space-y-6">
       <Hero eyebrow={w.employee_code} title={w.full_name} subtitle={[w.designation, w.department].filter(Boolean).join(' · ') || 'Designation not set'}>
-        <div className="w-full rounded-xl bg-white/10 px-4 py-3 ring-1 ring-inset ring-white/15 sm:w-64">
+        <div className="w-full rounded-lg border bg-card text-card-foreground px-4 py-3 shadow-sm sm:w-64">
           <div className="mb-2 flex flex-wrap gap-1.5">{roles.map((r) => <RoleChip key={r.key} role={r} />)}</div>
-          <div className="flex justify-between text-xs font-semibold text-white/85"><span>Profile complete</span><span>{percent}%</span></div>
-          <div className="mt-2 h-2 overflow-hidden rounded-full bg-white/15" role="progressbar" aria-label="Profile complete" aria-valuenow={percent} aria-valuemin={0} aria-valuemax={100}>
-            <div className="h-full rounded-full bg-gradient-to-r from-[#f1592a] to-[#ffc3a8]" style={{ width: `${percent}%` }} />
+          <div className="flex justify-between text-xs font-semibold text-muted-foreground"><span>Profile complete</span><span>{percent}%</span></div>
+          <div className="mt-2 h-2 overflow-hidden rounded-full bg-muted" role="progressbar" aria-label="Profile complete" aria-valuenow={percent} aria-valuemin={0} aria-valuemax={100}>
+            <div className="h-full rounded-full bg-gradient-to-r from-primary to-primary" style={{ width: `${percent}%` }} />
           </div>
         </div>
       </Hero>
@@ -276,7 +280,7 @@ export const MyProfileCards = ({ employeeId, roles, canEdit, canUpload }: {
             <form className="space-y-4" onSubmit={(e) => { e.preventDefault(); saveList.mutate(); }}>
               {contacts.map((c, i) => (
                 <fieldset key={i} className="rounded-xl border p-4">
-                  <legend className="px-1 text-[11px] font-bold uppercase tracking-wide text-[#223f96]">Contact {i + 1}{i === 0 ? ' (primary)' : ''}</legend>
+                  <legend className="px-1 text-[11px] font-bold uppercase tracking-wide text-secondary">Contact {i + 1}{i === 0 ? ' (primary)' : ''}</legend>
                   <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
                     {([['name', 'Name'], ['relationship', 'Relationship'], ['phone', 'Phone'], ['alternate_phone', 'Alternate phone']] as const).map(([k, t]) => (
                       <div key={k} className="space-y-1.5"><Label htmlFor={`c-${i}-${k}`}>{t}</Label>

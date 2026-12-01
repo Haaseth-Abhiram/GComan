@@ -42,18 +42,18 @@ export const ReportBody = ({ report }: { report: WorkReport }) => (
   </div>
 );
 
-/** Pop-up with the report; reviewers get "Mark reviewed" and "Send back". */
-export const ReportDialog = ({ report, onClose }: { report: WorkReport | null; onClose: () => void }) => {
+/** Comment box with "Send back" and "Mark reviewed". */
+export const ReviewActions = ({ reportId, onDone }: { reportId: string; onDone?: () => void }) => {
   const qc = useQueryClient();
   const { toast } = useToast();
   const [comment, setComment] = useState('');
-  const close = () => { setComment(''); onClose(); };
 
   const review = useMutation({
-    mutationFn: (action: 'reviewed' | 'returned') => reviewReport(report!.id, action, comment),
+    mutationFn: (action: 'reviewed' | 'returned') => reviewReport(reportId, action, comment),
     onSuccess: (_d, action) => {
       toast({ title: action === 'reviewed' ? 'Report marked reviewed' : 'Report sent back' });
-      close();
+      setComment('');
+      onDone?.();
     },
     onError: (e: Error) => toast({ title: 'Could not save', description: e.message, variant: 'destructive' }),
     onSettled: () => Promise.all([
@@ -63,35 +63,38 @@ export const ReportDialog = ({ report, onClose }: { report: WorkReport | null; o
   });
 
   return (
-    <Dialog open={!!report} onOpenChange={(o) => !o && close()}>
-      <DialogContent className="max-h-[90vh] max-w-xl overflow-y-auto">
-        {report && (
-          <>
-            <DialogHeader>
-              <DialogTitle>{report.employee.full_name}</DialogTitle>
-              <DialogDescription>
-                {fmtDate(report.report_date)} · {report.employee.employee_code}
-                {report.worked_minutes != null && ` · worked ${fmtMinutes(report.worked_minutes)}`}
-              </DialogDescription>
-            </DialogHeader>
-            <div><ReportBadge status={report.status} /></div>
-            <ReportBody report={report} />
-            {report.can_review && (
-              <>
-                <Textarea aria-label="Review comment" maxLength={1000} placeholder="Comment (needed to send back)" value={comment} onChange={(e) => setComment(e.target.value)} />
-                <DialogFooter className="gap-2">
-                  <Button variant="outline" disabled={review.isPending || !comment.trim()} onClick={() => review.mutate('returned')}>
-                    <Undo2 className="mr-2 h-4 w-4" />Send back
-                  </Button>
-                  <Button disabled={review.isPending} onClick={() => review.mutate('reviewed')}>
-                    {review.isPending ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : <Check className="mr-2 h-4 w-4" />}Mark reviewed
-                  </Button>
-                </DialogFooter>
-              </>
-            )}
-          </>
-        )}
-      </DialogContent>
-    </Dialog>
+    <>
+      <Textarea aria-label="Review comment" maxLength={1000} placeholder="Comment (needed to send back)" className="bg-background" value={comment} onChange={(e) => setComment(e.target.value)} />
+      <DialogFooter className="gap-2">
+        <Button variant="outline" disabled={review.isPending || !comment.trim()} onClick={() => review.mutate('returned')}>
+          <Undo2 className="mr-2 h-4 w-4" />Send back
+        </Button>
+        <Button disabled={review.isPending} onClick={() => review.mutate('reviewed')}>
+          {review.isPending ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : <Check className="mr-2 h-4 w-4" />}Mark reviewed
+        </Button>
+      </DialogFooter>
+    </>
   );
 };
+
+/** Pop-up with the report; reviewers get "Mark reviewed" and "Send back". */
+export const ReportDialog = ({ report, onClose }: { report: WorkReport | null; onClose: () => void }) => (
+  <Dialog open={!!report} onOpenChange={(o) => !o && onClose()}>
+    <DialogContent className="max-h-[90vh] max-w-xl overflow-y-auto">
+      {report && (
+        <>
+          <DialogHeader>
+            <DialogTitle>{report.employee.full_name}</DialogTitle>
+            <DialogDescription>
+              {fmtDate(report.report_date)} · {report.employee.employee_code}
+              {report.worked_minutes != null && ` · worked ${fmtMinutes(report.worked_minutes)}`}
+            </DialogDescription>
+          </DialogHeader>
+          <div><ReportBadge status={report.status} /></div>
+          <ReportBody report={report} />
+          {report.can_review && <ReviewActions key={report.id} reportId={report.id} onDone={onClose} />}
+        </>
+      )}
+    </DialogContent>
+  </Dialog>
+);

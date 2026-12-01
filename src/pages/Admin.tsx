@@ -272,7 +272,7 @@ const AdminOverview = () => {
         title="Dashboard Overview"
         subtitle={<span className="inline-flex items-center gap-2"><Clock className="h-3 w-3" />Last updated: {format(lastUpdated, 'MMM d, yyyy h:mm a')}</span>}
       >
-        <Button size="sm" onClick={fetchStats} disabled={isLoading} className="gap-2">
+        <Button size="sm" onClick={fetchStats} disabled={isLoading} className="gap-2 bg-white text-secondary hover:bg-white/90">
           <RefreshCw className={`h-4 w-4 ${isLoading ? 'animate-spin' : ''}`} />
           Refresh
         </Button>
@@ -647,11 +647,11 @@ const Admin = () => {
         noIndex={true}
       />
       <SidebarProvider>
-        <div className="min-h-screen flex w-full bg-[#f6f7fb]">
+        <div className="min-h-screen flex w-full bg-muted/30">
           <AdminSidebar />
           <div className="flex-1 flex flex-col min-w-0">
             <AdminTopbar access={access} />
-            <main id="main-content" className="flex-1 p-4 sm:p-6 lg:p-8 overflow-auto">
+            <main id="main-content" className="flex-1 p-4 md:p-6 overflow-auto">
               <DatabaseNotice />
               <Routes>
                 {/* Every page is checked against its own permission (the database checks again). */}

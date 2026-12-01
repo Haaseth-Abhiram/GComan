@@ -78,12 +78,12 @@ export const MonthTotals = ({ days }: { days: CalendarDay[] }) => {
   const items: [string, string | number, string][] = [
     ['Present', n('present'), '#059669'], ['Half day', n('half_day'), '#d97706'], ['Absent', n('absent'), '#e11d48'],
     ['On leave', n('leave'), '#7c3aed'], ['Late', days.filter((d) => d.row?.is_late).length, '#ea580c'],
-    ['Hours worked', fmtMinutes(days.reduce((s, d) => s + (d.row?.worked_minutes ?? 0), 0)), '#223f96'],
+    ['Hours worked', fmtMinutes(days.reduce((s, d) => s + (d.row?.worked_minutes ?? 0), 0)), 'hsl(var(--secondary))'],
   ];
   return (
     <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
       {items.map(([name, value, color]) => (
-        <div key={name} className="relative overflow-hidden rounded-xl border border-[#e7e9ee] bg-white px-4 pb-3 pt-3.5">
+        <div key={name} className="relative overflow-hidden rounded-xl border border-border bg-white px-4 pb-3 pt-3.5">
           <span aria-hidden="true" className="absolute inset-x-0 top-0 h-[3px]" style={{ background: color }} />
           <p className="truncate text-[10px] font-bold uppercase tracking-widest text-muted-foreground">{name}</p>
           <p className="mt-1 text-xl font-black tabular-nums" style={{ color }}>{value}</p>
@@ -99,7 +99,7 @@ export const CalendarGrid = ({ days, today, selected, onSelect }: {
   days: CalendarDay[]; today: string; selected: string | null; onSelect: (date: string) => void;
 }) => (
   <div>
-    <div className="grid grid-cols-7 gap-1 rounded-lg bg-[#223f96] text-center text-[10.5px] font-bold uppercase tracking-widest text-white/90 sm:gap-2">
+    <div className="grid grid-cols-7 gap-1 rounded-lg bg-secondary text-center text-[10.5px] font-bold uppercase tracking-widest text-white sm:gap-2">
       {WEEKDAYS.map((w) => <div key={w} className="py-2">{w}</div>)}
     </div>
     <div className="mt-2 grid grid-cols-7 gap-1 sm:gap-2">
@@ -116,10 +116,10 @@ export const CalendarGrid = ({ days, today, selected, onSelect }: {
             aria-pressed={selected === d.date}
             aria-label={[fmtDate(d.date), look?.label, d.note, d.row?.is_late ? 'Late' : null, d.row ? fmtMinutes(d.row.worked_minutes) : null].filter(Boolean).join(', ')}
             className={`flex min-h-[3.6rem] min-w-0 flex-col rounded-xl border p-1 text-left transition-colors sm:min-h-[5rem] sm:p-2 ${
-              selected === d.date ? 'border-[#f1592a] ring-2 ring-[#f1592a]/30' : isToday ? 'border-[#223f96] bg-[#f4f7ff]' : d.status === 'weekly_off' ? 'border-[#eef0f5] bg-[#f8fafd]' : 'border-[#eef0f5] bg-white hover:border-[#223f96]/30'}`}
+              selected === d.date ? 'border-primary ring-2 ring-primary/30' : isToday ? 'border-primary bg-primary/5' : d.status === 'weekly_off' ? 'border-border bg-muted/50' : 'border-border bg-white hover:border-primary/30'}`}
           >
             <span className="flex items-center justify-between">
-              <span className={`flex h-5 min-w-[1.25rem] items-center justify-center rounded-full text-xs font-bold sm:h-6 sm:min-w-[1.5rem] sm:text-sm ${isToday ? 'bg-gradient-to-br from-[#f1762a] to-[#f1592a] px-1 text-white' : ''}`}>{d.day}</span>
+              <span className={`flex h-5 min-w-[1.25rem] items-center justify-center rounded-full text-xs font-bold sm:h-6 sm:min-w-[1.5rem] sm:text-sm ${isToday ? 'bg-primary px-1 text-white' : ''}`}>{d.day}</span>
               {d.row?.is_late && <span className="h-2 w-2 rounded-full bg-orange-500" aria-hidden="true" />}
             </span>
             {look && (
@@ -136,7 +136,7 @@ export const CalendarGrid = ({ days, today, selected, onSelect }: {
     </div>
     <div className="mt-4 flex flex-wrap gap-1.5 text-xs">
       {[...Object.values(LOOK), { label: 'Late', dot: 'bg-orange-500' }].map((s) => (
-        <span key={s.label} className="inline-flex items-center gap-1.5 rounded-full bg-[#f8fafd] px-2.5 py-1 ring-1 ring-inset ring-[#eef1f7]">
+        <span key={s.label} className="inline-flex items-center gap-1.5 rounded-full bg-muted/50 px-2.5 py-1 ring-1 ring-inset ring-border">
           <span className={`h-2 w-2 rounded-full ${s.dot}`} aria-hidden="true" />{s.label}
         </span>
       ))}

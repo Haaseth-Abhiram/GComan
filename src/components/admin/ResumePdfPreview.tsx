@@ -7,9 +7,11 @@ pdfjsLib.GlobalWorkerOptions.workerSrc = pdfWorkerUrl;
 
 interface ResumePdfPreviewProps {
   url: string;
+  /** Shown when the file cannot be rendered. */
+  errorText?: string;
 }
 
-export const ResumePdfPreview = ({ url }: ResumePdfPreviewProps) => {
+export const ResumePdfPreview = ({ url, errorText = 'Resume preview could not be rendered in the browser. Please use Open or Download.' }: ResumePdfPreviewProps) => {
   const containerRef = useRef<HTMLDivElement>(null);
   const [isRendering, setIsRendering] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -65,7 +67,7 @@ export const ResumePdfPreview = ({ url }: ResumePdfPreviewProps) => {
       } catch (err) {
         if (!cancelled) {
           console.error('PDF render error:', err);
-          setError('Resume preview could not be rendered in the browser. Please use Open or Download.');
+          setError(errorText);
         }
       } finally {
         if (!cancelled) setIsRendering(false);
@@ -79,7 +81,7 @@ export const ResumePdfPreview = ({ url }: ResumePdfPreviewProps) => {
       task?.destroy();
       container.replaceChildren();
     };
-  }, [url]);
+  }, [url, errorText]);
 
   return (
     <div className="relative flex-1 min-h-0 overflow-auto bg-muted/20">

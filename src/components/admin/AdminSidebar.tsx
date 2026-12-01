@@ -49,8 +49,11 @@ const peopleItems = [
   { title: 'Attendance', url: '/admin/attendance', icon: CalendarClock, perms: ['portal.attendance.view'] },
   { title: 'Leave', url: '/admin/leave', icon: CalendarDays, perms: ['portal.leave.view'] },
   { title: 'Daily Reports', url: '/admin/reports', icon: NotebookPen, perms: ['portal.reports.view'] },
-  { title: 'Projects', url: '/admin/projects', icon: FolderKanban, perms: ['portal.projects.view'] },
   { title: 'Notifications', url: '/admin/notifications', icon: Bell, perms: ['portal.notifications.create'] },
+];
+// Sales pages.
+const salesItems = [
+  { title: 'Projects', url: '/admin/projects', icon: FolderKanban, perms: ['portal.projects.view'] },
 ];
 const adminItems = [
   { title: 'Settings', url: '/admin/settings', icon: Settings, perms: ['settings.users.view', 'settings.roles.view', 'settings.audit.view'] },
@@ -122,12 +125,10 @@ export function AdminSidebar() {
     <Sidebar collapsible="icon" className="border-r border-border/50">
       <div className="p-4 border-b border-border/50">
         <Link to="/admin" className="flex items-center gap-3">
-          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-white p-1 shadow-lg group-data-[collapsible=icon]:h-8 group-data-[collapsible=icon]:w-8">
-            <img src={gcLogo} alt="Global Chemicals Admin" width={32} height={32} className="h-full w-full object-contain" />
-          </span>
+          <img src={gcLogo} alt="Global Chemicals Admin" width={32} height={32} className="h-8 w-8" />
           <div className="group-data-[collapsible=icon]:hidden">
-            <p className="text-sm font-extrabold uppercase tracking-tight text-white">Global Chemicals</p>
-            <p className="text-[9px] font-semibold uppercase tracking-[0.16em] text-muted-foreground">Admin Panel</p>
+            <p className="font-bold text-sm">Global Chemicals</p>
+            <p className="text-xs text-muted-foreground">Admin Panel</p>
           </div>
         </Link>
       </div>
@@ -178,6 +179,35 @@ export function AdminSidebar() {
           <SidebarGroupContent>
             <SidebarMenu className="space-y-1">
               {visible(peopleItems).map((item) => (
+                <SidebarMenuItem key={item.title}>
+                  <SidebarMenuButton
+                    asChild
+                    isActive={location.pathname.startsWith(item.url)}
+                    className="h-10 rounded-lg transition-all duration-200"
+                    tooltip={item.title}
+                  >
+                    <Link to={item.url} className="flex items-center gap-3">
+                      <item.icon className="h-4 w-4" />
+                      <span className="font-medium flex-1">{item.title}</span>
+                    </Link>
+                  </SidebarMenuButton>
+                </SidebarMenuItem>
+              ))}
+            </SidebarMenu>
+          </SidebarGroupContent>
+        </SidebarGroup>
+
+        <SidebarSeparator className="my-4" />
+        </>)}
+
+        {visible(salesItems).length > 0 && (<>
+        <SidebarGroup>
+          <SidebarGroupLabel className="text-xs uppercase tracking-wider text-muted-foreground mb-2">
+            Sales
+          </SidebarGroupLabel>
+          <SidebarGroupContent>
+            <SidebarMenu className="space-y-1">
+              {visible(salesItems).map((item) => (
                 <SidebarMenuItem key={item.title}>
                   <SidebarMenuButton
                     asChild

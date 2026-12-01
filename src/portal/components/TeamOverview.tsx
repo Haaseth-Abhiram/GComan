@@ -16,7 +16,7 @@ import { fetchAdminReports } from '@/portal/lib/reports';
 import { fetchAdminProjects } from '@/portal/lib/projects';
 import { listEmployees } from '@/portal/lib/employees';
 import { companyToday, dayOffName, lastWorkingDay, onFullLeave, peopleToday, type PersonToday } from '@/portal/lib/overview';
-import { Hero, KpiCard } from '@/portal/theme/ui';
+import { KpiCard } from '@/portal/theme/ui';
 
 const OVERVIEW_KEY = ['portal', 'overview'];
 
@@ -33,7 +33,7 @@ const Chip = ({ tone, children }: { tone: 'green' | 'amber' | 'violet' | 'slate'
     amber: 'bg-amber-50 text-amber-700 ring-amber-600/25',
     violet: 'bg-violet-50 text-violet-700 ring-violet-600/20',
     slate: 'bg-slate-100 text-slate-600 ring-slate-500/20',
-    navy: 'bg-[#eef2fb] text-[#223f96] ring-[#223f96]/15',
+    navy: 'bg-secondary/10 text-secondary ring-secondary/15',
   };
   return <span className={`inline-flex items-center whitespace-nowrap rounded-full px-2.5 py-0.5 text-[11px] font-bold ring-1 ring-inset ${tones[tone]}`}>{children}</span>;
 };
@@ -43,7 +43,7 @@ const Panel = ({ title, hint, aside, children }: { title: string; hint?: string;
     <CardContent className="p-5">
       <div className="mb-3 flex items-start justify-between gap-3">
         <div>
-          <h2 className="text-base font-bold text-[#101a3a]">{title}</h2>
+          <h2 className="text-base font-bold text-foreground">{title}</h2>
           {hint && <p className="text-xs text-muted-foreground">{hint}</p>}
         </div>
         {aside}
@@ -57,12 +57,22 @@ const Empty = ({ children }: { children: ReactNode }) => <p className="rounded-x
 const Spinner = () => <div className="flex justify-center py-6"><Loader2 className="h-5 w-5 animate-spin text-primary" aria-label="Loading" /></div>;
 const Failed = ({ what }: { what: string }) => <p className="py-3 text-sm text-destructive">Could not load {what}. Use Refresh to try again.</p>;
 
-const Stat = ({ icon: Icon, value, label, hint }: { icon: LucideIcon; value: ReactNode; label: string; hint?: string }) => (
-  <div className="rounded-2xl border border-white/15 bg-white/10 p-3.5 backdrop-blur-sm">
-    <Icon className="h-4 w-4 text-[#ff9a6c]" aria-hidden="true" />
-    <p className="mt-2 text-2xl font-bold leading-none">{value}</p>
-    <p className="mt-1 text-xs font-medium text-white/75">{label}</p>
-    {hint && <p className="text-[11px] text-white/55">{hint}</p>}
+const STAT_TONES = {
+  green: 'bg-emerald-100 text-emerald-700',
+  blue: 'bg-blue-100 text-blue-700',
+  violet: 'bg-violet-100 text-violet-700',
+  red: 'bg-rose-100 text-rose-700',
+  slate: 'bg-slate-100 text-slate-700',
+} as const;
+
+const Stat = ({ icon: Icon, tone, value, label, hint }: { icon: LucideIcon; tone: keyof typeof STAT_TONES; value: ReactNode; label: string; hint?: string }) => (
+  <div className="rounded-lg bg-card p-4 text-card-foreground shadow-sm">
+    <span className={`flex h-9 w-9 items-center justify-center rounded-lg ${STAT_TONES[tone]}`}>
+      <Icon className="h-5 w-5" aria-hidden="true" />
+    </span>
+    <p className="mt-3 text-2xl font-bold leading-none">{value}</p>
+    <p className="mt-1.5 text-sm font-medium text-muted-foreground">{label}</p>
+    {hint && <p className="text-xs text-muted-foreground">{hint}</p>}
   </div>
 );
 
@@ -153,16 +163,20 @@ export const TeamOverview = ({ access }: { access: MyAccess }) => {
         </Button>
       </div>
 
-      <Hero eyebrow={dayOff ? `${longDate} · ${dayOff}` : longDate} title="Today at a glance"
-        subtitle={todoLoading ? 'Checking what is waiting for you…' : todo.length ? `${plural(todo.length, 'item')} waiting for you.` : todoFailed ? 'Some information could not be loaded.' : 'Nothing is waiting for you.'}>
-        <div className="grid w-full grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
-          <Stat icon={Building2} value={show(inOffice)} label="In office" />
-          <Stat icon={LogOut} value={show(count('out'))} label="Checked out" />
-          <Stat icon={Plane} value={show(onLeave)} label="On leave" />
-          <Stat icon={AlarmClock} value={show(late)} label="Late" />
-          <Stat icon={Users} value={show(people.length)} label="Active employees" hint={interns ? plural(interns, 'intern') : undefined} />
+      <section aria-labelledby="glance-title" className="rounded-xl bg-gradient-to-br from-secondary to-[hsl(220_65%_46%)] p-5 text-secondary-foreground shadow-md sm:p-6">
+        <p className="text-xs font-semibold uppercase tracking-wider text-white/80">{dayOff ? `${longDate} · ${dayOff}` : longDate}</p>
+        <h2 id="glance-title" className="mt-1 text-2xl font-bold">Today at a glance</h2>
+        <p className="mt-1 text-sm text-white/85">
+          {todoLoading ? 'Checking what is waiting for you…' : todo.length ? `${plural(todo.length, 'item')} waiting for you.` : todoFailed ? 'Some information could not be loaded.' : 'Nothing is waiting for you.'}
+        </p>
+        <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
+          <Stat icon={Building2} tone="green" value={show(inOffice)} label="In office" />
+          <Stat icon={LogOut} tone="blue" value={show(count('out'))} label="Checked out" />
+          <Stat icon={Plane} tone="violet" value={show(onLeave)} label="On leave" />
+          <Stat icon={AlarmClock} tone="red" value={show(late)} label="Late" />
+          <Stat icon={Users} tone="slate" value={show(people.length)} label="Active employees" hint={interns ? plural(interns, 'intern') : undefined} />
         </div>
-      </Hero>
+      </section>
 
       <div className="grid gap-4 md:grid-cols-3">
         <KpiCard icon={CheckCircle2} accent="green" label="In office now" value={att ? `${inOffice} / ${people.length}` : '…'}
@@ -184,7 +198,7 @@ export const TeamOverview = ({ access }: { access: MyAccess }) => {
                     {todo.map((i) => {
                       const row = (
                         <>
-                          <span className="flex h-9 min-w-9 items-center justify-center rounded-lg bg-[#fff1eb] px-2 text-sm font-bold text-[#c2410c]">{i.n}</span>
+                          <span className="flex h-9 min-w-9 items-center justify-center rounded-lg bg-secondary/10 px-2 text-sm font-bold text-secondary">{i.n}</span>
                           <span className="min-w-0 flex-1 text-sm font-medium">{i.text}</span>
                         </>
                       );
@@ -192,7 +206,7 @@ export const TeamOverview = ({ access }: { access: MyAccess }) => {
                       return (
                         <li key={i.text}>
                           {adminPages
-                            ? <Link to={i.to} className={`${box} transition-colors hover:border-[#f1592a] hover:bg-[#fff7f3]`}>{row}<ChevronRight className="h-4 w-4 text-muted-foreground" aria-hidden="true" /></Link>
+                            ? <Link to={i.to} className={`${box} transition-colors hover:border-primary hover:bg-primary/5`}>{row}<ChevronRight className="h-4 w-4 text-muted-foreground" aria-hidden="true" /></Link>
                             : <div className={box}>{row}</div>}
                         </li>
                       );
@@ -209,7 +223,7 @@ export const TeamOverview = ({ access }: { access: MyAccess }) => {
               <ul className="divide-y">
                 {people.map((p) => (
                   <li key={p.id} className="flex flex-wrap items-center gap-3 py-3">
-                    <span aria-hidden="true" className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[#223f96] to-[#3f63c9] text-xs font-bold text-white">{initials(p.name)}</span>
+                    <span aria-hidden="true" className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-secondary text-xs font-bold text-white">{initials(p.name)}</span>
                     <span className="min-w-0 flex-1">
                       <span className="block truncate text-sm font-semibold">{p.name}</span>
                       <span className="block truncate text-xs text-muted-foreground">{personLine(p) || '—'}</span>

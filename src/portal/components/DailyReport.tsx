@@ -170,10 +170,10 @@ const MyReports = () => {
           return (
             <button key={iso} type="button" aria-pressed={on} onClick={() => choose(iso)}
               className={`flex min-w-[6.5rem] flex-col items-start rounded-xl border px-3 py-2 text-left transition-all ${on
-                ? 'border-transparent bg-gradient-to-r from-[#223f96] to-[#3f63c9] text-white shadow-md'
-                : 'border-[#e3e9f5] bg-white hover:border-[#223f96]/30'}`}>
+                ? 'border-transparent bg-secondary text-white shadow-md'
+                : 'border-border bg-white hover:border-primary/30'}`}>
               <span className="text-xs font-bold">{i === 0 ? 'Today' : i === 1 ? 'Yesterday' : fmtDate(iso, { weekday: 'short' })}</span>
-              <span className={`text-[11px] ${on ? 'text-white/80' : 'text-muted-foreground'}`}>
+              <span className={`text-[11px] ${on ? 'text-white/90' : 'text-muted-foreground'}`}>
                 {fmtDate(iso, { day: 'numeric', month: 'short' })}{s ? ` · ${REPORT_STATUS_TEXT[s].toLowerCase()}` : ''}
               </span>
             </button>

@@ -1,9 +1,12 @@
 /** Top bar of the admin panel: menu button, page title, your role, portal link and sign-out. */
-import { Link, useLocation } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { LogOut, UserRound } from 'lucide-react';
 import { SidebarTrigger } from '@/components/ui/sidebar';
+import { Button } from '@/components/ui/button';
 import { useAuth } from '@/contexts/AuthContext';
-import type { MyAccess } from '@/portal/lib/access';
+import type { MyAccess, RoleKey } from '@/portal/lib/access';
+import { isPortalRole, saveView } from '@/portal/lib/roleView';
+import { RoleSwitcher } from '@/portal/components/RoleSwitcher';
 import { RoleChip } from '@/portal/theme/ui';
 
 // First match wins, so more specific paths come first.
@@ -22,7 +25,7 @@ const PAGES: [path: string, section: string, title: string][] = [
   ['/admin/attendance', 'Employee Portal', 'Attendance'],
   ['/admin/leave', 'Employee Portal', 'Leave'],
   ['/admin/reports', 'Employee Portal', 'Daily Reports'],
-  ['/admin/projects', 'Employee Portal', 'Projects'],
+  ['/admin/projects', 'Sales', 'Projects'],
   ['/admin/notifications', 'Employee Portal', 'Notifications'],
   ['/admin/settings', 'Administration', 'Settings'],
 ];
@@ -32,26 +35,35 @@ export const AdminTopbar = ({ access }: { access: MyAccess | undefined }) => {
   const { user, signOut } = useAuth();
   const [, section, title] = PAGES.find(([p]) => pathname.startsWith(p)) ?? ['', 'Overview', 'Dashboard'];
   const name = access?.employee?.full_name ?? user?.email ?? '';
+  const navigate = useNavigate();
+  // Employees with more than one role can jump to a portal role from here.
+  const canSwitch = !!access?.employee && access.roles.length > 1;
+  const switchRole = (role: RoleKey) => {
+    if (!isPortalRole(role)) return;   // already in the admin panel
+    saveView(access!.employee!.id, role);
+    navigate('/portal');
+  };
+  const adminRole = access?.roles.find((r) => !isPortalRole(r.key));
   return (
-    <header className="sticky top-0 z-10 bg-white/90 shadow-[0_8px_24px_-18px_rgba(16,26,58,0.35)] backdrop-blur-xl">
-      <div className="flex h-[4.5rem] items-center gap-3 px-4 sm:px-6 lg:px-8">
-        <SidebarTrigger className="h-10 w-10 shrink-0 rounded-xl border border-[#e7e9ee] bg-white text-[#223f96] shadow-sm" />
+    <header className="sticky top-0 z-10 border-b bg-background">
+      <div className="flex h-14 items-center gap-3 px-4">
+        <SidebarTrigger className="shrink-0" />
         <div className="min-w-0 flex-1">
-          <p className="hidden text-[12.5px] font-medium text-muted-foreground sm:block">Admin / {section}</p>
-          <p className="truncate text-lg font-bold leading-tight tracking-tight text-[#101a3a] sm:text-[1.3rem]">{title}</p>
+          <p className="hidden text-xs text-muted-foreground sm:block">Admin / {section}</p>
+          <p className="truncate text-base font-semibold leading-tight">{title}</p>
         </div>
-        {access?.roles[0] && <span className="hidden sm:inline-flex"><RoleChip role={access.roles[0]} /></span>}
-        <span className="hidden max-w-[14rem] truncate text-sm font-medium text-[#101a3a] lg:inline">{name}</span>
+        {canSwitch ? <RoleSwitcher roles={access!.roles} current={adminRole?.key ?? access!.roles[0].key} onPick={switchRole} />
+          : access?.roles[0] && <span className="hidden sm:inline-flex"><RoleChip role={access.roles[0]} /></span>}
+        <span className="hidden max-w-[14rem] truncate text-sm font-medium lg:inline">{name}</span>
         {access?.employee && (
-          <Link to="/portal" className="hidden h-10 shrink-0 items-center gap-2 rounded-xl border border-[#e7e9ee] bg-white px-3.5 text-sm font-semibold text-[#223f96] shadow-sm hover:border-[#f1592a]/60 md:inline-flex">
-            <UserRound className="h-4 w-4" aria-hidden="true" />My portal
-          </Link>
+          <Button asChild variant="outline" size="sm" className="hidden shrink-0 md:inline-flex">
+            <Link to="/portal"><UserRound className="mr-2 h-4 w-4" aria-hidden="true" />My portal</Link>
+          </Button>
         )}
-        <button type="button" onClick={() => void signOut()} aria-label="Sign out" title="Sign out" className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[#e7e9ee] bg-white text-[#223f96] shadow-sm hover:border-[#f1592a]/60 hover:text-[#d9461a]">
+        <Button variant="ghost" size="icon" onClick={() => void signOut()} aria-label="Sign out" title="Sign out" className="shrink-0">
           <LogOut className="h-4 w-4" aria-hidden="true" />
-        </button>
+        </Button>
       </div>
-      <div aria-hidden="true" className="h-[2px] w-full bg-gradient-to-r from-[#223f96] via-[#f1592a] to-[#4f74e0]" />
     </header>
   );
 };

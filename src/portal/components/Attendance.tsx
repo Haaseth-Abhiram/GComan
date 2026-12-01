@@ -25,6 +25,7 @@ import { fetchLeaveOverview } from '@/portal/lib/leave';
 import { NOTICES_KEY } from '@/portal/lib/notifications';
 import { rpc } from '@/portal/lib/rpc';
 import { FullScreen, LoadingScreen } from '@/portal/theme/ui';
+import { useNotices } from '@/portal/components/Notifications';
 import { Link } from 'react-router-dom';
 
 export const StatusBadge = ({ status }: { status: DayStatus }) => (
@@ -131,6 +132,9 @@ const PunchInScreen = ({ name, me, onSignOut, adminPages }: {
   name: string; me: AttendanceMe; onSignOut: () => void; adminPages: boolean;
 }) => {
   const punch = usePunch();
+  // Also sends the reminders that are due, so they arrive before the first punch.
+  const missed = (useNotices().data?.items ?? [])
+    .filter((n) => !n.read_at && n.title.startsWith('You did not punch in'));
   // The latest finished session of the last 30 days (also today's).
   const recent = useQuery({
     queryKey: ['portal', 'attendance', 'last', me.today],
@@ -141,22 +145,19 @@ const PunchInScreen = ({ name, me, onSignOut, adminPages }: {
   const late = !off && !me.today_sessions.length && nowHHMM(me.rules.timezone) > me.rules.late_after;
   return (
     <FullScreen>
-      <div className="mx-auto w-full max-w-sm overflow-hidden rounded-3xl border border-[#e7e9ee] bg-white text-center shadow-[0_30px_70px_-30px_rgba(16,26,58,0.5)]">
-        <div className="relative overflow-hidden bg-gradient-to-br from-[#101a3a] via-[#182a68] to-[#223f96] px-6 pb-12 pt-6 text-white">
-          <div aria-hidden="true" className="pointer-events-none absolute -right-10 -top-16 h-44 w-44 rounded-full bg-[#f1592a]/45 blur-[60px]" />
-          <p className="relative text-[11px] font-semibold uppercase tracking-[0.14em] text-white/75">
+      <div className="logo-gradient-border mx-auto w-full max-w-sm rounded-lg text-center shadow-xl">
+        <div className="flex flex-col items-center gap-2 px-6 pt-6">
+          <span className="mb-1 flex h-14 w-14 items-center justify-center rounded-lg bg-primary/10 text-primary">
+            <Clock className="h-7 w-7" aria-hidden="true" />
+          </span>
+          <p className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
             {fmtDate(me.today, { weekday: 'long' })}, {fmtDate(me.today, { day: '2-digit', month: 'short', year: 'numeric' })}
           </p>
-          <p className="relative mt-1 text-sm font-semibold text-white/90">Employee Portal</p>
-        </div>
-        <div className="relative -mt-9 flex justify-center">
-          <span className="flex h-[72px] w-[72px] items-center justify-center rounded-2xl bg-gradient-to-br from-[#f1762a] to-[#f1592a] text-white shadow-[0_12px_24px_-8px_rgba(241,89,42,0.7)] ring-4 ring-white">
-            <Clock className="h-8 w-8" aria-hidden="true" />
-          </span>
+          <p className="text-sm font-semibold">Employee Portal</p>
         </div>
         <div className="space-y-4 px-6 pb-6 pt-4">
           <div>
-            <h1 className="text-2xl font-bold tracking-tight text-[#101a3a]">Hi {name}</h1>
+            <h1 className="text-2xl font-bold tracking-tight text-foreground">Hi {name}</h1>
             <p className="mt-1 text-sm text-muted-foreground">Punch in to start your day.</p>
           </div>
           {last && (last.auto_punched_out ? (
@@ -165,8 +166,14 @@ const PunchInScreen = ({ name, me, onSignOut, adminPages }: {
               <span>You did not punch out last time, so you were punched out automatically at {dateTime(last.punch_out_at!, me.rules.timezone)}.</span>
             </p>
           ) : (
-            <p className="inline-flex items-center gap-1.5 rounded-full bg-[#f6f7fb] px-3 py-1 text-xs text-muted-foreground ring-1 ring-inset ring-[#e7e9ee]">
+            <p className="inline-flex items-center gap-1.5 rounded-full bg-muted/50 px-3 py-1 text-xs text-muted-foreground ring-1 ring-inset ring-border">
               <LogOut className="h-3.5 w-3.5" aria-hidden="true" />Last punch out: {dateTime(last.punch_out_at!, me.rules.timezone)}
+            </p>
+          ))}
+          {missed.map((n) => (
+            <p key={n.id} className="flex items-start gap-2 rounded-xl border border-amber-300 bg-amber-50 px-3.5 py-2.5 text-left text-xs leading-relaxed text-amber-900">
+              <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
+              <span><strong>{n.title}.</strong> {n.body}</span>
             </p>
           ))}
           {off && (
@@ -214,7 +221,7 @@ export const PunchInGate = ({ name, onSignOut, adminPages, children }: {
   if (!me) {
     return (
       <FullScreen>
-        <div className="mx-auto max-w-sm space-y-3 rounded-2xl border border-red-200 bg-white p-6 text-center shadow-sm">
+        <div className="mx-auto max-w-sm space-y-3 rounded-lg border border-red-200 bg-white p-6 text-center shadow-sm">
           <p className="text-sm text-red-700">Could not check your attendance. Please try again.</p>
           <Button className="w-full" disabled={isFetching} onClick={() => void refetch()}>Try again</Button>
           <Button variant="outline" className="w-full" onClick={onSignOut}>Sign out</Button>
@@ -383,7 +390,7 @@ export const AttendancePage = () => {
           {picked && (
             <div className="flex flex-wrap items-start justify-between gap-3 rounded-xl border p-4" aria-live="polite">
               <div className="text-sm">
-                <p className="font-bold text-[#101a3a]">{fmtDate(picked.date)}{picked.note && <span className="font-normal text-muted-foreground"> · {picked.note}</span>}</p>
+                <p className="font-bold text-foreground">{fmtDate(picked.date)}{picked.note && <span className="font-normal text-muted-foreground"> · {picked.note}</span>}</p>
                 {sessionsOf(picked.date).map((s) => (
                   <p key={s.id}>{fmtTime(s.punch_in_at)} – {s.punch_out_at ? fmtTime(s.punch_out_at) : 'still in'}{s.auto_punched_out && <span className="text-rose-700"> (automatic punch-out)</span>}</p>
                 ))}

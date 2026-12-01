@@ -48,9 +48,9 @@ const ReminderRow = ({ r }: { r: Reminder }) => {
   return (
     <li className="space-y-3 py-4" aria-label={title}>
       <div className="flex items-start gap-3">
-        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#eef2fb] text-[#223f96]"><Icon className="h-5 w-5" aria-hidden="true" /></span>
+        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-secondary/10 text-secondary"><Icon className="h-5 w-5" aria-hidden="true" /></span>
         <div className="min-w-0 flex-1">
-          <p className="text-sm font-bold text-[#101a3a]">{title}</p>
+          <p className="text-sm font-bold text-foreground">{title}</p>
           <p className="text-xs text-muted-foreground">{who}</p>
           <p className="mt-1 text-xs text-muted-foreground">Sent today: {r.sent_today}</p>
         </div>

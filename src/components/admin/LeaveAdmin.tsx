@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { useMutation, useQueries, useQuery, useQueryClient } from '@tanstack/react-query';
-import { Check, ChevronLeft, ChevronRight, Loader2, Palmtree, Pencil, Plus, Trash2, X } from 'lucide-react';
+import { Check, ChevronLeft, ChevronRight, Loader2, MessageSquareText, Palmtree, Pencil, Plus, Trash2, X } from 'lucide-react';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
@@ -82,19 +82,23 @@ const RequestItem = ({ r, canDecide, balance }: { r: LeaveRequest; canDecide: bo
   return (
     <li className="py-4">
       <div className="flex flex-col gap-3 sm:flex-row sm:items-start">
-        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#223f96] text-xs font-bold text-white" aria-hidden="true">
+        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-secondary text-xs font-bold text-white" aria-hidden="true">
           {r.employee.full_name.split(/\s+/).slice(0, 2).map((w) => w[0]).join('').toUpperCase()}
         </span>
         <div className="min-w-0 flex-1 text-sm">
-          <p className="font-semibold text-[#101a3a]">{r.employee.full_name} <span className="font-mono text-[11px] font-normal text-muted-foreground">{r.employee.employee_code}</span></p>
+          <p className="font-semibold text-foreground">{r.employee.full_name} <span className="font-mono text-[11px] font-normal text-muted-foreground">{r.employee.employee_code}</span></p>
           <p className="mt-1 flex flex-wrap items-center gap-2">
             <Badge variant="outline" className="border-violet-300 text-violet-700">{r.type.name}</Badge>
             <span>{leaveDates(r)}</span><span className="font-semibold">· {fmtDays(r.days)} day{Number(r.days) === 1 ? '' : 's'}</span>
           </p>
-          <p className="mt-2 break-words border-l-2 border-[#f1592a]/50 pl-2.5 text-xs italic">“{r.reason}”</p>
+          {/* What the employee wrote: the thing to read before deciding. */}
+          <div className="mt-3 rounded-lg border border-l-4 border-secondary/20 border-l-secondary bg-secondary/5 px-4 py-3">
+            <p className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wide text-secondary"><MessageSquareText className="h-4 w-4" aria-hidden="true" />Reason from {r.employee.full_name}</p>
+            <p className="mt-1.5 whitespace-pre-wrap break-words text-[15px] leading-relaxed text-foreground">{r.reason || 'No reason written.'}</p>
+          </div>
           <p className="mt-1.5 text-[11px] text-muted-foreground">Applied {whenText(r.created_at)}{r.manager && ` · Reporting manager: ${r.manager.full_name}`}</p>
           {balance && balance.entitled !== null && (
-            <p className="mt-2 inline-block rounded-lg bg-[#f5f8ff] px-2.5 py-1 text-xs text-[#223f96]">
+            <p className="mt-2 inline-block rounded-lg bg-secondary/10 px-2.5 py-1 text-xs text-secondary">
               {balance.name} balance {r.start_date.slice(0, 4)}: {fmtDays(balance.entitled)} allowed · {fmtDays(balance.used)} approved · {fmtDays(balance.pending)} pending ·{' '}
               <strong>{fmtDays(balance.remaining)} left</strong>
             </p>
@@ -113,7 +117,7 @@ const RequestItem = ({ r, canDecide, balance }: { r: LeaveRequest; canDecide: bo
         </div>
       </div>
       {open && canDecide && reviewing && (
-        <div className="mt-3 space-y-2 rounded-xl border border-[#dce6f7] p-4 sm:ml-[52px]">
+        <div className="mt-3 space-y-2 rounded-xl border border-border p-4 sm:ml-[52px]">
           <Label htmlFor={`fb-${r.id}`}>Your review / feedback</Label>
           <Textarea id={`fb-${r.id}`} rows={3} autoFocus maxLength={500} value={comment} onChange={(e) => setComment(e.target.value)} placeholder="Optional to approve, required to reject." />
           <p className="flex justify-between gap-2 text-[11px] text-muted-foreground">
@@ -200,7 +204,7 @@ const BalancesTab = ({ year }: { year: number }) => {
                     <TableHead>Employee</TableHead>
                     {types.map((t) => (
                       <TableHead key={t.id}>{t.name}
-                        {defaultOf(t.id) != null && <span className="block text-[10px] font-medium normal-case tracking-normal opacity-70">default {fmtDays(defaultOf(t.id)!)} / year</span>}
+                        {defaultOf(t.id) != null && <span className="block text-[10px] font-medium normal-case tracking-normal">default {fmtDays(defaultOf(t.id)!)} / year</span>}
                       </TableHead>
                     ))}
                   </TableRow>
@@ -304,7 +308,7 @@ const TypesTab = () => {
               </TableHeader>
               <TableBody>
                 {data.map((t) => (
-                  <TableRow key={t.id} className={t.active ? '' : 'opacity-60'}>
+                  <TableRow key={t.id} className={t.active ? '' : 'bg-muted'}>
                     <TableCell className="font-medium">{t.code}</TableCell>
                     <TableCell>
                       <div>{t.name}</div>

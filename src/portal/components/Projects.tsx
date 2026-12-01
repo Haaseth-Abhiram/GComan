@@ -29,19 +29,19 @@ export const ProjectBadge = ({ status }: { status: Project['status'] }) => (
 
 export const Progress = ({ done, total }: { done: number; total: number }) => (
   <div>
-    <div className="h-2 overflow-hidden rounded-full bg-[#e9edf7]">
-      <div className="h-full rounded-full bg-gradient-to-r from-[#223f96] to-[#3f63c9]" style={{ width: `${total ? (done / total) * 100 : 0}%` }} />
+    <div className="h-2 overflow-hidden rounded-full bg-muted">
+      <div className="h-full rounded-full bg-secondary" style={{ width: `${total ? (done / total) * 100 : 0}%` }} />
     </div>
     <p className="mt-1 text-xs text-muted-foreground">{total ? `${done} of ${total} tasks done` : 'No tasks yet'}</p>
   </div>
 );
 
 export const ProjectCard = ({ p, to }: { p: Project; to: string }) => (
-  <Link to={to} className="block rounded-2xl border border-[#e7e9ee] bg-white p-4 shadow-sm transition-all hover:-translate-y-0.5 hover:border-[#223f96]/30">
+  <Link to={to} className="block rounded-lg border border-border bg-white p-4 shadow-sm transition-all hover:-translate-y-0.5 hover:border-primary/30">
     <div className="flex items-start justify-between gap-2">
       <div className="min-w-0">
         <p className="font-mono text-[11px] text-muted-foreground">{p.code}</p>
-        <p className="truncate font-bold text-[#101a3a]">{p.name}</p>
+        <p className="truncate font-bold text-foreground">{p.name}</p>
       </div>
       <ProjectBadge status={p.status} />
     </div>

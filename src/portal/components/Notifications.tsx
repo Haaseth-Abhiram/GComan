@@ -23,7 +23,7 @@ const Spinner = () => <div className="flex justify-center py-10"><Loader2 classN
 const OPTIONS_KEY = [...NOTICES_KEY, 'options'];
 
 const LOOK: Record<NoticeKind, { icon: LucideIcon; tile: string }> = {
-  message: { icon: Mail, tile: 'bg-[#eef2fb] text-[#223f96]' },
+  message: { icon: Mail, tile: 'bg-secondary/10 text-secondary' },
   report: { icon: ClipboardList, tile: 'bg-amber-50 text-amber-600' },
   leave: { icon: CalendarCheck, tile: 'bg-violet-50 text-violet-600' },
   attendance: { icon: Clock, tile: 'bg-emerald-50 text-emerald-600' },
@@ -73,41 +73,58 @@ export const NoticeList = ({ limit }: { limit?: number }) => {
   const all = useMutation({ mutationFn: () => markRead(null), onSettled: () => qc.invalidateQueries({ queryKey: NOTICES_KEY }) });
   if (isLoading) return <Spinner />;
   if (error || !data) return <p className="text-sm text-destructive">Could not load notifications: {(error as Error)?.message}</p>;
-  const shown = data.items.filter((n) => kind === 'all' || (kind === 'unread' ? !n.read_at : n.kind === kind)).slice(0, limit);
+  // The short list on the dashboard sits under the urgent banner: don't repeat what the banner shows.
+  const inBanner = new Set(limit ? data.urgent.map((n) => n.id) : []);
+  const shown = data.items
+    .filter((n) => !inBanner.has(n.id) && (kind === 'all' || (kind === 'unread' ? !n.read_at : n.kind === kind)))
+    // Unseen first, then seen; newest first inside each.
+    .sort((a, b) => Number(!!a.read_at) - Number(!!b.read_at) || Date.parse(b.created_at) - Date.parse(a.created_at))
+    .slice(0, limit);
+  // The full inbox names the two parts; the dashboard's short list stays plain.
+  const groups = (limit
+    ? [{ heading: '', items: shown }]
+    : [{ heading: 'New', items: shown.filter((n) => !n.read_at) }, { heading: 'Seen', items: shown.filter((n) => n.read_at) }]
+  ).filter((g) => g.items.length);
+  const row = (n: Notice) => {
+    const unread = !n.read_at;
+    const urgent = n.priority === 'urgent';
+    const Icon = urgent ? BellRing : LOOK[n.kind].icon;
+    return (
+      <li key={n.id}>
+        <button type="button" onClick={() => void open(n)}
+          className={`relative flex w-full gap-3 rounded-xl border px-3 py-3 text-left transition-all ${unread
+            ? urgent ? 'border-red-200 bg-red-50/60 hover:bg-red-50' : 'border-border bg-primary/5 hover:bg-primary/5'
+            : 'border-transparent hover:border-border hover:bg-muted/50'}`}>
+          {unread && <span className="sr-only">Unread.</span>}
+          {unread && <span aria-hidden="true" className={`absolute bottom-3 left-0 top-3 w-[3px] rounded-r-full ${urgent ? 'bg-red-500' : 'bg-secondary'}`} />}
+          <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl ${urgent ? 'bg-red-50 text-red-600' : LOOK[n.kind].tile}`}><Icon className="h-4 w-4" aria-hidden="true" /></span>
+          <span className="min-w-0 flex-1">
+            <span className="flex flex-wrap items-center gap-1.5">
+              <Badge variant="outline">{KIND_TEXT[n.kind]}</Badge>
+              {urgent && <Badge variant="outline" className="border-red-300 text-red-700">Urgent</Badge>}
+              <span className="ml-auto text-[11px] text-muted-foreground">{timeAgo(n.created_at)}</span>
+            </span>
+            <span className={`mt-1 block text-sm ${unread ? 'font-bold text-foreground' : 'font-medium'}`}>{n.title}</span>
+            {n.body && <span className="mt-0.5 block whitespace-pre-line break-words text-sm text-muted-foreground">{n.body}</span>}
+            {n.sender_label && <span className="mt-1 block text-xs text-muted-foreground">From {n.sender_label}</span>}
+          </span>
+        </button>
+      </li>
+    );
+  };
   const list = (
     <>
       {!shown.length ? (
-        <div className="flex flex-col items-center gap-2 py-8 text-sm text-muted-foreground"><Bell className="h-6 w-6" />{kind === 'unread' ? "You're all caught up." : 'No notifications yet.'}</div>
+        <div className="flex flex-col items-center gap-2 py-8 text-sm text-muted-foreground"><Bell className="h-6 w-6" />{kind === 'unread' ? "You're all caught up." : inBanner.size ? 'Nothing else. See the urgent message above.' : 'No notifications yet.'}</div>
       ) : (
-        <ul className="flex flex-col gap-1.5">
-          {shown.map((n) => {
-            const unread = !n.read_at;
-            const urgent = n.priority === 'urgent';
-            const Icon = urgent ? BellRing : LOOK[n.kind].icon;
-            return (
-              <li key={n.id}>
-                <button type="button" onClick={() => void open(n)}
-                  className={`relative flex w-full gap-3 rounded-xl border px-3 py-3 text-left transition-all ${unread
-                    ? urgent ? 'border-red-200 bg-red-50/60 hover:bg-red-50' : 'border-[#dce6f7] bg-[#f7f9ff] hover:bg-[#eef4ff]'
-                    : 'border-transparent hover:border-[#eef1f7] hover:bg-[#f8fafd]'}`}>
-                  {unread && <span className="sr-only">Unread.</span>}
-                  {unread && <span aria-hidden="true" className={`absolute bottom-3 left-0 top-3 w-[3px] rounded-r-full ${urgent ? 'bg-red-500' : 'bg-[#223f96]'}`} />}
-                  <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl ${urgent ? 'bg-red-50 text-red-600' : LOOK[n.kind].tile}`}><Icon className="h-4 w-4" aria-hidden="true" /></span>
-                  <span className="min-w-0 flex-1">
-                    <span className="flex flex-wrap items-center gap-1.5">
-                      <Badge variant="outline">{KIND_TEXT[n.kind]}</Badge>
-                      {urgent && <Badge variant="outline" className="border-red-300 text-red-700">Urgent</Badge>}
-                      <span className="ml-auto text-[11px] text-muted-foreground">{timeAgo(n.created_at)}</span>
-                    </span>
-                    <span className={`mt-1 block text-sm ${unread ? 'font-bold text-[#101a3a]' : 'font-medium'}`}>{n.title}</span>
-                    {n.body && <span className="mt-0.5 block whitespace-pre-line break-words text-sm text-muted-foreground">{n.body}</span>}
-                    {n.sender_label && <span className="mt-1 block text-xs text-muted-foreground">From {n.sender_label}</span>}
-                  </span>
-                </button>
-              </li>
-            );
-          })}
-        </ul>
+        <div className="space-y-4">
+          {groups.map((g) => (
+            <section key={g.heading || 'all'} aria-label={g.heading || undefined}>
+              {g.heading && <h3 className="mb-2 text-xs font-bold uppercase tracking-wide text-muted-foreground">{g.heading} ({g.items.length})</h3>}
+              <ul className="flex flex-col gap-1.5">{g.items.map(row)}</ul>
+            </section>
+          ))}
+        </div>
       )}
     </>
   );
@@ -211,12 +228,12 @@ export const SentList = () => {
         {!data.sent.length ? <p className="py-4 text-center text-sm text-muted-foreground">You have not sent any messages in the last 90 days.</p> : (
           <ul className="flex flex-col gap-2">
             {data.sent.map((s) => (
-              <li key={s.id} className="flex gap-3 rounded-xl border border-[#eef1f7] bg-[#fbfcfe] px-4 py-3">
-                <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl ${s.priority === 'urgent' ? 'bg-red-50 text-red-600' : 'bg-[#eef2fb] text-[#223f96]'}`}><Send className="h-4 w-4" /></span>
+              <li key={s.id} className="flex gap-3 rounded-xl border border-border bg-muted/50 px-4 py-3">
+                <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl ${s.priority === 'urgent' ? 'bg-red-50 text-red-600' : 'bg-secondary/10 text-secondary'}`}><Send className="h-4 w-4" /></span>
                 <div className="min-w-0 flex-1">
                   <div className="flex flex-wrap items-center gap-1.5">
                     {s.priority === 'urgent' && <Badge variant="outline" className="border-red-300 text-red-700">Urgent</Badge>}
-                    <span className="text-sm font-bold text-[#101a3a]">{s.title}</span>
+                    <span className="text-sm font-bold text-foreground">{s.title}</span>
                     <span className="ml-auto text-[11px] text-muted-foreground">{timeAgo(s.created_at)}</span>
                   </div>
                   {s.body && <p className="mt-0.5 whitespace-pre-line break-words text-sm text-muted-foreground">{s.body}</p>}

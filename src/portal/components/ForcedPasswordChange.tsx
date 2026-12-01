@@ -18,8 +18,7 @@ export const ForcedPasswordChange = ({ name, onDone, onSignOut }: {
   const { toast } = useToast();
   return (
     <FullScreen>
-      <Card className="mx-auto w-full max-w-md overflow-hidden shadow-xl">
-        <div className="h-1.5 bg-gradient-to-r from-[#f1762a] via-[#f1592a] to-[#223f96]" aria-hidden="true" />
+      <Card className="logo-gradient-border mx-auto w-full max-w-md shadow-xl">
         <CardHeader className="space-y-3 text-center">
           <img src={logo} alt="Global Chemicals LLC" width={150} height={48} className="h-12 w-auto mx-auto" />
           <CardTitle className="text-2xl">Choose your own password</CardTitle>

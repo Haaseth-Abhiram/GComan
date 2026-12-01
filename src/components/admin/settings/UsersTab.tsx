@@ -68,7 +68,7 @@ const RoleButtons = ({ u, ov, onClose }: { u: RbacUser; ov: RbacOverview; onClos
   ];
 
   return (
-    <div className="mt-3 space-y-3 rounded-xl border border-[#dce3f5] bg-white p-4 shadow-sm">
+    <div className="mt-3 space-y-3 rounded-xl border border-border bg-white p-4 shadow-sm">
       <p className="text-[11px] font-bold uppercase tracking-wide text-muted-foreground">Roles</p>
       <div className="flex flex-wrap gap-2" role="group" aria-label={`Roles of ${u.full_name}`}>
         {buttons.map((b) => {
@@ -83,8 +83,8 @@ const RoleButtons = ({ u, ov, onClose }: { u: RbacUser; ov: RbacOverview; onClos
               title={b.locked ?? undefined}
               onClick={b.toggle}
               className={`inline-flex items-center gap-1 rounded-full border px-3.5 py-1.5 text-xs font-semibold transition-all disabled:cursor-not-allowed ${b.on
-                ? 'border-transparent bg-gradient-to-r from-[#223f96] to-[#3f63c9] text-white shadow-sm disabled:opacity-70'
-                : 'border-[#e3e9f5] bg-[#f8faff] text-muted-foreground hover:border-[#223f96]/30 hover:bg-[#eef2fb] hover:text-[#223f96] disabled:opacity-45'}`}
+                ? 'border-transparent bg-secondary text-white shadow-sm disabled:opacity-70'
+                : 'border-border bg-muted/50 text-muted-foreground hover:border-secondary/30 hover:bg-secondary/10 hover:text-secondary disabled:opacity-45'}`}
             >
               {b.key === 'super_admin' && <Crown className="h-3 w-3" aria-hidden="true" />}
               {b.locked && <Lock className="h-3 w-3" aria-hidden="true" />}
@@ -139,7 +139,7 @@ const ChangeEmail = ({ u, onClose }: { u: RbacUser; onClose: () => void }) => {
   });
 
   return (
-    <form className="mt-3 space-y-2 rounded-xl border border-[#dce3f5] bg-white p-4 shadow-sm"
+    <form className="mt-3 space-y-2 rounded-xl border border-border bg-white p-4 shadow-sm"
       onSubmit={(e) => { e.preventDefault(); save.mutate(); }}>
       <label htmlFor={`email-${u.user_id}`} className="block text-[11px] font-bold uppercase tracking-wide text-muted-foreground">
         New sign-in email <span className="font-normal normal-case">(now: {u.email})</span>
@@ -185,19 +185,19 @@ const UsersTab = ({ ov }: { ov: RbacOverview }) => {
 
   return (
     <Card className="overflow-hidden">
-      <div className="flex items-center gap-3 border-b border-[#eef0f4] px-5 py-4">
-        <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[#f1592a]/20 to-[#f1592a]/10 text-[#d9461a] ring-1 ring-inset ring-[#f1592a]/25">
+      <div className="flex items-center gap-3 border-b border-border px-5 py-4">
+        <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary ring-1 ring-inset ring-primary/25">
           <KeyRound className="h-[18px] w-[18px]" aria-hidden="true" />
         </span>
         <div>
-          <h2 className="text-[15px] font-bold text-[#101a3a]">Users</h2>
+          <h2 className="text-[15px] font-bold text-foreground">Users</h2>
           <p className="text-xs text-muted-foreground">
             {ov.can_edit_users ? 'Click “Edit roles” to change someone’s roles.' : 'You can see roles but not change them.'}
           </p>
         </div>
       </div>
 
-      <div className="flex flex-col gap-3 border-b border-[#eef0f4] bg-[#fafbff] px-5 py-3 sm:flex-row sm:items-center sm:justify-between">
+      <div className="flex flex-col gap-3 border-b border-border bg-muted/50 px-5 py-3 sm:flex-row sm:items-center sm:justify-between">
         <div className="flex flex-wrap gap-1.5" role="group" aria-label="Show">
           {chips.map(([key, text, count]) => (
             <button
@@ -206,10 +206,10 @@ const UsersTab = ({ ov }: { ov: RbacOverview }) => {
               aria-pressed={filter === key}
               onClick={() => setFilter(key)}
               className={`rounded-full border px-3 py-1.5 text-xs font-semibold transition-colors ${filter === key
-                ? 'border-transparent bg-[#223f96] text-white'
-                : 'border-[#e3e9f5] bg-white text-muted-foreground hover:text-[#223f96]'}`}
+                ? 'border-transparent bg-secondary text-white'
+                : 'border-border bg-white text-muted-foreground hover:text-secondary'}`}
             >
-              {text} <span className="opacity-70">{count}</span>
+              {text} <span>{count}</span>
             </button>
           ))}
         </div>
@@ -224,15 +224,15 @@ const UsersTab = ({ ov }: { ov: RbacOverview }) => {
           : !shown.length ? (
             <div className="flex flex-col items-center gap-2 py-10 text-sm text-muted-foreground"><Users className="h-6 w-6" />No users found.</div>
           ) : (
-            <ul className="divide-y divide-[#eef0f4]">
+            <ul className="divide-y divide-border">
               {shown.map((u) => (
-                <li key={u.user_id} className={`px-5 py-4 ${u.active ? '' : 'opacity-70'}`}>
+                <li key={u.user_id} className={`px-5 py-4 ${u.active ? '' : 'bg-muted'}`}>
                   <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
-                    <span aria-hidden="true" className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[#223f96] to-[#3f63c9] text-sm font-bold text-white">
+                    <span aria-hidden="true" className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-secondary text-sm font-bold text-white">
                       {initials(u.full_name)}
                     </span>
                     <div className="min-w-0 flex-1">
-                      <p className="flex flex-wrap items-center gap-2 text-sm font-semibold text-[#101a3a]">
+                      <p className="flex flex-wrap items-center gap-2 text-sm font-semibold text-foreground">
                         {u.full_name}
                         {u.employee_code && <span className="font-mono text-[11px] font-normal text-muted-foreground">{u.employee_code}</span>}
                         {u.is_self && <Badge variant="secondary">You</Badge>}

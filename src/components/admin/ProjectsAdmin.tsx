@@ -123,7 +123,7 @@ const List = () => {
                 </FormSection>
 
                 <FormSection icon={Users} title="Team" hint="Who leads it and who works on it."
-                  aside={<span className="shrink-0 rounded-full bg-[#fff1eb] px-2.5 py-1 text-xs font-bold text-[#c2410c]">{teamSize} selected</span>}>
+                  aside={<span className="shrink-0 rounded-full bg-primary/5 px-2.5 py-1 text-xs font-bold text-primary">{teamSize} selected</span>}>
                   <div className="space-y-2 sm:col-span-2"><Label>Project manager</Label>
                     <Select value={f.manager_id || NOBODY} onValueChange={(v) => set({ manager_id: v === NOBODY ? '' : v })}><SelectTrigger aria-label="Project manager"><SelectValue /></SelectTrigger>
                       <SelectContent><SelectItem value={NOBODY}>No manager</SelectItem>{data.people.map((m) => <SelectItem key={m.id} value={m.id}>{m.full_name}</SelectItem>)}</SelectContent></Select></div>
@@ -132,8 +132,8 @@ const List = () => {
                     {!data.people.length ? <p className="rounded-xl border border-dashed p-4 text-center text-sm text-muted-foreground">No employees to add yet.</p> : (
                       <div className="grid max-h-56 gap-2 overflow-y-auto p-0.5 sm:grid-cols-2">
                         {data.people.map((m) => (
-                          <label key={m.id} className={`flex items-center gap-3 rounded-xl border p-2.5 transition-colors ${onTeam(m.id) ? 'border-[#f1592a] bg-[#fff7f3]' : 'hover:border-[#223f96]/40'} ${f.manager_id === m.id ? 'cursor-default' : 'cursor-pointer'}`}>
-                            <span aria-hidden="true" className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[#223f96] to-[#3f63c9] text-xs font-bold text-white">{initials(m.full_name)}</span>
+                          <label key={m.id} className={`flex items-center gap-3 rounded-xl border p-2.5 transition-colors ${onTeam(m.id) ? 'border-primary bg-primary/5' : 'hover:border-primary/40'} ${f.manager_id === m.id ? 'cursor-default' : 'cursor-pointer'}`}>
+                            <span aria-hidden="true" className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-secondary text-xs font-bold text-white">{initials(m.full_name)}</span>
                             <span className="min-w-0 flex-1">
                               <span className="block truncate text-sm font-medium">{m.full_name}</span>
                               <span className="block text-xs text-muted-foreground">{m.employee_code}{f.manager_id === m.id && ' · Manager'}</span>

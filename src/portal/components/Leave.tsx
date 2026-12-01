@@ -52,7 +52,7 @@ const Spinner = () => <div className="flex justify-center py-10"><Loader2 classN
 
 const Title = ({ icon: Icon, title, hint }: { icon: LucideIcon; title: string; hint?: ReactNode }) => (
   <CardHeader className="flex flex-row items-start gap-3 space-y-0">
-    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#eef2fb] text-[#223f96]"><Icon className="h-5 w-5" aria-hidden="true" /></span>
+    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-secondary/10 text-secondary"><Icon className="h-5 w-5" aria-hidden="true" /></span>
     <div><CardTitle className="text-base">{title}</CardTitle>{hint && <CardDescription>{hint}</CardDescription>}</div>
   </CardHeader>
 );
@@ -60,8 +60,8 @@ const Title = ({ icon: Icon, title, hint }: { icon: LucideIcon; title: string; h
 // ---- Balances ----------------------------------------------------------------------------
 
 const LOOKS: { icon: LucideIcon; bar: string }[] = [
-  { icon: Palmtree, bar: 'from-[#f1762a] to-[#f1592a]' },
-  { icon: HeartPulse, bar: 'from-[#223f96] to-[#3f63c9]' },
+  { icon: Palmtree, bar: 'from-primary to-primary' },
+  { icon: HeartPulse, bar: 'from-secondary to-secondary' },
   { icon: Briefcase, bar: 'from-[#0d9488] to-[#14b8a6]' },
   { icon: Sun, bar: 'from-[#6d28d9] to-[#8b5cf6]' },
   { icon: Plane, bar: 'from-[#059669] to-[#10b981]' },
@@ -74,10 +74,10 @@ const Balances = ({ balances }: { balances: LeaveBalance[] }) => (
       const { icon: Icon, bar } = LOOKS[i % LOOKS.length];
       const percent = b.entitled ? Math.min(100, ((Number(b.used) + Number(b.pending)) / Number(b.entitled)) * 100) : 0;
       return (
-        <div key={b.id} className="relative overflow-hidden rounded-2xl border border-[#e7e9ee] bg-white p-5 pt-6 shadow-[0_8px_24px_-12px_rgba(16,26,58,0.12)]">
+        <div key={b.id} className="relative overflow-hidden rounded-lg border border-border bg-white p-5 pt-6 shadow-sm">
           <span aria-hidden="true" className={`absolute inset-x-0 top-0 h-1 bg-gradient-to-r ${bar}`} />
-          <span className={`flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br text-white shadow-lg ${bar}`}><Icon className="h-5 w-5" aria-hidden="true" /></span>
-          <p className="mt-4 text-[28px] font-extrabold leading-none tabular-nums text-[#101a3a]">
+          <span className={`flex h-11 w-11 items-center justify-center rounded-lg bg-gradient-to-br text-white shadow-lg ${bar}`}><Icon className="h-5 w-5" aria-hidden="true" /></span>
+          <p className="mt-4 text-[28px] font-extrabold leading-none tabular-nums text-foreground">
             {b.remaining === null ? 'No limit' : fmtDays(b.remaining)}
             {b.entitled !== null && <span className="ml-1 text-sm font-semibold text-muted-foreground">/ {fmtDays(b.entitled)} left</span>}
           </p>
@@ -86,7 +86,7 @@ const Balances = ({ balances }: { balances: LeaveBalance[] }) => (
             Used {fmtDays(b.used)}{Number(b.pending) > 0 && ` · Pending ${fmtDays(b.pending)}`}{!b.paid && ' · Unpaid'}
           </p>
           {!!b.entitled && (
-            <div className="mt-3 h-2 overflow-hidden rounded-full bg-[#eef0f5]">
+            <div className="mt-3 h-2 overflow-hidden rounded-full bg-muted">
               <div className={`h-full rounded-full bg-gradient-to-r ${bar}`} style={{ width: `${percent}%` }} />
             </div>
           )}
@@ -162,10 +162,10 @@ const ApplyForm = ({ data }: { data: LeaveOverview }) => {
             return (
               <button key={b.id} type="button" role="radio" aria-checked={on} onClick={() => set({ type: b.id })}
                 className={`flex items-center justify-between gap-2 rounded-xl border px-3.5 py-2.5 text-left text-sm font-semibold transition-all ${on
-                  ? 'border-transparent bg-gradient-to-r from-[#223f96] to-[#3f63c9] text-white shadow-lg shadow-[#223f96]/30'
-                  : 'border-[#e3e9f5] bg-[#f8faff] hover:border-[#223f96]/30 hover:bg-[#eef2fb]'}`}>
+                  ? 'border-transparent bg-secondary text-white shadow-sm'
+                  : 'border-border bg-muted/50 hover:border-secondary/30 hover:bg-secondary/10'}`}>
                 <span className="truncate">{b.name}</span>
-                <span className={`shrink-0 text-xs font-medium ${on ? 'text-white/80' : 'text-muted-foreground'}`}>{b.remaining === null ? 'no limit' : `${fmtDays(b.remaining)} left`}</span>
+                <span className={`shrink-0 text-xs font-medium ${on ? 'text-white/90' : 'text-muted-foreground'}`}>{b.remaining === null ? 'no limit' : `${fmtDays(b.remaining)} left`}</span>
               </button>
             );
           })}
@@ -191,7 +191,7 @@ const ApplyForm = ({ data }: { data: LeaveOverview }) => {
       )}
 
       {!!form.from && !!form.to && (
-        <p aria-live="polite" className={`flex items-start gap-2 rounded-xl border px-4 py-2.5 text-sm ${preview.error ? 'border-red-200 bg-red-50 text-red-700' : 'border-[#dce6f7] bg-[#f5f8ff] text-[#223f96]'}`}>
+        <p aria-live="polite" className={`flex items-start gap-2 rounded-xl border px-4 py-2.5 text-sm ${preview.error ? 'border-red-200 bg-red-50 text-red-700' : 'border-border bg-secondary/10 text-secondary'}`}>
           <CalendarDays className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
           <span>
             {!form.type ? 'Choose a leave type to count the days.' : preview.error ? preview.error
@@ -205,9 +205,9 @@ const ApplyForm = ({ data }: { data: LeaveOverview }) => {
       <div className="space-y-2">
         <p className="text-sm font-medium">Reporting manager</p>
         {data.manager ? (
-          <div className="flex items-center gap-3 rounded-xl border border-[#223f96]/20 bg-[#f4f7ff] px-3 py-2.5">
-            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#223f96] text-xs font-bold text-white" aria-hidden="true">{initials(data.manager.full_name)}</span>
-            <span className="min-w-0 text-sm"><span className="block font-semibold text-[#101a3a]">{data.manager.full_name}</span>
+          <div className="flex items-center gap-3 rounded-xl border border-secondary/20 bg-secondary/10 px-3 py-2.5">
+            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-secondary text-xs font-bold text-white" aria-hidden="true">{initials(data.manager.full_name)}</span>
+            <span className="min-w-0 text-sm"><span className="block font-semibold text-foreground">{data.manager.full_name}</span>
               <span className="block text-xs text-muted-foreground">Reviews it first, then the admin, then gives the final approval.</span></span>
           </div>
         ) : <p className="rounded-xl border border-dashed px-3 py-2.5 text-sm text-muted-foreground">No reporting manager is set for you, so the admin decides.</p>}
@@ -237,12 +237,12 @@ const HolidayList = ({ holidays, year, today }: { holidays: Holiday[]; year: num
       {list.map((h) => {
         const past = h.date < today;
         return (
-          <li key={h.date} className={`flex items-center gap-3 rounded-xl border px-3 py-2.5 ${past ? 'border-[#f0f2f6] bg-[#fafbfc] opacity-60' : 'border-[#e7e9ee]'}`}>
-            <span className={`flex h-11 w-11 shrink-0 flex-col items-center justify-center rounded-xl ${past ? 'bg-slate-100 text-slate-500' : 'bg-gradient-to-br from-[#0d9488] to-[#14b8a6] text-white'}`}>
+          <li key={h.date} className={`flex items-center gap-3 rounded-xl border px-3 py-2.5 ${past ? 'border-border bg-muted/50' : 'border-border'}`}>
+            <span className={`flex h-11 w-11 shrink-0 flex-col items-center justify-center rounded-xl ${past ? 'bg-slate-200 text-slate-700' : 'bg-secondary text-white'}`}>
               <span className="text-sm font-bold leading-none">{h.date.slice(8)}</span>
               <span className="mt-0.5 text-[10px] font-semibold uppercase">{fmtDate(h.date, { month: 'short' })}</span>
             </span>
-            <span className="min-w-0"><span className="block truncate text-sm font-semibold text-[#101a3a]">{h.name}</span>
+            <span className="min-w-0"><span className="block truncate text-sm font-semibold text-foreground">{h.name}</span>
               <span className="text-xs text-muted-foreground">{fmtDate(h.date, { weekday: 'long' })}</span></span>
           </li>
         );
@@ -316,25 +316,25 @@ const TeamItem = ({ r }: { r: LeaveRequest }) => {
   return (
     <li className="py-4">
       <div className="flex flex-col gap-3 sm:flex-row sm:items-start">
-        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#223f96] text-xs font-bold text-white" aria-hidden="true">{initials(r.employee.full_name)}</span>
+        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-secondary text-xs font-bold text-white" aria-hidden="true">{initials(r.employee.full_name)}</span>
         <div className="min-w-0 flex-1 text-sm">
-          <p className="font-semibold text-[#101a3a]">{r.employee.full_name} <span className="font-mono text-[11px] font-normal text-muted-foreground">{r.employee.employee_code}</span></p>
+          <p className="font-semibold text-foreground">{r.employee.full_name} <span className="font-mono text-[11px] font-normal text-muted-foreground">{r.employee.employee_code}</span></p>
           <p className="mt-1 flex flex-wrap items-center gap-2"><Badge variant="outline" className="border-violet-300 text-violet-700">{r.type.name}</Badge><span>{leaveDates(r)}</span><span className="font-semibold">· {dayCount(r.days)}</span></p>
-          <p className="mt-2 break-words border-l-2 border-[#f1592a]/50 pl-2.5 text-xs italic">“{r.reason}”</p>
+          <p className="mt-2 break-words border-l-2 border-primary/50 pl-2.5 text-xs italic">“{r.reason}”</p>
           <p className="mt-1.5 text-[11px] text-muted-foreground">
             Applied {whenText(r.created_at)}
             {r.manager_step && ` · Sent to the admin ${whenText(r.manager_step.at)}`}
             {r.admin_step && ` · Approved by the admin ${whenText(r.admin_step.at)}`}
           </p>
-          {r.admin_step?.comment && <p className="mt-1.5 break-words rounded-lg bg-[#fff6f1] px-2.5 py-1.5 text-xs"><span className="font-semibold text-[#c2410c]">Admin: </span>{r.admin_step.comment}</p>}
+          {r.admin_step?.comment && <p className="mt-1.5 break-words rounded-lg bg-primary/5 px-2.5 py-1.5 text-xs"><span className="font-semibold text-primary">Admin: </span>{r.admin_step.comment}</p>}
           {r.manager_step?.comment && <p className="mt-1.5 break-words text-xs text-muted-foreground">Note to the admin: {r.manager_step.comment}</p>}
           {r.rejected && <p className="mt-1.5 break-words text-xs text-muted-foreground">Rejected by {r.rejected.by ?? '—'}{r.rejected.comment ? `: ${r.rejected.comment}` : ''}</p>}
-          {r.status === 'admin_review' && <p className="mt-1.5 text-xs font-semibold text-[#c2410c]">With the admin now — you approve it after the admin does.</p>}
+          {r.status === 'admin_review' && <p className="mt-1.5 text-xs font-semibold text-primary">With the admin now — you approve it after the admin does.</p>}
         </div>
         <LeaveStatusBadge status={r.status} />
       </div>
       {r.my_turn && (
-        <div className="mt-3 space-y-2 rounded-xl border border-[#dce6f7] p-4 sm:ml-[52px]">
+        <div className="mt-3 space-y-2 rounded-xl border border-border p-4 sm:ml-[52px]">
           <Label htmlFor={`tl-${r.id}`}>{review ? 'Note for the admin' : 'Your feedback'}</Label>
           <Textarea id={`tl-${r.id}`} rows={2} maxLength={500} value={comment} onChange={(e) => setComment(e.target.value)} placeholder="Optional to approve, required to reject." />
           <p className="text-[11px] text-muted-foreground">
@@ -374,7 +374,7 @@ const TeamRequests = ({ requests, loading }: { requests: LeaveRequest[]; loading
 
 // ---- Page ----------------------------------------------------------------------------------
 
-export const LeavePage = ({ canApply, isManager }: { canApply: boolean; isManager: boolean }) => {
+export const LeavePage = ({ canApply, isManager, teamOnly = false }: { canApply: boolean; isManager: boolean; teamOnly?: boolean }) => {
   const [year, setYear] = useState<number | undefined>(undefined);
   const [thisYear, setThisYear] = useState<number | null>(null);
   const { data, isLoading, error } = useQuery({ queryKey: [...LEAVE_KEY, 'overview', year ?? 'now'], queryFn: () => fetchLeaveOverview(year) });
@@ -410,7 +410,7 @@ export const LeavePage = ({ canApply, isManager }: { canApply: boolean; isManage
   const balances = (
     <div className="space-y-4">
       <div className="flex flex-wrap items-center gap-2">
-        <h2 className="mr-auto text-base font-bold text-[#101a3a]">Leave balance {shownYear || ''}</h2>
+        <h2 className="mr-auto text-base font-bold text-foreground">Leave balance {shownYear || ''}</h2>
         <Button size="icon" variant="outline" aria-label="Previous year" disabled={!now} onClick={() => setYear(shownYear - 1)}><ChevronLeft className="h-4 w-4" /></Button>
         <Button size="sm" variant="outline" disabled={shownYear === now} onClick={() => setYear(undefined)}>This year</Button>
         <Button size="icon" variant="outline" aria-label="Next year" disabled={!now || shownYear > now} onClick={() => setYear(shownYear + 1)}><ChevronRight className="h-4 w-4" /></Button>
@@ -422,7 +422,7 @@ export const LeavePage = ({ canApply, isManager }: { canApply: boolean; isManage
   return (
     <div className="mx-auto max-w-6xl space-y-6">
       <h1 className="flex items-center gap-2 text-2xl font-bold"><Plane className="h-5 w-5" />Leave</h1>
-      {!isManager ? balances : (
+      {!isManager ? balances : teamOnly ? <TeamRequests requests={team.data ?? []} loading={team.isLoading} /> : (
         <Tabs defaultValue="mine" className="space-y-4">
           <TabsList>
             <TabsTrigger value="mine"><Plane className="mr-1.5 h-4 w-4" />My leave</TabsTrigger>
