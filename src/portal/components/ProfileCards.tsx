@@ -1,7 +1,7 @@
 /** My profile: personal details, emergency contacts and documents. The admin reuses the documents card. */
 import { useState } from 'react';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
-import { Download, Eye, FileText, Loader2, Pencil, Plus, Trash2, Upload } from 'lucide-react';
+import { Briefcase, Building2, CalendarDays, Download, Eye, FileImage, FileText, FolderOpen, Loader2, MapPin, Pencil, Phone, Plus, ShieldAlert, Trash2, Upload, UserRound } from 'lucide-react';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
@@ -27,34 +27,75 @@ const useProfile = (employeeId: string | null) =>
 const label = (list: readonly (readonly [string, string])[], v: string | null | undefined) => list.find((x) => x[0] === v)?.[1] ?? v;
 
 const Fact = ({ name, value }: { name: string; value: string | null | undefined }) => (
-  <div><dt className="text-xs text-muted-foreground">{name}</dt><dd className="whitespace-pre-wrap break-words text-sm font-medium">{value || '—'}</dd></div>
+  <div className="min-w-0"><dt className="text-[11px] font-semibold uppercase tracking-wide text-muted-foreground">{name}</dt><dd className={`mt-0.5 whitespace-pre-wrap break-words text-sm ${value ? 'font-medium text-foreground' : 'text-muted-foreground/60'}`}>{value || '—'}</dd></div>
+);
+
+const Section = ({ icon: Icon, title, children }: { icon: typeof UserRound; title: string; children: React.ReactNode }) => (
+  <section className="rounded-xl border bg-card p-4 shadow-sm">
+    <h3 className="mb-3 flex items-center gap-2 text-sm font-semibold">
+      <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-secondary/10 text-secondary"><Icon className="h-4 w-4" aria-hidden="true" /></span>{title}
+    </h3>
+    {children}
+  </section>
 );
 
 export const PersonalFacts = ({ profile }: { profile: Profile }) => {
   const p = profile.personal ?? {};
   return (
-    <dl className="grid grid-cols-2 gap-4">
-      <Fact name="Mobile number" value={p.phone} /><Fact name="Alternate number" value={p.alternate_phone} />
-      <Fact name="Personal email" value={p.personal_email} /><Fact name="Date of birth" value={p.date_of_birth ? fmtDate(p.date_of_birth) : null} />
-      <Fact name="Gender" value={label(GENDERS, p.gender)} /><Fact name="Blood group" value={p.blood_group} />
-      <Fact name="Marital status" value={label(MARITAL, p.marital_status)} /><Fact name="Nationality" value={p.nationality} />
-      <Fact name="Current address" value={p.current_address} /><Fact name="Permanent address" value={p.permanent_address} />
-    </dl>
+    <div className="grid gap-4 md:grid-cols-2">
+      <Section icon={UserRound} title="Personal details">
+        <dl className="grid grid-cols-2 gap-x-4 gap-y-3.5">
+          <Fact name="Date of birth" value={p.date_of_birth ? fmtDate(p.date_of_birth) : null} /><Fact name="Gender" value={label(GENDERS, p.gender)} />
+          <Fact name="Blood group" value={p.blood_group} /><Fact name="Marital status" value={label(MARITAL, p.marital_status)} />
+          <Fact name="Nationality" value={p.nationality} />
+        </dl>
+      </Section>
+      <Section icon={Phone} title="Contact information">
+        <dl className="grid grid-cols-2 gap-x-4 gap-y-3.5">
+          <Fact name="Mobile number" value={p.phone} /><Fact name="Alternate number" value={p.alternate_phone} />
+          <div className="col-span-2"><Fact name="Personal email" value={p.personal_email} /></div>
+        </dl>
+      </Section>
+      <div className="md:col-span-2">
+        <Section icon={MapPin} title="Addresses">
+          <dl className="grid gap-x-4 gap-y-3.5 sm:grid-cols-2">
+            <Fact name="Current address" value={p.current_address} /><Fact name="Permanent address" value={p.permanent_address} />
+          </dl>
+        </Section>
+      </div>
+    </div>
   );
 };
 
+const initials = (name: string) => name.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]?.toUpperCase()).join('');
+
 export const ContactFacts = ({ contacts }: { contacts: Contact[] }) => (
-  <ul className="space-y-2">
+  <ul className="grid gap-3 sm:grid-cols-2">
     {contacts.map((c, i) => (
-      <li key={i} className="rounded-xl border p-3 text-sm">
-        <span className="font-semibold">{c.name}</span> <span className="text-muted-foreground">({c.relationship})</span>
-        {i === 0 && <Badge variant="outline" className="ml-2 border-secondary/40 text-secondary">Primary</Badge>}
-        <span className="block">{c.phone}{c.alternate_phone ? ` · ${c.alternate_phone}` : ''}</span>
+      <li key={i} className="flex items-start gap-3 rounded-xl border bg-muted/30 p-3 text-sm">
+        <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-secondary/10 text-xs font-bold text-secondary">{initials(c.name) || '?'}</span>
+        <span className="min-w-0">
+          <span className="flex flex-wrap items-center gap-x-2 gap-y-1">
+            <span className="font-semibold">{c.name}</span>
+            {i === 0 && <Badge variant="outline" className="border-secondary/40 px-1.5 py-0 text-[10px] text-secondary">Primary</Badge>}
+          </span>
+          <span className="block text-xs text-muted-foreground">{c.relationship}</span>
+          <span className="mt-1 flex items-center gap-1.5"><Phone className="h-3 w-3 text-muted-foreground" aria-hidden="true" />{c.phone}{c.alternate_phone ? ` · ${c.alternate_phone}` : ''}</span>
+        </span>
       </li>
     ))}
-    {!contacts.length && <li className="text-sm text-muted-foreground">None added yet.</li>}
+    {!contacts.length && <li className="rounded-xl border border-dashed p-4 text-center text-sm text-muted-foreground sm:col-span-2">No emergency contacts added yet.</li>}
   </ul>
 );
+
+const DOC_TONE: Record<string, string> = {
+  id_proof: 'bg-blue-500/10 text-blue-600', address_proof: 'bg-sky-500/10 text-sky-600', experience: 'bg-violet-500/10 text-violet-600',
+  certificate: 'bg-green-500/10 text-green-600', education: 'bg-amber-500/10 text-amber-600', photo: 'bg-pink-500/10 text-pink-600',
+};
+const DocIcon = ({ doc }: { doc: EmployeeDocument }) => {
+  const Icon = /\.(png|jpe?g|gif|webp)$/i.test(doc.file_name) ? FileImage : FileText;
+  return <span className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-lg ${DOC_TONE[doc.category] ?? 'bg-secondary/10 text-secondary'}`}><Icon className="h-5 w-5" aria-hidden="true" /></span>;
+};
 
 export const DocumentsCard = ({ employeeId, canAdd, title = 'My documents' }: { employeeId: string; canAdd: boolean; title?: string }) => {
   const qc = useQueryClient();
@@ -82,16 +123,22 @@ export const DocumentsCard = ({ employeeId, canAdd, title = 'My documents' }: { 
 
   return (
     <Card>
-      <CardHeader><CardTitle className="text-base">{title}</CardTitle><CardDescription>PDF or image, up to 10 MB. Visible to the employee and the admin only.</CardDescription></CardHeader>
+      <CardHeader className="flex flex-row items-start justify-between gap-3 space-y-0">
+        <div className="flex items-start gap-3">
+          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-secondary/10 text-secondary"><FolderOpen className="h-5 w-5" aria-hidden="true" /></span>
+          <div><CardTitle className="text-base">{title}</CardTitle><CardDescription>PDF or image, up to 10 MB. Visible to the employee and the admin only.</CardDescription></div>
+        </div>
+        {data && <Badge variant="secondary">{data.documents.length} file{data.documents.length === 1 ? '' : 's'}</Badge>}
+      </CardHeader>
       <CardContent className="space-y-4">
         {isLoading ? <Loader2 className="h-5 w-5 animate-spin" /> : error || !data ? <p className="text-sm text-destructive">{(error as Error)?.message}</p> : (
-          <ul className="divide-y">
+          <ul className="space-y-2">
             {data.documents.map((d) => (
-              <li key={d.id} className="flex flex-wrap items-center gap-3 py-2.5">
-                <FileText className="h-5 w-5 shrink-0 text-secondary" />
+              <li key={d.id} className="flex flex-wrap items-center gap-3 rounded-xl border bg-card p-3 transition-colors hover:bg-muted/40">
+                <DocIcon doc={d} />
                 <span className="min-w-0 flex-1">
                   <span className="block truncate text-sm font-medium">{d.title}</span>
-                  <span className="block truncate text-xs text-muted-foreground">{label(DOC_CATEGORIES, d.category)} · {fileSize(d.file_size)} · {fmtDate(d.uploaded_at.slice(0, 10))}</span>
+                  <span className="block truncate text-xs text-muted-foreground"><span className="font-medium">{label(DOC_CATEGORIES, d.category)}</span> · {fileSize(d.file_size)} · {fmtDate(d.uploaded_at.slice(0, 10))}</span>
                 </span>
                 {d.by_company && <Badge variant="outline" className="border-sky-300 text-sky-700">From the company</Badge>}
                 <Button size="sm" variant="outline" aria-label={`Preview ${d.title}`} onClick={() => setPreviewing(d)}><Eye className="mr-1 h-4 w-4" />Preview</Button>
@@ -99,11 +146,16 @@ export const DocumentsCard = ({ employeeId, canAdd, title = 'My documents' }: { 
                 {d.can_delete && <Button size="icon" variant="ghost" className="text-destructive" aria-label={`Delete ${d.title}`} onClick={() => setRemoving(d)}><Trash2 className="h-4 w-4" /></Button>}
               </li>
             ))}
-            {!data.documents.length && <li className="py-2 text-sm text-muted-foreground">No documents yet.</li>}
+            {!data.documents.length && (
+              <li className="flex flex-col items-center gap-1 rounded-xl border border-dashed py-8 text-center text-sm text-muted-foreground">
+                <FolderOpen className="h-8 w-8 text-muted-foreground/50" aria-hidden="true" />No documents yet.
+              </li>
+            )}
           </ul>
         )}
         {canAdd && (
-          <form className="space-y-3 rounded-xl border p-3" onSubmit={(e) => { e.preventDefault(); upload.mutate(); }}>
+          <form className="space-y-3 rounded-xl border-2 border-dashed bg-muted/30 p-4" onSubmit={(e) => { e.preventDefault(); upload.mutate(); }}>
+            <p className="flex items-center gap-2 text-sm font-semibold"><Upload className="h-4 w-4 text-secondary" aria-hidden="true" />Add a document</p>
             <div className="flex flex-wrap gap-2" role="group" aria-label="Kind of document">
               {DOC_CATEGORIES.map(([k, text]) => <Button key={k} type="button" size="sm" variant={category === k ? 'default' : 'outline'} aria-pressed={category === k} onClick={() => setCategory(k)}>{text}</Button>)}
             </div>
@@ -312,19 +364,36 @@ export const EmployeeProfileDialog = ({ employee, canDocuments, onClose }: {
   const { data, error } = useQuery({
     queryKey: [...PROFILE_KEY, employee?.id ?? 'none'], queryFn: () => fetchProfile(employee!.id), enabled: !!employee,
   });
+  const w = data?.work;
   return (
     <Dialog open={!!employee} onOpenChange={(o) => !o && onClose()}>
-      <DialogContent className="max-h-[90vh] max-w-3xl overflow-y-auto">
-        <DialogHeader><DialogTitle>{employee?.full_name}</DialogTitle><DialogDescription>{employee?.employee_code} · profile and documents</DialogDescription></DialogHeader>
-        {error ? <p className="text-sm text-destructive">{(error as Error).message}</p> : !data ? <Loader2 className="mx-auto h-6 w-6 animate-spin text-primary" /> : (
-          <div className="space-y-5">
+      <DialogContent className="max-h-[90vh] max-w-3xl gap-0 overflow-y-auto p-0">
+        <div className="bg-gradient-to-br from-secondary to-[hsl(220_65%_46%)] p-6 pr-12 text-secondary-foreground">
+          <DialogHeader className="flex-row items-center gap-4 space-y-0 text-left">
+            <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-white/15 text-lg font-bold ring-2 ring-white/40">{initials(employee?.full_name ?? '') || '?'}</span>
+            <div className="min-w-0">
+              <p className="text-xs font-semibold uppercase tracking-wider text-white/80">{employee?.employee_code}</p>
+              <DialogTitle className="text-xl text-white">{employee?.full_name}</DialogTitle>
+              <DialogDescription className="text-white/85">{[w?.designation, w?.department].filter(Boolean).join(' · ') || 'Profile and documents'}</DialogDescription>
+            </div>
+          </DialogHeader>
+          {w && (
+            <div className="mt-4 flex flex-wrap gap-2 text-xs">
+              {w.department && <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-2.5 py-1"><Building2 className="h-3 w-3" aria-hidden="true" />{w.department}</span>}
+              {w.designation && <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-2.5 py-1"><Briefcase className="h-3 w-3" aria-hidden="true" />{w.designation}</span>}
+              {w.joined_on && <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-2.5 py-1"><CalendarDays className="h-3 w-3" aria-hidden="true" />Joined {fmtDate(w.joined_on)}</span>}
+            </div>
+          )}
+        </div>
+        <div className="space-y-4 bg-muted/20 p-5">
+          {error ? <p role="alert" className="rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700">{(error as Error).message}</p> : !data ? <Loader2 className="mx-auto my-6 h-6 w-6 animate-spin text-primary" /> : (<>
             {data.can_see_personal && (<>
               <PersonalFacts profile={data} />
-              <div><p className="mb-2 text-sm font-semibold">Emergency contacts</p><ContactFacts contacts={data.contacts} /></div>
+              <Section icon={ShieldAlert} title="Emergency contacts"><ContactFacts contacts={data.contacts} /></Section>
             </>)}
             {data.can_see_documents && <DocumentsCard employeeId={data.employee_id} canAdd={canDocuments} title="Documents" />}
-          </div>
-        )}
+          </>)}
+        </div>
       </DialogContent>
     </Dialog>
   );

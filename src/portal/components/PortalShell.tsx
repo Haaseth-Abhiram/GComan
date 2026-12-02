@@ -185,8 +185,8 @@ export const PortalShell = ({ access, employee, signOut, view, onSwitchRole, chi
               : access.roles[0] && <span className="hidden md:inline-flex"><RoleChip role={access.roles[0]} /></span>}
           </div>
         </header>
-        <main id="main-content" className="min-w-0 flex-1 p-4 md:p-6">
-          <div className="mx-auto max-w-6xl"><DatabaseNotice />{/* The inbox lists urgent ones itself. */}{pathname !== '/portal/notifications' && <UrgentBanner />}{children}</div>
+        <main id="main-content" className="min-w-0 flex-1 p-3 md:p-4">
+          <div className="w-full"><DatabaseNotice />{/* The inbox lists urgent ones itself. */}{pathname !== '/portal/notifications' && <UrgentBanner />}{children}</div>
         </main>
       </div>
     </div>

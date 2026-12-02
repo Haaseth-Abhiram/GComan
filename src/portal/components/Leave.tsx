@@ -420,7 +420,7 @@ export const LeavePage = ({ canApply, isManager, teamOnly = false }: { canApply:
   );
 
   return (
-    <div className="mx-auto max-w-6xl space-y-6">
+    <div className="w-full space-y-6">
       <h1 className="flex items-center gap-2 text-2xl font-bold"><Plane className="h-5 w-5" />Leave</h1>
       {!isManager ? balances : teamOnly ? <TeamRequests requests={team.data ?? []} loading={team.isLoading} /> : (
         <Tabs defaultValue="mine" className="space-y-4">

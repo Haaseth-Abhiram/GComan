@@ -114,13 +114,13 @@ export default {
           "50%": { backgroundPosition: "100% 50%" },
         },
         // Zyllo Tech badge: a light segment travelling around the infinity loop
-        "infinity-trace": {
-          from: { strokeDashoffset: "0" },
-          to: { strokeDashoffset: "-100" },
+        "logo-colour-flow": {
+          from: { backgroundPosition: "0% 0" },
+          to: { backgroundPosition: "100% 0" },
         },
       },
       animation: {
-        "infinity-trace": "infinity-trace 1.6s linear infinite",
+        "logo-colour-flow": "logo-colour-flow 2.8s linear infinite",
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
         "fade-in": "fade-in 0.6s ease-out",

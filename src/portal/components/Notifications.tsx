@@ -254,7 +254,7 @@ export const SentList = () => {
 export const NotificationsPage = () => {
   const { data } = useMessageOptions();
   return (
-    <div className="mx-auto max-w-4xl space-y-6">
+    <div className="w-full space-y-6">
       <h1 className="flex items-center gap-2 text-2xl font-bold"><Bell className="h-5 w-5" />Notifications</h1>
       <Tabs defaultValue="inbox" className="space-y-4">
         <TabsList>

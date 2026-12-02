@@ -1,6 +1,6 @@
 import { useState, useMemo, useEffect, useRef, Suspense } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Menu, X, LogOut, User, Shield, Search, ArrowRight, ChevronDown } from 'lucide-react';
+import { Menu, X, LogOut, User, Shield, Briefcase, Search, ArrowRight, ChevronDown } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { Button } from '@/components/ui/button';
 import { useAuth } from '@/contexts/AuthContext';
@@ -107,6 +107,13 @@ const Navigation = () => {
             ))}
             {user ? (
               <div className="flex items-center gap-4">
+                <Link
+                  to="/portal"
+                  className="text-sm text-muted-foreground hover:text-primary transition-colors flex items-center gap-1"
+                >
+                  <Briefcase className="w-4 h-4" />
+                  Employee Portal
+                </Link>
                 {isAdmin && (
                   <Link
                     to={withLangPrefix(prefix, '/admin')}
@@ -294,6 +301,14 @@ const Navigation = () => {
               ))}
               {user ? (
                 <>
+                  <Link
+                    to="/portal"
+                    onClick={() => setIsOpen(false)}
+                    className="block text-sm text-muted-foreground hover:text-primary transition-colors py-1 flex items-center gap-2"
+                  >
+                    <Briefcase className="w-4 h-4" />
+                    Employee Portal
+                  </Link>
                   {isAdmin && (
                     <Link
                       to={withLangPrefix(prefix, '/admin')}
