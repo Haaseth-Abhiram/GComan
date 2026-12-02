@@ -97,7 +97,7 @@ const DocIcon = ({ doc }: { doc: EmployeeDocument }) => {
   return <span className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-lg ${DOC_TONE[doc.category] ?? 'bg-secondary/10 text-secondary'}`}><Icon className="h-5 w-5" aria-hidden="true" /></span>;
 };
 
-export const DocumentsCard = ({ employeeId, canAdd, title = 'My documents' }: { employeeId: string; canAdd: boolean; title?: string }) => {
+export const DocumentsCard = ({ employeeId, canAdd, title = 'My documents', viewOnly = false }: { employeeId: string; canAdd: boolean; title?: string; viewOnly?: boolean }) => {
   const qc = useQueryClient();
   const { toast } = useToast();
   const { data, isLoading, error } = useProfile(employeeId);
@@ -126,7 +126,7 @@ export const DocumentsCard = ({ employeeId, canAdd, title = 'My documents' }: { 
       <CardHeader className="flex flex-row items-start justify-between gap-3 space-y-0">
         <div className="flex items-start gap-3">
           <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-secondary/10 text-secondary"><FolderOpen className="h-5 w-5" aria-hidden="true" /></span>
-          <div><CardTitle className="text-base">{title}</CardTitle><CardDescription>PDF or image, up to 10 MB. Visible to the employee and the admin only.</CardDescription></div>
+          <div><CardTitle className="text-base">{title}</CardTitle><CardDescription>{viewOnly ? 'Uploaded by the employee. You can view and download these files.' : 'PDF or image, up to 10 MB. Visible to the employee and the admin only.'}</CardDescription></div>
         </div>
         {data && <Badge variant="secondary">{data.documents.length} file{data.documents.length === 1 ? '' : 's'}</Badge>}
       </CardHeader>
@@ -143,7 +143,7 @@ export const DocumentsCard = ({ employeeId, canAdd, title = 'My documents' }: { 
                 {d.by_company && <Badge variant="outline" className="border-sky-300 text-sky-700">From the company</Badge>}
                 <Button size="sm" variant="outline" aria-label={`Preview ${d.title}`} onClick={() => setPreviewing(d)}><Eye className="mr-1 h-4 w-4" />Preview</Button>
                 <Button size="sm" variant="outline" aria-label={`Download ${d.title}`} onClick={() => void open(d)}><Download className="mr-1 h-4 w-4" />Download</Button>
-                {d.can_delete && <Button size="icon" variant="ghost" className="text-destructive" aria-label={`Delete ${d.title}`} onClick={() => setRemoving(d)}><Trash2 className="h-4 w-4" /></Button>}
+                {d.can_delete && !viewOnly && <Button size="icon" variant="ghost" className="text-destructive" aria-label={`Delete ${d.title}`} onClick={() => setRemoving(d)}><Trash2 className="h-4 w-4" /></Button>}
               </li>
             ))}
             {!data.documents.length && (
@@ -153,7 +153,7 @@ export const DocumentsCard = ({ employeeId, canAdd, title = 'My documents' }: { 
             )}
           </ul>
         )}
-        {canAdd && (
+        {canAdd && !viewOnly && (
           <form className="space-y-3 rounded-xl border-2 border-dashed bg-muted/30 p-4" onSubmit={(e) => { e.preventDefault(); upload.mutate(); }}>
             <p className="flex items-center gap-2 text-sm font-semibold"><Upload className="h-4 w-4 text-secondary" aria-hidden="true" />Add a document</p>
             <div className="flex flex-wrap gap-2" role="group" aria-label="Kind of document">
@@ -391,7 +391,7 @@ export const EmployeeProfileDialog = ({ employee, canDocuments, onClose }: {
               <PersonalFacts profile={data} />
               <Section icon={ShieldAlert} title="Emergency contacts"><ContactFacts contacts={data.contacts} /></Section>
             </>)}
-            {data.can_see_documents && <DocumentsCard employeeId={data.employee_id} canAdd={canDocuments} title="Documents" />}
+            {data.can_see_documents && <DocumentsCard employeeId={data.employee_id} canAdd={false} viewOnly title="Employee documents" />}
           </>)}
         </div>
       </DialogContent>
