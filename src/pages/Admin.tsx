@@ -6,10 +6,13 @@ const ProposalTrackerAdmin = lazyRetry(() => import('@/components/admin/Proposal
 const EmployeesAdmin = lazyRetry(() => import('@/components/admin/EmployeesAdmin'));
 const AttendanceAdmin = lazyRetry(() => import('@/components/admin/AttendanceAdmin'));
 const LeaveAdmin = lazyRetry(() => import('@/components/admin/LeaveAdmin'));
+const LeaveRequestsAdmin = lazyRetry(() => import('@/components/admin/LeaveAdmin').then((m) => ({ default: m.LeaveRequestsAdmin })));
 const SettingsAdmin = lazyRetry(() => import('@/components/admin/SettingsAdmin'));
 const ReportsAdmin = lazyRetry(() => import('@/components/admin/ReportsAdmin'));
 const ProjectsAdmin = lazyRetry(() => import('@/components/admin/ProjectsAdmin'));
 const NotificationsAdmin = lazyRetry(() => import('@/components/admin/NotificationsAdmin'));
+const HrNotifications = lazyRetry(() => import('@/components/admin/HrNotifications'));
+const ZohoCrm = lazyRetry(() => import('@/portal/components/ZohoCrm'));
 const TeamOverview = lazyRetry(() => import('@/portal/components/TeamOverview').then((m) => ({ default: m.TeamOverview })));
 
 /** Shown when someone opens an admin page their roles don't allow. */
@@ -657,7 +660,7 @@ const Admin = () => {
                 {/* Every page is checked against its own permission (the database checks again). */}
                 <Route path="/" element={isSuper ? <AdminOverview />
                   : can(access, 'website.dashboard.view') ? <LeadsOverview access={access} />
-                    : <Navigate to={firstAdminPage(access)} replace />} />
+                    : <Navigate to={access?.roles.some((r) => r.key === 'hr') ? '/admin/employee-portal' : firstAdminPage(access)} replace />} />
                 <Route path="/contacts" element={can(access, 'website.contacts.view') ? <ContactSubmissionsTable /> : <NoAccess />} />
                 <Route path="/jobs" element={can(access, 'website.jobs.view') ? <ResumesWorkspace /> : <NoAccess />} />
                 <Route path="/resumes" element={can(access, 'website.jobs.view') ? <ResumesWorkspace /> : <NoAccess />} />
@@ -666,6 +669,10 @@ const Admin = () => {
                 <Route path="/ar-indexing" element={can(access, 'website.indexing.view') ? <ArabicIndexingMonitor /> : <NoAccess />} />
                 {/* Search Console pages and the tracker admin run through Super-Admin-only edge functions / browser data. */}
                 {isSuper && (<>
+                {/* Local demo only: set by scripts/zoho-report-demo.mjs. */}
+                {import.meta.env.DEV && import.meta.env.VITE_ZOHO_CRM_URL && (
+                  <Route path="/zoho-crm" element={<Suspense fallback={<Loader2 className="h-6 w-6 animate-spin text-primary" />}><ZohoCrm /></Suspense>} />
+                )}
                 <Route path="/search-console" element={<SearchConsoleDashboard />} />
                 <Route path="/seo-languages" element={<LanguageSeoComparison />} />
                 <Route
@@ -702,7 +709,23 @@ const Admin = () => {
                   ) : <NoAccess />}
                 />
                 <Route
+                  path="/alerts"
+                  element={can(access, 'portal.leave.view') || can(access, 'portal.reports.view') || can(access, 'portal.attendance.view') ? (
+                    <Suspense fallback={<Loader2 className="h-6 w-6 animate-spin text-primary" />}>
+                      <HrNotifications access={access} />
+                    </Suspense>
+                  ) : <NoAccess />}
+                />
+                <Route
                   path="/leave"
+                  element={can(access, 'portal.leave.view') ? (
+                    <Suspense fallback={<Loader2 className="h-6 w-6 animate-spin text-primary" />}>
+                      <LeaveRequestsAdmin />
+                    </Suspense>
+                  ) : <NoAccess />}
+                />
+                <Route
+                  path="/time-off"
                   element={can(access, 'portal.leave.view') ? (
                     <Suspense fallback={<Loader2 className="h-6 w-6 animate-spin text-primary" />}>
                       <LeaveAdmin />

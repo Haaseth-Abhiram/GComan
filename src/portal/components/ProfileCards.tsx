@@ -1,7 +1,7 @@
 /** My profile: personal details, emergency contacts and documents. The admin reuses the documents card. */
 import { useState } from 'react';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
-import { Briefcase, Building2, CalendarDays, Download, Eye, FileImage, FileText, FolderOpen, Loader2, MapPin, Pencil, Phone, Plus, ShieldAlert, Trash2, Upload, UserRound } from 'lucide-react';
+import { Download, Eye, FileImage, FileText, FolderOpen, Loader2, MapPin, Pencil, Phone, Plus, Trash2, Upload, UserRound } from 'lucide-react';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
@@ -354,47 +354,5 @@ export const MyProfileCards = ({ employeeId, roles, canEdit, canUpload }: {
 
       <DocumentsCard employeeId={employeeId} canAdd={canUpload} />
     </div>
-  );
-};
-
-/** Admin → Employees → "Profile & documents" pop-up. */
-export const EmployeeProfileDialog = ({ employee, canDocuments, onClose }: {
-  employee: { id: string; full_name: string; employee_code: string } | null; canDocuments: boolean; onClose: () => void;
-}) => {
-  const { data, error } = useQuery({
-    queryKey: [...PROFILE_KEY, employee?.id ?? 'none'], queryFn: () => fetchProfile(employee!.id), enabled: !!employee,
-  });
-  const w = data?.work;
-  return (
-    <Dialog open={!!employee} onOpenChange={(o) => !o && onClose()}>
-      <DialogContent className="max-h-[90vh] max-w-3xl gap-0 overflow-y-auto p-0">
-        <div className="bg-gradient-to-br from-secondary to-[hsl(220_65%_46%)] p-6 pr-12 text-secondary-foreground">
-          <DialogHeader className="flex-row items-center gap-4 space-y-0 text-left">
-            <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-white/15 text-lg font-bold ring-2 ring-white/40">{initials(employee?.full_name ?? '') || '?'}</span>
-            <div className="min-w-0">
-              <p className="text-xs font-semibold uppercase tracking-wider text-white/80">{employee?.employee_code}</p>
-              <DialogTitle className="text-xl text-white">{employee?.full_name}</DialogTitle>
-              <DialogDescription className="text-white/85">{[w?.designation, w?.department].filter(Boolean).join(' · ') || 'Profile and documents'}</DialogDescription>
-            </div>
-          </DialogHeader>
-          {w && (
-            <div className="mt-4 flex flex-wrap gap-2 text-xs">
-              {w.department && <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-2.5 py-1"><Building2 className="h-3 w-3" aria-hidden="true" />{w.department}</span>}
-              {w.designation && <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-2.5 py-1"><Briefcase className="h-3 w-3" aria-hidden="true" />{w.designation}</span>}
-              {w.joined_on && <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-2.5 py-1"><CalendarDays className="h-3 w-3" aria-hidden="true" />Joined {fmtDate(w.joined_on)}</span>}
-            </div>
-          )}
-        </div>
-        <div className="space-y-4 bg-muted/20 p-5">
-          {error ? <p role="alert" className="rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700">{(error as Error).message}</p> : !data ? <Loader2 className="mx-auto my-6 h-6 w-6 animate-spin text-primary" /> : (<>
-            {data.can_see_personal && (<>
-              <PersonalFacts profile={data} />
-              <Section icon={ShieldAlert} title="Emergency contacts"><ContactFacts contacts={data.contacts} /></Section>
-            </>)}
-            {data.can_see_documents && <DocumentsCard employeeId={data.employee_id} canAdd={false} viewOnly title="Employee documents" />}
-          </>)}
-        </div>
-      </DialogContent>
-    </Dialog>
   );
 };

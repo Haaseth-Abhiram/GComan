@@ -1,5 +1,5 @@
 /** Top-bar dropdown to change role (shown when a person has two or more). */
-import { Briefcase, ChevronDown, ShieldCheck, User, Users, type LucideIcon } from 'lucide-react';
+import { Briefcase, ChevronDown, ShieldCheck, User, UserCog, Users, type LucideIcon } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import {
   DropdownMenu, DropdownMenuContent, DropdownMenuLabel, DropdownMenuRadioGroup, DropdownMenuRadioItem, DropdownMenuSeparator,
@@ -10,6 +10,7 @@ import type { MyAccess, RoleKey } from '@/portal/lib/access';
 const LOOK: Record<RoleKey, { icon: LucideIcon; hint: string }> = {
   super_admin: { icon: ShieldCheck, hint: 'Admin panel' },
   admin: { icon: Briefcase, hint: 'Admin panel' },
+  hr: { icon: UserCog, hint: 'HR Portal' },
   manager: { icon: Users, hint: 'My team’s work' },
   employee: { icon: User, hint: 'My own work' },
 };

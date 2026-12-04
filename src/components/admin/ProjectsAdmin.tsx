@@ -20,6 +20,9 @@ import {
   type Priority, type Project, type ProjectInput, type ProjectStatus,
 } from '@/portal/lib/projects';
 import { ProjectBadge, ProjectView } from '@/portal/components/Projects';
+import { ZohoLeads } from '@/portal/components/ZohoLeads';
+import { zohoCrmOn } from '@/portal/lib/zohoCrm';
+import { useMyAccess } from '@/portal/lib/useMyAccess';
 
 const NOBODY = '__nobody__';
 const initials = (name: string) => name.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0].toUpperCase()).join('');
@@ -29,9 +32,11 @@ const List = () => {
   const qc = useQueryClient();
   const { toast } = useToast();
   const navigate = useNavigate();
+  const isSuper = !!useMyAccess().data?.is_super_admin;
   const { data, isLoading, error } = useQuery({ queryKey: [...PROJECTS_KEY, 'admin'], queryFn: fetchAdminProjects });
   const [editing, setEditing] = useState<{ id: string | null; form: ProjectInput } | null>(null);
   const [removing, setRemoving] = useState<Project | null>(null);
+  const [filter, setFilter] = useState<ProjectStatus | 'all'>('all');
   const refresh = () => qc.invalidateQueries({ queryKey: PROJECTS_KEY });
   const fail = (e: Error) => toast({ title: 'Could not save', description: e.message, variant: 'destructive' });
 
@@ -52,6 +57,8 @@ const List = () => {
     } catch (e) { fail(e as Error); }
   };
 
+  const shown = data?.projects.filter((p) => filter === 'all' || p.status === filter) ?? [];
+  const count = (key: string) => data?.projects.filter((p) => key === 'all' || p.status === key).length ?? 0;
   const f = editing?.form;
   const set = (patch: Partial<ProjectInput>) => setEditing((x) => x && { ...x, form: { ...x.form, ...patch } });
   // The manager is always on the team.
@@ -64,16 +71,21 @@ const List = () => {
         <div><h1 className="text-2xl font-bold">Projects</h1><p className="text-sm text-muted-foreground">Projects, their teams, tasks and updates.</p></div>
         {data?.can_edit && <Button onClick={() => setEditing({ id: null, form: empty })}><Plus className="mr-2 h-4 w-4" />New project</Button>}
       </div>
+      {zohoCrmOn && isSuper && data?.can_edit && <ZohoLeads projects={data.projects} people={data.people} onAssigned={refresh} />}
+      {data && (
+        <ChoiceBar label="Show projects by status" value={filter} columns="grid-cols-2 sm:grid-cols-3 lg:grid-cols-6" onPick={(v) => setFilter(v as ProjectStatus | 'all')}
+          options={Object.fromEntries(Object.entries({ all: 'All', ...PROJECT_STATUS_TEXT }).map(([key, text]) => [key, `${text} (${count(key)})`]))} />
+      )}
       <Card>
         <CardContent className="pt-6">
           {isLoading ? <div className="flex justify-center py-10"><Loader2 className="h-6 w-6 animate-spin text-primary" /></div>
             : error || !data ? <p className="text-sm text-destructive">{(error as Error)?.message}</p>
-              : !data.projects.length ? <p className="py-8 text-center text-sm text-muted-foreground">No projects yet.</p> : (
+              : !shown.length ? <p className="py-8 text-center text-sm text-muted-foreground">{filter === 'all' ? 'No projects yet.' : `No ${PROJECT_STATUS_TEXT[filter].toLowerCase()} projects.`}</p> : (
                 <div className="overflow-x-auto">
                   <Table>
                     <TableHeader><TableRow><TableHead>Project</TableHead><TableHead>Manager</TableHead><TableHead>Team</TableHead><TableHead>Tasks</TableHead><TableHead>Deadline</TableHead><TableHead>Status</TableHead><TableHead /></TableRow></TableHeader>
                     <TableBody>
-                      {data.projects.map((p) => (
+                      {shown.map((p) => (
                         <TableRow key={p.id}>
                           <TableCell><div className="font-medium">{p.name}</div><div className="font-mono text-xs text-muted-foreground">{p.code}</div></TableCell>
                           <TableCell>{p.manager ?? '—'}</TableCell>
@@ -166,7 +178,7 @@ const List = () => {
   );
 };
 
-const One = () => <ProjectView id={useParams().projectId ?? ''} back="/admin/projects" />;
+const One = () => <ProjectView id={useParams().projectId ?? ''} back="/admin/projects" watchOnly />;
 
 const ProjectsAdmin = () => (
   <Routes>

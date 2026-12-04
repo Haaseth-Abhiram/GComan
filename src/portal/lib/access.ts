@@ -7,7 +7,7 @@
  */
 import { supabase } from '@/integrations/supabase/client';
 
-export type RoleKey = 'super_admin' | 'admin' | 'manager' | 'employee';
+export type RoleKey = 'super_admin' | 'admin' | 'hr' | 'manager' | 'employee';
 
 export type Permission =
   | 'portal.employees.view' | 'portal.employees.create' | 'portal.employees.edit' | 'portal.employees.delete'
@@ -52,15 +52,18 @@ export const can = (a: MyAccess | null | undefined, p: Permission) =>
   !!a && (a.is_super_admin || a.permissions.includes(p));
 
 /**
- * Where a freshly signed-in user belongs: website admins → /admin, active
- * employees → /portal, disabled employees → 'disabled', anyone else → null.
+ * Where a freshly signed-in user belongs: website admins → /admin, HR → the HR
+ * Portal, other active employees → /portal, disabled employees → 'disabled', anyone else → null.
  */
-export async function destinationForUser(userId: string): Promise<'/admin' | '/portal' | 'disabled' | null> {
+export async function destinationForUser(userId: string): Promise<'/admin' | '/admin/employee-portal' | '/portal' | 'disabled' | null> {
   const { data: role } = await supabase
     .from('user_roles').select('role').eq('user_id', userId).eq('role', 'admin').maybeSingle();
   if (role) return '/admin';
   const access = await fetchMyAccess().catch(() => null);
-  if (access?.employee) return access.employee.active ? '/portal' : 'disabled';
+  if (access?.employee) {
+    if (!access.employee.active) return 'disabled';
+    return access.roles.some((r) => r.key === 'hr') ? '/admin/employee-portal' : '/portal';
+  }
   return null;
 }
 

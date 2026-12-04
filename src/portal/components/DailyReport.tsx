@@ -21,6 +21,8 @@ import {
   shiftDay, type MyReportDay,
 } from '@/portal/lib/reports';
 import { ReportBadge, ReportBody, ReportDialog } from '@/portal/components/ReportView';
+import { SendReportByEmail } from '@/portal/components/SendReportByEmail';
+import { mailReport, reportMailOn } from '@/portal/lib/reportMail';
 
 const Spinner = () => <div className="flex justify-center py-10"><Loader2 className="h-6 w-6 animate-spin text-primary" /></div>;
 
@@ -51,6 +53,13 @@ const Editor = ({ day, onDirty }: { day: MyReportDay; onDirty: (dirty: boolean) 
         title: submit ? 'Report submitted' : 'Draft saved',
         description: submit ? `Sent to ${fresh.report?.submitted_to ?? 'the administrator'}.` : undefined,
       });
+      // The report is already saved; a mail problem must not look like a lost report.
+      if (submit && reportMailOn) {
+        mailReport(day.date, []).then(
+          () => toast({ title: 'Report submitted', description: 'Also emailed to the Zoho mailbox.' }),
+          (e: Error) => toast({ title: 'Report submitted, but the email was not sent', description: e.message, variant: 'destructive' }),
+        );
+      }
     },
     onError: (e: Error) => { setConfirm(false); toast({ title: 'Could not save', description: e.message, variant: 'destructive' }); },
   });
@@ -77,7 +86,7 @@ const Editor = ({ day, onDirty }: { day: MyReportDay; onDirty: (dirty: boolean) 
         </p>
       )}
       <div className="space-y-1.5">
-        <Label htmlFor="rep-summary">What did you work on {day.date === day.today ? 'today' : 'that day'}?</Label>
+        <Label htmlFor="rep-summary">What did you work on {day.date === day.today ? 'today' : 'that day'}? <span className="text-destructive">*</span></Label>
         <Textarea id="rep-summary" rows={6} maxLength={REPORT_TEXT_MAX} value={summary} onChange={change(setSummary)} />
         <p className="text-right text-xs text-muted-foreground">{summary.length} / {REPORT_TEXT_MAX}</p>
       </div>
@@ -184,7 +193,7 @@ const MyReports = () => {
       <Card>
         <CardHeader className="flex flex-row flex-wrap items-center justify-between gap-3 space-y-0">
           <div>
-            <CardTitle className="text-base">Report for {fmtDate(data.date)}</CardTitle>
+            <CardTitle className="text-base">Daily work report · {fmtDate(data.date, { weekday: 'long', day: '2-digit', month: 'short', year: 'numeric' })}</CardTitle>
             <CardDescription>{data.worked_minutes != null ? `Attendance: ${fmtMinutes(data.worked_minutes)} worked` : 'No punch-in on this day'}</CardDescription>
           </div>
           {data.report ? <ReportBadge status={data.report.status} /> : <span className="text-xs font-semibold text-muted-foreground">Not started</span>}
@@ -194,8 +203,10 @@ const MyReports = () => {
         </CardContent>
       </Card>
 
+      {reportMailOn && <SendReportByEmail key={data.date} date={data.date} ready={!!data.report && !dirty} />}
+
       <Card>
-        <CardHeader><CardTitle className="text-base">My reports</CardTitle><CardDescription>The last 60 days.</CardDescription></CardHeader>
+        <CardHeader><CardTitle className="text-base">My recent reports</CardTitle><CardDescription>The last 60 days.</CardDescription></CardHeader>
         <CardContent>
           {!data.history.length ? <p className="text-sm text-muted-foreground">No reports yet.</p> : (
             <ul className="divide-y">

@@ -1,5 +1,5 @@
 /**
- * Settings → Roles & Permissions: pick one of the four roles, then switch each
+ * Settings → Roles & Permissions: pick a role, then switch each
  * action on or off. Changes apply immediately and the database enforces them.
  * Switching on a sensitive permission asks first.
  */
@@ -24,6 +24,7 @@ import {
 const ABOUT: Record<string, { who: string; how: string }> = {
   super_admin: { who: 'Website administrators. Always has every permission.', how: 'Given by a Super Admin' },
   admin: { who: 'Runs website leads and the employee side.', how: 'Given by a Super Admin' },
+  hr: { who: 'Runs the HR Portal: employees, attendance, leave, daily reports and notifications.', how: 'Given in Users & Roles or Employee Master' },
   manager: { who: 'Sees their team and approves its leave.', how: 'Given in Users & Roles, or automatic with a team' },
   employee: { who: 'Punches in, applies for leave, manages their profile.', how: 'Automatic: every active employee' },
 };

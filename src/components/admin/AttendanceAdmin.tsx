@@ -1,23 +1,17 @@
-import { useMemo, useState } from 'react';
-import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
-import { Check, ChevronLeft, ChevronRight, Loader2, X } from 'lucide-react';
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
+import { useMemo, useState, type ReactNode } from 'react';
+import { useQuery } from '@tanstack/react-query';
+import { AlarmClock, ChevronLeft, ChevronRight, FileSpreadsheet, FileText, Hourglass, Loader2, LogIn, LogOut } from 'lucide-react';
+import { Hero, KpiCard } from '@/portal/theme/ui';
+import { Card, CardContent, CardHeader } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Input } from '@/components/ui/input';
-import { Label } from '@/components/ui/label';
-import { Textarea } from '@/components/ui/textarea';
-import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
-import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from '@/components/ui/dialog';
+import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from '@/components/ui/dialog';
 import { useToast } from '@/hooks/use-toast';
-import { useCan } from '@/portal/lib/useCan';
-import { CorrectionSummary, DayFlags, StatusBadge } from '@/portal/components/Attendance';
-import {
-  addDays, decideCorrection, fetchAdminAttendance, fetchAdminCorrections, fmtClock, fmtDate, fmtMinutes, fmtTime,
-  isoWeekday, monthRange, type AdminAttendance, type AttendanceDay, type Correction,
-} from '@/portal/lib/attendance';
+import { PERIODS, downloadReport, periodRange, shiftPeriod, summarise, type Period } from '@/components/admin/attendanceReport';
+import { DayFlags, StatusBadge } from '@/portal/components/Attendance';
+import { fetchAdminAttendance, fmtClock, fmtDate, fmtMinutes, fmtTime, isoWeekday, monthRange, type AdminAttendance, type AttendanceDay } from '@/portal/lib/attendance';
 
 const WEEKDAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
 const todayInOman = () => new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Muscat' }); // YYYY-MM-DD
@@ -79,54 +73,119 @@ const DaysTable = ({ rows, data, showName = true, showDate = true }: {
   </div>
 );
 
+/** The pop-up opened from the Daily list: who on the left (as in Employee Master), their month on the right. */
+const HistoryDialog = ({ person, startMonth, today, onClose }: { person: Person; startMonth: string; today: string; onClose: () => void }) => {
+  const [month, setMonth] = useState(startMonth);
+  return (
+    <Dialog open onOpenChange={(o) => !o && onClose()}>
+      <DialogContent className="flex h-[min(88vh,42rem)] w-[95vw] max-w-5xl flex-col gap-0 overflow-y-auto rounded-xl p-0 md:flex-row md:overflow-hidden">
+        <aside className="flex shrink-0 flex-col items-center gap-2 bg-gradient-to-b from-secondary to-[hsl(220_65%_18%)] p-6 text-center text-secondary-foreground md:w-72 md:overflow-y-auto">
+          <DialogHeader className="space-y-1 text-center sm:text-center">
+            <DialogTitle className="text-white">Attendance history</DialogTitle>
+            <DialogDescription className="text-white/70">Present, absent, late and total hours, month by month.</DialogDescription>
+          </DialogHeader>
+          <div className="mt-3 flex w-full flex-col items-center gap-2 border-t border-white/15 pt-5">
+            <span aria-hidden="true" className="flex h-20 w-20 items-center justify-center rounded-2xl bg-primary text-2xl font-bold text-primary-foreground shadow-lg">{initialsOf(person.full_name)}</span>
+            <p className="pt-1 text-lg font-semibold leading-tight">{person.full_name}</p>
+            <p className="text-sm text-white/80">{person.employee_code}</p>
+            {(person.designation || person.department) && <p className="text-xs text-white/70">{[person.designation, person.department].filter(Boolean).join(' · ')}</p>}
+            <span className={`rounded-full px-2.5 py-0.5 text-xs font-semibold ${person.active ? 'bg-emerald-500 text-white' : 'bg-white/25'}`}>{person.active ? 'Active' : 'Disabled'}</span>
+            <p className="text-xs text-white/70">Since {fmtDate(person.since)}</p>
+          </div>
+        </aside>
+        <div className="min-w-0 flex-1 bg-muted/20 p-5 pt-12 md:overflow-y-auto">
+          <PersonMonth person={person} month={month} setMonth={setMonth} today={today} header={false} />
+        </div>
+      </DialogContent>
+    </Dialog>
+  );
+};
+
+/** Weekly and monthly view: one line per employee; clicking opens their history. */
+const SummaryTable = ({ rows, onOpen }: { rows: ReturnType<typeof summarise>; onOpen: (p: Person) => void }) => (
+  !rows.length ? <Empty text="No active employees in this period." /> : (
+    <div className="overflow-x-auto">
+      <Table>
+        <TableHeader>
+          <TableRow>
+            <TableHead>Employee</TableHead><TableHead>Present</TableHead><TableHead>Half day</TableHead><TableHead>Absent</TableHead>
+            <TableHead>Late</TableHead><TableHead>Leave days</TableHead><TableHead>Total worked</TableHead>
+          </TableRow>
+        </TableHeader>
+        <TableBody>
+          {rows.map((r) => (
+            <TableRow key={r.person.id} className="cursor-pointer" onClick={() => onOpen(r.person)}>
+              <TableCell>
+                <button type="button" className="text-left font-medium hover:underline">{r.person.full_name}</button>
+                <div className="text-xs text-muted-foreground">{r.person.employee_code}</div>
+              </TableCell>
+              <TableCell>{r.present}</TableCell><TableCell>{r.halfDay}</TableCell><TableCell>{r.absent}</TableCell>
+              <TableCell>{r.late}</TableCell><TableCell>{r.leave}</TableCell><TableCell>{fmtMinutes(r.minutes)}</TableCell>
+            </TableRow>
+          ))}
+        </TableBody>
+      </Table>
+    </div>
+  )
+);
+
 // ---- Daily -----------------------------------------------------------------------------
 
-const DailyTab = ({ today }: { today: string }) => {
+/** `top` draws what sits above the list; it receives the download buttons and the attendance of the chosen period. */
+const DailyTab = ({ today, top }: { today: string; top: (downloads: ReactNode, shown: AdminAttendance | undefined) => ReactNode }) => {
   const [date, setDate] = useState(today);
+  const [viewing, setViewing] = useState<Person | null>(null);
+  const [period, setPeriod] = useState<Period>('daily');
+  const { from, to } = periodRange(period, date);
+  const daily = period === 'daily';
   const { data, isLoading, error } = useQuery({
-    queryKey: ['admin', 'attendance', date, date, 'all'],
-    queryFn: () => fetchAdminAttendance(date, date),
+    queryKey: ['admin', 'attendance', from, to, 'all'],
+    queryFn: () => fetchAdminAttendance(from, to),
   });
+  const { toast } = useToast();
+  const download = (kind: 'pdf' | 'excel') => void downloadReport(kind, data!, period, from, to)
+    .catch((e: Error) => toast({ title: 'Download failed', description: e.message, variant: 'destructive' }));
   const byEmp = useMemo(() => new Map((data?.days ?? []).map((d) => [d.employee_id, d])), [data]);
   const off = data ? data.rules.weekly_off.includes(isoWeekday(date)) : false;
   const holiday = data?.holidays.find((h) => h.date === date);
   const leaveOf = (id: string) => data?.leave.find((l) => l.employee_id === id && l.start_date <= date && l.end_date >= date);
   const people = (data?.employees ?? []).filter((e) => e.active && e.since <= date);
-  const counts = { in: 0, out: 0, notIn: 0, late: 0, leave: 0 };
-  for (const e of people) {
-    const d = byEmp.get(e.id);
-    const lv = leaveOf(e.id);
-    if (!d && lv && !lv.half_day) counts.leave += 1;
-    else if (!d) counts.notIn += 1; else if (d.is_open) counts.in += 1; else counts.out += 1;
-    if (d?.is_late) counts.late += 1;
-  }
+  const buttons = (
+    <div className="flex gap-2">
+      <Button size="sm" variant="outline" className="bg-white text-foreground" disabled={!data} onClick={() => download('pdf')}><FileText className="mr-1.5 h-4 w-4 text-rose-600" />PDF</Button>
+      <Button size="sm" variant="outline" className="bg-white text-foreground" disabled={!data} onClick={() => download('excel')}><FileSpreadsheet className="mr-1.5 h-4 w-4 text-emerald-600" />Excel</Button>
+    </div>
+  );
   return (
+    <>
+    {top(buttons, data)}
     <Card>
       <CardHeader className="flex flex-row flex-wrap items-center justify-between gap-3 space-y-0">
         <div className="flex items-center gap-2">
-          <Button variant="outline" size="icon" aria-label="Previous day" onClick={() => setDate(addDays(date, -1))}><ChevronLeft className="h-4 w-4" /></Button>
+          <Button variant="outline" size="icon" aria-label={daily ? 'Previous day' : 'Previous period'} onClick={() => setDate(shiftPeriod(period, date, -1))}><ChevronLeft className="h-4 w-4" /></Button>
           <Input type="date" value={date} max={today} onChange={(e) => e.target.value && setDate(e.target.value)} className="w-[160px]" />
-          <Button variant="outline" size="icon" aria-label="Next day" disabled={date >= today} onClick={() => setDate(addDays(date, 1))}><ChevronRight className="h-4 w-4" /></Button>
-          {off && <Badge variant="secondary">Weekly off</Badge>}
-          {holiday && <Badge variant="secondary">Holiday: {holiday.name}</Badge>}
+          <Button variant="outline" size="icon" aria-label={daily ? 'Next day' : 'Next period'} disabled={to >= today}
+            onClick={() => { const next = shiftPeriod(period, date, 1); setDate(next > today ? today : next); }}><ChevronRight className="h-4 w-4" /></Button>
+          {!daily && <span className="text-sm font-medium">{period === 'monthly' ? fmtDate(from, { month: 'long', year: 'numeric' }) : `${fmtDate(from)} – ${fmtDate(to)}`}</span>}
+          {daily && off && <Badge variant="secondary">Weekly off</Badge>}
+          {daily && holiday && <Badge variant="secondary">Holiday: {holiday.name}</Badge>}
         </div>
-        <div className="flex flex-wrap gap-2 text-xs">
-          <Badge variant="outline" className="bg-sky-100 text-sky-800 border-sky-200">In {counts.in}</Badge>
-          <Badge variant="outline">Punched out {counts.out}</Badge>
-          <Badge variant="outline" className="border-violet-300 text-violet-700">On leave {counts.leave}</Badge>
-          <Badge variant="outline" className="bg-rose-50 text-rose-800 border-rose-200">Not in {counts.notIn}</Badge>
-          <Badge variant="outline" className="border-orange-300 text-orange-700">Late {counts.late}</Badge>
+        <div className="flex w-full flex-wrap items-center justify-between gap-3 border-t pt-3">
+          <div className="flex gap-1 rounded-lg bg-muted p-1" role="group" aria-label="Report period">
+            {PERIODS.map(([k, label]) => <Button key={k} size="sm" variant={period === k ? 'default' : 'ghost'} aria-pressed={period === k} onClick={() => setPeriod(k)}>{label}</Button>)}
+          </div>
         </div>
       </CardHeader>
       <CardContent>
         {isLoading ? <Spinner /> : error ? <p className="text-sm text-destructive">{(error as Error).message}</p>
+          : !daily ? (data ? <SummaryTable rows={summarise(data, from, to)} onOpen={setViewing} /> : null)
           : !people.length ? <Empty text="No active employees on this date." /> : (
             <div className="overflow-x-auto">
               <Table>
                 <TableHeader>
                   <TableRow>
                     <TableHead>Employee</TableHead><TableHead>First in</TableHead><TableHead>Last out</TableHead>
-                    <TableHead>Worked</TableHead><TableHead>Status</TableHead>
+                    <TableHead>Worked</TableHead><TableHead>Status</TableHead><TableHead><span className="sr-only">History</span></TableHead>
                   </TableRow>
                 </TableHeader>
                 <TableBody>
@@ -134,7 +193,7 @@ const DailyTab = ({ today }: { today: string }) => {
                     const d = byEmp.get(e.id);
                     const lv = leaveOf(e.id);
                     return (
-                      <TableRow key={e.id}>
+                      <TableRow key={e.id} className="cursor-pointer" onClick={() => setViewing(e)}>
                         <TableCell>
                           <div className="font-medium">{e.full_name}</div>
                           <div className="text-xs text-muted-foreground">{e.employee_code}{e.designation ? ` · ${e.designation}` : ''}</div>
@@ -149,6 +208,11 @@ const DailyTab = ({ today }: { today: string }) => {
                             {!d && !lv && <Badge variant="outline" className="text-muted-foreground">{holiday ? 'Holiday' : off ? 'Weekly off' : date === today ? 'Not in yet' : 'No punches'}</Badge>}
                           </span>
                         </TableCell>
+                        <TableCell className="text-right">
+                          <Button variant="ghost" size="sm" title="Attendance history" onClick={(ev) => { ev.stopPropagation(); setViewing(e); }}>
+                            <ChevronRight className="h-4 w-4" /><span className="sr-only">Attendance history of {e.full_name}</span>
+                          </Button>
+                        </TableCell>
                       </TableRow>
                     );
                   })}
@@ -157,201 +221,91 @@ const DailyTab = ({ today }: { today: string }) => {
             </div>
           )}
       </CardContent>
+      {viewing && <HistoryDialog person={viewing} startMonth={from.slice(0, 7) > today.slice(0, 7) ? today.slice(0, 7) : date.slice(0, 7)} today={today} onClose={() => setViewing(null)} />}
     </Card>
+    </>
   );
 };
 
-// ---- By employee -----------------------------------------------------------------------
+// ---- One person's month ----------------------------------------------------------------
 
-const EmployeeTab = ({ today }: { today: string }) => {
-  const [month, setMonth] = useState(today.slice(0, 7));
-  const [emp, setEmp] = useState('');
-  const { data: all } = useMonthData(month);
-  const { data, isLoading } = useMonthData(month, emp);
-  const rows = [...(data?.days ?? [])].sort((a, b) => b.work_date.localeCompare(a.work_date));
+const initialsOf = (name: string) => name.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]?.toUpperCase()).join('') || '?';
+
+type Person = AdminAttendance['employees'][number];
+
+/** One person's month: totals and every day, shown in the Daily pop-up. */
+const PersonMonth = ({ person, month, setMonth, today, header = true }: { person: Person; month: string; setMonth: (m: string) => void; today: string; header?: boolean }) => {
+  const { data, isLoading, error } = useMonthData(month, person.id);
+  const rows = (data?.days ?? []).filter((d) => d.employee_id === person.id).sort((a, b) => b.work_date.localeCompare(a.work_date));
   const t = { present: 0, half_day: 0, absent: 0, late: 0, minutes: 0 };
   for (const d of rows) {
     if (d.status === 'present' || d.status === 'half_day' || d.status === 'absent') t[d.status] += 1;
     if (d.is_late) t.late += 1;
     t.minutes += d.worked_minutes;
   }
+  const leave = (data?.leave ?? []).filter((l) => l.employee_id === person.id);
+  const stats: [string, string, string][] = [
+    ['Present', String(t.present), 'text-emerald-600'], ['Half day', String(t.half_day), 'text-amber-600'],
+    ['Absent', String(t.absent), 'text-rose-600'], ['Late', String(t.late), 'text-orange-600'],
+    ['Total worked', fmtMinutes(t.minutes), 'text-secondary'],
+  ];
   return (
-    <Card>
-      <CardHeader className="flex flex-row flex-wrap items-center justify-between gap-3 space-y-0">
-        <Select value={emp} onValueChange={setEmp}>
-          <SelectTrigger className="w-[260px]"><SelectValue placeholder="Choose an employee" /></SelectTrigger>
-          <SelectContent>
-            {(all?.employees ?? []).map((e) => <SelectItem key={e.id} value={e.id}>{e.full_name} ({e.employee_code}){e.active ? '' : ' · disabled'}</SelectItem>)}
-          </SelectContent>
-        </Select>
+    <div className="space-y-4">
+      <div className={`flex flex-wrap items-center gap-3 ${header ? 'justify-between' : 'justify-center'}`}>
+        {header && <div className="min-w-0">
+          <h2 className="truncate text-lg font-bold">{person.full_name}</h2>
+          <p className="text-sm text-muted-foreground">{[person.employee_code, person.designation, person.department].filter(Boolean).join(' · ')}</p>
+          <p className="text-xs text-muted-foreground">Since {fmtDate(person.since)} · {person.active ? 'Active' : 'Disabled'}</p>
+        </div>}
         <MonthPicker month={month} setMonth={setMonth} max={today.slice(0, 7)} />
-      </CardHeader>
-      <CardContent className="space-y-4">
-        {!emp ? <Empty text="Choose an employee to see their month." /> : isLoading ? <Spinner /> : (
-          <>
-            <div className="flex flex-wrap gap-2 text-xs">
-              <Badge variant="outline" className="bg-emerald-100 text-emerald-800 border-emerald-200">Present {t.present}</Badge>
-              <Badge variant="outline" className="bg-amber-100 text-amber-800 border-amber-200">Half day {t.half_day}</Badge>
-              <Badge variant="outline" className="bg-rose-100 text-rose-800 border-rose-200">Absent {t.absent}</Badge>
-              <Badge variant="outline" className="border-orange-300 text-orange-700">Late {t.late}</Badge>
-              <Badge variant="outline">Total worked {fmtMinutes(t.minutes)}</Badge>
-            </div>
-            {rows.length ? <DaysTable rows={rows} data={data} showName={false} /> : <Empty text="No punches this month." />}
-          </>
-        )}
-      </CardContent>
-    </Card>
-  );
-};
-
-// ---- Late / missed punch-out -------------------------------------------------------------
-
-const FilteredTab = ({ today, filter, title, description, empty }: {
-  today: string; filter: (d: AttendanceDay) => boolean; title: string; description: string; empty: string;
-}) => {
-  const [month, setMonth] = useState(today.slice(0, 7));
-  const { data, isLoading, error } = useMonthData(month);
-  const rows = (data?.days ?? []).filter(filter).sort((a, b) => b.work_date.localeCompare(a.work_date));
-  return (
-    <Card>
-      <CardHeader className="flex flex-row flex-wrap items-center justify-between gap-3 space-y-0">
-        <div>
-          <CardTitle className="text-base">{title}</CardTitle>
-          <CardDescription>{description}</CardDescription>
-        </div>
-        <MonthPicker month={month} setMonth={setMonth} max={today.slice(0, 7)} />
-      </CardHeader>
-      <CardContent>
-        {isLoading ? <Spinner /> : error ? <p className="text-sm text-destructive">{(error as Error).message}</p>
-          : rows.length ? <DaysTable rows={rows} data={data} /> : <Empty text={empty} />}
-      </CardContent>
-    </Card>
-  );
-};
-
-// ---- Corrections ------------------------------------------------------------------------
-
-const CORR_STATUS: Record<Correction['status'], string> = {
-  pending: 'border-amber-300 text-amber-700', approved: 'border-emerald-300 text-emerald-700',
-  rejected: 'border-rose-300 text-rose-700', cancelled: 'text-muted-foreground',
-};
-
-const CorrectionsTab = () => {
-  const canDecide = useCan()('portal.attendance.approve');
-  const [status, setStatus] = useState<'pending' | 'all'>('pending');
-  const { data = [], isLoading, error } = useQuery({ queryKey: ['admin', 'attendance', 'corrections', status], queryFn: () => fetchAdminCorrections(status) });
-  const [rejecting, setRejecting] = useState<Correction | null>(null);
-  const [comment, setComment] = useState('');
-  const qc = useQueryClient();
-  const { toast } = useToast();
-  const decide = useMutation({
-    mutationFn: (v: { c: Correction; action: 'approved' | 'rejected'; comment: string }) => decideCorrection(v.c.id, v.action, v.comment),
-    onSuccess: (c) => {
-      toast({ title: c.status === 'approved' ? 'Correction approved' : 'Correction rejected', description: `${c.employee.full_name} · ${fmtDate(c.work_date)}` });
-      setRejecting(null);
-      void qc.invalidateQueries({ queryKey: ['admin', 'attendance'] });
-    },
-    onError: (e: Error) => toast({ title: 'Could not save', description: e.message, variant: 'destructive' }),
-  });
-  return (
-    <Card>
-      <CardHeader className="flex flex-row flex-wrap items-center justify-between gap-3 space-y-0">
-        <div>
-          <CardTitle className="text-base">Correction requests</CardTitle>
-          <CardDescription>Approving changes the punch times; the rules are checked again at that moment.</CardDescription>
-        </div>
-        <div className="flex gap-1">
-          <Button size="sm" variant={status === 'pending' ? 'default' : 'outline'} onClick={() => setStatus('pending')}>Pending</Button>
-          <Button size="sm" variant={status === 'all' ? 'default' : 'outline'} onClick={() => setStatus('all')}>All</Button>
-        </div>
-      </CardHeader>
-      <CardContent>
-        {isLoading ? <Spinner /> : error ? <p className="text-sm text-destructive">{(error as Error).message}</p>
-          : !data.length ? <Empty text={status === 'pending' ? 'No requests waiting.' : 'No requests yet.'} /> : (
-            <ul className="divide-y">
-              {data.map((c) => (
-                <li key={c.id} className="py-3 flex flex-wrap items-start justify-between gap-3">
-                  <div className="space-y-1 text-sm">
-                    <div className="font-medium">{c.employee.full_name} <span className="text-muted-foreground">({c.employee.employee_code})</span> · {fmtDate(c.work_date)}</div>
-                    <div><CorrectionSummary c={c} /></div>
-                    <div className="text-muted-foreground">“{c.reason}”</div>
-                    {c.status !== 'pending' && c.status !== 'cancelled' && (
-                      <div className="text-xs text-muted-foreground">{c.status === 'approved' ? 'Approved' : 'Rejected'} by {c.decided_by ?? '—'}{c.decision_comment ? ` · ${c.decision_comment}` : ''}</div>
-                    )}
-                  </div>
-                  {c.status === 'pending' && canDecide ? (
-                    <div className="flex gap-2">
-                      <Button size="sm" disabled={decide.isPending} onClick={() => decide.mutate({ c, action: 'approved', comment: '' })}><Check className="h-4 w-4 mr-1" />Approve</Button>
-                      <Button size="sm" variant="outline" disabled={decide.isPending} onClick={() => { setRejecting(c); setComment(''); }}><X className="h-4 w-4 mr-1" />Reject</Button>
-                    </div>
-                  ) : <Badge variant="outline" className={CORR_STATUS[c.status]}>{c.status[0].toUpperCase() + c.status.slice(1)}</Badge>}
-                </li>
+      </div>
+      {isLoading ? <Spinner /> : error ? <p className="text-sm text-destructive">{(error as Error).message}</p> : (
+        <>
+          <dl className="grid grid-cols-2 gap-3 sm:grid-cols-5">
+            {stats.map(([name, value, tone]) => (
+              <div key={name} className="flex flex-col-reverse rounded-lg border bg-muted/30 px-3 py-2.5">
+                <dt className="text-[11px] font-semibold uppercase tracking-wide text-muted-foreground">{name}</dt>
+                <dd className={`text-xl font-bold tabular-nums ${tone}`}>{value}</dd>
+              </div>
+            ))}
+          </dl>
+          {leave.length > 0 && (
+            <ul className="flex flex-wrap gap-2" aria-label="Leave this month">
+              {leave.map((l) => (
+                <li key={l.start_date}><Badge variant="outline" className="border-violet-300 text-violet-700">
+                  {l.type}: {fmtDate(l.start_date)}{l.end_date !== l.start_date && ` – ${fmtDate(l.end_date)}`}{l.half_day && ' (half day)'}
+                </Badge></li>
               ))}
             </ul>
           )}
-      </CardContent>
-      <Dialog open={!!rejecting} onOpenChange={(o) => !o && setRejecting(null)}>
-        <DialogContent>
-          <DialogHeader>
-            <DialogTitle>Reject correction</DialogTitle>
-            <DialogDescription>{rejecting?.employee.full_name} · {rejecting && fmtDate(rejecting.work_date)}. The employee will see your reason.</DialogDescription>
-          </DialogHeader>
-          <div className="space-y-2">
-            <Label htmlFor="reject-reason">Reason</Label>
-            <Textarea id="reject-reason" maxLength={500} value={comment} onChange={(e) => setComment(e.target.value)} />
-          </div>
-          <DialogFooter>
-            <Button variant="outline" onClick={() => setRejecting(null)}>Cancel</Button>
-            <Button variant="destructive" disabled={!comment.trim() || decide.isPending}
-              onClick={() => rejecting && decide.mutate({ c: rejecting, action: 'rejected', comment })}>Reject</Button>
-          </DialogFooter>
-        </DialogContent>
-      </Dialog>
-    </Card>
+          {rows.length ? <DaysTable rows={rows} data={data} showName={false} /> : <Empty text="No punches this month." />}
+        </>
+      )}
+    </div>
   );
 };
 
 // ---- Page -----------------------------------------------------------------------------------
 
-/** Admin: everyone's attendance. Punch times are never edited here; they change only through approved corrections. */
+/** Admin: everyone's attendance. Punch times are never edited here. */
 const AttendanceAdmin = () => {
   const today = todayInOman();
   const { data } = useQuery({ queryKey: ['admin', 'attendance', today, today, 'all'], queryFn: () => fetchAdminAttendance(today, today) });
   const rules = data?.rules;
   return (
     <div className="space-y-6">
-      <div>
-        <h1 className="text-2xl font-bold">Attendance</h1>
-        {rules && (
-          <p className="text-sm text-muted-foreground">
-            Office {fmtClock(rules.office_start)} – {fmtClock(rules.office_end)} (Oman time) · late after {fmtClock(rules.late_after)} ·
-            under {rules.half_day_min_hours} h = absent, {rules.half_day_min_hours} h+ = half day, until {fmtClock(rules.office_end)} = present ·
-            automatic punch-out {fmtClock(rules.auto_punch_out)} · weekly off {rules.weekly_off.map((d) => WEEKDAYS[d - 1]).join(', ') || 'none'}
-          </p>
-        )}
+      <DailyTab today={today} top={(downloads, shown) => (<>
+      <Hero eyebrow="HR Portal" title="Attendance"
+        subtitle={rules ? `Office ${fmtClock(rules.office_start)} – ${fmtClock(rules.office_end)} (Oman time) · late after ${fmtClock(rules.late_after)} · under ${rules.half_day_min_hours} h = absent, ${rules.half_day_min_hours} h+ = half day, until ${fmtClock(rules.office_end)} = present · automatic punch-out ${fmtClock(rules.auto_punch_out)} · weekly off ${rules.weekly_off.map((d) => WEEKDAYS[d - 1]).join(', ') || 'none'}` : undefined}>
+        {downloads}
+      </Hero>
+      <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+        <KpiCard icon={LogIn} accent="green" label="In office" value={shown ? shown.days.filter((d) => d.is_open).length : '…'} />
+        <KpiCard icon={LogOut} accent="navy" label="Checked out" value={shown ? shown.days.filter((d) => !d.is_open).length : '…'} />
+        <KpiCard icon={AlarmClock} accent="orange" label="Late" value={shown ? shown.days.filter((d) => d.is_late).length : '…'} />
+        <KpiCard icon={Hourglass} accent="violet" label="Half days" value={shown ? shown.days.filter((d) => d.status === 'half_day').length : '…'} />
       </div>
-      <Tabs defaultValue="daily">
-        <TabsList className="flex-wrap h-auto">
-          <TabsTrigger value="daily">Daily</TabsTrigger>
-          <TabsTrigger value="employee">By employee</TabsTrigger>
-          <TabsTrigger value="late">Late</TabsTrigger>
-          <TabsTrigger value="missing">Missed punch-out</TabsTrigger>
-          <TabsTrigger value="corrections">
-            Corrections{data?.pending_corrections ? <Badge className="ml-2 h-5 px-1.5">{data.pending_corrections}</Badge> : null}
-          </TabsTrigger>
-        </TabsList>
-        <TabsContent value="daily"><DailyTab today={today} /></TabsContent>
-        <TabsContent value="employee"><EmployeeTab today={today} /></TabsContent>
-        <TabsContent value="late">
-          <FilteredTab today={today} filter={(d) => d.is_late} title="Late arrivals"
-            description={rules ? `First punch-in of the day after ${fmtClock(rules.late_after)}.` : ''} empty="Nobody was late this month." />
-        </TabsContent>
-        <TabsContent value="missing">
-          <FilteredTab today={today} filter={(d) => d.auto_out} title="Missed punch-out"
-            description={rules ? `Forgot to punch out: closed automatically at ${fmtClock(rules.auto_punch_out)}.` : ''} empty="No missed punch-outs this month." />
-        </TabsContent>
-        <TabsContent value="corrections"><CorrectionsTab /></TabsContent>
-      </Tabs>
+      </>)} />
     </div>
   );
 };

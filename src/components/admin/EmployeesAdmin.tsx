@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
-import { Briefcase, Check, Contact, Copy, Eye, EyeOff, KeyRound, Loader2, Pencil, RefreshCw, Search, ShieldCheck, Trash2, UserPlus, UserRound } from 'lucide-react';
+import { Briefcase, Check, ChevronRight, Copy, Eye, EyeOff, KeyRound, Loader2, Pencil, RefreshCw, Search, ShieldCheck, Trash2, UserCheck, UserPlus, UserRound, Users, UserX } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -24,8 +24,8 @@ import {
   EMPLOYEES_QUERY, createEmployee, deleteEmployee, listEmployees, nextEmployeeCode,
   setEmployeeActive, setEmployeePassword, setWorkDetails, updateEmployee, EMPLOYMENT_TYPES, type EmployeeInput, type EmployeeRow,
 } from '@/portal/lib/employees';
-import { RoleChip } from '@/portal/theme/ui';
-import { EmployeeProfileDialog } from '@/portal/components/ProfileCards';
+import { Hero, KpiCard, RoleChip } from '@/portal/theme/ui';
+import { EmployeeRecordDialog } from '@/components/admin/EmployeeRecordDialog';
 
 const LOGIN_URL = 'https://gcoman.com/login';
 const NO_MANAGER = 'none';
@@ -256,7 +256,16 @@ const EmployeesAdmin = () => {
   const [newPassword, setNewPassword] = useState('');
   const [deleting, setDeleting] = useState<EmployeeRow | null>(null);
   const [busyId, setBusyId] = useState<string | null>(null);
-  const [profileOf, setProfileOf] = useState<EmployeeRow | null>(null);
+  // The id, not the row, so the open box shows changes such as Disable straight away.
+  const [profileId, setProfileId] = useState<string | null>(null);
+  const profileOf = list.find((e) => e.id === profileId) ?? null;
+
+  const canOpen = (['documents', 'personal', 'edit', 'reset_password', 'disable', 'delete'] as const).some((p) => can(`portal.employees.${p}`));
+  const rolesOf = (e: EmployeeRow) => [
+    ...e.roles.map((k) => ({ key: k, name: roleName(k) })),
+    ...(e.reports_count > 0 ? [{ key: 'manager', name: `Manager (${e.reports_count})` }] : []),
+    ...(!e.roles.length && !e.reports_count ? [{ key: 'employee', name: 'Employee' }] : []),
+  ];
 
   const refresh = () => qc.invalidateQueries({ queryKey: EMPLOYEES_QUERY });
   const fail = (e: unknown) => toast({ title: 'Could not save', description: e instanceof Error ? e.message : String(e), variant: 'destructive' });
@@ -336,16 +345,42 @@ const EmployeesAdmin = () => {
     }
   };
 
+  /** Everything you can do to one person; shown inside their box. */
+  const actionsFor = (e: EmployeeRow) => {
+    // Forms open in their own dialog, so the box closes first.
+    const then = (open: () => void) => { setProfileId(null); open(); };
+    return (<>
+      {can('portal.employees.edit') && <Button className="col-span-2" onClick={() => then(() => setEditing({ row: e, form: formFrom(e) }))}>
+        <Pencil className="mr-2 h-4 w-4" />Edit employee record
+      </Button>}
+      {can('portal.employees.disable') && <Button variant="outline" disabled={busyId === e.id}
+        onClick={() => void run(e.id, () => setEmployeeActive(e.id, !e.active)).then((ok) => ok && toast({
+          title: e.active ? 'Employee disabled' : 'Employee enabled',
+          description: e.active ? `${e.full_name} has been signed out and can no longer sign in.` : `${e.full_name} can sign in again.`,
+        }))}>
+        {busyId === e.id ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : e.active ? <UserX className="mr-2 h-4 w-4" /> : <UserCheck className="mr-2 h-4 w-4" />}
+        {e.active ? 'Disable' : 'Enable'}
+      </Button>}
+      {can('portal.employees.delete') && <Button variant="outline" className="text-destructive hover:text-destructive" onClick={() => then(() => setDeleting(e))}>
+        <Trash2 className="mr-2 h-4 w-4" />Delete
+      </Button>}
+      {can('portal.employees.reset_password') && <Button variant="outline" className="col-span-2" onClick={() => then(() => { setResetting(e); setNewPassword(''); })}>
+        <KeyRound className="mr-2 h-4 w-4" />Reset password
+      </Button>}
+    </>);
+  };
+
   return (
     <div className="space-y-6">
-      <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
-        <div>
-          <h1 className="text-2xl font-bold">Employees</h1>
-          <p className="text-sm text-muted-foreground">
-            Everyone who signs in to the Employee Portal, with their role.
-          </p>
-        </div>
-        {can('portal.employees.create') && <Button onClick={() => setAdding(emptyForm(list))}><UserPlus className="h-4 w-4 mr-2" />Add employee</Button>}
+      <Hero eyebrow="HR Portal" title="Employee Master" subtitle="Everyone who signs in to the Employee Portal. Click a person to see their details.">
+        {can('portal.employees.create') && <Button className="gap-2 bg-white text-secondary hover:bg-white/90" onClick={() => setAdding(emptyForm(list))}><UserPlus className="h-4 w-4" />Add employee</Button>}
+      </Hero>
+
+      <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+        <KpiCard icon={Users} accent="navy" label="Total employees" value={isLoading ? '…' : list.length} />
+        <KpiCard icon={UserCheck} accent="green" label="Active" value={isLoading ? '…' : list.filter((e) => e.active).length} />
+        <KpiCard icon={UserX} accent="violet" label="Disabled" value={isLoading ? '…' : list.filter((e) => !e.active).length} />
+        <KpiCard icon={KeyRound} accent="orange" label="Temporary password" value={isLoading ? '…' : list.filter((e) => e.active && e.must_change_password).length} hint="Not yet changed" />
       </div>
 
       <Card>
@@ -370,30 +405,22 @@ const EmployeesAdmin = () => {
                     <TableHead>Email</TableHead>
                     <TableHead>Department</TableHead>
                     <TableHead>Reports to</TableHead>
-                    <TableHead>Role</TableHead>
+                    <TableHead>Designation</TableHead>
                     <TableHead>Status</TableHead>
-                    <TableHead className="text-right">Actions</TableHead>
+                    <TableHead><span className="sr-only">Open</span></TableHead>
                   </TableRow>
                 </TableHeader>
                 <TableBody>
                   {shown.map((e) => (
-                    <TableRow key={e.id} className={e.active ? '' : 'bg-muted'}>
+                    <TableRow key={e.id} className={`${e.active ? '' : 'bg-muted'} ${canOpen ? 'cursor-pointer' : ''}`} onClick={canOpen ? () => setProfileId(e.id) : undefined}>
                       <TableCell className="font-medium whitespace-nowrap">{e.employee_code}</TableCell>
                       <TableCell>
                         <div className="font-medium">{e.full_name}</div>
-                        {e.designation && <div className="text-xs text-muted-foreground">{e.designation}</div>}
                       </TableCell>
                       <TableCell>{e.email}</TableCell>
                       <TableCell>{e.department ?? '—'}</TableCell>
                       <TableCell>{e.manager_name ?? '—'}</TableCell>
-                      <TableCell>
-                        <div className="flex flex-wrap gap-1">
-                          {e.roles.map((k) => <RoleChip key={k} role={{ key: k, name: roleName(k) }} />)}
-                          {e.reports_count > 0 && <RoleChip role={{ key: 'manager', name: `Manager (${e.reports_count})` }} />}
-                          {!e.roles.length && !e.reports_count && <RoleChip role={{ key: 'employee', name: 'Employee' }} />}
-                          {e.proposal_code && <Badge variant="outline" title="Proposal Tracker access">Tracker {e.proposal_code}</Badge>}
-                        </div>
-                      </TableCell>
+                      <TableCell>{e.designation ?? '—'}</TableCell>
                       <TableCell>
                         {!e.active
                           ? <Badge variant="secondary">Disabled</Badge>
@@ -401,25 +428,9 @@ const EmployeesAdmin = () => {
                             ? <Badge variant="outline" className="border-amber-400 text-amber-700 whitespace-nowrap" title="Still using the password you gave them">Temporary password</Badge>
                             : <Badge className="bg-emerald-600 hover:bg-emerald-600">Active</Badge>}
                       </TableCell>
-                      <TableCell className="text-right whitespace-nowrap space-x-1">
-                        {(can('portal.employees.documents') || can('portal.employees.personal')) && <Button variant="ghost" size="sm" title="Profile and documents" onClick={() => setProfileOf(e)}>
-                          <Contact className="h-4 w-4" /><span className="sr-only">Profile and documents of {e.full_name}</span>
-                        </Button>}
-                        {can('portal.employees.edit') && <Button variant="ghost" size="sm" title="Edit" onClick={() => setEditing({ row: e, form: formFrom(e) })}>
-                          <Pencil className="h-4 w-4" /><span className="sr-only">Edit {e.full_name}</span>
-                        </Button>}
-                        {can('portal.employees.reset_password') && <Button variant="ghost" size="sm" title="Reset password" onClick={() => { setResetting(e); setNewPassword(''); }}>
-                          <KeyRound className="h-4 w-4" /><span className="sr-only">Reset password for {e.full_name}</span>
-                        </Button>}
-                        {can('portal.employees.disable') && <Button variant={e.active ? 'outline' : 'default'} size="sm" disabled={busyId === e.id}
-                          onClick={() => void run(e.id, () => setEmployeeActive(e.id, !e.active)).then((ok) => ok && toast({
-                            title: e.active ? 'Employee disabled' : 'Employee enabled',
-                            description: e.active ? `${e.full_name} has been signed out and can no longer sign in.` : `${e.full_name} can sign in again.`,
-                          }))}>
-                          {e.active ? 'Disable' : 'Enable'}
-                        </Button>}
-                        {can('portal.employees.delete') && <Button variant="ghost" size="sm" title="Delete" className="text-destructive hover:text-destructive" onClick={() => setDeleting(e)}>
-                          <Trash2 className="h-4 w-4" /><span className="sr-only">Delete {e.full_name}</span>
+                      <TableCell className="text-right">
+                        {canOpen && <Button variant="ghost" size="sm" title="Open details" onClick={(ev) => { ev.stopPropagation(); setProfileId(e.id); }}>
+                          <ChevronRight className="h-4 w-4" /><span className="sr-only">Open details of {e.full_name}</span>
                         </Button>}
                       </TableCell>
                     </TableRow>
@@ -433,7 +444,7 @@ const EmployeesAdmin = () => {
       </Card>
 
       <CredentialsDialog creds={creds} onClose={() => setCreds(null)} />
-      <EmployeeProfileDialog employee={profileOf} canDocuments={can('portal.employees.documents')} onClose={() => setProfileOf(null)} />
+      <EmployeeRecordDialog employee={profileOf} roles={profileOf ? rolesOf(profileOf) : []} actions={profileOf ? actionsFor(profileOf) : null} onClose={() => setProfileId(null)} />
 
       {/* Add */}
       <Dialog open={!!adding} onOpenChange={(o) => !o && setAdding(null)}>

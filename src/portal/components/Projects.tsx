@@ -2,7 +2,7 @@
 import { useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
-import { ArrowLeft, CalendarDays, Loader2, Plus, Send, Trash2, Users } from 'lucide-react';
+import { ArrowLeft, CalendarDays, ClipboardList, ListPlus, Loader2, Plus, Send, Trash2, Users } from 'lucide-react';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
@@ -11,13 +11,14 @@ import { Label } from '@/components/ui/label';
 import { Textarea } from '@/components/ui/textarea';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from '@/components/ui/dialog';
+import { ChoiceBar, FormBody, FormDialogContent, FormFooter, FormHeader, FormSection, Required } from '@/components/admin/FormDialog';
 import { useToast } from '@/hooks/use-toast';
 import { fmtDate } from '@/portal/lib/attendance';
 import { whenText } from '@/portal/lib/notifications';
 import {
   PRIORITY_STYLE, PRIORITY_TEXT, PROJECTS_KEY, PROJECT_STATUS_STYLE, PROJECT_STATUS_TEXT, TASK_STATUS_TEXT, addTask,
-  deleteTask, fetchMyProjects, fetchProject, postUpdate, setTaskStatus, type Priority, type Project, type ProjectDetail,
-  type Task, type TaskStatus,
+  deleteTask, fetchMyProjects, fetchProject, postUpdate, setProjectStatus, setTaskStatus, type Priority, type Project, type ProjectDetail,
+  type ProjectStatus, type Task, type TaskStatus,
 } from '@/portal/lib/projects';
 
 const Spinner = () => <div className="flex justify-center py-10"><Loader2 className="h-6 w-6 animate-spin text-primary" /></div>;
@@ -96,7 +97,8 @@ export const MyProjectsPage = () => {
 
 const emptyTask = { title: '', description: '', assignee_id: '', due_date: '', priority: 'medium' as Priority };
 
-export const ProjectView = ({ id, back }: { id: string; back: string }) => {
+/** `watchOnly` (admin panel): progress is shown, only the team changes it. */
+export const ProjectView = ({ id, back, watchOnly = false }: { id: string; back: string; watchOnly?: boolean }) => {
   const qc = useQueryClient();
   const { toast } = useToast();
   const key = [...PROJECTS_KEY, 'one', id];
@@ -112,6 +114,10 @@ export const ProjectView = ({ id, back }: { id: string; back: string }) => {
   const status = useMutation({
     mutationFn: (v: { task: string; status: TaskStatus; reason: string | null }) => setTaskStatus(v.task, v.status, v.reason),
     onSuccess: (f) => { done(f); setLate(null); }, onError: fail,
+  });
+  const projectStatus = useMutation({
+    mutationFn: (v: ProjectStatus) => setProjectStatus(id, v),
+    onSuccess: (f) => { done(f); toast({ title: 'Project status updated' }); }, onError: fail,
   });
   const post = useMutation({ mutationFn: () => postUpdate(id, update), onSuccess: (f) => { done(f); setUpdate(''); }, onError: fail });
   const remove = useMutation({
@@ -138,6 +144,18 @@ export const ProjectView = ({ id, back }: { id: string; back: string }) => {
           {p.overdue && <span className="font-semibold text-red-600"> (past the deadline)</span>}
         </p>
         {p.description && <p className="mt-2 whitespace-pre-wrap text-sm">{p.description}</p>}
+        {!watchOnly && p.can_work && (p.can_manage || p.status !== 'cancelled') && (
+          <div className="mt-3 flex flex-wrap items-center gap-2">
+            <Label>Project status</Label>
+            <Select value={p.status} disabled={projectStatus.isPending} onValueChange={(v) => projectStatus.mutate(v as ProjectStatus)}>
+              <SelectTrigger className="w-44 bg-white" aria-label="Project status"><SelectValue /></SelectTrigger>
+              <SelectContent>
+                {(Object.keys(PROJECT_STATUS_TEXT) as ProjectStatus[]).filter((s) => p.can_manage || s !== 'cancelled')
+                  .map((s) => <SelectItem key={s} value={s}>{PROJECT_STATUS_TEXT[s]}</SelectItem>)}
+              </SelectContent>
+            </Select>
+          </div>
+        )}
         <div className="mt-3 max-w-md"><Progress done={p.tasks_done} total={p.tasks_total} /></div>
       </div>
 
@@ -158,11 +176,13 @@ export const ProjectView = ({ id, back }: { id: string; back: string }) => {
                     {t.delay_reason && <p className="text-xs text-amber-700">Late because: {t.delay_reason}</p>}
                   </div>
                   <Badge variant="outline" className={PRIORITY_STYLE[t.priority]}>{PRIORITY_TEXT[t.priority]}</Badge>
-                  <Select value={t.status} disabled={!p.can_work || status.isPending} onValueChange={(v) => change(t, v as TaskStatus)}>
-                    <SelectTrigger className="w-36" aria-label={`Status of ${t.title}`}><SelectValue /></SelectTrigger>
-                    <SelectContent>{(Object.keys(TASK_STATUS_TEXT) as TaskStatus[]).map((s) => <SelectItem key={s} value={s}>{TASK_STATUS_TEXT[s]}</SelectItem>)}</SelectContent>
-                  </Select>
-                  {p.can_manage && <Button size="icon" variant="ghost" className="text-destructive" aria-label={`Delete ${t.title}`} onClick={() => setRemoving(t)}><Trash2 className="h-4 w-4" /></Button>}
+                  {watchOnly ? <Badge variant="outline" className="w-fit">{TASK_STATUS_TEXT[t.status]}</Badge> : (
+                    <Select value={t.status} disabled={!p.can_work || status.isPending} onValueChange={(v) => change(t, v as TaskStatus)}>
+                      <SelectTrigger className="w-36" aria-label={`Status of ${t.title}`}><SelectValue /></SelectTrigger>
+                      <SelectContent>{(Object.keys(TASK_STATUS_TEXT) as TaskStatus[]).map((s) => <SelectItem key={s} value={s}>{TASK_STATUS_TEXT[s]}</SelectItem>)}</SelectContent>
+                    </Select>
+                  )}
+                  {!watchOnly && p.can_manage && <Button size="icon" variant="ghost" className="text-destructive" aria-label={`Delete ${t.title}`} onClick={() => setRemoving(t)}><Trash2 className="h-4 w-4" /></Button>}
                 </li>
               ))}
             </ul>
@@ -198,29 +218,37 @@ export const ProjectView = ({ id, back }: { id: string; back: string }) => {
       </div>
 
       <Dialog open={!!task} onOpenChange={(o) => !o && setTask(null)}>
-        <DialogContent>
+        <FormDialogContent>
           {task && (
-            <form className="space-y-4" onSubmit={(e) => { e.preventDefault(); add.mutate(); }}>
-              <DialogHeader><DialogTitle>Add task</DialogTitle><DialogDescription>{p.name}</DialogDescription></DialogHeader>
-              <div className="space-y-1.5"><Label htmlFor="t-title">Task</Label><Input id="t-title" required maxLength={200} value={task.title} onChange={(e) => setTask({ ...task, title: e.target.value })} /></div>
-              <div className="space-y-1.5"><Label htmlFor="t-desc">Details (optional)</Label><Textarea id="t-desc" maxLength={2000} value={task.description} onChange={(e) => setTask({ ...task, description: e.target.value })} /></div>
-              <div className="grid gap-3 sm:grid-cols-3">
-                <div className="space-y-1.5"><Label>Assign to</Label>
-                  <Select value={task.assignee_id || NOBODY} onValueChange={(v) => setTask({ ...task, assignee_id: v === NOBODY ? '' : v })}>
-                    <SelectTrigger aria-label="Assign to"><SelectValue /></SelectTrigger>
-                    <SelectContent><SelectItem value={NOBODY}>Nobody</SelectItem>{p.team.map((m) => <SelectItem key={m.id} value={m.id}>{m.full_name}</SelectItem>)}</SelectContent>
-                  </Select></div>
-                <div className="space-y-1.5"><Label htmlFor="t-due">Due date</Label><Input id="t-due" type="date" value={task.due_date} onChange={(e) => setTask({ ...task, due_date: e.target.value })} /></div>
-                <div className="space-y-1.5"><Label>Priority</Label>
-                  <Select value={task.priority} onValueChange={(v) => setTask({ ...task, priority: v as Priority })}>
-                    <SelectTrigger aria-label="Priority"><SelectValue /></SelectTrigger>
-                    <SelectContent>{(Object.keys(PRIORITY_TEXT) as Priority[]).map((k) => <SelectItem key={k} value={k}>{PRIORITY_TEXT[k]}</SelectItem>)}</SelectContent>
-                  </Select></div>
-              </div>
-              <DialogFooter><Button type="button" variant="outline" onClick={() => setTask(null)}>Cancel</Button><Button type="submit" disabled={add.isPending || !task.title.trim()}>Add task</Button></DialogFooter>
+            <form className="flex min-h-0 flex-1 flex-col" onSubmit={(e) => { e.preventDefault(); add.mutate(); }}>
+              <FormHeader icon={ListPlus} title="Add task" description={p.name} />
+              <FormBody>
+                <FormSection icon={ClipboardList} title="Task" hint="What needs to be done.">
+                  <div className="space-y-2 sm:col-span-2"><Label htmlFor="t-title">Task<Required /></Label><Input id="t-title" required maxLength={200} placeholder="e.g. Call the customer and confirm requirements" value={task.title} onChange={(e) => setTask({ ...task, title: e.target.value })} /></div>
+                  <div className="space-y-2 sm:col-span-2">
+                    <Label htmlFor="t-desc">Details (optional)</Label>
+                    <Textarea id="t-desc" rows={3} maxLength={2000} placeholder="Notes, steps or anything the assignee should know" value={task.description} onChange={(e) => setTask({ ...task, description: e.target.value })} />
+                    <p className="text-right text-xs text-muted-foreground">{task.description.length} / 2000</p>
+                  </div>
+                </FormSection>
+                <FormSection icon={CalendarDays} title="Assignment" hint="Who does it, by when, and how urgent it is.">
+                  <div className="space-y-2"><Label>Assign to</Label>
+                    <Select value={task.assignee_id || NOBODY} onValueChange={(v) => setTask({ ...task, assignee_id: v === NOBODY ? '' : v })}>
+                      <SelectTrigger aria-label="Assign to"><SelectValue /></SelectTrigger>
+                      <SelectContent><SelectItem value={NOBODY}>Nobody</SelectItem>{p.team.map((m) => <SelectItem key={m.id} value={m.id}>{m.full_name}</SelectItem>)}</SelectContent>
+                    </Select></div>
+                  <div className="space-y-2"><Label htmlFor="t-due">Due date</Label><Input id="t-due" type="date" value={task.due_date} onChange={(e) => setTask({ ...task, due_date: e.target.value })} /></div>
+                  <div className="space-y-2 sm:col-span-2"><Label>Priority</Label>
+                    <ChoiceBar label="Priority" options={PRIORITY_TEXT} value={task.priority} columns="grid-cols-3" onPick={(v) => setTask({ ...task, priority: v as Priority })} /></div>
+                </FormSection>
+              </FormBody>
+              <FormFooter>
+                <Button type="button" variant="outline" onClick={() => setTask(null)}>Cancel</Button>
+                <Button type="submit" disabled={add.isPending || !task.title.trim()}>{add.isPending ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : <Plus className="mr-2 h-4 w-4" />}Add task</Button>
+              </FormFooter>
             </form>
           )}
-        </DialogContent>
+        </FormDialogContent>
       </Dialog>
 
       <Dialog open={!!late} onOpenChange={(o) => !o && setLate(null)}>

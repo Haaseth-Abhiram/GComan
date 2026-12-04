@@ -65,11 +65,12 @@ export const KpiCard = ({ icon: Icon, label, value, hint, accent = 'navy', to }:
 const ROLE_STYLE: Record<string, string> = {
   super_admin: 'bg-secondary text-secondary-foreground ring-white/60',
   admin: 'bg-orange-50 text-orange-800 ring-orange-600/30',
+  hr: 'bg-emerald-50 text-emerald-800 ring-emerald-600/30',
   manager: 'bg-violet-50 text-violet-700 ring-violet-600/20',
   employee: 'bg-slate-100 text-slate-800 ring-slate-500/20',
 };
 
-/** One of the four roles as a coloured chip. */
+/** A role as a coloured chip. */
 export const RoleChip = ({ role }: { role: { key: string; name: string } }) => (
   <span className={`inline-flex items-center rounded-full px-2.5 py-0.5 text-[11px] font-bold ring-1 ring-inset ${ROLE_STYLE[role.key] ?? ROLE_STYLE.employee}`}>
     {role.name}

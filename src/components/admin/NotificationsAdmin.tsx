@@ -2,13 +2,11 @@
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { MessageComposer, SentList } from '@/portal/components/Notifications';
 import RemindersTab from '@/components/admin/RemindersTab';
+import { Hero } from '@/portal/theme/ui';
 
 const NotificationsAdmin = () => (
   <div className="space-y-6">
-    <div>
-      <h1 className="text-2xl font-bold">Notifications</h1>
-      <p className="text-sm text-muted-foreground">Send a message to employees, set the automatic reminders, and see how many have read your messages.</p>
-    </div>
+    <Hero eyebrow="HR Portal" title="Notification Management" subtitle="Send a message to employees, set the automatic reminders, and see how many have read your messages." />
     <Tabs defaultValue="send" className="space-y-4">
       <TabsList>
         <TabsTrigger value="send">Send message</TabsTrigger>

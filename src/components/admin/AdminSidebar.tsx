@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { FileText, Briefcase, Download, LayoutDashboard, Home, BarChart3, Mail, FolderOpen, Globe, Search, Languages, Users, ClipboardList, UserPlus, NotebookPen, ShieldCheck, Send, KeyRound, UserCog, CalendarClock, CalendarDays, Settings, FolderKanban, Bell } from 'lucide-react';
+import { FileText, Briefcase, Download, LayoutDashboard, Home, BarChart3, Mail, FolderOpen, Globe, Search, Languages, Users, ClipboardList, UserPlus, NotebookPen, ShieldCheck, Send, KeyRound, UserCog, CalendarClock, CalendarDays, Settings, FolderKanban, Bell, CalendarCheck, ChevronDown } from 'lucide-react';
 import { useLocation, Link } from 'react-router-dom';
 import {
   Sidebar,
@@ -12,12 +12,16 @@ import {
   SidebarMenuItem,
   SidebarFooter,
   SidebarSeparator,
+  useSidebar,
 } from '@/components/ui/sidebar';
+import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '@/components/ui/collapsible';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { supabase } from '@/integrations/supabase/client';
 import gcLogo from '@/assets/gc-icon.webp';
 import { useMyAccess } from '@/portal/lib/useMyAccess';
+import { useHrItems } from '@/components/admin/hrInbox';
+import { usePendingLeave } from '@/components/admin/pendingLeave';
 import { can } from '@/portal/lib/access';
 
 interface NewCounts {
@@ -41,15 +45,17 @@ const trackerItems = [
   { title: 'Permissions',         url: `${TRACKER}/permissions`,      icon: KeyRound },
 ];
 
-// Employee Portal administration (see src/components/admin/EmployeesAdmin.tsx).
+// HR Portal (Employee Portal administration, see src/components/admin/EmployeesAdmin.tsx).
 // Each item shows only for people whose roles give one of the listed permissions.
 const peopleItems = [
-  { title: 'Overview', url: '/admin/employee-portal', icon: LayoutDashboard, perms: ['portal.attendance.view'] },
-  { title: 'Employees', url: '/admin/employees', icon: UserCog, perms: ['portal.employees.view'] },
+  { title: 'Dashboard', url: '/admin/employee-portal', icon: LayoutDashboard, perms: ['portal.attendance.view'] },
+  { title: 'Employee Master', url: '/admin/employees', icon: UserCog, perms: ['portal.employees.view'] },
   { title: 'Attendance', url: '/admin/attendance', icon: CalendarClock, perms: ['portal.attendance.view'] },
-  { title: 'Leave', url: '/admin/leave', icon: CalendarDays, perms: ['portal.leave.view'] },
+  { title: 'Leave Requests', url: '/admin/leave', icon: CalendarCheck, perms: ['portal.leave.view'] },
+  { title: 'Leave', url: '/admin/time-off', icon: CalendarDays, perms: ['portal.leave.view'] },
   { title: 'Daily Reports', url: '/admin/reports', icon: NotebookPen, perms: ['portal.reports.view'] },
-  { title: 'Notifications', url: '/admin/notifications', icon: Bell, perms: ['portal.notifications.create'] },
+  { title: 'Notifications', url: '/admin/alerts', icon: Bell, perms: ['portal.leave.view', 'portal.reports.view', 'portal.attendance.view'] },
+  { title: 'Notification Management', url: '/admin/notifications', icon: Send, perms: ['portal.notifications.create'] },
 ];
 // Sales pages.
 const salesItems = [
@@ -70,6 +76,16 @@ export function AdminSidebar() {
   // Website, SEO and Proposal Tracker admin pages are for Super Admins (website admins) only.
   const isSuper = !!access?.is_super_admin;
   const visible = <T extends { perms: string[] }>(items: T[]) => items.filter((i) => i.perms.some((p) => can(access, p)));
+  // HR Portal is a dropdown: it opens by itself on its own pages, and stays open
+  // when the sidebar is shrunk to icons (there is no heading to click then).
+  const onHrPage = peopleItems.some((i) => location.pathname.startsWith(i.url));
+  const [hrOpen, setHrOpen] = useState(onHrPage);
+  const iconOnly = useSidebar().state === 'collapsed';
+  useEffect(() => { if (onHrPage) setHrOpen(true); }, [onHrPage]);
+  // Menu alerts: leave waiting for the admin's decision, and notifications not looked at yet.
+  const waitingLeave = usePendingLeave(can(access, 'portal.leave.view')).data?.filter((r) => r.status === 'admin_review').length ?? 0;
+  const { alerts } = useHrItems(access);
+  const badgeFor = (url: string) => (url === '/admin/leave' ? waitingLeave : url === '/admin/alerts' ? alerts : 0);
   const [counts, setCounts] = useState<NewCounts>({ contacts: 0, jobs: 0, downloads: 0, newsletter: 0 });
 
   useEffect(() => {
@@ -119,6 +135,9 @@ export function AdminSidebar() {
     { title: 'Search Console',   url: '/admin/search-console', icon: Search,     count: 0, perms: [] as string[] },
     { title: 'Index Coverage',   url: '/admin/ar-indexing', icon: Globe,          count: 0, perms: ['website.indexing.view'] },
     { title: 'AR vs EN SEO',     url: '/admin/seo-languages', icon: Languages,    count: 0, perms: [] as string[] },
+    // Local demo only (Super Admins).
+    ...(import.meta.env.DEV && import.meta.env.VITE_ZOHO_CRM_URL
+      ? [{ title: 'Zoho CRM', url: '/admin/zoho-crm', icon: Users, count: 0, perms: [] as string[] }] : []),
   ].filter((i) => isSuper || i.perms.some((p) => can(access, p)));
 
   return (
@@ -172,10 +191,15 @@ export function AdminSidebar() {
         </>)}
 
         {visible(peopleItems).length > 0 && (<>
+        <Collapsible open={hrOpen || iconOnly} onOpenChange={setHrOpen} className="group/hr">
         <SidebarGroup>
-          <SidebarGroupLabel className="text-xs uppercase tracking-wider text-muted-foreground mb-2">
-            Employee Portal
+          <SidebarGroupLabel asChild className="text-xs uppercase tracking-wider text-muted-foreground mb-2">
+            <CollapsibleTrigger className="w-full justify-between hover:bg-sidebar-accent hover:text-sidebar-accent-foreground">
+              <span className="flex items-center gap-2">HR Portal{alerts > 0 && !hrOpen && <Badge className="h-4 min-w-[18px] justify-center px-1.5 py-0 text-[10px]">{alerts}</Badge>}</span>
+              <ChevronDown className="h-4 w-4 transition-transform group-data-[state=open]/hr:rotate-180" />
+            </CollapsibleTrigger>
           </SidebarGroupLabel>
+          <CollapsibleContent>
           <SidebarGroupContent>
             <SidebarMenu className="space-y-1">
               {visible(peopleItems).map((item) => (
@@ -189,13 +213,18 @@ export function AdminSidebar() {
                     <Link to={item.url} className="flex items-center gap-3">
                       <item.icon className="h-4 w-4" />
                       <span className="font-medium flex-1">{item.title}</span>
+                      {badgeFor(item.url) > 0 && (
+                        <Badge className="h-4 min-w-[18px] justify-center px-1.5 py-0 text-[10px] group-data-[collapsible=icon]:hidden">{badgeFor(item.url)}</Badge>
+                      )}
                     </Link>
                   </SidebarMenuButton>
                 </SidebarMenuItem>
               ))}
             </SidebarMenu>
           </SidebarGroupContent>
+          </CollapsibleContent>
         </SidebarGroup>
+        </Collapsible>
 
         <SidebarSeparator className="my-4" />
         </>)}

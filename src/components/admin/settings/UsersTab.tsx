@@ -17,7 +17,7 @@ import { RoleChip } from '@/portal/theme/ui';
 
 /** Every role the person has, assigned or automatic. */
 const roleKeys = (u: RbacUser) => [...(u.is_super_admin ? ['super_admin'] : []), ...u.roles, ...u.automatic];
-const isAdminArea = (u: RbacUser) => u.is_super_admin || u.roles.includes('admin');
+const isAdminArea = (u: RbacUser) => u.is_super_admin || u.roles.includes('admin') || u.roles.includes('hr');
 
 const initials = (name: string) => name.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]?.toUpperCase()).join('') || '?';
 
@@ -30,9 +30,11 @@ const RoleButtons = ({ u, ov, onClose }: { u: RbacUser; ov: RbacOverview; onClos
   const { toast } = useToast();
   const [superAdmin, setSuper] = useState(u.is_super_admin);
   const [admin, setAdmin] = useState(u.roles.includes('admin'));
+  const [hr, setHr] = useState(u.roles.includes('hr'));
   const [manager, setManager] = useState(u.roles.includes('manager'));
   const superChanged = superAdmin !== u.is_super_admin;
   const adminChanged = admin !== u.roles.includes('admin');
+  const hrChanged = hr !== u.roles.includes('hr');
   const managerChanged = manager !== u.roles.includes('manager');
   const hasTeam = u.automatic.includes('manager');
   const iAmSuper = ov.is_super_admin;
@@ -40,8 +42,8 @@ const RoleButtons = ({ u, ov, onClose }: { u: RbacUser; ov: RbacOverview; onClos
   const save = useMutation({
     // Two separate database calls: the Admin role first, then Super Admin.
     mutationFn: async () => {
-      if (adminChanged || managerChanged) {
-        await setUserRoles(u.user_id, [...(admin ? ['admin'] : []), ...(manager ? ['manager'] : [])]);
+      if (adminChanged || hrChanged || managerChanged) {
+        await setUserRoles(u.user_id, [...(admin ? ['admin'] : []), ...(hr ? ['hr'] : []), ...(manager ? ['manager'] : [])]);
       }
       if (superChanged) await setSuperAdmin(u.user_id, superAdmin);
     },
@@ -61,6 +63,9 @@ const RoleButtons = ({ u, ov, onClose }: { u: RbacUser; ov: RbacOverview; onClos
     { key: 'super_admin', on: superAdmin, toggle: () => setSuper(!superAdmin), locked: iAmSuper ? null : 'Only a Super Admin can change this.' },
     { key: 'admin', on: admin, toggle: () => setAdmin(!admin),
       locked: !u.employee_id ? 'Add this person on the Employees page first.' : iAmSuper ? null : 'Only a Super Admin can change this.' },
+    // Listed once the database has the HR role (migration 20261204100000_hr_role).
+    ...(ov.roles.some((r) => r.key === 'hr') ? [{ key: 'hr', on: hr, toggle: () => setHr(!hr),
+      locked: !u.employee_id ? 'Add this person on the Employees page first.' : null }] : []),
     { key: 'manager', on: manager || hasTeam, toggle: () => setManager(!manager),
       locked: !u.employee_id ? 'Add this person on the Employees page first.'
         : hasTeam ? 'Automatic: people report to this person (change “Reports to” on the Employees page).' : null },
@@ -97,7 +102,7 @@ const RoleButtons = ({ u, ov, onClose }: { u: RbacUser; ov: RbacOverview; onClos
         Employee is always on for an active employee. Anyone chosen under “Reports to” on the Employees page is a Manager too.
         {!u.employee_id && ' This login has no employee record, so it can only be a Super Admin.'}
       </p>
-      {(superChanged || adminChanged || managerChanged) && (
+      {(superChanged || adminChanged || hrChanged || managerChanged) && (
         <p role="alert" className="rounded-lg border border-amber-300 bg-amber-50 px-3 py-2 text-xs text-amber-900">
           {superChanged && (superAdmin
             ? `${u.full_name} will have full access to everything, including the website, SEO and Settings. `
@@ -105,11 +110,14 @@ const RoleButtons = ({ u, ov, onClose }: { u: RbacUser; ov: RbacOverview; onClos
           {adminChanged && (admin
             ? `${u.full_name} will get the Admin role and can open the admin panel.`
             : `${u.full_name} will lose the Admin role. `)}
+          {hrChanged && (hr
+            ? ` ${u.full_name} will get the HR role and can open the HR Portal.`
+            : ` ${u.full_name} will lose the HR role.`)}
           {managerChanged && (manager ? ` ${u.full_name} will be a Manager.` : ` ${u.full_name} will no longer be given the Manager role.`)}
         </p>
       )}
       <div className="flex flex-wrap gap-2">
-        <Button size="sm" disabled={save.isPending || (!superChanged && !adminChanged && !managerChanged)} onClick={() => save.mutate()}>
+        <Button size="sm" disabled={save.isPending || (!superChanged && !adminChanged && !hrChanged && !managerChanged)} onClick={() => save.mutate()}>
           {save.isPending && <Loader2 className="mr-2 h-4 w-4 animate-spin" />}Save roles
         </Button>
         <Button size="sm" variant="outline" disabled={save.isPending} onClick={onClose}>Cancel</Button>

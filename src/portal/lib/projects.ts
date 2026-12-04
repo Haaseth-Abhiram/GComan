@@ -73,6 +73,7 @@ export const addTask = (project: string, t: { title: string; description: string
   rpc<ProjectDetail>('proj_add_task', { _project: project, _p: t });
 export const setTaskStatus = (task: string, status: TaskStatus, reason: string | null) =>
   rpc<ProjectDetail>('proj_set_task_status', { _task: task, _status: status, _reason: reason });
+export const setProjectStatus = (project: string, status: ProjectStatus) => rpc<ProjectDetail>('proj_set_status', { _id: project, _status: status });
 export const postUpdate = (project: string, body: string) => rpc<ProjectDetail>('proj_post_update', { _project: project, _body: body });
 export const fetchAdminProjects = () =>
   rpc<{ can_edit: boolean; projects: Project[]; people: { id: string; full_name: string; employee_code: string }[] }>('proj_admin_list');

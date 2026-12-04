@@ -1,6 +1,7 @@
 /** Admin → Daily Reports: who submitted on a day, and everything waiting for review. */
 import { useState, type ReactNode } from 'react';
-import { useQuery } from '@tanstack/react-query';
+import { useQueries } from '@tanstack/react-query';
+import { PERIODS, periodRange, shiftPeriod, type Period } from '@/components/admin/attendanceReport';
 import { AlertCircle, CheckCircle2, ChevronLeft, ChevronRight, ClipboardList, Clock, FileX, FolderKanban, Loader2, MessageSquare, Undo2, type LucideIcon } from 'lucide-react';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
@@ -11,7 +12,9 @@ import { fmtDate, fmtMinutes } from '@/portal/lib/attendance';
 import { fetchAdminReports, shiftDay, type ReportPerson, type WorkReport } from '@/portal/lib/reports';
 import { ReportBadge, ReviewActions } from '@/portal/components/ReportView';
 import { whenText } from '@/portal/lib/notifications';
-import { KpiCard } from '@/portal/theme/ui';
+import { can } from '@/portal/lib/access';
+import { useMyAccess } from '@/portal/lib/useMyAccess';
+import { Hero, KpiCard } from '@/portal/theme/ui';
 
 const initials = (name: string) => {
   const w = name.split(/\s+/).filter(Boolean);
@@ -39,6 +42,20 @@ const Block = ({ icon: Icon, tone, title, text }: { icon: LucideIcon; tone: stri
   </div>
 );
 
+/** Why a submitted report has no review buttons for the person looking at it. */
+const NoReviewReason = ({ report }: { report: WorkReport }) => {
+  const { data: access } = useMyAccess();
+  return (
+    <p className="rounded-lg border border-amber-300 bg-amber-50 px-3 py-2 text-xs text-amber-900">
+      {report.employee.id === access?.employee?.id
+        ? 'This is your own report, so you can’t review it. An Admin, a Super Admin or your manager has to review it.'
+        : !can(access, 'portal.reports.approve')
+          ? 'Your role can’t review reports. A Super Admin can switch on Daily Reports: Review for it in Settings → Roles & Permissions.'
+          : 'This person’s reports are outside the records you may review.'}
+    </p>
+  );
+};
+
 /** What opens under a row: the report itself, then the review buttons. */
 const ReportDetail = ({ report }: { report: WorkReport }) => (
   <div className="space-y-3">
@@ -65,7 +82,8 @@ const ReportDetail = ({ report }: { report: WorkReport }) => (
       </div>
     )}
     {report.review_comment && <Block icon={MessageSquare} tone="border-l-violet-500" title={`Comment from ${report.reviewed_by ?? 'the reviewer'}`} text={report.review_comment} />}
-    {report.can_review && <div className="space-y-3 border-t pt-3"><ReviewActions reportId={report.id} /></div>}
+    {report.can_review ? <div className="space-y-3 border-t pt-3"><ReviewActions reportId={report.id} /></div>
+      : report.status === 'submitted' && <NoReviewReason report={report} />}
   </div>
 );
 
@@ -83,6 +101,7 @@ const ReportList = ({ rows, showDate }: { rows: { employee: ReportPerson; report
           </Person>
           <span className="flex shrink-0 flex-col items-end gap-1 sm:flex-row sm:items-center sm:gap-3">
             {report.worked_minutes != null && <span className="inline-flex items-center gap-1 text-xs font-normal text-muted-foreground"><Clock className="h-3.5 w-3.5" aria-hidden="true" />{fmtMinutes(report.worked_minutes)}</span>}
+            {report.can_review && <span className="rounded-full bg-primary px-3 py-1 text-xs font-bold text-primary-foreground">Review</span>}
             <ReportBadge status={report.status} />
           </span>
         </AccordionTrigger>
@@ -99,54 +118,75 @@ const ReportList = ({ rows, showDate }: { rows: { employee: ReportPerson; report
   </Accordion>
 );
 
-const ReportsAdmin = () => {
-  const [date, setDate] = useState<string | null>(null);   // null = today (company date)
-  const { data, isLoading, error } = useQuery({
-    queryKey: ['admin', 'reports', date],
-    queryFn: () => fetchAdminReports(date),
-    placeholderData: (previous) => previous,
-  });
+const todayInOman = () => new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Muscat' });
 
-  const count = (fn: (r: WorkReport | null) => boolean) => data?.rows.filter((x) => fn(x.report)).length ?? 0;
-  const numbers: [string, number, LucideIcon, 'navy' | 'green' | 'orange' | 'violet'][] = [
-    ['Submitted, waiting', count((r) => r?.status === 'submitted'), Clock, 'navy'],
-    ['Reviewed', count((r) => r?.status === 'reviewed'), CheckCircle2, 'green'],
-    ['Sent back', count((r) => r?.status === 'returned'), Undo2, 'violet'],
-    ['Not submitted', count((r) => !r), FileX, 'orange'],
+const ReportsAdmin = () => {
+  const today = todayInOman();
+  const [date, setDate] = useState(today);
+  const [period, setPeriod] = useState<Period>('daily');
+  const daily = period === 'daily';
+  const { from, to } = periodRange(period, date);
+  const dates: string[] = [];
+  for (let d = from; d <= to && d <= today; d = shiftDay(d, 1)) dates.push(d);
+  // The database answers one day at a time, so a week or month asks for each day.
+  const queries = useQueries({ queries: dates.map((d) => ({ queryKey: ['admin', 'reports', d], queryFn: () => fetchAdminReports(d) })) });
+  const isLoading = queries.some((q) => q.isLoading);
+  const error = queries.find((q) => q.error)?.error as Error | undefined;
+  const days = queries.flatMap((q) => (q.data ? [q.data] : []));
+  const ready = !isLoading && !error && days.length === dates.length;
+  const data = ready ? days[days.length - 1] : undefined;
+  const submitted = days.flatMap((d) => d.rows.flatMap((x) => (x.report ? [{ employee: x.employee, report: x.report }] : []))).reverse();
+  const heading = daily ? fmtDate(date) : period === 'monthly' ? fmtDate(from, { month: 'long', year: 'numeric' }) : `${fmtDate(from)} – ${fmtDate(to)}`;
+
+  const count = (fn: (r: WorkReport) => boolean) => (ready ? submitted.filter((x) => fn(x.report)).length : '…');
+  const numbers: [string, number | string, LucideIcon, 'navy' | 'green' | 'orange' | 'violet'][] = [
+    ['Submitted, waiting', count((r) => r.status === 'submitted'), Clock, 'navy'],
+    ['Reviewed', count((r) => r.status === 'reviewed'), CheckCircle2, 'green'],
+    ['Sent back', count((r) => r.status === 'returned'), Undo2, 'violet'],
+    daily ? ['Not submitted', data ? data.rows.filter((x) => !x.report).length : '…', FileX, 'orange']
+      : ['Reports in period', ready ? submitted.length : '…', ClipboardList, 'orange'],
   ];
 
   return (
     <div className="space-y-6">
-      <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
-        <div>
-          <h1 className="text-2xl font-bold">Daily Reports</h1>
-          <p className="text-sm text-muted-foreground">What each employee worked on, and reports waiting for review.</p>
-        </div>
-        {data && (
-          <div className="flex items-center gap-2">
-            <Button variant="outline" size="icon" aria-label="Previous day" onClick={() => setDate(shiftDay(data.date, -1))}><ChevronLeft className="h-4 w-4" /></Button>
-            <Input type="date" aria-label="Report date" className="w-40" value={data.date} max={data.today} onChange={(e) => e.target.value && setDate(e.target.value)} />
-            <Button variant="outline" size="icon" aria-label="Next day" disabled={data.date >= data.today} onClick={() => setDate(shiftDay(data.date, 1))}><ChevronRight className="h-4 w-4" /></Button>
+      <Hero eyebrow="HR Portal" title="Daily Reports" subtitle="What each employee worked on, and reports waiting for review." />
+
+      <Card>
+        <CardContent className="flex flex-col gap-3 pt-6">
+          <div className="flex flex-wrap items-center gap-2">
+            <Button variant="outline" size="icon" aria-label={daily ? 'Previous day' : 'Previous period'} onClick={() => setDate(shiftPeriod(period, date, -1))}><ChevronLeft className="h-4 w-4" /></Button>
+            <Input type="date" aria-label="Report date" className="w-40" value={date} max={today} onChange={(e) => e.target.value && setDate(e.target.value > today ? today : e.target.value)} />
+            <Button variant="outline" size="icon" aria-label={daily ? 'Next day' : 'Next period'} disabled={to >= today}
+              onClick={() => { const next = shiftPeriod(period, date, 1); setDate(next > today ? today : next); }}><ChevronRight className="h-4 w-4" /></Button>
+            <span className="text-sm font-medium">{heading}</span>
+            {date !== today && <Button variant="ghost" size="sm" onClick={() => setDate(today)}>Today</Button>}
           </div>
-        )}
-      </div>
+          <div className="flex border-t pt-3">
+            <div className="flex gap-1 rounded-lg bg-muted p-1" role="group" aria-label="Report period">
+              {PERIODS.map(([k, label]) => <Button key={k} size="sm" variant={period === k ? 'default' : 'ghost'} aria-pressed={period === k} onClick={() => setPeriod(k)}>{label}</Button>)}
+            </div>
+          </div>
+        </CardContent>
+      </Card>
 
       {isLoading ? <div className="flex justify-center py-10"><Loader2 className="h-6 w-6 animate-spin text-primary" /></div>
-        : error || !data ? <p className="text-sm text-destructive">Could not load reports: {(error as Error)?.message}</p> : (
+        : error || !data ? <p className="text-sm text-destructive">Could not load reports: {error?.message}</p> : (
           <>
             <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
               {numbers.map(([label, value, icon, accent]) => <KpiCard key={label} icon={icon} accent={accent} label={label} value={value} />)}
             </div>
             <Tabs defaultValue="day" className="space-y-4">
               <TabsList>
-                <TabsTrigger value="day">{fmtDate(data.date)}</TabsTrigger>
+                <TabsTrigger value="day">{heading}</TabsTrigger>
                 <TabsTrigger value="waiting">Waiting for review ({data.waiting.length})</TabsTrigger>
               </TabsList>
               <TabsContent value="day">
                 <Card>
-                  <CardHeader><CardTitle className="text-base">Reports of the day</CardTitle><CardDescription>Click a report to read it. Drafts are not shown until they are submitted.</CardDescription></CardHeader>
+                  <CardHeader><CardTitle className="text-base">{daily ? 'Reports of the day' : 'Reports of the period'}</CardTitle><CardDescription>Click a report to read it. Drafts are not shown until they are submitted.</CardDescription></CardHeader>
                   <CardContent>
-                    {data.rows.length ? <ReportList rows={data.rows} /> : <p className="py-8 text-center text-sm text-muted-foreground">No employees to show.</p>}
+                    {daily
+                      ? (data.rows.length ? <ReportList rows={data.rows} /> : <p className="py-8 text-center text-sm text-muted-foreground">No employees to show on this date.</p>)
+                      : (submitted.length ? <ReportList showDate rows={submitted} /> : <p className="py-8 text-center text-sm text-muted-foreground">No reports were submitted in this period.</p>)}
                   </CardContent>
                 </Card>
               </TabsContent>
