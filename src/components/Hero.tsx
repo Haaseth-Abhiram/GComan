@@ -88,7 +88,7 @@ const Hero = () => {
         <link rel="preload" as="image" href={slides[0].image} fetchPriority="high" />
       </Helmet>
       {/* Visible, descriptive H1 for SEO and accessibility */}
-      <h1 className="absolute left-1/2 -translate-x-1/2 top-24 z-20 text-center text-white/95 text-base sm:text-lg md:text-xl font-semibold tracking-wide px-4 max-w-4xl drop-shadow-[0_2px_8px_rgba(0,0,0,0.6)]">
+      <h1 className="absolute left-1/2 -translate-x-1/2 top-24 lg:top-36 z-20 text-center text-white/95 text-base sm:text-lg md:text-xl font-semibold tracking-wide px-4 max-w-4xl drop-shadow-[0_2px_8px_rgba(0,0,0,0.6)]">
         Leading Industrial Chemical Supplier in Oman & the GCC
       </h1>
       {/* Background with Parallax Effect */}
@@ -127,7 +127,7 @@ const Hero = () => {
       </div>
 
       {/* Content */}
-      <div className="relative z-10 container mx-auto px-4 pt-44 sm:pt-40 md:pt-32 pb-20">
+      <div className="relative z-10 container mx-auto px-4 pt-44 sm:pt-44 md:pt-44 lg:pt-56 pb-20">
         <div className="max-w-5xl mx-auto space-y-8">
           {/* Trust Indicators */}
           <div className="flex flex-wrap items-center justify-center gap-3 animate-fade-in">
