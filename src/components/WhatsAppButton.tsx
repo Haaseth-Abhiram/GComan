@@ -1,7 +1,10 @@
+import { useLocation } from 'react-router-dom';
 import { trackContactClick } from '@/components/GoogleAnalytics';
 
 const PHONE = '96892772305';
 const MESSAGE = 'Hello! I would like to inquire about your products.';
+// Sign-in and staff screens: the button is for website visitors and covers the menus there.
+const STAFF_PAGES = /^(\/ar)?\/(login|admin|portal)(\/|$)/;
 
 /**
  * Mounted once globally in App.tsx — do NOT import it per-page.
@@ -12,6 +15,9 @@ const MESSAGE = 'Hello! I would like to inquire about your products.';
  * WhatsApp and not as a second live-chat widget next to Zoho SalesIQ.
  */
 const WhatsAppButton = () => {
+  const { pathname } = useLocation();
+  if (STAFF_PAGES.test(pathname)) return null;
+
   const url = `https://wa.me/${PHONE}?text=${encodeURIComponent(MESSAGE)}`;
 
   return (
