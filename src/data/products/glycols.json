@@ -22,45 +22,55 @@
         "coolant MEG Sohar",
         "monoethylene glycol Muscat"
       ],
-      "longDescription": "Monoethylene Glycol (MEG) supplier in Oman - Global Chemicals LLC provides industrial-grade MEG for antifreeze, coolants, and chemical manufacturing in Muscat, Sohar, Duqm, Salalah, Rusayl Industrial Area. Our MEG is essential for formulating automotive antifreeze, HVAC coolants, and as a raw material for polyester fiber and PET production. The colorless liquid provides excellent freezing point depression and boiling point elevation. Critical for gas dehydration, hydrate inhibition in pipelines, and as a heat transfer fluid. Widely used in automotive industries, textile manufacturing, oilfield operations, and industrial cooling systems across Oman. Also serves as a chemical intermediate for resins, solvents, and explosives production.",
+      "longDescription": "MEG (monoethylene glycol, ethylene glycol, C2H6O2, CAS 107-21-1) is listed on this page at 99.8% minimum purity: a clear, colourless, slightly viscous, practically odourless liquid that boils at 197 °C and mixes completely with water. It is supplied in 200 L drums, IBCs, ISO tanks and bulk to coolant blenders, HVAC and process-cooling contractors, oil and gas operators, and polyester and resin producers.\n\nMost MEG goes into two uses. Mixed with water it lowers the freezing point and raises the boiling point of the coolant, the basis of engine antifreeze and of chilled-water and other closed-loop heat-transfer fluids; in a hot climate the boiling-point margin matters more than freeze protection. MEG on its own does not protect metals: it slowly oxidises to acidic products in service, so finished coolants carry a corrosion-inhibitor package, and industrial loops filled with uninhibited MEG need inhibitors added separately. The second main use is as a feedstock: MEG reacts with purified terephthalic acid (PTA) to make polyethylene terephthalate (PET) for polyester fibre, film and bottle resin, and it is a building block of unsaturated polyester and alkyd resins. In oil and gas production MEG is injected into wells, flowlines and pipelines as a thermodynamic gas hydrate inhibitor, usually with regeneration and reclamation units so that it can be recovered and reused, and glycol injection is also used for dew-point control in gas processing. The injection rate depends on the water content, pressure, temperature and hydrate curve of the system, so it is set by the process design rather than by a rule of thumb. MEG is also an ingredient of some deicing fluids.\n\nWhich grade matters. Polyester (fibre) grade MEG is held to tight limits on water, aldehydes, iron, chloride and UV transmittance, because these affect the colour and quality of the polymer; antifreeze and industrial uses are less demanding. Diethylene glycol (DEG) is a separate product with different duties; the guide linked on this page compares MEG and DEG for gas dehydration. If your use is PET or fibre production, or a coolant standard, state the specification you need with your enquiry so that it can be checked against the certificate of analysis.\n\nHandling and storage: MEG is harmful if swallowed and may cause damage to the kidneys through prolonged or repeated exposure if swallowed (H302, H373). It tastes sweet, and the body converts it to glycolic and oxalic acids, so swallowed coolant poisons children, pets and livestock: keep containers closed, labelled and out of their reach, and never decant it into drinking or food containers. It is not regulated as dangerous goods for road, sea or air transport. It is combustible when heated (flash point about 111 °C) and hygroscopic, so store drums and IBCs closed, under cover and away from strong oxidisers, strong acids and strong bases. Spills are readily biodegradable but have a high oxygen demand: contain them and do not wash them into drains or watercourses. Wear chemical-resistant gloves and eye protection when handling.\n\nIt is supplied with a certificate of analysis and a safety data sheet. State the specification you need with your quote, together with the pack format and quantity.",
       "applications": [
         "Automotive antifreeze and coolant formulation",
-        "HVAC system coolants",
-        "Polyester fiber (PET) production",
-        "Gas dehydration and hydrate inhibition",
-        "Heat transfer fluid systems",
-        "Chemical intermediate for resins",
+        "HVAC chilled-water and heat-transfer fluids",
+        "PET and polyester fibre production (with PTA)",
+        "Gas hydrate inhibition in wells and pipelines",
+        "Glycol injection for dew-point control in gas processing",
+        "Unsaturated polyester and alkyd resin intermediate",
         "Deicing fluid formulation",
         "Industrial process cooling"
       ],
       "technicalSpecs": [
         "Purity: 99.8% minimum",
-        "Appearance: Clear, colorless, viscous liquid",
-        "Boiling point: 197°C",
-        "Freezing point: -13°C",
-        "Specific gravity: 1.113 at 20°C",
-        "Completely miscible with water",
-        "Flash point: 111°C",
-        "Available in 200L drums, IBCs, ISO tanks, bulk"
+        "Appearance: Clear, colourless, slightly viscous liquid",
+        "Boiling point: 197 °C",
+        "Freezing point: −13 °C",
+        "Specific gravity: 1.113 at 20 °C",
+        "Completely miscible with water; hygroscopic",
+        "Flash point: 111 °C (closed cup)",
+        "Packaging: 200 L drums, IBCs, ISO tanks, bulk",
+        "Hazard: H302, H373 (kidneys, if swallowed); not regulated as dangerous goods for road, sea or air transport"
       ],
       "faqs": [
         {
           "question": "What are the industrial uses of MEG (monoethylene glycol) in Oman?",
-          "answer": "Monoethylene glycol (MEG, ethylene glycol, CAS 107-21-1) has three major industrial applications in Oman. First, as a gas hydrate inhibitor: MEG is injected into oil and gas pipelines and wellheads in Oman's upstream oil and gas sector to prevent gas hydrate formation in high-pressure, low-temperature flow lines — it is the preferred glycol for large-scale hydrate inhibition because of its lower molecular weight and lower viscosity. Second, as an antifreeze and coolant: MEG-water mixtures (30–50% MEG) protect vehicle and industrial cooling systems against freezing and overheating; in Oman's hot climate, MEG coolant extends water boiling point from 100°C to over 107°C, protecting modern high-performance engines. Third, as a PET resin feedstock: MEG reacts with terephthalic acid (PTA) to produce polyethylene terephthalate (PET) used in bottles, packaging, and polyester fibres. Global Chemicals LLC supplies technical-grade and industrial-grade MEG for all these Oman applications."
+          "answer": "Monoethylene glycol (MEG, ethylene glycol, CAS 107-21-1) has three major industrial uses in Oman. First, gas hydrate inhibition: MEG is injected into wells, flowlines and pipelines in Oman's oil and gas sector to stop gas hydrates forming in high-pressure, low-temperature lines. It is widely chosen over diethylene glycol for this duty because its lower molecular weight makes it more effective per kilogram and its lower viscosity makes it easier to inject and recover, and it is commonly regenerated and reused. Second, antifreeze and coolant: MEG–water mixtures, typically 30–50% MEG, protect vehicle and industrial cooling systems; in Oman's hot climate the useful effect is the higher boiling point, about 107 °C for a 50% mixture at atmospheric pressure against 100 °C for water, and higher still in a pressurised system. Third, PET and polyester feedstock: MEG reacts with purified terephthalic acid (PTA) to make polyethylene terephthalate (PET) for bottles, packaging and polyester fibre. Global Chemicals LLC supplies MEG at 99.8% minimum purity; state your application and the specification you need with your quote."
         },
         {
           "question": "What is the correct MEG to water ratio for industrial cooling system antifreeze in Oman?",
-          "answer": "For industrial cooling systems in Oman, a MEG-water mixture of 30–40% MEG by volume provides adequate protection against freezing and raises the boiling point of the coolant. Pure water boils at 100°C at sea level; a 40% MEG mixture raises the boiling point to approximately 104°C and provides freeze protection to −24°C — more than adequate for Oman's climate where freezing is not a concern. The benefit of MEG antifreeze in Oman is boiling point elevation and corrosion inhibition rather than freeze protection. A properly inhibited MEG coolant protects aluminium, steel, copper, and cast iron components from corrosion, cavitation, and scale formation, extending cooling system life compared to plain water. Higher MEG concentrations (above 60%) actually reduce heat transfer efficiency and increase viscosity without benefit in Oman conditions. Automotive MEG antifreeze products include corrosion inhibitor packages; industrial MEG for process cooling systems requires separate inhibitor addition. Global Chemicals LLC supplies MEG with inhibitor recommendations."
+          "answer": "For industrial cooling systems in Oman, a MEG–water mixture of 30–40% MEG by volume is a common choice. Pure water boils at 100 °C at sea level; a 40% MEG mixture boils at about 104 °C and is protected against freezing to about −24 °C, far more freeze protection than Oman's climate needs, so the practical benefits are the higher boiling point and, through the added inhibitors, corrosion protection. MEG itself does not inhibit corrosion: a properly inhibited coolant protects aluminium, steel, copper and cast iron against corrosion, cavitation and scale, extending system life compared with plain water. Higher MEG concentrations (above about 60%) reduce heat-transfer efficiency and raise viscosity without benefit in Oman conditions, and above about 70% freeze protection gets worse again. Automotive antifreeze products already contain corrosion inhibitors; industrial MEG for process cooling systems needs a separate inhibitor addition, so ask about the inhibitor your system needs with your quote."
         },
         {
-          "question": "What grade and pack sizes of MEG (Monoethylene Glycol) are available in Oman?",
-          "answer": "Global Chemicals LLC supplies MEG (Monoethylene Glycol) in Oman — Purity: 99.8% minimum — available in 200L drums, IBCs, ISO tanks, bulk, with same-day delivery in Muscat, next-day dispatch to Sohar, 2–3 day delivery to Salalah, and export across the GCC. Contact us for current pricing and a Certificate of Analysis."
+          "question": "How does MEG compare with DEG, TEG and propylene glycol?",
+          "answer": "MEG is the usual glycol for coolants and for injection as a gas hydrate inhibitor, because its low molecular weight and viscosity make it effective per kilogram and easy to inject and recover. Triethylene glycol (TEG) is the usual glycol for absorption dehydration of natural gas in contactor towers, and diethylene glycol (DEG) is used in some dehydration and hydrate-inhibition duties; the guide linked on this page compares MEG and DEG. Propylene glycol is far less toxic than MEG, so it is chosen where a leak could reach food, drinking water or people, such as food plants and some building systems."
+        },
+        {
+          "question": "Is MEG toxic, and how should it be stored?",
+          "answer": "Yes, if swallowed: MEG is harmful if swallowed and may damage the kidneys through prolonged or repeated exposure (H302, H373). It tastes sweet and the body turns it into glycolic and oxalic acids, so keep it labelled, closed and away from children, pets and livestock, and never decant it into drinking or food containers. It is not regulated as dangerous goods for road, sea or air transport. Store drums and IBCs closed and under cover, because it absorbs moisture, away from strong oxidisers, acids and bases, and do not let spills reach drains."
+        },
+        {
+          "question": "Which MEG grade and packs can I order, and how fast is delivery?",
+          "answer": "This listing is MEG at 99.8% minimum purity in 200 L drums, IBCs, ISO tanks and bulk, with a certificate of analysis and a safety data sheet. If you need polyester (fibre) grade, or MEG to a coolant standard, state the specification with your quote so that it can be checked against the certificate of analysis. Delivery is same day within Muscat, next day to Sohar, two to three days to Salalah, and to the UAE, Saudi Arabia, Qatar, Kuwait and Bahrain within 2–5 business days through our own logistics network."
         }
       ],
       "wikiUrl": "https://en.wikipedia.org/wiki/Ethylene_glycol",
       "guideUrl": "/blog/meg-vs-deg-gas-dehydration-oman-gcc",
       "guideLabel": "MEG vs DEG for gas dehydration — which glycol for which duty",
-      "seoTitle": "MEG Monoethylene Glycol Supplier in Oman — Antifreeze"
+      "seoTitle": "MEG Monoethylene Glycol Supplier in Oman — Antifreeze",
+      "seoDescription": "MEG monoethylene glycol 99.8% min (CAS 107-21-1) for coolants, gas hydrate inhibition and polyester. Drums, IBCs, ISO tanks, bulk. GCC delivery."
     }
   },
   {
@@ -89,14 +99,15 @@
         "glycol suppliers Oman",
         "DEG drums IBC"
       ],
-      "longDescription": "Diethylene glycol (DEG, 2,2'-oxydiethanol, diglycol, C4H10O3, CAS 111-46-6) is a clear, colourless, nearly odourless and hygroscopic liquid supplied by Global Chemicals LLC in resin and plasticiser grade at 99.5% minimum purity by GC, with water at 0.1% maximum by Karl Fischer, colour at 10 APHA maximum, density 1.118 g/cm³ at 20 °C and boiling point 244–245 °C. It is packed in 235 kg drums, 1,000 L IBCs and bulk from stock in Muscat. DEG sits between MEG and TEG in the ethylene glycol series.\n\nResins and polymers: DEG is one of the glycols condensed with maleic and phthalic anhydride to make unsaturated polyester resins, where its ether link gives a more flexible, tougher cured resin than propylene glycol alone. It is a building block for polyester polyols used in polyurethane foams, coatings and elastomers, and reacts with benzoic acid to give diethylene glycol dibenzoate, a plasticiser for PVC and adhesives. It is also a raw material for morpholine and other intermediates.\n\nSolvent and humectant: DEG dissolves dyes, resins and nitrocellulose and holds moisture, so it is used in printing inks, textile lubricants and conditioning agents, and as a component of cement grinding aids. For natural-gas dehydration and hydrate inhibition, see the MEG versus DEG guide linked on this page. DEG is an industrial chemical only. It has caused repeated mass poisonings, with many child victims, when substituted for glycerine or propylene glycol in medicines such as cough syrups, and it has been found in counterfeit toothpaste; it must never be used in food, beverages, medicines, toothpaste or cosmetics. We supply against end-use declarations where destination import rules require them.\n\nHandling and storage: DEG is harmful if swallowed (H302) and may cause damage to the kidneys through prolonged or repeated exposure if swallowed (H373). It is not regulated as dangerous goods for road or sea transport. It has a high flash point and low vapour pressure; store it in closed carbon-steel or stainless tanks or drums, dry and away from strong oxidisers and acids, because it absorbs water from the air. Wear chemical gloves and goggles, and label every container so it cannot be mistaken for glycerine. Every delivery carries a certificate of analysis giving purity, water content and colour, and a GHS safety data sheet.\n\nDelivery is same day within Muscat, next day to Sohar, 2–3 days to Salalah and Duqm, and by road across the GCC with a certificate of origin. Request a quote with the quantity, pack type, end use and delivery site.",
+      "longDescription": "Diethylene glycol (DEG, 2,2'-oxydiethanol, diglycol, C4H10O3, CAS 111-46-6) is a clear, colourless, nearly odourless and hygroscopic liquid supplied by Global Chemicals LLC in resin and plasticiser grade at 99.5% minimum purity by GC, with water at 0.1% maximum by Karl Fischer, colour at 10 APHA maximum, density 1.118 g/cm³ at 20 °C and boiling point 244–245 °C. It is packed in 235 kg drums, 1,000 L IBCs and bulk. DEG sits between MEG and TEG in the ethylene glycol series.\n\nResins and polymers: DEG is one of the glycols condensed with maleic and phthalic anhydride to make unsaturated polyester resins, where its ether link gives a more flexible, tougher cured resin than propylene glycol alone. It is a building block for polyester polyols used in polyurethane foams, coatings and elastomers, and reacts with benzoic acid to give diethylene glycol dibenzoate, a plasticiser for PVC and adhesives. It is also a raw material for morpholine and other intermediates.\n\nSolvent and humectant: DEG dissolves dyes, resins and nitrocellulose and holds moisture, so it is used in printing inks, textile lubricants and conditioning agents, and as a component of cement grinding aids. In gas processing it is used in some natural-gas dehydration and hydrate-inhibition blends; the MEG versus DEG guide linked on this page compares the glycols for that duty. This is an industrial grade only. It has caused repeated mass poisonings, with many child victims, when substituted for glycerine or propylene glycol in medicines such as cough syrups, and it has been found in counterfeit toothpaste; it must never be used in food, beverages, medicines, toothpaste or cosmetics. We supply against end-use declarations where destination import rules require them.\n\nHandling and storage: DEG is harmful if swallowed (H302) and may cause damage to the kidneys through prolonged or repeated exposure if swallowed (H373). It is not regulated as dangerous goods for road or sea transport. It has a high flash point and low vapour pressure; store it in closed carbon-steel or stainless tanks or drums, dry and away from strong oxidisers and acids, because it absorbs water from the air. Wear chemical gloves and goggles, and label every container so it cannot be mistaken for glycerine. Every delivery carries a certificate of analysis giving purity, water content and colour, and a GHS safety data sheet.\n\nDelivery is same day within Muscat, next day to Sohar, 2–3 days to Salalah and Duqm, and across the GCC within 2–5 business days through our own logistics network. Request a quote with the quantity, pack type, end use and delivery site.",
       "applications": [
         "Unsaturated polyester resin (UPR) production",
         "Plasticiser and ester manufacture",
         "Polyester polyols for polyurethanes",
         "Printing-ink and dye solvent-humectant",
         "Textile conditioning and finishing",
-        "Cement grinding-aid formulations"
+        "Cement grinding-aid formulations",
+        "Make-up for gas dehydration and hydrate-inhibition blends"
       ],
       "technicalSpecs": [
         "Purity: ≥99.5% (GC)",
@@ -105,20 +116,29 @@
         "Density: 1.118 g/cm³ at 20°C",
         "Boiling point: 244–245°C",
         "Packaging: 235 kg drums, 1,000 L IBC, bulk",
+        "Industrial grade only: not for food, pharmaceutical, oral-care or cosmetic use",
         "Hazard: harmful if swallowed, kidney damage on repeated exposure (H302, H373) — not regulated for transport"
       ],
       "faqs": [
         {
-          "question": "Who supplies diethylene glycol (DEG) in Oman?",
-          "answer": "Global Chemicals LLC stocks DEG ≥99.5% in Muscat with same-day local dispatch and 2–7 day GCC delivery (Fujairah same or next day by road, Dubai 3–5 days, Saudi Arabia 4–7 days). Every consignment ships with batch CoA and GHS SDS; drum, IBC and bulk quantities. Request a quote with your volume for same-day pricing."
+          "question": "What grade of diethylene glycol do you supply, and in what packs?",
+          "answer": "We supply resin and plasticiser grade DEG (CAS 111-46-6) at 99.5% minimum purity by GC, with water at 0.1% maximum by Karl Fischer and colour at 10 APHA maximum, in 235 kg drums, 1,000 L IBCs and bulk. Every lot carries a certificate of analysis and a GHS safety data sheet. Delivery is same day within Muscat, next day to Sohar, 2–3 days to Salalah and Duqm, and 2–5 business days across the GCC through our own logistics network."
         },
         {
-          "question": "What is the difference between DEG and MEG or TEG?",
-          "answer": "DEG sits between MEG and TEG in the ethylene glycol series. MEG is the antifreeze and PET feedstock; TEG is the standard gas-dehydration desiccant; DEG serves polyester resins, plasticisers and dehydration blend make-up, with lower volatility than MEG at lower cost than TEG. For chilled-water antifreeze use MEG or propylene glycol — not DEG."
+          "question": "What is the difference between DEG, MEG and TEG?",
+          "answer": "All three are ethylene glycols, and the boiling point rises with chain length: MEG about 197 °C, DEG about 245 °C and TEG about 285 °C (typical). MEG is the antifreeze, coolant and PET feedstock; TEG is the standard desiccant in gas dehydration contactors because it regenerates to high purity with low losses; DEG serves polyester resins, plasticisers, polyols and dehydration-blend make-up. For chilled-water or coolant antifreeze, use MEG or propylene glycol, not DEG."
         },
         {
-          "question": "Is DEG safe for food or pharmaceutical use?",
-          "answer": "No. Diethylene glycol is toxic if ingested and must never be used in food, beverage, pharmaceutical or personal-care products. For those applications we supply USP/EP-grade propylene glycol (E1520). DEG is sold for industrial use only, with end-use declarations where required."
+          "question": "Can DEG be used in food, medicines or toothpaste?",
+          "answer": "No. This is an industrial grade and must never go into food, beverages, medicines, toothpaste, mouthwash or cosmetics. Diethylene glycol substituted for glycerine or propylene glycol in cough syrups and other medicines has caused repeated mass poisonings, many of the victims children, and it has been found in counterfeit toothpaste. For food or pharmaceutical duty, use a certified grade such as our food-grade propylene glycol (E1520), and label DEG so it cannot be mistaken for glycerine."
+        },
+        {
+          "question": "What is diethylene glycol used for in industry?",
+          "answer": "Mainly unsaturated polyester resins, where it is condensed with maleic and phthalic anhydride and its ether link gives a tougher, more flexible cured resin; polyester polyols for polyurethane foams, coatings and elastomers; diethylene glycol dibenzoate and other plasticisers; and morpholine. It is also a solvent and humectant in printing inks, textile conditioning and cement grinding aids, and a make-up component in some natural-gas dehydration and hydrate-inhibition blends."
+        },
+        {
+          "question": "What are the hazards of DEG and how should it be stored?",
+          "answer": "DEG is harmful if swallowed (H302) and may cause damage to the kidneys through prolonged or repeated exposure if swallowed (H373). It is not regulated as dangerous goods for road or sea transport and has a high flash point. Store it closed and dry in carbon-steel or stainless tanks or drums, away from strong oxidisers and acids, because it absorbs water from the air. Wear chemical gloves and goggles, and label every container clearly."
         }
       ],
       "guideUrl": "/blog/meg-vs-deg-gas-dehydration-oman-gcc",
@@ -153,7 +173,7 @@
         "TEG gas dehydration supply",
         "glycols supplier GCC"
       ],
-      "longDescription": "Triethylene glycol (TEG, C6H14O4, CAS 112-27-6) is a clear, colourless, viscous and strongly hygroscopic liquid supplied by Global Chemicals LLC at 99% minimum purity, boiling point 285 °C and specific gravity 1.125 at 20 °C, in drums, 1,000 L IBCs, ISO tanks and bulk from stock in Muscat, for gas plants and industrial users across Oman and the GCC.\n\nGas dehydration is the main use. In a glycol contactor, lean TEG absorbs water vapour from natural gas so the gas leaves dry enough to meet pipeline and LNG specifications and will not form hydrates or free water downstream; the rich glycol is then regenerated by boiling off the water in a reboiler and recycled. TEG is preferred over DEG and MEG for this duty because its high boiling point lets it be regenerated to 98.5–99% purity at reboiler temperatures around 200 °C with low vapour losses, and stripping gas raises lean purity further where a deeper dew point is needed. Keep the reboiler below about 204 °C, as TEG begins to decompose near 207 °C, keep oxygen out of the system, and watch pH, which falls as degradation acids build up; plant operators top up losses with make-up TEG. The glycol comparison guide linked on this page sets out TEG, DEG and MEG side by side.\n\nOther uses: a humectant and plasticiser in resins, inks, adhesives and cellulose films; a solvent and coupling agent; a component of hydraulic and heat-transfer fluids; an intermediate for esters and polyester resins; and the base fluid of some fog and haze machines.\n\nHandling and storage: TEG is low in toxicity, combustible only at high temperature, and not regulated for transport. Its main storage issue is water pickup, which spoils it for dehydration duty, so keep drums tightly closed and tanks under a dry gas blanket; store in carbon-steel or stainless tanks. Wear gloves and safety glasses. Every delivery carries a certificate of analysis giving purity, water content and colour, a technical data sheet and a safety data sheet.\n\nDelivery is same day within Muscat, next day to Sohar, 2–3 days to Salalah and Duqm, to the interior gas plants by arrangement, and by road across the GCC with a certificate of origin. Request a quote with the volume, pack type and delivery schedule.",
+      "longDescription": "Triethylene glycol (TEG, C6H14O4, CAS 112-27-6) is a clear, colourless, viscous and strongly hygroscopic liquid supplied by Global Chemicals LLC at 99% minimum purity, boiling point 285 °C and specific gravity 1.125 at 20 °C, in drums, 1,000 L IBCs, ISO tanks and bulk, for gas plants and industrial users across Oman and the GCC.\n\nGas dehydration is the main use. In a glycol contactor, lean TEG absorbs water vapour from natural gas so the gas leaves dry enough to meet pipeline and LNG specifications and will not form hydrates or free water downstream; the rich glycol is then regenerated by boiling off the water in a reboiler and recycled. TEG is preferred over DEG and MEG for this duty because its high boiling point lets it be regenerated to 98.5–99% purity at reboiler temperatures around 200 °C with low vapour losses, and stripping gas raises lean purity further, to about 99.5–99.9 wt% (typical), where a deeper dew point is needed. A common design rule of thumb is 2–5 US gallons of TEG circulated per pound of water removed. Keep the reboiler below about 204 °C, as TEG begins to decompose near 207 °C, keep oxygen out of the system, and watch pH, which falls as degradation acids build up; plant operators top up losses with make-up TEG. The glycol comparison guide linked on this page sets out TEG, DEG and MEG side by side.\n\nOther uses: a humectant and plasticiser in resins, inks, adhesives and cellulose films; a solvent and coupling agent; a component of hydraulic and heat-transfer fluids; an intermediate for esters and polyester resins; and the base fluid of some fog and haze machines.\n\nHandling and storage: TEG is low in toxicity, combustible only at high temperature, not classified as hazardous under GHS in most producers’ safety data sheets, and not regulated for transport. Its main storage issue is water pickup, which spoils it for dehydration duty, so keep drums tightly closed and tanks under a dry gas blanket; store in carbon-steel or stainless tanks. Wear gloves and safety glasses. Every delivery carries a certificate of analysis giving purity, water content and colour, a technical data sheet and a safety data sheet.\n\nDelivery is same day within Muscat, next day to Sohar, 2–3 days to Salalah and Duqm, to the interior gas plants by arrangement, and across the GCC within 2–5 business days through our own logistics network. Request a quote with the volume, pack type and delivery schedule.",
       "applications": [
         "Natural gas dehydration units",
         "Pipeline gas conditioning",
@@ -171,25 +191,31 @@
         "Specific gravity: 1.125 at 20°C",
         "Low vapor pressure (minimal losses)",
         "Hygroscopic - absorbs water effectively",
-        "Regenerated in the reboiler and recycled",
+        "Regenerated in the reboiler and recycled; keep reboiler below about 204°C (decomposes near 207°C)",
+        "Lean TEG in dehydration service: about 98.5–99.9 wt% (typical, depends on regeneration)",
+        "Hazard: not classified under GHS per most SDS; not regulated for transport",
         "Available in drums, IBCs, ISO tanks, bulk"
       ],
       "faqs": [
         {
-          "question": "What is TEG and how is it used for natural gas dehydration in Oman?",
-          "answer": "Triethylene glycol (TEG, CAS 112-27-6) is a high-boiling-point hygroscopic liquid used as the primary dehydration solvent in gas processing plants throughout Oman. Natural gas from Oman's reservoirs contains water vapour that must be removed before export or LNG processing to prevent pipeline corrosion, hydrate formation, and to meet gas sales specifications (typically below 7 lb/MMSCF or 112 mg/Nm³ water content). In a TEG contactor unit, wet gas flows counter-current to lean TEG (99.5%+ purity) in an absorption column, where TEG absorbs the water vapour. The water-rich (\"rich\") TEG is then regenerated by heating to 190–205°C in a reboiler, which boils off the absorbed water as steam, restoring lean TEG purity for recirculation. TEG is preferred over MEG and DEG for gas plant dehydration because of its lower vapour pressure (meaning lower TEG losses in the gas stream) and its ability to achieve deeper dew point depressions. Global Chemicals LLC supplies technical-grade TEG for Oman's gas processing operations."
+          "question": "How does TEG dehydrate natural gas?",
+          "answer": "In a contactor, wet gas flows up against lean TEG, which absorbs the water vapour so the gas meets its sales or pipeline water specification, commonly 4–7 lb/MMSCF (about 64–112 mg/Sm³), and forms no hydrates or free water downstream. The rich glycol is regenerated in a reboiler at about 190–204 °C, which boils off the water, then cooled and recycled. TEG is preferred over MEG and DEG because its low vapour pressure keeps carry-over losses small."
         },
         {
-          "question": "What causes TEG degradation in gas plant regenerators in Oman?",
-          "answer": "TEG degradation in Oman gas plant regenerators occurs through several mechanisms. Thermal degradation begins at reboiler temperatures above 207°C, producing 1,4-dioxane, diethylene glycol, and polyglycol oligomers that accumulate as dark-coloured solids reducing TEG purity and absorption capacity. Oxidative degradation occurs when air ingresses into the system — oxygen reacts with TEG at elevated temperatures to form glycolic acid, oxalic acid, and other acidic degradation products that lower pH, accelerate corrosion, and promote foaming. pH control below 6.0 indicates acid degradation requiring base injection (sodium hydroxide, borax) and activated carbon filtration to remove degradation products. Contaminant accumulation from produced water (methanol, heavy hydrocarbons, amines, corrosion inhibitors) also accelerates TEG deterioration. In Oman's gas plants, TEG quality is monitored monthly by pH, colour, purity, and specific gravity testing. Reclaimer units and activated carbon filters significantly extend TEG service life. Global Chemicals LLC supplies fresh make-up TEG and regeneration chemicals for Oman gas operations."
+          "question": "What lean TEG purity and circulation rate do dehydration units use?",
+          "answer": "Typical figures: a reboiler alone at about 204 °C regenerates TEG to roughly 98.5–99 wt%, and stripping gas or other enhanced regeneration takes it to about 99.5–99.9 wt% where a deeper dew point is needed. A common rule of thumb is 2–5 US gallons of TEG circulated per pound of water removed (about 17–42 L per kg). Higher lean purity gives more dew-point depression; the design depends on contactor temperature, pressure and tray count."
         },
         {
-          "question": "Who supplies TEG for gas dehydration in Oman?",
-          "answer": "Global Chemicals LLC supplies fresh triethylene glycol ≥99% for dehydration contactor first-fill and make-up, delivered to gas plants across Oman under our JSRS supplier registration and exported GCC-wide. Batch CoA covers purity, water content and pH; 225 kg drums and IBCs, with DEG also stocked for blend make-up."
+          "question": "What causes TEG degradation in a dehydration unit?",
+          "answer": "Heat and oxygen. Running the reboiler above about 204 °C degrades the glycol, and TEG decomposes near 207 °C, forming lighter glycols and dark heavy residues. Air ingress oxidises TEG to organic acids that lower pH, corrode equipment and promote foaming, so keep pH typically around 7.0–8.5 and blanket storage with dry gas. Hydrocarbons, salts, amines and corrosion inhibitors carried in with the gas also foul the glycol; filtration and activated carbon extend its life."
         },
         {
-          "question": "What grade and pack sizes of TEG (Triethylene Glycol) are available in Oman?",
-          "answer": "Global Chemicals LLC supplies TEG (Triethylene Glycol) in Oman — Purity: 99% minimum — available in drums, IBCs, ISO tanks, bulk, with same-day delivery in Muscat, next-day dispatch to Sohar, 2–3 day delivery to Salalah, and export across the GCC. Contact us for current pricing and a Certificate of Analysis."
+          "question": "Is TEG hazardous, and how should it be stored?",
+          "answer": "TEG has low toxicity and a high flash point, is not regulated as dangerous goods for transport, and most producers’ safety data sheets do not classify it as hazardous under GHS. Its main enemy is water: it is strongly hygroscopic, and water picked up in storage spoils it for dehydration duty. Keep drums tightly closed, store bulk in carbon-steel or stainless tanks under a dry gas blanket, and wear gloves and safety glasses when handling it."
+        },
+        {
+          "question": "What TEG grade and packs do you supply in Oman and the GCC?",
+          "answer": "We supply triethylene glycol (CAS 112-27-6) at 99% minimum purity for contactor first-fill and make-up, in drums, 1,000 L IBCs, ISO tanks and bulk, under our JSRS supplier registration. Each lot carries a certificate of analysis for purity, water content and colour, plus a technical data sheet and safety data sheet. Delivery is same day within Muscat, next day to Sohar, 2–3 days to Salalah and Duqm, and 2–5 business days across the GCC through our own logistics network."
         }
       ],
       "wikiUrl": "https://en.wikipedia.org/wiki/Triethylene_glycol",
@@ -200,7 +226,7 @@
   {
     "id": "propylene-glycol",
     "title": "Propylene Glycol (USP/Industrial)",
-    "description": "Food-grade and industrial propylene glycol for various applications.",
+    "description": "Industrial propylene glycol (MPG), 99.5% minimum, for chiller and heat-transfer fluids, polyester resins, hydraulic fluids and coatings. Food grade is listed separately.",
     "category": "glycols",
     "image": "https://gcoman.com/images/products/liquid-ibc-tank.webp",
     "iconName": "Wind",
@@ -224,40 +250,55 @@
         "food grade propylene glycol GCC",
         "PG supplier Muscat"
       ],
-      "longDescription": "Propylene glycol (1,2-propanediol, PG, MPG, C3H8O2, CAS 57-55-6) is the low-toxicity glycol: a clear, colourless, viscous liquid with a boiling point of 188 °C and specific gravity 1.036, supplied by Global Chemicals LLC in USP pharmaceutical grade at 99.5% minimum and in technical grade, in 200 L drums, 1,000 L IBCs and bulk from stock in Muscat and Rusayl Industrial Area. It does most of what ethylene glycol does, lowering freezing points, raising boiling points, carrying heat, holding moisture and dissolving flavours and actives, without ethylene glycol's toxicity, which is why the food and pharmaceutical grades hold GRAS status and go wherever a leak could reach people, food or animals.\n\nUSP grade. Food and beverage plants run 30–50% propylene glycol solutions as the secondary coolant in breweries, dairies, ice-cream and juice lines and cold stores, so a heat-exchanger leak is harmless; pharmaceutical makers use it as a solvent and carrier in oral, topical and injectable preparations; cosmetics and personal-care formulators as a humectant and solvent in creams, deodorants, toothpaste and hair products; the food industry as a humectant, flavour carrier and the additive E1520; feed mills as an energy supplement and preservative (never in cat food, where it is prohibited); and e-liquid, fragrance and theatrical-fog producers as the base fluid. Every USP delivery carries the pharmacopoeial certificate of analysis.\n\nTechnical grade. The same molecule in industrial purity serves as the heat-transfer and antifreeze fluid in HVAC and solar circuits where the glycol is inhibited and need not be food-safe, in aircraft and runway de-icing fluids, in hydraulic and brake fluids, as the diol of unsaturated polyester resins and alkyds, and as a plasticiser and solvent in paints and inks. The glycols guide linked on this page compares it with monoethylene and butylene glycol.\n\nHandling and storage: propylene glycol is combustible with a flash point near 99 °C, not flammable at ambient temperature, low in toxicity and readily biodegradable; it is hygroscopic, so keep drums closed and dry, store under cover in carbon-steel, stainless or HDPE, and wear gloves and safety glasses. It is not regulated for transport. A technical data sheet and GHS safety data sheet ship with every delivery.\n\nDelivery is same day within Muscat and Rusayl, next day to Sohar, 2–3 days to Salalah and Duqm, and by road to the UAE, Saudi Arabia, Qatar, Kuwait and Bahrain, with a GCC certificate of origin where the material is GCC-made. Request a quote with the grade, pack type and monthly volume.",
+      "longDescription": "Propylene glycol (1,2-propanediol, monopropylene glycol, PG or MPG, C3H8O2, CAS 57-55-6, molar mass 76.09 g/mol) is a clear, colourless, slightly viscous liquid that mixes completely with water. This page covers industrial (technical) grade propylene glycol at 99.5% minimum purity, in 200 L drums and IBCs, for heat-transfer, resin, hydraulic-fluid and coatings use. For food, beverage, pharmaceutical, cosmetic and e-liquid use, see our Propylene Glycol USP (Food Grade) page; USP/EP or food-grade compliance is confirmed on the lot certificate, so ask with your quote.\n\nHeat transfer. Mixed with water, propylene glycol lowers the freezing point, and it is the lower-toxicity alternative to monoethylene glycol (MEG) in chiller, process-cooling, ice-storage and heat-pump circuits. Typical freezing points by weight are about −3 °C at 10%, −7 °C at 20%, −13 °C at 30%, −21 °C at 40% and −33 °C at 50%. Choose a concentration whose freezing point is about 5 °C below the coldest fluid temperature in the circuit, and keep it at 25% or more, because weaker solutions can support bacterial growth. Raw glycol contains no corrosion inhibitor: in steel, copper or aluminium circuits use it with a suitable inhibitor package and fill with demineralised or low-chloride water. At the same concentration PG gives slightly less freeze protection than MEG and is more viscous, so pumps and heat exchangers must be sized for it, especially when cold.\n\nOther industrial uses. Propylene glycol is a main diol in unsaturated polyester resins for GRP pipes, tanks and boats, and is used in alkyd resins. It is one of the glycols used in water-glycol fire-resistant hydraulic fluids (HFC), a solvent, coalescing aid and freeze-thaw stabiliser in water-based paints and inks, and a solvent and coupling agent in liquid detergents. It is also the base of many aircraft and runway de-icing fluids.\n\nProperties and handling. It boils at about 188 °C, has a relative density of about 1.036 at 20 °C and a closed-cup flash point of about 99–107 °C (typical), so it is combustible but not flammable at ambient temperature. It is not classified as hazardous under GHS/CLP, is not dangerous goods for transport, and is readily biodegradable. It is hygroscopic: keep drums closed, store under cover in carbon steel, stainless steel or HDPE, and wear gloves and safety glasses. A certificate of analysis and a safety data sheet come with every lot. GCC delivery in 2–5 business days through our own logistics network. Request a quote with the grade, pack type and monthly volume.",
       "applications": [
-        "Food-grade antifreeze and coolants",
-        "Pharmaceutical solvent and carrier",
-        "Cosmetic and personal care formulation",
-        "Food processing equipment coolants",
-        "De-icing fluid (aircraft, runways)",
-        "Electronic cigarette base liquid",
-        "Theatrical fog and smoke machines",
-        "Animal feed additive (not for cat food)"
+        "Chiller and process-cooling heat-transfer fluids (with inhibitor)",
+        "Ice-storage and low-temperature secondary coolant circuits",
+        "Solar thermal and heat-pump circuits",
+        "Unsaturated polyester and alkyd resin manufacture",
+        "Water-glycol fire-resistant hydraulic fluids (HFC)",
+        "Solvent, coalescent and freeze-thaw stabiliser in paints and inks",
+        "Solvent and coupling agent in liquid detergents",
+        "Aircraft and runway de-icing fluid formulation"
       ],
       "technicalSpecs": [
-        "Grades: USP (pharmaceutical), Technical/Industrial",
-        "Purity: 99.5% minimum (USP)",
-        "Appearance: Clear, colorless, viscous liquid",
-        "Boiling point: 188°C",
-        "Specific gravity: 1.036 at 20°C",
-        "GRAS status (Generally Recognized As Safe) — USP/food grade",
-        "Low-toxicity alternative to ethylene glycol",
-        "Available in 200L drums, IBCs, bulk"
+        "Grade: industrial (technical); food/USP grade on a separate page, USP/EP compliance confirmed on the lot certificate – ask with your quote",
+        "Purity: 99.5% minimum",
+        "CAS number: 57-55-6; molar mass 76.09 g/mol",
+        "Appearance: clear, colourless, slightly viscous liquid; miscible with water",
+        "Boiling point: about 188 °C",
+        "Relative density: about 1.036 at 20 °C (typical)",
+        "Flash point: about 99–107 °C closed cup (typical; see SDS)",
+        "Freezing point of water solutions (w/w, typical): 30% −13 °C; 40% −21 °C; 50% −33 °C",
+        "Hazard: not classified under GHS/CLP; not dangerous goods for transport",
+        "Packaging: 200 L drums and IBCs; bulk quantities – ask with your quote"
       ],
       "faqs": [
         {
-          "question": "What is the difference between propylene glycol and ethylene glycol for Oman industrial use?",
-          "answer": "Propylene glycol (PG, 1,2-propanediol, CAS 57-55-6) and ethylene glycol (MEG, 1,2-ethanediol) are both diols widely used as antifreeze, coolants, and industrial solvents, but differ critically in toxicity. Ethylene glycol is toxic (LD50 4,700 mg/kg in rats), metabolised to oxalic acid which causes kidney failure; propylene glycol is Generally Recognised As Safe (GRAS) by the FDA for use in food, cosmetics, and pharmaceuticals. This toxicity difference makes propylene glycol the mandatory choice for food processing refrigeration systems, brewery chilling loops, pharmaceutical manufacturing coolants, and any application where human contact is possible. In performance, both provide similar freeze protection and boiling point elevation at equivalent concentrations, but PG is slightly more viscous than MEG, requiring higher pump power in cold conditions. Cost: propylene glycol is typically 30–60% more expensive than MEG. For Oman industrial applications with no food contact risk (HVAC, process cooling, oilfield), MEG remains the standard. Global Chemicals LLC supplies both grades with documentation for food and industrial applications."
+          "question": "What concentration of propylene glycol do I need for a chiller?",
+          "answer": "Typical freezing points of propylene glycol in water by weight are about −3 °C at 10%, −7 °C at 20%, −13 °C at 30%, −21 °C at 40% and −33 °C at 50%. Pick a freezing point about 5 °C below the coldest fluid temperature. Example: a process chiller with a coldest supply of −6 °C needs about −11 °C, roughly 27–30% w/w; use 30%. A 10 m³ loop at 30% w/w weighs about 10.25 t (density about 1.025), so it needs about 3.1 t of propylene glycol, roughly 14–15 drums. Check the strength with a refractometer scaled for propylene glycol, not ethylene glycol."
         },
         {
-          "question": "Who supplies propylene glycol in Oman — industrial and USP grade?",
-          "answer": "Global Chemicals LLC stocks both industrial-grade PG (≥99.5%) and USP/EP food grade (E1520) in Muscat, in 215 kg drums and IBCs with the compliance documentation each grade requires. Same-day Oman dispatch, GCC delivery 2–7 days. State the grade and volume in your enquiry for same-day pricing."
+          "question": "Is this page industrial or USP grade propylene glycol?",
+          "answer": "Industrial (technical) grade, 99.5% minimum, for heat-transfer fluids, resins, hydraulic fluids, coatings and detergents. Food, beverage, pharmaceutical, cosmetic and e-liquid uses need food or pharmacopoeial grade, which is listed on our Propylene Glycol USP (Food Grade) page; whether a lot meets USP, EP or FCC is confirmed on its certificate of analysis, so state the grade you need with your quote. Do not use industrial grade where a leak or residue could reach food, feed or people."
+        },
+        {
+          "question": "Should I use propylene glycol or ethylene glycol?",
+          "answer": "Monoethylene glycol (MEG) is classified harmful if swallowed and can damage the kidneys with repeated exposure; propylene glycol is not classified as hazardous. MEG transfers heat better, is less viscous and gives more freeze protection per percent (about −15 °C at 30% w/w versus about −13 °C for PG). Choose propylene glycol where a leak could reach people, food, animals or groundwater, and MEG for closed industrial circuits where that risk is absent. Do not mix the two in one circuit, because refractometer readings and inhibitor dosing then go wrong."
+        },
+        {
+          "question": "How much does a drum of propylene glycol weigh?",
+          "answer": "Propylene glycol has a density of about 1.036 kg/L at 20 °C. A 200 L steel drum is typically filled to about 215 kg net, about 208 L, because a nominal 200 L drum holds a little more than 200 L when full. A 1,000 L IBC would hold about 1,036 kg at that density. The net weight of each pack is stated on the quote and delivery note. Keep containers closed between uses: propylene glycol absorbs moisture from the air."
+        },
+        {
+          "question": "Is propylene glycol flammable or dangerous goods?",
+          "answer": "No. Its closed-cup flash point is about 99–107 °C (typical), so it is combustible but not flammable at normal temperatures, and it is not regulated as dangerous goods for road, sea or air transport. It is not classified as hazardous under GHS/CLP and is readily biodegradable, but its high oxygen demand means large spills must not go to drains or watercourses. Keep it away from open flames when heated, and clean up spills promptly because they are slippery."
         }
       ],
       "wikiUrl": "https://en.wikipedia.org/wiki/Propylene_glycol",
       "guideUrl": "/blog/butylene-glycol-guide-oman-gcc",
-      "guideLabel": "Butylene & propylene glycol guide — grades and applications in the GCC"
+      "guideLabel": "Butylene & propylene glycol guide — grades and applications in the GCC",
+      "seoDescription": "Industrial propylene glycol 99.5% for chiller fluids, polyester resins and hydraulic fluids in Oman and the GCC. Freeze-point guide, drums, IBCs, CoA, SDS."
     }
   }
 ]

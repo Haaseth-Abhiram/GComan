@@ -5,6 +5,7 @@ import { useTranslation } from 'react-i18next';
 import { Button } from '@/components/ui/button';
 import { useAuth } from '@/contexts/AuthContext';
 import { useUserRole } from '@/hooks/useUserRole';
+import { usePortalLink } from '@/hooks/usePortalLink';
 import LanguageSwitcher from '@/components/LanguageSwitcher';
 import logo from '@/assets/global-chemicals-logo.svg';
 import { getLangPrefixFromPath, withLangPrefix } from '@/lib/langRouting';
@@ -45,6 +46,7 @@ const Navigation = () => {
   }, [location.pathname]);
   const { user, signOut } = useAuth();
   const { isAdmin } = useUserRole();
+  const portalLink = usePortalLink();
   const { t } = useTranslation();
 
   // Condense the header once the page starts scrolling
@@ -107,13 +109,15 @@ const Navigation = () => {
             ))}
             {user ? (
               <div className="flex items-center gap-4">
-                <Link
-                  to="/portal"
-                  className="text-sm text-muted-foreground hover:text-primary transition-colors flex items-center gap-1"
-                >
-                  <Briefcase className="w-4 h-4" />
-                  Employee Portal
-                </Link>
+                {portalLink && (
+                  <Link
+                    to={portalLink.to}
+                    className="text-sm text-muted-foreground hover:text-primary transition-colors flex items-center gap-1"
+                  >
+                    <Briefcase className="w-4 h-4" />
+                    {portalLink.label}
+                  </Link>
+                )}
                 {isAdmin && (
                   <Link
                     to={withLangPrefix(prefix, '/admin')}
@@ -301,14 +305,16 @@ const Navigation = () => {
               ))}
               {user ? (
                 <>
-                  <Link
-                    to="/portal"
-                    onClick={() => setIsOpen(false)}
-                    className="block text-sm text-muted-foreground hover:text-primary transition-colors py-1 flex items-center gap-2"
-                  >
-                    <Briefcase className="w-4 h-4" />
-                    Employee Portal
-                  </Link>
+                  {portalLink && (
+                    <Link
+                      to={portalLink.to}
+                      onClick={() => setIsOpen(false)}
+                      className="block text-sm text-muted-foreground hover:text-primary transition-colors py-1 flex items-center gap-2"
+                    >
+                      <Briefcase className="w-4 h-4" />
+                      {portalLink.label}
+                    </Link>
+                  )}
                   {isAdmin && (
                     <Link
                       to={withLangPrefix(prefix, '/admin')}

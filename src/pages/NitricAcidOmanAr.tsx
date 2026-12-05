@@ -62,13 +62,15 @@ const grades = [
   },
 ];
 
-const delivery = [
+// slug → the Arabic country page (/ar/chemical-supplier/<slug>), indexable
+// since 2026-11-27; linked from the row so those pages are not orphaned.
+const delivery: { country: string; slug?: string; lead: string; notes: string }[] = [
   { country: 'عُمان', lead: 'في نفس اليوم (مسقط) / اليوم التالي (صحار)', notes: 'السوق المحلي — مخزون في غلا، دون مستندات تصدير' },
-  { country: 'الإمارات', lead: '2–5 أيام عمل', notes: 'دبي وأبوظبي والشارقة — شهادة منشأ، وصحيفة بيانات سلامة بالإنجليزية والعربية' },
-  { country: 'السعودية', lead: '4–7 أيام عمل', notes: 'الدمام وجدة والرياض — دعم مستندات SASO' },
-  { country: 'البحرين', lead: '3–5 أيام عمل', notes: 'المنامة — شهادة منشأ خليجية تفضيلية عند الطلب' },
-  { country: 'قطر', lead: '3–5 أيام عمل', notes: 'الدوحة ومسيعيد — مستندات التخليص الجمركي' },
-  { country: 'الكويت', lead: '4–6 أيام عمل', notes: 'مستندات الجمارك وشهادة المنشأ كاملة' },
+  { country: 'الإمارات', slug: 'nitric-acid-uae', lead: '2–5 أيام عمل', notes: 'دبي وأبوظبي والشارقة — شهادة منشأ، وصحيفة بيانات سلامة بالإنجليزية والعربية' },
+  { country: 'السعودية', slug: 'nitric-acid-saudi-arabia', lead: '2–5 أيام عمل', notes: 'الدمام وجدة والرياض — دعم مستندات SASO' },
+  { country: 'البحرين', slug: 'nitric-acid-bahrain', lead: '2–5 أيام عمل', notes: 'المنامة — شهادة منشأ خليجية تفضيلية عند الطلب' },
+  { country: 'قطر', slug: 'nitric-acid-qatar', lead: '2–5 أيام عمل', notes: 'الدوحة — مستندات التخليص الجمركي' },
+  { country: 'الكويت', slug: 'nitric-acid-kuwait', lead: '2–5 أيام عمل', notes: 'مستندات الجمارك وشهادة المنشأ كاملة' },
 ];
 
 const faqs = [
@@ -100,7 +102,7 @@ const faqs = [
   {
     question: 'هل تصدّرون حمض النيتريك إلى دول الخليج؟',
     answer:
-      'نعم، من عُمان إلى الإمارات والسعودية والبحرين وقطر والكويت، عادةً خلال 2 إلى 7 أيام بحسب الوجهة، براً أو عبر ميناء صحار، مع شهادة منشأ عند الطلب، وترافق كل شحنة صحيفة بيانات سلامة وفق نظام GHS بالإنجليزية (وتتوفر بالعربية).',
+      'نعم، من عُمان إلى الإمارات والسعودية والبحرين وقطر والكويت، خلال 2–5 أيام عمل عبر شبكتنا اللوجستية الخاصة، مع شهادة منشأ عند الطلب، وترافق كل شحنة صحيفة بيانات سلامة وفق نظام GHS بالإنجليزية (وتتوفر بالعربية).',
   },
 ];
 
@@ -114,7 +116,7 @@ const NitricAcidOmanAr = () => (
   <div className="min-h-screen bg-background" dir="rtl" lang="ar">
     <SEO
       title="Nitric Acid Supplier Oman & GCC | 68% HNO3 Manufacturer"
-      description="Nitric acid 68% (HNO3) manufacturer in Oman, exporting to the UAE, Saudi Arabia, Qatar, Kuwait & Bahrain in 2–7 days."
+      description="Nitric acid 68% (HNO3) manufacturer in Oman, exporting to the UAE, Saudi Arabia, Qatar, Kuwait & Bahrain in 2–5 business days."
       arTitle={meta.metaTitle}
       arDescription={meta.metaDescription}
       ogUrl={URL_EN}
@@ -200,7 +202,7 @@ const NitricAcidOmanAr = () => (
             <Card className="p-6">
               <h3 className="font-semibold text-foreground mb-2">من يشتري بالجملة</h3>
               <p className="text-sm text-muted-foreground leading-relaxed">
-                خطوط تخليل الصلب والجلفنة، ومصنّعو الفولاذ المقاوم للصدأ وورش التخميل، ومنتجو الأسمدة والكيماويات، ومصانع
+                خطوط تخليل الفولاذ المقاوم للصدأ ومصنّعوه وورش التخميل، ومنتجو الأسمدة والكيماويات، ومصانع
                 الألبان والمشروبات التي تشغّل دورات CIP يومية، ومحطات معالجة المياه والصرف، ومقاولو المصافي والنفط والغاز.
               </p>
             </Card>
@@ -232,7 +234,13 @@ const NitricAcidOmanAr = () => (
               <tbody>
                 {delivery.map((d) => (
                   <tr key={d.country} className="border-t border-border">
-                    <td className="px-4 py-2 font-medium text-foreground">{d.country}</td>
+                    <td className="px-4 py-2 font-medium text-foreground">
+                      {d.slug ? (
+                        <Link to={`/ar/chemical-supplier/${d.slug}`} className="text-primary hover:underline">
+                          حمض النيتريك إلى {d.country}
+                        </Link>
+                      ) : d.country}
+                    </td>
                     <td className="px-4 py-2 text-muted-foreground">{d.lead}</td>
                     <td className="px-4 py-2 text-muted-foreground">{d.notes}</td>
                   </tr>

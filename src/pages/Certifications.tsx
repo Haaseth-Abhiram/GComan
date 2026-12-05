@@ -69,7 +69,7 @@ const Certifications = () => {
       description: 'Quality Management System certification ensuring consistent delivery of high-quality chemical products and services to our customers across Oman.',
       descriptionAr: 'شهادة نظام إدارة الجودة التي تضمن التسليم المتسق لمنتجات وخدمات كيميائية عالية الجودة لعملائنا في جميع أنحاء عُمان.',
       certifiedSince: '2020',
-      verifiedBy: 'ISO International Standards Organization',
+      verifiedBy: 'Accredited ISO 9001 certification body',
       benefits: [
         'Consistent product quality and reliability',
         'Continuous improvement processes',
@@ -92,6 +92,8 @@ const Certifications = () => {
       description: 'Registered with Joint Supplier Registration System (JSRS) for Oman\'s Oil & Gas sector, approved to supply chemicals to major operators including PDO, Oxy, Shell, and BP.',
       descriptionAr: 'مسجل في نظام تسجيل الموردين المشترك (JSRS) لقطاع النفط والغاز في عُمان، ومعتمد لتوريد المواد الكيميائية للمشغلين الرئيسيين بما في ذلك PDO وOxy وShell وBP.',
       certifiedSince: '2019',
+      sinceLabel: 'Registered since',
+      sinceLabelAr: 'مسجل منذ',
       verifiedBy: 'JSRS Oman Oil & Gas Portal',
       benefits: [
         'Pre-qualified for oil & gas projects',
@@ -298,7 +300,7 @@ const Certifications = () => {
                           </h3>
                           <div className="flex items-center gap-2 text-sm text-muted-foreground mb-2">
                             <CheckCircle2 className="w-4 h-4 text-green-600" />
-                            <span>{isAr ? `معتمد منذ ${cert.certifiedSince}` : `Certified since ${cert.certifiedSince}`}</span>
+                            <span>{isAr ? `${cert.sinceLabelAr ?? 'معتمد منذ'} ${cert.certifiedSince}` : `${cert.sinceLabel ?? 'Certified since'} ${cert.certifiedSince}`}</span>
                           </div>
                         </div>
                       </div>

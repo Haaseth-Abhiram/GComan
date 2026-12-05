@@ -171,29 +171,52 @@
         "sodium molybdate inhibitor Sohar",
         "closed cooling treatment Oman"
       ],
-      "longDescription": "Molybdate-Based Corrosion Inhibitor supplier in Oman - Global Chemicals LLC provides sodium molybdate corrosion inhibitors for closed cooling systems and chillers in Muscat, Sohar, Duqm, Salalah. Our molybdate formulation offers environmentally-friendly, non-toxic corrosion protection for closed-loop systems. Molybdate is an anodic inhibitor that forms protective films on metal surfaces, providing excellent corrosion control for steel, copper, and aluminum. Essential for closed chilled water systems, district cooling, HVAC applications, and process cooling circuits. The nitrite-free formulation eliminates health and environmental concerns associated with traditional nitrite-based inhibitors. Provides long-term protection with minimal maintenance requirements. Compatible with glycol-based systems. Widely used in hospitals, commercial buildings, food facilities, and environmentally-conscious operations across Oman.",
+      "longDescription": "Corrosion Inhibitor Closed Cooling System Molybdate is a molybdate-based inhibitor for closed cooling circuits, supplied by Global Chemicals LLC in 25 kg drums and IBCs for chilled-water, district-cooling, HVAC and process-cooling loops in Muscat, Sohar, Duqm and Salalah. Its active is sodium molybdate (Na2MoO4, CAS 7631-95-0) in a nitrite-free formulation; the full composition, active content and any copper inhibitor or buffer are on the lot's technical data sheet and safety data sheet – ask with your quote. For straight sodium molybdate powder, see our sodium molybdate page.\n\nHow it protects. Molybdate is a passivating (anodic) inhibitor. With dissolved oxygen or an oxidiser present, it adsorbs at the anodic sites on steel and builds a thin oxide film that stops iron dissolving. In a fully deaerated loop molybdate alone works less reliably, which is why many closed-loop programmes pair it with nitrite; a nitrite-free product suits systems where nitrite is unwanted, for example because bacteria in the loop consume it. Copper and brass need an azole such as tolyltriazole, so check whether the lot contains one. Molybdate is not consumed by bacteria, so its residual is stable and easy to test.\n\nHow it is dosed. Closed-loop programmes typically hold 100–500 mg/L as MoO4 at pH 8.0–10.0; the product dose follows from its active content and your system volume, and your treatment programme sets the target. Because it is anodic, under-dosing can give localised pitting rather than partial protection, so test the residual after dosing and after leaks, drain-downs or make-up, and top up. It is compatible with glycol-based loops.\n\nWhere it is used: chilled-water loops in district cooling plants, hotels, malls, hospitals and commercial buildings; closed process-cooling circuits; heating and hot-water loops; and closed utility circuits in food, beverage and pharmaceutical plants, with no product contact. It is for closed, non-potable circuits only and must not be dosed into drinking water.\n\nHandling. Sodium molybdate itself has low acute toxicity and is generally not classified as hazardous; the classification of this formulation is on its safety data sheet. Wear gloves and safety glasses, keep containers closed, and check any molybdenum limit in your discharge permit before draining treated loop water. A certificate of analysis and safety data sheet come with every lot. GCC delivery is 2–5 business days through our own logistics network. Request a quote with the system volume, the metals in the loop, the glycol content and the quantity.",
       "applications": [
         "Closed chilled water system protection",
         "District cooling corrosion control",
         "HVAC closed-loop treatment",
-        "Food-grade system protection",
+        "Closed utility loops in food and pharmaceutical plants (no product contact)",
         "Hospital and healthcare cooling",
-        "Environmentally-sensitive applications",
+        "Heating and hot-water closed loops",
         "Nitrite-free corrosion protection",
         "Glycol system compatible treatment"
       ],
       "technicalSpecs": [
-        "Active: Sodium molybdate (Na2MoO4)",
-        "Dosage: 300-1000 ppm",
-        "pH range: 8.5-10.5",
-        "Non-toxic, environmentally-friendly",
-        "Anodic corrosion inhibitor",
-        "Long-term protection (multi-year)",
+        "Active: sodium molybdate (Na2MoO4, CAS 7631-95-0)",
+        "Formulation: nitrite-free; composition and active content on the TDS and SDS – ask with your quote",
+        "Closed-loop target: typically 100–500 mg/L as MoO4; product dose depends on active content and system volume",
+        "Loop pH: typically 8.0–10.0 (your programme sets the target)",
+        "Anodic (passivating) inhibitor; under-dosing risks pitting – test and top up",
+        "Copper and brass need an azole; check whether the lot contains one",
         "Compatible with glycols",
+        "Closed, non-potable circuits only; classification on the lot SDS",
         "Available in 25kg drums, IBCs"
       ],
       "wikiUrl": "https://en.wikipedia.org/wiki/Sodium_molybdate",
-      "seoTitle": "Molybdate Corrosion Inhibitor Supplier in Oman"
+      "seoTitle": "Molybdate Corrosion Inhibitor Supplier in Oman",
+      "faqs": [
+        {
+          "question": "What is in this molybdate inhibitor, and how is it packed?",
+          "answer": "Its active is sodium molybdate (CAS 7631-95-0), in a nitrite-free formulation for closed cooling circuits, packed in 25 kg drums and IBCs. The exact composition, active content and any copper inhibitor or buffer are on the lot's technical data sheet and safety data sheet; ask with your quote if you need them before ordering. A certificate of analysis comes with every lot, and GCC delivery is 2–5 business days through our own logistics network. For straight sodium molybdate powder, see our sodium molybdate page."
+        },
+        {
+          "question": "How does a molybdate inhibitor protect a closed loop?",
+          "answer": "Molybdate is a passivating (anodic) inhibitor. With dissolved oxygen or an oxidiser present, it adsorbs at the anodic sites on steel and builds a thin oxide film that stops iron dissolving. Because it is anodic, too little can concentrate attack into pits rather than slow it evenly, so the residual must be kept in range. Molybdate is not consumed by bacteria, so the residual stays stable and is easy to test. Copper and brass need an azole such as tolyltriazole."
+        },
+        {
+          "question": "What residual should I hold, and how much do I add?",
+          "answer": "Closed-loop programmes typically hold 100–500 mg/L as MoO4 at pH 8.0–10.0; your treatment programme sets the exact target. The amount of product follows from its active content on the data sheet and your system volume, less any residual already in the loop. Add it where circulation is good, circulate for several hours, then test and trim. Retest after leaks, drain-downs or make-up water, and check whether your test kit reports as MoO4 or as Mo."
+        },
+        {
+          "question": "Why choose a nitrite-free molybdate treatment?",
+          "answer": "Nitrite is an effective closed-loop inhibitor, but nitrite-oxidising bacteria can consume it, so residuals fall, and some sites prefer to avoid it. Molybdate gives a stable, testable residual in such systems. On its own it works less reliably in a fully deaerated loop, which is why many programmes blend molybdate with nitrite; for a tightly sealed, oxygen-free loop, agree the programme with your water-treatment adviser. The product is compatible with glycol-based loops."
+        },
+        {
+          "question": "Is it safe to use, and where must it not be used?",
+          "answer": "Sodium molybdate has low acute toxicity and is generally not classified as hazardous; the classification of this formulation is on the lot's safety data sheet. Wear gloves and safety glasses and keep containers closed. It is for closed, non-potable circuits only: never dose it into drinking water or water that contacts food or product, although it suits closed utility loops in food and pharmaceutical plants. Some discharge permits limit molybdenum, so check before draining treated loop water."
+        }
+      ]
     }
   },
   {
@@ -310,12 +333,12 @@
   {
     "id": "sodium-molybdate",
     "title": "Sodium Molybdate",
-    "description": "Anodic corrosion inhibitor for cooling water treatment systems.",
+    "description": "Sodium molybdate dihydrate, 99%: the chromate-free anodic inhibitor for closed chilled-water, process-cooling and heating loops. 39.7% Mo; not dangerous goods.",
     "category": "corrosion-inhibitor",
     "image": "https://gcoman.com/images/products/chemical-drums.webp",
     "iconName": "Shield",
     "details": {
-      "formula": "Na2MoO4",
+      "formula": "Na2MoO4·2H2O",
       "casNumber": "10102-40-6",
       "alternativeNames": [
         "Sodium molybdate dihydrate",
@@ -331,38 +354,52 @@
         "Na2MoO4 Sohar",
         "molybdate corrosion control Oman"
       ],
-      "longDescription": "Sodium molybdate dihydrate (Na2MoO4·2H2O, CAS 10102-40-6) is a white crystalline powder supplied by Global Chemicals LLC at 99% purity in 25 kg bags and drums from stock in Muscat, as the chromate-free anodic corrosion inhibitor for closed cooling and chilled-water systems, used on its own or together with nitrite. It has low acute toxicity and is not classified as dangerous goods for transport, but it is an industrial water-treatment chemical for closed, non-potable circuits: it is not a drinking-water treatment and must not be dosed into potable water or into water that contacts food or product.\n\nHow it protects. In the presence of dissolved oxygen, molybdate adsorbs on steel at the anodic sites and forms a thin, insoluble ferric molybdate film that stops iron dissolving. Typical treatment holds 100–500 mg/L of molybdate as MoO4 in closed loops, at pH 8.0–10.0, often blended with nitrite, azoles for copper and silicate or phosphonate for mixed metals; the molybdate residual is easy to test in the field, which makes dosing control simple. Because it is anodic, under-dosing gives localised pitting rather than protection, so residuals are checked and topped up rather than assumed, and losses to leaks and make-up water are replaced. In open cooling towers it is used at low levels in phosphate-free programmes where phosphate discharge is restricted, subject to any local limit on molybdenum itself.\n\nWhere it is used in Oman: chilled-water loops of district cooling, hotels, malls and hospitals; closed process-cooling circuits in factories and power plants; heating and hot-water loops; hydrostatic test and lay-up water for new pipelines and vessels; closed utility cooling circuits in food, beverage and pharmaceutical plants, with no contact with product or potable water; and engine and heat-transfer coolants. It is also a molybdenum micronutrient for legumes and some vegetables in fertiliser blends, and a reagent in laboratory phosphate analysis.\n\nHandling and storage: sodium molybdate has low acute toxicity and most suppliers do not classify it as hazardous under GHS, although some safety data sheets list irritation, so follow the SDS supplied with the lot; avoid dust and ingestion, wear gloves and safety glasses, and keep bags closed and dry. Molybdenum is regulated in some wastewater discharges, so check local limits before draining treated loop water. Every lot carries a certificate of analysis giving assay and molybdenum content, and a safety data sheet; our water-treatment team supplies test kits and dosing calculations for closed systems.\n\nDelivery is same day within Muscat, next day to Sohar, two to three days to Salalah and Duqm, and by road across the GCC with a certificate of origin. Request a quote with the quantity and system volume.",
+      "longDescription": "Sodium molybdate dihydrate (Na2MoO4·2H2O, CAS 10102-40-6; the anhydrous salt is CAS 7631-95-0) is a white crystalline powder, freely soluble in water, supplied by Global Chemicals LLC at 99% purity in 25 kg bags and drums. It is the chromate-free anodic corrosion inhibitor for closed cooling, chilled-water and heating circuits, used alone or, more often, blended with nitrite. It is an industrial chemical for closed, non-potable circuits: it must not be dosed into drinking water or water that contacts food or product.\n\nWhat is in the bag. The dihydrate has a molar mass of 241.95 g/mol, so pure material contains 39.7% molybdenum (Mo) and 66.1% molybdate (MoO4). Residuals are usually written as mg/L MoO4, sometimes as mg/L Mo: 100 mg/L as MoO4 equals 60 mg/L as Mo and needs about 151 mg/L of the dihydrate.\n\nHow it protects. Molybdate is a passivating (anodic) inhibitor. With dissolved oxygen or an oxidiser such as nitrite present, it adsorbs at the anodic sites on steel and builds a thin ferric-molybdate oxide film that stops iron dissolving. In a fully deaerated loop it works poorly on its own, which is one reason it is paired with nitrite; an azole (tolyltriazole or benzotriazole) is added for copper, and a buffer holds pH. Closed-loop programmes typically hold 100–500 mg/L as MoO4 at pH 8.0–10.0, the lower end with nitrite and the upper end when molybdate is used alone; your programme sets the exact target. Because it is anodic, under-dosing gives localised pitting rather than partial protection, so residuals are tested and topped up, and losses to leaks, drain-downs and make-up water are replaced. In open cooling towers it is used at much lower levels, typically 5–20 mg/L as MoO4, in phosphate-free blends.\n\nWhere it is used: chilled-water loops of district cooling plants, hotels, malls and hospitals; closed process-cooling circuits in factories and power plants; heating and hot-water loops; hydrostatic-test and lay-up water for new pipelines and vessels; closed utility circuits in food, beverage and pharmaceutical plants, with no product contact; and engine and heat-transfer coolants. It is also a molybdenum micronutrient in fertiliser blends.\n\nHandling. The dihydrate has low acute toxicity, is generally not classified as hazardous under GHS/CLP, and is not dangerous goods for transport; follow the safety data sheet supplied with the lot. Avoid dust, wear gloves and safety glasses, and keep bags closed and dry. Molybdenum is limited in some discharge permits, so check before draining treated loop water. A certificate of analysis giving assay and molybdenum content, and a safety data sheet, come with every lot. GCC delivery in 2–5 business days through our own logistics network. Request a quote with the quantity and system volume.",
       "applications": [
         "District cooling and HVAC chilled-water loops",
-        "Closed process-cooling circuit treatment",
-        "Closed utility cooling loops in food and pharmaceutical plants (no product contact)",
+        "Closed process-cooling circuits in plants and power stations",
+        "Molybdate–nitrite blends for closed systems",
         "Heating and hot-water closed loops",
-        "Chromate-free cooling water programs",
-        "Closed-loop chiller treatment",
-        "Engine and heat-transfer coolants",
-        "Hydrostatic test and lay-up water treatment"
+        "Hydrostatic test and lay-up water for pipelines and vessels",
+        "Closed utility loops in food and pharmaceutical plants (no product contact)",
+        "Low-dose molybdate in phosphate-free cooling-tower blends",
+        "Engine and heat-transfer coolant formulation"
       ],
       "technicalSpecs": [
-        "Purity: 99% sodium molybdate dihydrate",
-        "Dosage: 100-500 ppm as molybdate (MoO4) in closed systems",
-        "Anodic corrosion inhibitor",
-        "pH range: 8.0-10.0",
-        "Hazard: low acute toxicity; not classified as hazardous under GHS by most suppliers; not dangerous goods for transport; the SDS governs",
-        "Not for potable water; molybdenum discharge is regulated - check local limits",
-        "Appearance: White crystalline powder",
-        "Available in 25kg bags, drums"
+        "Purity: 99% sodium molybdate dihydrate (Na2MoO4·2H2O)",
+        "CAS number: 10102-40-6 (dihydrate); 7631-95-0 (anhydrous); molar mass 241.95 g/mol",
+        "Molybdenum content: 39.7% Mo, 66.1% MoO4 (theoretical, pure dihydrate)",
+        "Appearance: white crystalline powder, freely soluble in water",
+        "Closed-loop dose: typically 100–500 mg/L as MoO4 (60–300 mg/L as Mo) at pH 8.0–10.0",
+        "Mechanism: anodic (passivating) inhibitor; under-dosing risks pitting",
+        "Hazard: generally not classified under GHS/CLP; not dangerous goods for transport (see SDS)",
+        "Not for potable water; molybdenum discharge limits may apply",
+        "Packaging: 25 kg bags and drums"
       ],
       "faqs": [
         {
-          "question": "What grade and pack sizes of Sodium Molybdate are available in Oman?",
-          "answer": "Global Chemicals LLC supplies Sodium Molybdate in Oman — Purity: 99% sodium molybdate dihydrate — available in 25kg bags, drums, with same-day delivery in Muscat, next-day dispatch to Sohar, 2–3 day delivery to Salalah, and export across the GCC. Contact us for current pricing and a Certificate of Analysis."
+          "question": "How much sodium molybdate do I add to a closed chilled-water loop?",
+          "answer": "Work from the target residual and the system volume. Pure dihydrate is 66.1% MoO4, so each kilogram adds 661 g of MoO4. For a 50 m³ loop with a target of 200 mg/L as MoO4: 50 m³ × 200 g/m³ = 10 kg of MoO4, and 10 ÷ 0.661 = about 15.1 kg of dihydrate, or about 15.3 kg at 99% purity. Subtract any residual already in the loop, add it as a pre-dissolved solution where circulation is good, circulate for several hours, then test and trim. Closed-loop programmes typically run 100–500 mg/L as MoO4; your programme sets the target."
         },
         {
-          "question": "What is Sodium Molybdate used for?",
-          "answer": "Sodium Molybdate is commonly used for District cooling and HVAC chilled-water loops, Closed process-cooling circuit treatment, and Closed utility cooling loops in food and pharmaceutical plants (no product contact). Global Chemicals LLC supplies Sodium Molybdate across Oman and the wider GCC with full SDS documentation to support these applications."
+          "question": "How do I convert between mg/L molybdate, mg/L molybdenum and the dihydrate?",
+          "answer": "Use the molar masses: Mo 95.95, MoO4 159.94 and Na2MoO4·2H2O 241.95 g/mol. So 1 mg/L as MoO4 = 0.600 mg/L as Mo; 1 mg/L as Mo = 1.667 mg/L as MoO4; 1 mg/L as MoO4 needs 1.513 mg/L of dihydrate, and 1 mg/L as Mo needs 2.522 mg/L. Example: a target of 300 mg/L as MoO4 is 180 mg/L as Mo and needs about 454 mg/L, or 0.454 kg per m³, of dihydrate. Check which basis your test kit reports before dosing."
+        },
+        {
+          "question": "Why is molybdate usually combined with nitrite?",
+          "answer": "Molybdate needs an oxidiser to build its passive film on steel. In a well-sealed loop the dissolved oxygen is soon used up, and molybdate alone then protects less reliably. Nitrite supplies that oxidising power, so the blend works at lower residuals of each than either would need alone. Molybdate, unlike nitrite, is not consumed by bacteria, so it gives a stable residual that is easy to test and confirms the inhibitor is still there. Add an azole for copper and brass, and keep pH typically at 8.0–10.0."
+        },
+        {
+          "question": "Is sodium molybdate hazardous or dangerous goods?",
+          "answer": "Sodium molybdate dihydrate has low acute toxicity and is generally not classified as hazardous under GHS/CLP. It is not regulated as dangerous goods for road (ADR), sea (IMDG) or air (IATA) transport. Some supplier safety data sheets mention mild irritation, so follow the SDS supplied with the lot: avoid raising dust and wear gloves and safety glasses. It is not a drinking-water chemical, and some discharge permits limit molybdenum, so check before draining treated loop water."
+        },
+        {
+          "question": "Can sodium molybdate be used in an open cooling tower?",
+          "answer": "Yes, but at far lower levels than in a closed loop, because blowdown removes it continuously. Open-tower programmes typically hold about 5–20 mg/L as MoO4, with phosphonates, an azole and a dispersant, in phosphate-free blends. At 10 mg/L as MoO4 and 20 m³ of blowdown a day, the tower loses about 200 g of MoO4 a day, roughly 0.30 kg of dihydrate, so weigh the running cost and any molybdenum discharge limit before choosing it."
         }
       ],
-      "wikiUrl": "https://en.wikipedia.org/wiki/Sodium_molybdate"
+      "wikiUrl": "https://en.wikipedia.org/wiki/Sodium_molybdate",
+      "seoDescription": "Sodium molybdate dihydrate 99% for closed chilled-water and cooling loops in Oman and the GCC. 39.7% Mo, dose guide, 25 kg bags, CoA and SDS."
     }
   },
   {

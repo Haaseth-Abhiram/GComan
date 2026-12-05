@@ -45,44 +45,44 @@ const PRODUCTS: ProductRow[] = [
   { name: 'Calcium hypochlorite granules (pool shock)', spec: '65–70% available chlorine, unstabilised; shock 150–300 g per 10,000 L, dissolves in 2–4 h', packs: '1, 5, 25 and 50 kg', link: '/products/swimming-pool/calcium-hypochlorite-granules' },
   { name: 'Calcium hypochlorite 65–75% (water treatment grade)', spec: '65–75% available chlorine, moisture <10%', packs: '25 kg and 45 kg drums', link: '/products/water-treatment/calcium-hypochlorite-water' },
   { name: 'Chlorine powder', spec: '65–70% available chlorine, fine powder, no stabiliser', packs: '500 g to 50 kg', link: '/products/swimming-pool/chlorine-powder-pool' },
-  { name: 'TCCA tablets (trichloroisocyanuric acid)', spec: '90% available chlorine, cyanuric-acid stabilised; 20 g and 200 g; 3–7 days dissolution', packs: '1, 5, 10 and 25 kg buckets', link: '/products/swimming-pool/tcca-tablet-pool' },
-  { name: 'Chlorine tablets 200 g', spec: '90% available chlorine, 2–3 tablets per 10,000 L weekly in a feeder or skimmer', packs: 'Buckets', link: '/products/swimming-pool/chlorine-tablet-pool' },
-  { name: 'Jumbo 3-inch chlorine tablets', spec: '200 g, 90% available chlorine, 5–7 days dissolution', packs: '5, 10 and 25 kg buckets', link: '/products/swimming-pool/chlorine-tablet-jumbo' },
-  { name: 'Sodium hypochlorite 12–15% (pool grade)', spec: '12–15% available chlorine, 0.8–1.5 L per 10,000 L, for dosing pumps and feeders', packs: '25 L, 60 L, 200 L, 1,000 L IBC', link: '/products/swimming-pool/sodium-hypo-chlorite-12-15' },
-  { name: 'Chlorine liquid 10–12%', spec: 'Ready to use, 1–2 L per 10,000 L', packs: '5 L, 20 L, 25 L', link: '/products/swimming-pool/chlorine-liquid-pool' },
-  { name: 'Algaecide', spec: 'Quaternary ammonium 10–15%, non-foaming; 100–200 mL per 10,000 L initially, 50 mL weekly', packs: '1 L, 5 L, 20 L', link: '/products/swimming-pool/algacide-liquid' },
-  { name: 'Sodium bisulphite liquid (dechlorination)', spec: '38–40%; 100 mL removes 1 ppm chlorine in 10,000 L', packs: '5 L, 20 L, 60 L', link: '/products/swimming-pool/sodium-bi-sulphite-liquid-pool' },
-  { name: 'Sodium bisulphite monohydrate', spec: '95% min; 70–100 g removes 1 ppm chlorine in 10,000 L', packs: '1, 5 and 25 kg bags', link: '/products/swimming-pool/sodium-bi-sulphite-monohydrate' },
+  { name: 'TCCA tablets (trichloroisocyanuric acid)', spec: '90% minimum available chlorine, cyanuric-acid stabilised; 20 g and 200 g; 3–7 days dissolution', packs: '1, 5, 10 and 25 kg buckets', link: '/products/swimming-pool/tcca-tablet-pool' },
+  { name: 'Chlorine tablets 200 g', spec: '90% minimum available chlorine, 2–3 tablets per 40,000–60,000 L weekly in a feeder or skimmer', packs: 'Buckets', link: '/products/swimming-pool/chlorine-tablet-pool' },
+  { name: 'Jumbo 3-inch chlorine tablets', spec: '200 g, 90% minimum available chlorine, 5–7 days dissolution', packs: '5, 10 and 25 kg buckets', link: '/products/swimming-pool/chlorine-tablet-jumbo' },
+  { name: 'Sodium hypochlorite 12–15% (pool grade)', spec: '12–15% available chlorine, shock 0.8–1.5 L per 10,000 L, for dosing pumps and feeders', packs: '25 L, 60 L, 200 L, 1,000 L IBC', link: '/products/swimming-pool/sodium-hypo-chlorite-12-15' },
+  { name: 'Chlorine liquid 10–12%', spec: 'Ready to use, shock 1–2 L per 10,000 L', packs: '5 L, 20 L, 25 L', link: '/products/swimming-pool/chlorine-liquid-pool' },
+  { name: 'Algaecide', spec: 'Quaternary ammonium 10–15%, low-foaming at the label dose; 100–200 mL per 10,000 L initially, 50 mL weekly', packs: '1 L, 5 L, 20 L', link: '/products/swimming-pool/algacide-liquid' },
+  { name: 'Sodium bisulphite liquid (dechlorination)', spec: '38–40%; about 28 mL removes 1 ppm chlorine in 10,000 L in theory, dose about 40 mL in practice', packs: '5 L, 20 L, 60 L', link: '/products/swimming-pool/sodium-bi-sulphite-liquid-pool' },
+  { name: 'Sodium bisulphite monohydrate', spec: '95% min; about 13–15 g removes 1 ppm chlorine in 10,000 L in theory, dose 20–25 g in practice', packs: '1, 5 and 25 kg bags', link: '/products/swimming-pool/sodium-bi-sulphite-monohydrate' },
   { name: 'pH reducer (sodium bisulphate) and pH raiser (soda ash)', spec: 'Bisulphate 93% min granules; soda ash 99.2% min', packs: '25 kg bags', link: '/products/water-treatment/sodium-bisulphate-bisulphite' },
 ];
 
 type Market = { market: string; points: string; leadTime: string; link: string };
 
 const MARKETS: Market[] = [
-  { market: 'UAE', points: 'Dubai, Sharjah, Abu Dhabi, Ras Al Khaimah; Fujairah and the east coast', leadTime: '3–5 business days by road; Fujairah same or next day', link: '/chemical-supplier/calcium-hypochlorite-uae' },
-  { market: 'Saudi Arabia', points: 'Dammam, Khobar, Jubail; Riyadh; Jeddah, Yanbu', leadTime: 'Eastern Province 4–6 business days; Riyadh 5–7; Jeddah and Yanbu by sea via Sohar, quoted per sailing', link: '/chemicals/saudi-arabia' },
-  { market: 'Qatar', points: 'Doha, Mesaieed, Lusail and the Pearl', leadTime: '3–5 business days by road', link: '/chemicals/doha' },
-  { market: 'Kuwait', points: 'Kuwait City, Salmiya, Shuaiba', leadTime: '4–6 business days by road', link: '/chemicals/kuwait-city' },
-  { market: 'Bahrain', points: 'Manama, Sitra, Amwaj', leadTime: '3–5 business days via the King Fahd Causeway', link: '/chemical-supplier/calcium-hypochlorite-bahrain' },
+  { market: 'UAE', points: 'Dubai, Sharjah, Abu Dhabi, Ras Al Khaimah; Fujairah and the east coast', leadTime: '2–5 business days', link: '/chemical-supplier/calcium-hypochlorite-uae' },
+  { market: 'Saudi Arabia', points: 'Dammam, Khobar, Jubail; Riyadh; Jeddah, Yanbu', leadTime: '2–5 business days', link: '/chemicals/saudi-arabia' },
+  { market: 'Qatar', points: 'Doha, Mesaieed, Lusail and the Pearl', leadTime: '2–5 business days', link: '/chemicals/doha' },
+  { market: 'Kuwait', points: 'Kuwait City, Salmiya, Shuaiba', leadTime: '2–5 business days', link: '/chemicals/kuwait-city' },
+  { market: 'Bahrain', points: 'Manama, Sitra, Amwaj', leadTime: '2–5 business days', link: '/chemical-supplier/calcium-hypochlorite-bahrain' },
   { market: 'Oman', points: 'Muscat, Sohar, Salalah, Duqm', leadTime: 'Muscat same day; Sohar next day; Salalah and Duqm 2–3 days', link: '/chemicals/muscat' },
 ];
 
 type Choice = { pool: string; chlorine: string; why: string };
 
 const CHOICE: Choice[] = [
-  { pool: 'Hotel, resort and club pools with a dosing pump', chlorine: 'Sodium hypochlorite 12–15% in 200 L drums or 1,000 L IBCs', why: 'Continuous dosing from a pump holds 1–3 ppm free chlorine without handling solids; the IBC is the cheapest chlorine per litre delivered' },
+  { pool: 'Hotel, resort and club pools with a dosing pump', chlorine: 'Sodium hypochlorite 12–15% in 200 L drums or 1,000 L IBCs', why: 'Continuous dosing from a pump holds 1–3 ppm free chlorine without handling solids; IBCs suit large daily volumes' },
   { pool: 'Villa and residential pools', chlorine: 'TCCA tablets in a floating feeder or skimmer', why: 'Slow release over 3–7 days; the cyanuric acid stabiliser protects chlorine from Gulf sunlight' },
   { pool: 'Weekly shock, algae bloom, after a sandstorm', chlorine: 'Calcium hypochlorite granules 65–70%', why: 'Unstabilised, so the shock dose clears without raising cyanuric acid; dissolves in 2–4 hours' },
-  { pool: 'Water parks and large-volume pools', chlorine: 'Calcium hypochlorite powder in 50 kg bags or hypochlorite in bulk', why: 'Lowest cost per kilogram of chlorine at tonnage volumes' },
+  { pool: 'Water parks and large-volume pools', chlorine: 'Calcium hypochlorite powder in 50 kg bags or sodium hypochlorite in 1,000 L IBCs', why: 'The largest packs suit tonnage volumes; ask for pack pricing with your quote' },
   { pool: 'Indoor and covered pools', chlorine: 'Calcium hypochlorite or sodium hypochlorite', why: 'No UV loss, so a stabiliser is unnecessary and cyanuric acid build-up is avoided' },
-  { pool: 'Draining or backwash to drain', chlorine: 'Sodium bisulphite liquid or monohydrate', why: 'Dechlorinates to the discharge limit; 100 mL of liquid removes 1 ppm in 10,000 L' },
+  { pool: 'Draining or backwash to drain', chlorine: 'Sodium bisulphite liquid or monohydrate', why: 'Dechlorinates to the discharge limit; about 40 mL of liquid removes 1 ppm in 10,000 L in practice' },
 ];
 
 const FAQS = [
   {
     question: 'Do you supply calcium hypochlorite to the UAE?',
     answer:
-      'Yes. Calcium hypochlorite 65–70% granules in 1 to 50 kg packs and the 65–75% water-treatment grade in 25 kg and 45 kg drums ship from Muscat stock: Dubai, Sharjah, Abu Dhabi and Ras Al Khaimah are three to five business days by road under GCC customs procedures, and Fujairah and the east coast the same or next day. Free-zone and hotel deliveries need the consignee and gate details with the order.',
+      'Yes. Calcium hypochlorite 65–70% granules in 1 to 50 kg packs and the 65–75% water-treatment grade in 25 kg and 45 kg drums ship from Muscat stock and reach Dubai, Sharjah, Abu Dhabi, Ras Al Khaimah, Fujairah and the east coast within 2–5 business days through our own logistics network. Free-zone and hotel deliveries need the consignee and gate details with the order.',
   },
   {
     question: 'Which pool chlorine should a hotel in Dubai or Doha use: TCCA tablets, calcium hypochlorite or liquid chlorine?',
@@ -92,7 +92,7 @@ const FAQS = [
   {
     question: 'How much calcium hypochlorite does it take to shock a 10,000 litre pool?',
     answer:
-      'For 65–70% granules, 150 to 300 g per 10,000 litres, dissolved in a bucket of pool water and added with the pump running; the dose clears in two to four hours. Sodium hypochlorite 12–15% shocks at 1 to 2 litres per 10,000 litres. Our dosing calculator gives the figure for any pool volume and target residual.',
+      'For 65–70% granules, 150 to 300 g per 10,000 litres, which raises free chlorine by about 10–20 mg/L, dissolved in a bucket of pool water and added with the pump running; the granules take two to four hours to dissolve, and bathers stay out until free chlorine is back below 5 mg/L. Sodium hypochlorite 12–15% shocks at 0.8 to 1.5 litres per 10,000 litres. Our dosing calculator gives the figure for any pool volume and target residual.',
   },
   {
     question: 'How is pool chlorine shipped from Oman to the GCC?',
@@ -102,12 +102,12 @@ const FAQS = [
   {
     question: 'Do you have a price list for pool chlorine in bulk?',
     answer:
-      'There is no fixed public list, because calcium hypochlorite and hypochlorite prices move with raw-material markets and the pack size. Send the product, the monthly volume, the pack format and the delivery city, and a quotation per kilogram, per bucket or per IBC follows within 24 hours. Pallet and container prices are given for hotel groups, pool contractors and distributors.',
+      'There is no fixed public list, because calcium hypochlorite and hypochlorite prices move with raw-material markets and the pack size. Send the product, the monthly volume, the pack format and the delivery city, and a quotation per kilogram, per bucket or per IBC follows. Pallet and container prices are given for hotel groups, pool contractors and distributors.',
   },
   {
     question: 'Can I buy chlorine tablets in Kuwait or Saudi Arabia from you?',
     answer:
-      'Yes. TCCA 200 g and jumbo 3-inch tablets in 5 to 25 kg buckets reach Kuwait City in four to six business days by road, Dammam, Khobar and Jubail in four to six, Riyadh in five to seven, and Jeddah by sea via Sohar Port, quoted per sailing. Every consignment carries a Certificate of Analysis, the Safety Data Sheet and the export and customs documents.',
+      'Yes. TCCA 200 g and jumbo 3-inch tablets in 5 to 25 kg buckets reach Kuwait City, Dammam, Khobar, Jubail, Riyadh and Jeddah within 2–5 business days through our own logistics network. Every consignment carries a Certificate of Analysis, the Safety Data Sheet and the export and customs documents.',
   },
 ];
 
@@ -129,7 +129,7 @@ const PoolChlorineGcc = () => {
   ];
   const title = 'Pool Chlorine & Calcium Hypochlorite Supplier UAE & GCC';
   const description =
-    'Calcium hypochlorite 65–70%, TCCA 90% tablets, sodium hypochlorite 12–15% and algaecide from Muscat stock: Dubai 3–5 days, Kuwait 4–6, Dammam 4–6, Doha 3–5. CoA, SDS, GCC CoO.';
+    'Calcium hypochlorite 65–70%, TCCA 90% tablets, sodium hypochlorite 12–15% and algaecide from Muscat stock, delivered across the GCC in 2–5 business days. CoA, SDS, GCC CoO.';
 
   return (
     <div className="min-h-screen bg-background">
@@ -161,8 +161,8 @@ const PoolChlorineGcc = () => {
                 Global Chemicals LLC supplies pool chlorine from Muscat stock to hotels, resorts, water parks, pool
                 contractors, facilities-management companies and distributors across the UAE, Saudi Arabia, Qatar,
                 Kuwait, Bahrain and Oman: calcium hypochlorite granules and powder, TCCA tablets in 20 g, 200 g and jumbo
-                sizes, sodium hypochlorite 12–15%, algaecide, pH balancers and dechlorinators. Dubai is three to five
-                business days by road and Kuwait four to six, and every load carries a Certificate of Analysis, a GHS
+                sizes, sodium hypochlorite 12–15%, algaecide, pH balancers and dechlorinators. Our own logistics network delivers across
+                the GCC within 2–5 business days, and every load carries a Certificate of Analysis, a GHS
                 Safety Data Sheet in English and Arabic and the export and customs documents.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -234,7 +234,7 @@ const PoolChlorineGcc = () => {
                 Gulf pools lose chlorine faster than the product labels assume: water temperatures above 30°C through
                 the summer, strong UV for most of the year and dust loading after shamal winds all raise the dose. The
                 usual answer is a stabilised product for daily sanitising and an unstabilised one for shock, so
-                cyanuric acid does not climb past the point where chlorine stops working.
+                cyanuric acid does not climb past the point where it slows chlorine's action.
               </p>
               <div className="overflow-x-auto rounded-lg border border-border bg-background">
                 <table className="w-full text-sm">
@@ -273,8 +273,8 @@ const PoolChlorineGcc = () => {
                 <Truck className="w-6 h-6 text-primary" /> Where do you deliver pool chlorine in the GCC?
               </h2>
               <p className="text-muted-foreground leading-relaxed max-w-3xl mb-6">
-                Every market is served from the Muscat warehouse on scheduled weekly departures, with pallets, drums and
-                IBCs consolidated per destination. Hotel groups and pool contractors can hold a standing monthly order.
+                Every market is served from the Muscat warehouse through our own logistics network within 2–5 business
+                days, with pallets, drums and IBCs consolidated per destination. Hotel groups and pool contractors can hold a standing monthly order.
               </p>
               <div className="overflow-x-auto rounded-lg border border-border bg-background">
                 <table className="w-full text-sm">
@@ -311,8 +311,7 @@ const PoolChlorineGcc = () => {
                 </h2>
                 <p className="text-muted-foreground leading-relaxed">
                   A batch Certificate of Analysis stating available chlorine, a GHS Safety Data Sheet in English and
-                  Arabic, a Technical Data Sheet, the export and customs documents and an
-                  HS-coded commercial invoice. Calcium hypochlorite (UN 2880, UN 1748 or the corrosive UN 3487 / 3485, per its Safety Data Sheet) and TCCA (UN 2468) are Class 5.1
+                  Arabic, the export and customs documents and an HS-coded commercial invoice; ask with your quote for a Technical Data Sheet. Calcium hypochlorite (UN 2880, UN 1748 or the corrosive UN 3487 / 3485, per its Safety Data Sheet) and TCCA (UN 2468) are Class 5.1
                   oxidisers and sodium hypochlorite solution (UN 1791) is Class 8, so loads are segregated from acids,
                   organics and fuels and kept dry and shaded in transit and in your store.
                 </p>
@@ -337,8 +336,7 @@ const PoolChlorineGcc = () => {
               <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-3">Do you publish a pool chlorine price list?</h2>
               <p className="text-muted-foreground leading-relaxed max-w-3xl mb-6 speakable">
                 No fixed list: calcium hypochlorite and hypochlorite prices move with raw-material markets and depend on
-                the pack size and monthly volume. A quotation per kilogram, per bucket or per IBC follows within 24 hours
-                of an enquiry that names the product, the monthly volume, the pack format and the delivery city. Pallet
+                the pack size and monthly volume. A quotation per kilogram, per bucket or per IBC follows an enquiry that names the product, the monthly volume, the pack format and the delivery city. Pallet
                 and container prices are given to hotel groups, pool contractors and distributors.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">

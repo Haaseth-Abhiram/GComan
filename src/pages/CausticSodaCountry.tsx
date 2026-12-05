@@ -1,4 +1,6 @@
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
+import CausticSodaCountryAr from '@/pages/CausticSodaCountryAr';
+import hubAr from '@/i18n/locales/hub-pages-ar.json';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
 import { SEO } from '@/components/SEO';
@@ -22,8 +24,8 @@ import { Phone, ArrowRight, Truck, FileCheck2, Factory, Scale } from 'lucide-rea
  * without the same evidence, never a product × city template (HANDOFF /
  * number-one-plan hard limits). Customers are never named.
  *
- * Lead times, routes and documents restate NitricAcidCountry.tsx (same trucks,
- * same lanes), except origin: caustic grades may be imported, so the page
+ * Lead times (2–5 business days to every GCC destination, owner 2026-11-27) and
+ * documents restate NitricAcidCountry.tsx, except origin: caustic grades may be imported, so the page
  * promises a GCC Certificate of Origin only for GCC-made product (fact-check
  * 2026-11-09). Grades, strengths and packs restate the caustic product JSON
  * (water-treatment + food-beverage); where the hub disagreed with the product
@@ -41,7 +43,6 @@ type CountryData = {
   description: string;
   intro: string;
   leadTime: string;
-  route: string;
   points: { place: string; time: string }[];
   zones: string[];
   industries: string[];
@@ -57,16 +58,15 @@ const COUNTRIES: Record<CausticCountryKey, CountryData> = {
     inName: 'the UAE',
     title: 'Caustic Soda Supplier UAE | NaOH Flakes & Liquid from Oman',
     description:
-      'Caustic soda flakes 98–99%, prills and liquid 32–50% for Abu Dhabi, Dubai, Sharjah & Fujairah from Muscat. Dubai 3–5 days. Food grade E524. CoA, SDS, GCC CoO.',
+      'Caustic soda flakes 98–99%, prills and liquid 32–50% for Abu Dhabi, Dubai, Sharjah & Fujairah from Muscat in 2–5 business days. Food grade E524. CoA, SDS.',
     intro:
-      'Global Chemicals LLC supplies caustic soda (sodium hydroxide, NaOH) to buyers across the United Arab Emirates from stock in Muscat: flakes and prills for plants that dissolve their own solution, liquid 32–50% for continuous dosing, in technical and food grade (E524). The east coast is the same or next day by road, and Abu Dhabi, Dubai and Sharjah three to five business days.',
-    leadTime: 'Fujairah same or next day · Abu Dhabi, Dubai, Sharjah 3–5 business days',
-    route: 'By road from Muscat, mainly through the Al Wajajah–Hatta crossing, and cleared at the UAE border under GCC customs procedures.',
+      'Global Chemicals LLC supplies caustic soda (sodium hydroxide, NaOH) to buyers across the United Arab Emirates from stock in Muscat: flakes and prills for plants that dissolve their own solution, liquid 32–50% for continuous dosing, in technical and food grade (E524). Our own logistics network delivers to every emirate within 2–5 business days.',
+    leadTime: 'All emirates 2–5 business days',
     points: [
-      { place: 'Fujairah & east coast', time: 'same or next day by road' },
-      { place: 'Dubai & Sharjah', time: '3–5 business days' },
-      { place: 'Abu Dhabi & ICAD', time: '3–5 business days' },
-      { place: 'Ras Al Khaimah & northern emirates', time: '3–5 business days' },
+      { place: 'Fujairah & east coast', time: '2–5 business days' },
+      { place: 'Dubai & Sharjah', time: '2–5 business days' },
+      { place: 'Abu Dhabi & ICAD', time: '2–5 business days' },
+      { place: 'Ras Al Khaimah & northern emirates', time: '2–5 business days' },
     ],
     zones: ['KEZAD (incl. ICAD)', 'JAFZA', 'Dubai Industrial City', 'Sharjah SAIF Zone', 'Fujairah Free Zone', 'RAKEZ'],
     industries: [
@@ -77,17 +77,17 @@ const COUNTRIES: Record<CausticCountryKey, CountryData> = {
       'Facility management and tank-cleaning contractors — heavy-duty degreasing',
     ],
     documents:
-      'Each load travels with a Certificate of Analysis, a GHS Safety Data Sheet in English and Arabic, an HS-coded commercial invoice and the origin documents for the grade (a GCC Certificate of Origin for GCC-made product). For free-zone delivery, send the zone and company licence details and the gate paperwork is prepared before dispatch.',
+      'Each load travels with a Certificate of Analysis, a GHS Safety Data Sheet in English (Arabic on request), an HS-coded commercial invoice and the origin documents for the grade (a GCC Certificate of Origin for GCC-made product). For free-zone delivery, send the zone and company licence details and the gate paperwork is prepared before dispatch.',
     faqs: [
       {
         question: 'How fast can you deliver caustic soda to Dubai or Abu Dhabi?',
         answer:
-          'Dubai, Sharjah and Abu Dhabi are three to five business days from Muscat on scheduled departures, with a dedicated truck quoted for urgent loads. Fujairah and the east coast are the same or next day by road.',
+          'Within 2–5 business days from Muscat to Dubai, Sharjah, Abu Dhabi, Fujairah and the northern emirates, delivered through our own logistics network.',
       },
       {
         question: 'Do you supply caustic soda flakes in 25 kg bags to UAE soap and detergent makers?',
         answer:
-          'Yes. Flakes (98–99% NaOH) ship in 25 kg bags and 1,000 kg big bags, and prills (99%) in 25 kg bags and 500 kg big bags. Soap makers use them for saponification and detergent makers to neutralise LABSA; a mixed load with other raw materials can travel on the same truck.',
+          'Yes. Flakes (98–99% NaOH) ship in 25 kg bags and 1,000 kg big bags, and prills (99%) in 25 kg bags and 500 kg big bags. Soap makers use them for saponification and detergent makers to neutralise LABSA; a mixed load with other compatible raw materials can travel on the same truck, segregated as the Safety Data Sheets require.',
       },
       {
         question: 'Is there customs duty on caustic soda shipped from Oman to the UAE?',
@@ -112,15 +112,14 @@ const COUNTRIES: Record<CausticCountryKey, CountryData> = {
     inName: 'Saudi Arabia',
     title: 'Caustic Soda Supplier Saudi Arabia | NaOH from Oman',
     description:
-      'Caustic soda flakes, prills and liquid 32–50% for Dammam, Jubail & Riyadh from Muscat: Eastern Province 4–6 days by road. Food grade E524. CoA, SDS, GCC CoO.',
+      'Caustic soda flakes, prills and liquid 32–50% for Dammam, Jubail & Riyadh from Muscat in 2–5 business days. Food grade E524. CoA, SDS, GCC CoO.',
     intro:
-      'Global Chemicals LLC exports caustic soda (sodium hydroxide, NaOH) to Saudi Arabia from stock in Muscat: flakes, prills and packed liquid in technical and food grade (E524). The Eastern Province is four to six business days by road and Riyadh five to seven. Saudi Arabia produces its own caustic soda; we serve buyers who want a second GCC source, packed forms, food grade, or caustic on the same truck as their other chemicals.',
-    leadTime: 'Dammam & Jubail 4–6 business days · Riyadh 5–7',
-    route: 'By road from Muscat for the Eastern Province and Riyadh; Jeddah and Yanbu by sea from Sohar Port, with transit quoted per sailing.',
+      'Global Chemicals LLC exports caustic soda (sodium hydroxide, NaOH) to Saudi Arabia from stock in Muscat: flakes, prills and packed liquid in technical and food grade (E524). Our own logistics network delivers to the Eastern Province, Riyadh and Jeddah within 2–5 business days. Saudi Arabia produces its own caustic soda; we serve buyers who want a second GCC source, packed forms, food grade, or caustic on the same truck as their other compatible chemicals, segregated as the Safety Data Sheets require.',
+    leadTime: 'Dammam, Jubail, Riyadh & Jeddah 2–5 business days',
     points: [
-      { place: 'Dammam, Khobar & Jubail', time: '4–6 business days by road' },
-      { place: 'Riyadh', time: '5–7 business days by road' },
-      { place: 'Jeddah & Yanbu', time: 'by sea via Sohar Port, quoted per sailing' },
+      { place: 'Dammam, Khobar & Jubail', time: '2–5 business days' },
+      { place: 'Riyadh', time: '2–5 business days' },
+      { place: 'Jeddah & Yanbu', time: '2–5 business days' },
     ],
     zones: ['Jubail Industrial City', 'Dammam 2nd & 3rd Industrial Cities', 'Riyadh 2nd Industrial City', 'Al Kharj', 'Jeddah Industrial City', 'Yanbu Industrial City'],
     industries: [
@@ -131,17 +130,17 @@ const COUNTRIES: Record<CausticCountryKey, CountryData> = {
       'Metal finishing and aluminium plants — etching and degreasing',
     ],
     documents:
-      'Each consignment carries a Certificate of Analysis, a GHS Safety Data Sheet in English and Arabic, an HS-coded commercial invoice and the origin documents for the grade (a GCC Certificate of Origin for GCC-made product), and we support the conformity documentation your importer files. Tell us the end use and the consignee details when you enquire.',
+      'Each consignment carries a Certificate of Analysis, a GHS Safety Data Sheet in English (Arabic on request), an HS-coded commercial invoice and the origin documents for the grade (a GCC Certificate of Origin for GCC-made product), and we support the conformity documentation your importer files. Tell us the end use and the consignee details when you enquire.',
     faqs: [
       {
         question: 'How long does caustic soda take from Oman to Dammam or Riyadh?',
         answer:
-          'Dammam, Khobar and Jubail are four to six business days by road from Muscat, and Riyadh five to seven. Jeddah and Yanbu are served by sea from Sohar Port, with the transit time quoted for each sailing.',
+          'Within 2–5 business days from Muscat to Dammam, Khobar, Jubail, Riyadh, Jeddah and Yanbu, delivered through our own logistics network.',
       },
       {
         question: 'Saudi Arabia makes its own caustic soda. Why buy from Oman?',
         answer:
-          'Saudi producers supply caustic soda in liquid and solid form, mostly to large contract buyers. We give plants a second GCC source: flakes and prills in 25 kg bags, packed liquid in jerricans, drums and IBCs, food grade (E524) with batch certificates, and mixed loads that put caustic on the same truck as acids, hypochlorite or other raw materials.',
+          'Saudi producers supply caustic soda in liquid and solid form, mostly to large contract buyers. We give plants a second GCC source: flakes and prills in 25 kg bags, packed liquid in jerricans, drums and IBCs, food grade (E524) with batch certificates, and mixed loads that put caustic on the same truck as other compatible raw materials, kept apart from acids as the Safety Data Sheets require.',
       },
       {
         question: 'Do I need a Saudi agent to import caustic soda from Oman?',
@@ -168,7 +167,7 @@ const COMMON_FAQS = (inName: string) => [
   {
     question: `How is caustic soda transported to ${inName}?`,
     answer:
-      'Solid caustic (flakes, prills) is UN 1823 and caustic solution UN 1824, both Class 8 (corrosive), packing group as stated on the Safety Data Sheet. Bags travel sealed and dry, because caustic absorbs moisture and carbon dioxide from air; liquid travels in UN-approved HDPE jerricans, drums and IBCs. Caustic is kept apart from acids and from aluminium, zinc and tin, which it attacks.',
+      'Solid caustic (flakes, prills) is UN 1823 and caustic solution UN 1824, both Class 8 (corrosive), packing group II. Bags travel sealed and dry, because caustic absorbs moisture and carbon dioxide from air; liquid travels in UN-approved HDPE jerricans, drums and IBCs. Caustic is kept apart from acids and from aluminium, zinc and tin, which it attacks.',
   },
 ];
 
@@ -182,6 +181,11 @@ const PACKS = [
 const OTHER_LABEL: Record<CausticCountryKey, string> = { uae: 'the UAE', 'saudi-arabia': 'Saudi Arabia' };
 
 const CausticSodaCountry = ({ country }: { country: CausticCountryKey }) => {
+  // /ar renders a fully Arabic body (CausticSodaCountryAr.tsx, 2026-11-27); same
+  // pattern as NitricAcidCountry → NitricAcidCountryAr.
+  const { pathname } = useLocation();
+  if (pathname.startsWith('/ar/')) return <CausticSodaCountryAr country={country} />;
+  const arMeta = hubAr.hubPages[`caustic-soda-${country}` as keyof typeof hubAr.hubPages];
   const c = COUNTRIES[country];
   const url = `https://gcoman.com/chemical-supplier/caustic-soda-${country}`;
   const faqs = [...c.faqs, ...COMMON_FAQS(c.inName)];
@@ -199,6 +203,8 @@ const CausticSodaCountry = ({ country }: { country: CausticCountryKey }) => {
         keywords={`caustic soda supplier ${c.name}, caustic soda ${c.name}, sodium hydroxide supplier ${c.name}, caustic soda flakes ${c.name}, liquid caustic soda ${c.name}, caustic soda price ${c.name}, NaOH ${c.name}`}
         ogTitle={c.title}
         ogDescription={c.description}
+        arTitle={arMeta.metaTitle}
+        arDescription={arMeta.metaDescription}
         ogUrl={url}
         canonical={url}
       />
@@ -241,7 +247,7 @@ const CausticSodaCountry = ({ country }: { country: CausticCountryKey }) => {
                 <h2 className="text-2xl font-bold text-foreground mb-3 flex items-center gap-2">
                   <Truck className="w-6 h-6 text-primary" /> How is caustic soda delivered to {c.inName}?
                 </h2>
-                <p className="text-muted-foreground mb-4">{c.route}</p>
+                <p className="text-muted-foreground mb-4">Delivered through our own logistics network across the GCC within 2–5 business days.</p>
                 <div className="overflow-x-auto rounded-lg border border-border">
                   <table className="w-full text-sm">
                     <thead className="bg-muted/50 text-left">

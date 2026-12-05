@@ -199,13 +199,13 @@ const EmployeeLeave = ({ employee, startYear }: { employee: EmployeeBalances; st
   const initials = employee.full_name.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]?.toUpperCase()).join('');
   return (
     <DialogContent className="flex h-[min(85vh,44rem)] w-[95vw] max-w-5xl flex-col gap-0 overflow-hidden rounded-xl p-0">
-      <DialogHeader className="flex-row flex-wrap items-center gap-4 space-y-0 bg-gradient-to-r from-secondary to-[hsl(220_65%_46%)] px-6 py-5 pr-14 text-left text-secondary-foreground">
-        <span aria-hidden="true" className="flex h-14 w-14 shrink-0 items-center justify-center rounded-lg bg-white/15 text-lg font-bold ring-1 ring-white/40">{initials || '?'}</span>
+      <DialogHeader className="flex-row flex-wrap items-center gap-4 space-y-0 border-b bg-card px-6 py-5 pr-14 text-left text-card-foreground">
+        <span aria-hidden="true" className="flex h-14 w-14 shrink-0 items-center justify-center rounded-lg bg-primary text-lg font-bold text-primary-foreground">{initials || '?'}</span>
         <div className="min-w-0 flex-1">
-          <DialogTitle className="truncate text-xl text-white">{employee.full_name}</DialogTitle>
-          <DialogDescription className="text-white/85">{employee.employee_code} · Leave record {year}</DialogDescription>
+          <DialogTitle className="truncate text-xl text-foreground">{employee.full_name}</DialogTitle>
+          <DialogDescription className="text-muted-foreground">{employee.employee_code} · Leave record {year}</DialogDescription>
         </div>
-        <div className="rounded-lg bg-white p-1.5 text-foreground"><YearPicker year={year} setYear={setYear} /></div>
+        <div className="rounded-lg border bg-white p-1.5 text-foreground"><YearPicker year={year} setYear={setYear} /></div>
       </DialogHeader>
       <dl className="grid grid-cols-2 gap-3 border-b bg-card px-6 py-4 sm:grid-cols-5">
         {summary.map(([name, value, tone]) => (

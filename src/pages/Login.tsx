@@ -12,7 +12,6 @@ import { Eye, EyeOff, Mail, Lock, ArrowLeft } from 'lucide-react';
 import { z } from 'zod';
 import logo from '@/assets/global-chemicals-logo.svg';
 import { supabase } from '@/integrations/supabase/client';
-import { usePortalTheme } from '@/portal/theme/usePortalTheme';
 import { destinationForUser } from '@/portal/lib/access';
 
 
@@ -52,7 +51,6 @@ const arrivedViaRecoveryLink =
   typeof window !== 'undefined' && window.location.hash.includes('type=recovery');
 
 const Login = () => {
-  usePortalTheme();
   const { toast } = useToast();
   const navigate = useNavigate();
   const [searchParams] = useSearchParams();

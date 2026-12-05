@@ -2,7 +2,7 @@
   {
     "id": "methanol-industrial",
     "title": "Methanol (Industrial Grade)",
-    "description": "Industrial methanol for solvents, fuel, and chemical manufacturing.",
+    "description": "Industrial methanol, 99.85% minimum, for formaldehyde, biodiesel, solvents and hydrate inhibition. Toxic and highly flammable: UN 1230, Class 3 (6.1), PG II.",
     "category": "alcohols",
     "image": "https://gcoman.com/images/products/liquid-ibc-tank.webp",
     "iconName": "FlaskRound",
@@ -22,44 +22,57 @@
         "methanol fuel Oman",
         "methanol supplier Muscat"
       ],
-      "longDescription": "Methanol (methyl alcohol, CH3OH, CAS 67-56-1) in industrial grade is a clear, colourless, highly flammable liquid supplied by Global Chemicals LLC at 99.85% minimum purity with water below 0.1%, boiling point 65 °C, flash point 11 °C and specific gravity 0.792, in 200 L drums, 1,000 L IBCs, ISO tanks and bulk from stock in Muscat and Rusayl Industrial Area. It is one of the highest-volume chemicals consumed in Oman, and the oilfield grade for continuous injection is listed separately under oilfield chemicals.\n\nIn oil and gas, methanol is the hydrate inhibitor injected at wellheads and along gas-gathering lines where a regenerable glycol system is impractical: it lowers the hydrate formation temperature of the gas-water mix, is not recovered, and so is dosed continuously by water rate and the required depression. In industry it is the feedstock for formaldehyde and the resins made from it, the methylating agent in MTBE and biodiesel (FAME) production, a solvent for coatings, inks and extraction, the base of windshield-washer and some antifreeze fluids, a denaturant for ethanol, a fuel and fuel additive, and a laboratory solvent in its finer grades.\n\nHandling: methanol is toxic as well as flammable. Swallowing a small quantity, and prolonged skin contact or vapour inhalation, can cause blindness and death, and its flame is nearly invisible in daylight. Store it in closed carbon-steel or stainless tanks and drums in a ventilated, bunded, shaded area away from ignition sources and oxidisers; earth and bond during transfer; use explosion-proof pumps; wear butyl or nitrile gloves, goggles and, in poorly ventilated areas, organic-vapour respiratory protection. Never store it in a container that could be mistaken for drinking water. It is transported as UN 1230, Class 3 with a toxic subsidiary hazard; our drivers and tankers carry the matching documentation.\n\nEvery delivery ships with a certificate of analysis giving purity, water content, acidity and colour, a technical data sheet and a GHS safety data sheet in English, with Arabic on request. Global Chemicals LLC is JSRS-registered and ISO 9001:2015 certified.\n\nDelivery is same day within Muscat, next day to Sohar, two to three days to Salalah and Duqm, to the interior gas plants and fields by arrangement, and by road to the UAE, Saudi Arabia, Qatar, Kuwait and Bahrain with a certificate of origin. Request a quote with the pack type, monthly volume and delivery point.",
+      "longDescription": "Methanol (methyl alcohol, CH3OH, CAS 67-56-1) in industrial grade is a clear, colourless, highly flammable and toxic liquid, supplied by Global Chemicals LLC at 99.85% minimum purity with water at 0.1% maximum. Typical properties: boiling point 64.7 °C, flash point about 11 °C (closed cup), density 0.792 kg/L at 20 °C, fully miscible with water. It is packed in 200 L drums and 1,000 L IBCs; ISO tanks and bulk deliveries are by arrangement, so ask with your quote. The oilfield grade for continuous hydrate-inhibitor injection is listed separately under oilfield chemicals.\n\nUses. Methanol is the feedstock for formaldehyde and the urea-, phenol- and melamine-formaldehyde resins made from it, and the methylating agent in biodiesel (FAME) transesterification and MTBE and TAME synthesis. It is a solvent for coatings, inks, resins and extraction, the base of windscreen-washer and some antifreeze fluids, a denaturant for industrial ethanol, and a fuel and fuel additive. In gas production it is the hydrate inhibitor used where a regenerable glycol system is impractical: it lowers the hydrate formation temperature, is not recovered, and is dosed by the water rate and the depression required.\n\nWeights for planning. At 0.792 kg/L, 200 L of methanol weighs about 158 kg and a full 1,000 L IBC about 792 kg; 1,000 kg is about 1,263 L.\n\nHazards. Methanol is classified Flam. Liq. 2 (H225), Acute Tox. 3 by swallowing, skin contact and inhalation (H301, H311, H331) and STOT SE 1 (H370: causes damage to organs, chiefly the optic nerve and central nervous system). A small swallowed quantity can cause blindness or death, and symptoms can be delayed by many hours. The vapour is flammable in air at about 6–36% by volume, and methanol burns with a flame that is almost invisible in daylight. It travels as UN 1230, Class 3 with subsidiary hazard 6.1, packing group II.\n\nHandling and storage. Keep it in closed carbon-steel or stainless-steel tanks and drums in a ventilated, bunded, shaded area away from ignition sources and oxidisers. Earth and bond during transfer, use explosion-proof pumps, and wear butyl-rubber gloves, goggles and, where ventilation is poor, respiratory protection. Never decant methanol into a bottle that could be mistaken for drinking water, and never use it in place of ethanol in anything people eat, drink or put on their skin.\n\nEvery lot ships with a certificate of analysis and a GHS safety data sheet. We deliver across the GCC in 2–5 business days through our own logistics network. Ask for a quote with the pack type, quantity and delivery point.",
       "applications": [
-        "Formaldehyde production",
-        "Biodiesel manufacturing",
+        "Formaldehyde and formaldehyde-resin production",
+        "Biodiesel (FAME) transesterification",
         "MTBE and TAME synthesis",
-        "Solvent for coatings and inks",
-        "Windshield washer fluid",
-        "Antifreeze formulation",
-        "Ethanol denaturant",
-        "Fuel blending and additive"
+        "Solvent for coatings, inks, resins and extraction",
+        "Windscreen-washer and antifreeze fluids",
+        "Denaturant for industrial ethanol",
+        "Gas hydrate inhibition in pipelines and gathering lines",
+        "Fuel and fuel-additive blending"
       ],
       "technicalSpecs": [
         "Purity: 99.85% minimum (industrial grade)",
-        "Appearance: Clear, colorless liquid",
-        "Boiling point: 65°C",
-        "Flash point: 11°C (highly flammable)",
-        "Specific gravity: 0.792",
-        "Water content: <0.1%",
-        "Toxic - handle with care",
-        "Available in 200 L drums, IBCs, ISO tanks, bulk"
+        "Water content: 0.1% maximum",
+        "Appearance: clear, colourless liquid, miscible with water",
+        "Density: 0.792 kg/L at 20 °C (typical)",
+        "Boiling point: 64.7 °C; flash point: about 11 °C closed cup (typical)",
+        "Flammable limits in air: about 6–36% by volume (typical)",
+        "Hazard: H225, H301, H311, H331, H370 — UN 1230, Class 3 (6.1), PG II",
+        "Packaging: 200 L drums and 1,000 L IBCs; ISO tank or bulk: ask with your quote"
       ],
       "faqs": [
         {
-          "question": "What is industrial methanol used for in Oman?",
-          "answer": "Industrial methanol (methyl alcohol, CH₃OH, CAS 67-56-1) is one of the highest-volume industrial chemicals in Oman's oilfield and process sector. Its primary uses are: hydrate inhibition in oil and gas pipelines (injected at wellheads and into subsea lines to prevent gas hydrate blockages), where oil and gas operators in Oman consume large volumes; solvent applications in paints, coatings, adhesives, and chemical synthesis; biodiesel production (methanol is the feedstock for transesterification of vegetable oil or waste fat to produce fatty acid methyl esters); formaldehyde production (a major downstream use globally, producing resins for MDF, plywood, and foam insulation); and as a fuel in industrial burners and fuel cells. Industrial methanol is highly toxic (10 mL can cause blindness, 30 mL can be fatal) and is distinguished from ethanol by the addition of denaturants in fuel ethanol — methanol has no safe consumption use. Global Chemicals LLC supplies ASTM Grade A technical methanol in bulk and IBC for Oman industrial applications."
+          "question": "How much does a drum of methanol weigh?",
+          "answer": "Methanol has a density of about 0.792 kg/L at 20 °C, so 200 L weighs about 158 kg net and a full 1,000 L IBC about 792 kg. To turn a weight into a volume, divide by the density: 1,000 kg of methanol is about 1,263 L. The density falls by roughly 0.12% for each °C the liquid warms, so the same mass takes up slightly more volume on a hot day; plan tank space and order quantities by weight."
         },
         {
-          "question": "How is methanol transported and stored safely in Oman?",
-          "answer": "Methanol is classified as a flammable liquid (flash point 11°C, UN 1230, IMDG Class 3, Packing Group II) and toxic substance (Category 3 acute oral toxicity) requiring careful transportation and storage. In Oman, methanol transport by road tanker must comply with HAZMAT regulations under Oman's Royal Oman Police transport licensing requirements and ADR/GHS standards. Storage tanks must be grounded and bonded to prevent static electricity ignition, maintained at ambient temperature away from heat sources, equipped with flame arrestors on vent lines, and labeled with UN 1230 hazard placards. Secondary containment (bunded enclosure holding 110% of the largest tank volume) is standard good practice for flammable-liquid storage in Oman. Personnel handling methanol must wear chemical-resistant gloves (butyl rubber), splash goggles, and lab coat; prolonged skin contact can cause dermatitis and dermal absorption. Emergency eyewash and shower stations are required within 10 seconds of any methanol handling area. Global Chemicals LLC provides methanol SDS and storage design guidance for Oman industrial customers."
+          "question": "What is the flash point of methanol, and what does it mean for storage?",
+          "answer": "About 11 °C (closed cup, typical), far below Omani ambient temperatures, so an open drum or a spill always gives off vapour that can ignite. Methanol is Flam. Liq. 2 (H225) and travels as UN 1230, Class 3 (6.1), packing group II. Its vapour is flammable in air at about 6–36% by volume, and it burns with a pale flame that is hard to see in daylight. Earth and bond drums during transfer, use explosion-proof pumps, keep ignition sources out of the area, and fight fires with alcohol-resistant foam, dry powder or CO2, using water spray to cool containers."
+        },
+        {
+          "question": "Why is methanol classed as toxic?",
+          "answer": "Methanol is Acute Tox. 3 by swallowing, skin contact and inhalation (H301, H311, H331) and STOT SE 1 (H370). The body converts it to formaldehyde and formic acid, which damage the optic nerve and central nervous system; a small swallowed quantity can cause blindness or death, and symptoms are often delayed by 12–24 hours. Treat any suspected swallowing as a medical emergency even if the person feels well, and tell the doctor it was methanol. Prolonged skin contact and high vapour levels are also dangerous, which is why it carries the 6.1 toxic subsidiary hazard in transport."
+        },
+        {
+          "question": "Methanol or ethanol: what is the difference for an industrial buyer?",
+          "answer": "They look alike and have similar physical properties (typical values): methanol has a density of 0.792 kg/L, boiling point 64.7 °C and flash point about 11 °C; ethanol 0.789 kg/L, 78.3 °C and about 13 °C. Both are UN Class 3, packing group II. The difference is toxicity: methanol is toxic by every route (H301, H311, H331, H370) and travels with a 6.1 subsidiary hazard, while ethanol is classified only as flammable and eye-irritating (H225, H319). Methanol is the cheaper solvent and chemical feedstock; it must never replace ethanol in sanitisers, cosmetics, flavours, pharmaceuticals or anything people consume."
+        },
+        {
+          "question": "How much methanol does biodiesel production need?",
+          "answer": "Transesterification needs 3 moles of methanol per mole of triglyceride, but plants typically run a 6:1 molar ratio to drive the reaction to completion and recover the excess. With an oil of about 880 g/mol, 6 × 32.04 = 192 g of methanol per 880 g of oil, about 22% of the oil weight. For 1,000 kg of oil that is about 218 kg of methanol, or about 275 L at 0.792 kg/L. Keep water low (this grade is 0.1% maximum), because water with an alkaline catalyst forms soap and lowers yield."
         }
       ],
-      "wikiUrl": "https://en.wikipedia.org/wiki/Methanol"
+      "wikiUrl": "https://en.wikipedia.org/wiki/Methanol",
+      "seoDescription": "Industrial methanol 99.85% (CAS 67-56-1) for Oman and the GCC: 200 L drums and IBCs, density 0.792, flash point 11 °C, UN 1230. CoA and SDS."
     }
   },
   {
     "id": "ethanol-industrial",
     "title": "Ethanol (Industrial/Denatured)",
-    "description": "Industrial and denatured ethanol for solvents, fuel, and manufacturing.",
+    "description": "Industrial ethanol, 95% and 99.5%, denatured with methanol or isopropanol, for solvents, cleaning, inks and synthesis. Highly flammable: UN 1170, Class 3, PG II.",
     "category": "alcohols",
     "image": "https://gcoman.com/images/products/liquid-ibc-tank.webp",
     "iconName": "FlaskRound",
@@ -79,38 +92,51 @@
         "industrial alcohol Sohar",
         "ethyl alcohol Muscat"
       ],
-      "longDescription": "Industrial ethanol (ethyl alcohol, C2H5OH, CAS 64-17-5) is supplied by Global Chemicals LLC in two strengths, 95% (the rectified azeotrope) and 99.5% anhydrous, denatured with methanol or isopropanol so it is excise-compliant and unfit for drinking, in 200 L drums, 1,000 L IBCs, ISO tanks and bulk from stock in Muscat and Rusayl Industrial Area. It is a clear, colourless, bio-based liquid with a boiling point of 78 °C, flash point 13 °C and specific gravity 0.789 (anhydrous; about 0.81 for the 95% grade). The 70% sanitiser grade for food plants and laboratories is a separate product.\n\nWhich strength to order. The 95% grade is the general-purpose solvent and cleaner: it dissolves resins, shellac, dyes and essential oils, cleans electronics, optics and pharmaceutical equipment, and is the carrier in perfumes, colognes, body sprays, aftershaves and alcohol-based cosmetics made in Oman's industrial zones. The anhydrous 99.5% grade is for duties that cannot tolerate water: gasoline blending, water-sensitive synthesis and extraction, inks, adhesives and coatings where water would cloud the film or slow the cure, and as the intermediate for ethyl acetate, ethyl esters, acetaldehyde and diethyl ether. Ethanol is miscible with water and most organic solvents, evaporates cleanly and leaves no residue, and as a renewable alcohol it replaces petroleum solvents in formulations that market a bio-based content.\n\nThe denaturant matters for the application: methanol-denatured grades suit fuel and industrial duty; isopropanol-denatured grades are the usual choice for cosmetics and cleaning. State the end use when ordering and we supply the matching denaturant specification and the documentation customs and excise require.\n\nHandling: ethanol is highly flammable (UN 1170, Class 3) with a flash point well below room temperature. Store drums closed, cool and bunded away from ignition sources and oxidisers, earth containers during transfer, and use explosion-proof pumps; the vapour is heavier than air. It is low in toxicity in use but dries skin, so wear nitrile gloves and goggles; denatured ethanol must never be ingested. Every delivery ships with a certificate of analysis giving strength, water, denaturant and colour, a technical data sheet and a GHS safety data sheet.\n\nDelivery is same day within Muscat and Rusayl, next day to Sohar, two to three days to Salalah and Duqm, and by road across the GCC with a certificate of origin. Request a quote with the strength, denaturant, pack type and monthly volume.",
+      "longDescription": "Industrial ethanol (ethyl alcohol, C2H5OH, CAS 64-17-5) is supplied by Global Chemicals LLC in two strengths, 95% and 99.5% (anhydrous), denatured with methanol or isopropanol so that it is unfit to drink. It is a clear, colourless liquid, miscible with water and most organic solvents, that evaporates cleanly. Typical properties of the pure alcohol: boiling point 78.3 °C, flash point about 13 °C (closed cup), density 0.789 kg/L at 20 °C; the 95% grade is about 0.81 kg/L. It is packed in 200 L drums and 1,000 L IBCs; ISO tanks and bulk are by arrangement, so ask with your quote. The 70% sanitiser grade is a separate product.\n\nWhich strength. The 95% grade sits below the ethanol–water azeotrope (about 95.6% by mass, about 97% by volume), the limit of plain distillation, and is the general-purpose solvent and cleaner: it dissolves resins, shellac, dyes and essential oils and cleans electronics, optics and process equipment. The 99.5% grade is for duties that cannot tolerate water: water-sensitive synthesis and extraction, inks, adhesives and coatings where water would cloud the film or slow the cure, fuel blending, and as an intermediate for ethyl acetate and other esters.\n\nWhich denaturant. The denaturant decides where the ethanol may go. Methanol-denatured grades suit solvent, cleaning, fuel and industrial duty, but not hand sanitisers, cosmetics, perfumes, pharmaceuticals or anything that touches food or skin, because methanol is toxic through the skin and by inhalation; for those uses ask for an isopropanol-denatured grade or the denaturant your formulation and regulator specify.\n\nHazards and handling. Ethanol is Flam. Liq. 2 (H225) and Eye Irrit. 2 (H319), and travels as UN 1170, Class 3, packing group II. A denatured lot follows the classification on its own safety data sheet, which can add methanol's toxicity hazards when methanol is the denaturant. The vapour is heavier than air and flammable at about 3.3–19% by volume. Store drums closed, shaded and bunded away from ignition sources and oxidisers, earth and bond during transfer, use explosion-proof pumps, and wear nitrile gloves and goggles. Denatured ethanol must never be drunk.\n\nEvery lot ships with a certificate of analysis giving strength, water and denaturant, and a GHS safety data sheet. We deliver across the GCC in 2–5 business days through our own logistics network. Ask for a quote with the strength, denaturant, end use, pack type and quantity.",
       "applications": [
-        "Gasoline blending (E10, E85 fuel)",
-        "Solvent for paints and coatings",
-        "Pharmaceutical extraction and synthesis",
-        "Hand sanitizer and disinfectant production",
-        "Perfume and cosmetic manufacture",
-        "Industrial cleaning formulations",
-        "Ink and adhesive production",
-        "Chemical synthesis intermediate"
+        "Solvent for paints, coatings, inks and adhesives",
+        "Industrial and process-equipment cleaning",
+        "Electronics and optics cleaning",
+        "Dissolving resins, shellac, dyes and essential oils",
+        "Water-sensitive synthesis and extraction (99.5%)",
+        "Intermediate for ethyl acetate and other esters",
+        "Fuel and fuel-additive blending (99.5%)",
+        "Sanitiser and cosmetic manufacture (non-methanol denaturant only)"
       ],
       "technicalSpecs": [
-        "Concentration: 95% or 99.5% (industrial)",
-        "Denatured with: Methanol, IPA (excise compliance)",
-        "Appearance: Clear, colorless liquid",
-        "Boiling point: 78°C",
-        "Flash point: 13°C (flammable)",
-        "Specific gravity: 0.789 (99.5%); approx. 0.81 (95%)",
-        "Renewable, bio-based alcohol",
-        "Available in IBCs, ISO tanks, bulk"
+        "Concentration: 95% or 99.5% (anhydrous), industrial grade",
+        "Denaturant: methanol or isopropanol, stated on the CoA",
+        "Appearance: clear, colourless liquid, miscible with water",
+        "Density at 20 °C: 0.789 kg/L (pure ethanol); about 0.81 kg/L (95%) (typical)",
+        "Boiling point: 78.3 °C; flash point: about 13 °C closed cup (typical)",
+        "Flammable limits in air: about 3.3–19% by volume (typical)",
+        "Hazard: H225, H319 — UN 1170, Class 3, PG II (denatured lot: see its SDS)",
+        "Packaging: 200 L drums and 1,000 L IBCs; ISO tank or bulk: ask with your quote"
       ],
       "faqs": [
         {
-          "question": "What is industrial ethanol and what are its key differences from beverage ethanol?",
-          "answer": "Industrial ethanol (ethyl alcohol, CAS 64-17-5) is ethanol produced for non-beverage purposes, typically from petrochemical routes (ethylene hydration) or fermentation, and rendered undrinkable by addition of denaturants (methanol, isopropanol, bitrex, or other bittering agents) to prevent excise duty evasion. In Oman and GCC countries where alcohol regulation is strict, denatured ethanol is supplied for industrial use only, subject to the applicable import and end-use controls. Industrial ethanol applications in Oman include: pharmaceutical and cosmetic solvent (sanitisers, skin preparations, fragrance extraction), surface cleaning and disinfection (70% ethanol solutions for general surface disinfection), solvent for adhesives, inks, and coatings, chemical intermediate, and fuel blending. Industrial ethanol must not be used for human consumption — denaturants are toxic and can cause serious harm. Denatured ethanol import and use in Oman must comply with Ministry of Commerce regulations. Global Chemicals LLC supplies industrial denatured ethanol with appropriate documentation for Oman industrial use."
+          "question": "What is the difference between denatured and undenatured ethanol?",
+          "answer": "Chemically the ethanol is the same. Denatured ethanol has a substance added, usually methanol or isopropanol, sometimes with a bittering agent, so that it cannot be drunk; it is sold as an industrial solvent and raw material. Undenatured ethanol is pure alcohol and is controlled in most countries. The denaturant matters for the end use: methanol-denatured ethanol is for solvent, cleaning and fuel duty only, never for sanitisers, cosmetics, pharmaceuticals or food contact."
         },
         {
-          "question": "What grade and pack sizes of Ethanol (Industrial/Denatured) are available in Oman?",
-          "answer": "Global Chemicals LLC supplies Ethanol (Industrial/Denatured) in Oman — Concentration: 95% or 99.5% (industrial) — available in IBCs, ISO tanks, bulk, with same-day delivery in Muscat, next-day dispatch to Sohar, two to three days to Salalah, and export across the GCC. Contact us for current pricing and a Certificate of Analysis."
+          "question": "How much does a drum of industrial ethanol weigh?",
+          "answer": "Use the density of the grade (typical values at 20 °C). The 99.5% grade is about 0.79 kg/L, so 200 L weighs about 158 kg and a full 1,000 L IBC about 790 kg; 1,000 kg is about 1,266 L. The 95% grade is about 0.81 kg/L, so 200 L weighs about 162 kg and an IBC about 810 kg. Like all alcohols it expands as it warms, so order and plan tank space by weight."
+        },
+        {
+          "question": "What is the flash point of ethanol, and does dilution make it safe?",
+          "answer": "Pure ethanol flashes at about 13 °C (closed cup, typical), so it is Flam. Liq. 2 (H225) and travels as UN 1170, Class 3, packing group II. Dilution raises the flash point only slowly: typical values are about 21 °C for a 70% solution and about 24 °C for 50%, both below Omani ambient temperatures, so sanitiser-strength mixtures still need flammable-liquid storage, earthing during transfer and no ignition sources. The vapour is heavier than air and can travel along the floor to a spark."
+        },
+        {
+          "question": "Can I use this ethanol to make hand sanitiser?",
+          "answer": "Only an isopropanol-denatured (or otherwise approved) grade, never a methanol-denatured one, because methanol is absorbed through the skin and is toxic. The WHO formulation uses 80% v/v ethanol. Assuming 95% v/v ethanol, 100 L of 80% needs 100 × 80 ÷ 95 = about 84.2 L of the 95% grade, with the WHO quantities of glycerol and hydrogen peroxide, made up to 100 L with water; the mixture contracts, so make up to volume rather than adding a fixed amount of water. Check the strength basis on the CoA and your local registration rules for sanitiser products."
+        },
+        {
+          "question": "Should I order 95% or 99.5% ethanol?",
+          "answer": "Order 95% for general solvent and cleaning work, where a few percent of water does no harm. Order 99.5% where water is a problem: water-sensitive reactions and extractions, fuel blending, and coatings or inks where water would cloud the film. At 95% v/v, 1,000 L carries about 60 kg of water (ethanol and water contract on mixing, so it is more than the 50 L the label suggests), against about 5 kg in the 99.5% grade. State the end use with your enquiry so the strength and denaturant can be matched."
         }
       ],
-      "wikiUrl": "https://en.wikipedia.org/wiki/Ethanol"
+      "wikiUrl": "https://en.wikipedia.org/wiki/Ethanol",
+      "seoDescription": "Industrial denatured ethanol 95% and 99.5% (CAS 64-17-5) for Oman and the GCC: density, flash point 13 °C, drum weights, UN 1170. CoA and SDS."
     }
   },
   {
@@ -141,7 +167,7 @@
         "isopropyl alcohol supplier in Qatar",
         "isopropyl alcohol price in Oman"
       ],
-      "longDescription": "Isopropanol (isopropyl alcohol, IPA, 2-propanol, C3H7OH, CAS 67-63-0) is a clear, colourless, fast-evaporating alcohol supplied by Global Chemicals LLC in 99% anhydrous and 70% aqueous grades, boiling point 82 °C, flash point 12 °C and specific gravity 0.786 (figures for the 99% grade), in 200 L drums, 1,000 L IBCs and bulk from stock in Muscat and Rusayl Industrial Area.\n\nWhich grade. The 99% grade is the cleaning and process solvent: it dissolves oils, flux, fingerprints and light greases, evaporates in seconds and leaves no residue, which is why electronics assemblers clean printed circuit boards and connectors with it, printers clean rollers and blankets, optical and precision workshops clean lenses and parts, and pharmaceutical and cosmetic plants use it for extraction, as a formulation solvent and for equipment wipe-down. It is also a drying agent that displaces water from parts, a coupling solvent in coatings and inks, the base of windshield-washer and de-icing fluids, and a carrier in aerosols. The 70% grade is the disinfectant: that dilution penetrates microbial cell walls better than pure alcohol and evaporates slowly enough to act, so it is the standard for hand sanitiser, surface disinfection in clinics, laboratories and food plants, and sanitising pumps, probes and tools. Both grades are miscible with water and most solvents.\n\nHandling: isopropanol is highly flammable (UN 1219, Class 3), with a flash point below any Omani room temperature, and its vapour is heavier than air. Store drums closed, cool and bunded in a ventilated area away from ignition sources and oxidisers; earth and bond during transfer; use explosion-proof pumps; keep static in mind when wiping plastics. It defats skin and irritates eyes and, in high vapour concentrations, the airways; wear nitrile gloves and goggles and keep exposure within the workplace limit. Every delivery carries a certificate of analysis giving purity, water content and colour, a technical data sheet and a GHS safety data sheet. Reagent and HPLC grades are listed under laboratory chemicals.\n\nDelivery is same day within Muscat and Rusayl, next day to Sohar, two to three days to Salalah and Duqm, and by road to the UAE, Saudi Arabia, Qatar, Kuwait and Bahrain. Request a quote with the grade, pack type and monthly volume.",
+      "longDescription": "Isopropanol (isopropyl alcohol, IPA, 2-propanol, C3H7OH, CAS 67-63-0) is a clear, colourless, fast-evaporating alcohol supplied by Global Chemicals LLC in 99% anhydrous and 70% aqueous grades, boiling point 82 °C, flash point 12 °C and specific gravity 0.786 (figures for the 99% grade), in 200 L drums, 1,000 L IBCs and bulk from stock in Muscat and Rusayl Industrial Area.\n\nWhich grade. The 99% grade is the cleaning and process solvent: it dissolves oils, flux, fingerprints and light greases, evaporates in seconds and leaves no residue, which is why electronics assemblers clean printed circuit boards and connectors with it, printers clean rollers and blankets, optical and precision workshops clean lenses and parts, and pharmaceutical and cosmetic plants use it for extraction, as a formulation solvent and for equipment wipe-down. It is also a drying agent that displaces water from parts, a coupling solvent in coatings and inks, the base of windshield-washer and de-icing fluids, and a carrier in aerosols. The 70% grade is the disinfectant: that dilution penetrates microbial cell walls better than pure alcohol and evaporates slowly enough to act, so it is the standard for hand sanitiser, surface disinfection in clinics, laboratories and food plants, and sanitising pumps, probes and tools. Both grades are miscible with water and most solvents.\n\nHandling: isopropanol is highly flammable (UN 1219, Class 3), with a flash point below any Omani room temperature, and its vapour is heavier than air. Store drums closed, cool and bunded in a ventilated area away from ignition sources and oxidisers; earth and bond during transfer; use explosion-proof pumps; keep static in mind when wiping plastics. It defats skin and irritates eyes and, in high vapour concentrations, the airways; wear nitrile gloves and goggles and keep exposure within the workplace limit. Every delivery carries a certificate of analysis giving purity, water content and colour, a technical data sheet and a GHS safety data sheet. Reagent and HPLC grades are listed under laboratory chemicals.\n\nDelivery is same day within Muscat and Rusayl, next day to Sohar, two to three days to Salalah and Duqm, and to the UAE, Saudi Arabia, Qatar, Kuwait and Bahrain within 2–5 business days through our own logistics network. Request a quote with the grade, pack type and monthly volume.",
       "applications": [
         "Electronics and PCB cleaning",
         "Industrial disinfection and sanitization",
@@ -177,7 +203,7 @@
         },
         {
           "question": "Do you supply IPA to the UAE, Qatar and Saudi Arabia?",
-          "answer": "Yes. Isopropyl alcohol travels as a Class 3 flammable liquid (UN 1219) by road under ADR from Muscat to the UAE, Saudi Arabia, Qatar, Kuwait and Bahrain, with the safety data sheet and certificate of analysis."
+          "answer": "Yes. Isopropyl alcohol travels as a Class 3 flammable liquid (UN 1219) under ADR from Muscat to the UAE, Saudi Arabia, Qatar, Kuwait and Bahrain within 2–5 business days through our own logistics network, with the safety data sheet and certificate of analysis."
         },
         {
           "question": "Is isopropanol the same as isopropyl alcohol and IPA?",
@@ -186,7 +212,7 @@
       ],
       "wikiUrl": "https://en.wikipedia.org/wiki/Isopropanol",
       "seoTitle": "Isopropyl Alcohol (IPA 99%) — Bulk Industrial Supplier Oman",
-      "seoDescription": "IPA 99% for electronics cleaning, disinfectant production and coatings — 5 L to 200 L drums and IBC with CoA. Same-day Muscat, GCC delivery 2–7 days."
+      "seoDescription": "IPA 99% for electronics cleaning, disinfectant production and coatings — 5 L to 200 L drums and IBC with CoA. Same-day Muscat, GCC 2–5 business days."
     }
   },
   {
@@ -216,7 +242,7 @@
         "n-butanol distributor GCC",
         "butanol drums UAE"
       ],
-      "longDescription": "n-Butanol (1-butanol, n-butyl alcohol, C4H9OH, CAS 71-36-3) is a clear, colourless four-carbon alcohol supplied by Global Chemicals LLC at 99.5% minimum purity, boiling point 118 °C, flash point 29 °C and specific gravity 0.810, in 200 L drums, 1,000 L IBCs and bulk from stock in Muscat and Rusayl Industrial Area. It evaporates far more slowly than ethanol or isopropanol and dissolves resins, oils and dyes strongly, which is the combination the coatings trade wants.\n\nIn paints and coatings it is the latent and tail solvent: it keeps nitrocellulose lacquers, amino and alkyd enamels and epoxy and urethane systems open long enough to flow and level, prevents blushing in humid Omani air, and improves the compatibility of resin blends. It is the alcohol in butyl acetate, the standard lacquer solvent, and in butyl acrylate, the monomer of acrylic emulsions and adhesives; it reacts with ethylene oxide to give butyl glycol ethers; and it is the alcohol half of dibutyl phthalate and other plasticisers. It is also a brake-fluid and hydraulic-fluid component, an extractant in pharmaceutical and antibiotic production, a textile auxiliary and a dye solvent. Formulators who need faster evaporation with similar solvency choose isobutanol; the FAQs on this page compare them.\n\nHandling: n-butanol is a flammable liquid (UN 1120, Class 3) with a flash point just below the summer temperature of a Muscat warehouse, so store drums closed, cool and bunded in a ventilated area away from ignition sources and oxidisers, earth and bond during transfer, and use explosion-proof pumps. Its vapour irritates the eyes and respiratory tract at low concentration and can cause drowsiness, the liquid causes serious eye damage and is harmful if swallowed, and it defats skin; wear nitrile gloves and goggles and keep exposure within the workplace limit. It is miscible with most solvents and partly soluble in water. Every delivery carries a certificate of analysis giving purity, water, acidity and colour, a technical data sheet and a GHS safety data sheet.\n\nDelivery is same day within Muscat and Rusayl, next day to Sohar, two to three days to Salalah and Duqm, and by road to the UAE, Saudi Arabia, Qatar, Kuwait and Bahrain with a certificate of origin. Request a quote with the pack type and monthly volume.",
+      "longDescription": "n-Butanol (1-butanol, n-butyl alcohol, C4H9OH, CAS 71-36-3) is a clear, colourless four-carbon alcohol supplied by Global Chemicals LLC at 99.5% minimum purity, boiling point 117.7 °C, flash point about 29–35 °C (closed cup, method-dependent) and specific gravity 0.810 at 20 °C, in 200 L drums, 1,000 L IBCs and bulk. It evaporates far more slowly than ethanol or isopropanol, at about 0.45 relative to n-butyl acetate = 1 (typical), and dissolves resins, oils and dyes strongly, which is the combination the coatings trade wants.\n\nIn paints and coatings it is the latent and tail solvent: it keeps nitrocellulose lacquers, amino and alkyd enamels and epoxy and urethane systems open long enough to flow and level, prevents blushing in humid Omani air, and improves the compatibility of resin blends. It is the alcohol in butyl acetate, the standard lacquer solvent, and in butyl acrylate, the monomer of acrylic emulsions and adhesives; it reacts with ethylene oxide to give butyl glycol ethers; and it is the alcohol half of dibutyl phthalate and other plasticisers. It is also a brake-fluid and hydraulic-fluid component, an extractant in pharmaceutical and antibiotic production, a textile auxiliary and a dye solvent. Formulators who need faster evaporation with similar solvency choose isobutanol; the FAQs on this page compare them.\n\nHandling: n-butanol is a flammable liquid (H226; UN 1120, Class 3, packing group III) with a flash point of about 29–35 °C, below the summer temperature inside a Muscat warehouse, so store drums closed, cool and bunded in a ventilated area away from ignition sources and oxidisers, earth and bond during transfer, and use explosion-proof pumps. Its vapour irritates the respiratory tract (H335) and can cause drowsiness or dizziness (H336), the liquid causes serious eye damage (H318), irritates skin (H315) and is harmful if swallowed (H302); wear nitrile gloves and goggles and keep exposure within the workplace limit. It is miscible with most solvents and partly soluble in water, about 7 g per 100 mL at 25 °C (typical). Every delivery carries a certificate of analysis giving purity, water, acidity and colour, a technical data sheet and a GHS safety data sheet.\n\nDelivery is same day within Muscat and Rusayl, next day to Sohar, two to three days to Salalah and Duqm, and to the UAE, Saudi Arabia, Qatar, Kuwait and Bahrain within 2–5 business days through our own logistics network. Request a quote with the pack type and monthly volume.",
       "applications": [
         "Paint and coating solvent",
         "Butyl acetate production (lacquer solvent)",
@@ -230,26 +256,36 @@
       "technicalSpecs": [
         "Purity: 99.5% minimum (industrial grade)",
         "Appearance: Clear, colorless liquid",
-        "Boiling point: 118°C",
-        "Flash point: 29°C",
-        "Specific gravity: 0.810",
-        "Moderate evaporation rate",
+        "Boiling point: 117.7°C",
+        "Flash point: about 29–35°C (closed cup, method-dependent)",
+        "Specific gravity: 0.810 at 20°C",
+        "Evaporation rate: about 0.45 (n-butyl acetate = 1, typical)",
+        "Water solubility: about 7 g/100 mL at 25°C (typical)",
         "Excellent solvency for resins",
+        "Hazard: H226, H302, H315, H318, H335, H336 — UN 1120, Class 3, PG III",
         "Available in 200L drums, IBCs, bulk"
       ],
       "wikiUrl": "https://en.wikipedia.org/wiki/1-Butanol",
       "faqs": [
         {
-          "question": "Who supplies n-butanol in Oman and the GCC?",
-          "answer": "Global Chemicals LLC stocks industrial n-butanol ≥99.5% in Muscat for same-day Oman dispatch and GCC delivery in 2–7 days (Fujairah same or next day by road, Dubai 3–5 days, Saudi Arabia 4–7 days). 200 L drums and IBCs with batch CoA (purity, water) and GHS SDS. Send volume and destination for same-day pricing."
+          "question": "What n-butanol grade and packs do you supply in Oman and the GCC?",
+          "answer": "We supply industrial n-butanol (CAS 71-36-3) at 99.5% minimum purity in 200 L drums, 1,000 L IBCs and bulk. Each lot carries a certificate of analysis giving purity, water, acidity and colour, plus a technical data sheet and GHS safety data sheet. Delivery is same day within Muscat and Rusayl, next day to Sohar, 2–3 days to Salalah and Duqm, and 2–5 business days to the rest of the GCC through our own logistics network."
         },
         {
           "question": "What is n-butanol used for industrially?",
-          "answer": "The largest uses are butyl acrylate and butyl acetate production, solvent duty in paints, lacquers and coatings (excellent flow and blush resistance), plasticiser esters (DBP), and as a coupling agent in metal-cleaning and textile formulations. In the Gulf, coatings and construction-chemical formulators are the main consumers alongside oilfield solvent blends."
+          "answer": "Large-volume uses are butyl acrylate, the monomer for acrylic emulsions and adhesives; butyl acetate, the standard lacquer solvent; butyl glycol ethers; and plasticiser esters such as dibutyl phthalate. As a solvent it is the slow-evaporating latent and tail solvent in nitrocellulose lacquers and amino, alkyd, epoxy and urethane coatings, where it improves flow and levelling and prevents blushing in humid air. It also goes into brake fluids, textile auxiliaries and pharmaceutical extraction."
         },
         {
           "question": "n-Butanol vs isobutanol — which do I need?",
-          "answer": "n-Butanol (linear) is the standard for acrylate/acetate esters and most coating solvency specs; isobutanol (branched) is cheaper for some solvent and additive duties with faster evaporation. Check the ester or solvency specification of your formulation — our technical team can confirm from your recipe."
+          "answer": "Both are C4 alcohols with similar solvency. n-Butanol is linear, boils at 117.7 °C and evaporates at about 0.45 (n-butyl acetate = 1); isobutanol is branched, boils at about 108 °C and evaporates faster, at about 0.6 (typical figures). Ester and monomer specifications such as n-butyl acrylate and n-butyl acetate require n-butanol; in coatings, isobutanol can substitute where faster drying is wanted. Check your formulation’s specification, and ask with your quote if unsure."
+        },
+        {
+          "question": "What are the key physical properties of n-butanol?",
+          "answer": "Typical values: boiling point 117.7 °C, flash point about 29–35 °C (closed cup, method-dependent), specific gravity 0.810 at 20 °C, and an evaporation rate of about 0.45 relative to n-butyl acetate = 1, much slower than ethanol or isopropanol. It is miscible with most organic solvents but only partly soluble in water, about 7 g per 100 mL at 25 °C, and it dissolves roughly 20% water by weight itself."
+        },
+        {
+          "question": "What are the hazards of n-butanol and how should it be stored?",
+          "answer": "n-Butanol is a flammable liquid (H226), shipped as UN 1120, Class 3, packing group III. It is harmful if swallowed (H302), irritates skin (H315), causes serious eye damage (H318), and its vapour may irritate the airways (H335) and cause drowsiness or dizziness (H336). With a flash point of about 29–35 °C, below summer warehouse temperatures in Oman, keep drums closed, bunded and ventilated, earth and bond during transfer, and wear nitrile gloves and goggles."
         }
       ]
     }

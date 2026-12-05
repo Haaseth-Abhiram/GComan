@@ -31,13 +31,13 @@ const waterTreatmentCategories = [
     title: 'Coagulants & Flocculants',
     description: 'Essential chemicals for removing suspended particles and turbidity from water',
     icon: Filter,
-    products: ['Poly Aluminium Chloride (PAC 18%, 30%)', 'Aluminum Sulfate', 'Ferric Chloride', 'Polyacrylamide (Anionic/Cationic)']
+    products: ['Poly Aluminium Chloride (PAC liquid 10–11%, powder 28–30% Al₂O₃)', 'Aluminum Sulfate', 'Ferric Chloride', 'Polyacrylamide (Anionic/Cationic)']
   },
   {
     title: 'Disinfectants & Sanitizers',
     description: 'Powerful antimicrobial agents for water purification and sanitation',
     icon: Shield,
-    products: ['Calcium Hypochlorite (65-70%)', 'TCCA (90%)', 'Sodium Hypochlorite (12%)', 'Chlorine Dioxide']
+    products: ['Calcium Hypochlorite (65-70%)', 'TCCA (90%)', 'Sodium Hypochlorite (12–15%)', 'Chlorine Dioxide']
   },
   {
     title: 'pH Adjusters & Neutralizers',
@@ -85,7 +85,7 @@ const waterTreatmentFaqs = [
   },
   {
     question: 'Are your water treatment chemicals approved for use in Oman?',
-    answer: "Yes, all our water treatment chemicals comply with Oman's regulatory requirements. We hold JSRS certification (Joint Supplier Registration System) for oil & gas applications and are ICV compliant. Our products meet international standards including NSF/ANSI certifications for drinking water applications."
+    answer: "Yes, all our water treatment chemicals comply with Oman's regulatory requirements. We hold JSRS registration (Joint Supplier Registration System) for oil & gas applications and are ICV compliant. Our products meet international standards including NSF/ANSI certifications for drinking water applications."
   },
   {
     question: 'Do you supply water treatment chemicals in bulk to industrial zones?',
@@ -225,11 +225,11 @@ const Industries = () => {
       id: 'water-treatment',
       title: 'Water Treatment',
       image: waterTreatmentImg,
-      intro: 'Oman\'s leading water treatment chemicals supplier. JSRS certified, ICV compliant. Serving desalination, municipal & industrial water treatment.',
-      content: 'Global Chemicals LLC is Oman\'s premier supplier of water treatment chemicals, serving municipal water treatment plants, industrial facilities, desalination plants, and commercial establishments across the Sultanate. With our JSRS certification and ICV compliance, we are the trusted partner for critical water treatment applications in the oil & gas sector and beyond.',
+      intro: 'Oman\'s leading water treatment chemicals supplier. JSRS registered, ICV compliant. Serving desalination, municipal & industrial water treatment.',
+      content: 'Global Chemicals LLC is Oman\'s premier supplier of water treatment chemicals, serving municipal water treatment plants, industrial facilities, desalination plants, and commercial establishments across the Sultanate. With our JSRS registration and ICV compliance, we are the trusted partner for critical water treatment applications in the oil & gas sector and beyond.',
       products: [
-        { category: 'Coagulants & Flocculants', items: 'Poly Aluminium Chloride (PAC 18%, 30%), Aluminum Sulfate, Ferric Chloride, Polyacrylamide (Anionic/Cationic)' },
-        { category: 'Disinfection', items: 'Calcium Hypochlorite (65-70%), TCCA (90%), Sodium Hypochlorite (12%), Chlorine Dioxide' },
+        { category: 'Coagulants & Flocculants', items: 'Poly Aluminium Chloride (PAC liquid 10–11%, powder 28–30% Al₂O₃), Aluminum Sulfate, Ferric Chloride, Polyacrylamide (Anionic/Cationic)' },
+        { category: 'Disinfection', items: 'Calcium Hypochlorite (65-70%), TCCA (90%), Sodium Hypochlorite (12–15%), Chlorine Dioxide' },
         { category: 'RO Plant Chemicals', items: 'Antiscalants (Phosphonate/Polymer based), Membrane Cleaners (Acidic/Alkaline), Biocides' },
         { category: 'pH Control', items: 'Caustic Soda, Sulfuric Acid, Hydrochloric Acid, Sodium Carbonate' },
         { category: 'Specialty Chemicals', items: 'Activated Carbon, Ion Exchange Resins, Defoamers, Oxygen Scavengers' },
@@ -256,7 +256,8 @@ const Industries = () => {
         { category: 'Process Chemicals', items: 'Sulfuric Acid, Hydrochloric Acid, Nitric Acid, Caustic Soda, Ammonia Solution' },
         { category: 'Solvents', items: 'Acetone, MEK, IPA, Toluene, Xylene, Ethanol, Methanol' },
         { category: 'Surface Treatment', items: 'Chromating Agents, Anodizing Chemicals, Electroplating Chemicals' },
-        { category: 'Specialty Additives', items: 'Antifoaming Agents, Dispersants, Emulsifiers, Stabilizers' },
+        { category: 'Specialty Additives', items: 'Antifoaming Agents, Dispersants, Emulsifiers, Stabilizers', link: '/products/additives/additives' },
+        { category: 'Fillers & Extenders', items: 'Calcium Carbonate (ground and precipitated, coated and uncoated) for plastics, paints and rubber', link: '/products/calcium-carbonate/calcium-carbonate' },
       ],
       applications: [
         'Metal fabrication and finishing',
@@ -344,7 +345,7 @@ const Industries = () => {
       intro: 'Crystal clear, safe water for swimming pools, spas, and recreational facilities.',
       content: 'Maintaining pristine pool water requires the right chemical balance and consistent treatment. Global Chemicals LLC offers a complete range of pool chemicals that ensure safe, clear, and inviting water for commercial pools, resorts, and recreational facilities.',
       products: [
-        { category: 'Sanitizers', items: 'Calcium Hypochlorite (HTH) 65-70%, TCCA Tablets (200g), Sodium Hypochlorite 12%' },
+        { category: 'Sanitizers', items: 'Calcium Hypochlorite (HTH) 65-70%, TCCA Tablets (200g), Sodium Hypochlorite 12–15%' },
         { category: 'pH Control', items: 'pH Plus (Sodium Carbonate), pH Minus (Sodium Bisulfate), Muriatic Acid' },
         { category: 'Algaecides', items: 'Copper Sulfate, Quaternary Algaecides, Polyquat Algaecides' },
         { category: 'Water Balance', items: 'Calcium Chloride, Sodium Bicarbonate, Cyanuric Acid' },
@@ -478,7 +479,7 @@ const Industries = () => {
                       <div className="flex flex-wrap gap-2 mb-4">
                         <Badge className="bg-emerald-500/10 border-emerald-500/30 text-emerald-700 dark:text-emerald-400 px-3 py-1.5">
                           <Shield className="w-3.5 h-3.5 mr-1.5" />
-                          JSRS Certified
+                          JSRS Registered
                         </Badge>
                         <Badge className="bg-primary/10 border-primary/30 text-primary px-3 py-1.5">
                           <Award className="w-3.5 h-3.5 mr-1.5" />
@@ -504,6 +505,11 @@ const Industries = () => {
                       <Card key={idx} className="p-6 hover:shadow-lg transition-shadow logo-gradient-border relative">
                         <h4 className="font-bold text-primary mb-3 text-lg">{product.category}</h4>
                         <p className="text-sm text-muted-foreground leading-relaxed">{product.items}</p>
+                        {'link' in product && product.link && (
+                          <LocalizedLink to={product.link} className="inline-block mt-3 text-sm font-medium text-primary hover:underline">
+                            {t('industries.viewRange', 'View the range →')}
+                          </LocalizedLink>
+                        )}
                       </Card>
                     ))}
                   </div>
@@ -621,7 +627,7 @@ const Industries = () => {
                         {[
                           {
                             icon: Shield,
-                            title: 'JSRS Certified',
+                            title: 'JSRS Registered',
                             description: 'Approved supplier for Oman oil & gas sector with full regulatory compliance'
                           },
                           {

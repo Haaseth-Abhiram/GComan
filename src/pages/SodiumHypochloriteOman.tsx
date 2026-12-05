@@ -76,7 +76,7 @@ const faqs = [
   },
   {
     question: 'Do you deliver sodium hypochlorite across Oman and the GCC?',
-    answer: 'Yes. Orders ship from Muscat the same day within Muscat, next day to Sohar, and in two to three days to Salalah and Duqm. We also supply the UAE, Saudi Arabia, Qatar, Kuwait and Bahrain by road with a Certificate of Origin; as a corrosive liquid it travels as dangerous goods.',
+    answer: 'Yes. Orders ship from Muscat the same day within Muscat, next day to Sohar, and in two to three days to Salalah and Duqm. We also deliver to the UAE, Saudi Arabia, Qatar, Kuwait and Bahrain within 2–5 business days through our own logistics network, with the origin documents for the grade (a GCC Certificate of Origin for GCC-made product); as a corrosive liquid it travels as dangerous goods.',
   },
 ];
 
@@ -147,7 +147,7 @@ const SodiumHypochloriteOman = () => {
                 bulk, across Oman and the GCC.
               </p>
               <p className="text-base text-muted-foreground mb-8">
-                <strong>CAS No.:</strong> 7681-52-9 &nbsp;|&nbsp; <strong>Formula:</strong> NaOCl &nbsp;|&nbsp; <strong>Available chlorine:</strong> 10–15% by grade
+                <strong>CAS No.:</strong> 7681-52-9 &nbsp;|&nbsp; <strong>Formula:</strong> NaOCl &nbsp;|&nbsp; <strong>Available chlorine:</strong> 5–15% by grade
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button asChild size="lg" className="gap-2 text-lg px-8" onClick={() => trackSelectContent('cta_button', 'hypochlorite_quote')}>
@@ -253,8 +253,7 @@ const SodiumHypochloriteOman = () => {
             <div className="max-w-4xl mx-auto">
               <h2 className="text-2xl font-bold text-foreground mb-3">How fast is sodium hypochlorite delivered across Oman and the GCC?</h2>
               <p className="text-muted-foreground leading-relaxed">
-                Same day within Muscat, next day to Sohar, two to three days to Salalah and Duqm, and by road to the
-                UAE, Saudi Arabia, Qatar, Kuwait and Bahrain with a Certificate of Origin. For export loads, solid chlorine
+                Same day within Muscat, next day to Sohar, two to three days to Salalah and Duqm, and within 2–5 business days through our own logistics network to the UAE, Saudi Arabia, Qatar, Kuwait and Bahrain with the origin documents for the grade (a GCC Certificate of Origin for GCC-made product). For export loads, solid chlorine
                 carries more chlorine per tonne:{' '}
                 <Link to="/chemical-supplier/calcium-hypochlorite-uae" className="text-primary hover:underline">calcium hypochlorite to the UAE</Link> and{' '}
                 <Link to="/chemical-supplier/calcium-hypochlorite-bahrain" className="text-primary hover:underline">to Bahrain</Link>.

@@ -1,4 +1,6 @@
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
+import hubAr from '@/i18n/locales/hub-pages-ar.json';
+import OilfieldChemicalsOmanAr from './OilfieldChemicalsOmanAr';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
 import { SEO } from '@/components/SEO';
@@ -66,15 +68,15 @@ const faqs = [
   },
   {
     question: 'What is the difference between MEA, DEA and MDEA for gas treating?',
-    answer: 'All three are amines that remove acid gas from natural gas. MEA is the most reactive and removes both CO2 and H2S; DEA does the same with lower energy for regeneration; MDEA is selective, absorbing H2S faster than CO2, which suits plants that need to remove H2S while letting some CO2 pass. We supply all three in drums, IBCs, ISO tanks and bulk.',
+    answer: 'All three are amines that remove acid gas from natural gas. MEA is the most reactive and removes both CO2 and H2S; DEA does the same with lower energy for regeneration; MDEA is selective, absorbing H2S faster than CO2, which suits plants that need to remove H2S while letting some CO2 pass. We supply all three in drums, IBCs and bulk, and DEA and MDEA also in ISO tanks.',
   },
   {
     question: 'Which completion brines do you stock?',
-    answer: 'Calcium chloride in oilfield brine grade at 30%, 38% and 42% concentrations, and calcium bromide as anhydrous powder or 52% liquid for higher-density completion and workover fluids.',
+    answer: 'Calcium chloride as anhydrous (94–97% CaCl2) and flake (74–77% CaCl2) grades for brines up to about 11.6 ppg, with ready-mixed liquid brine on request, and calcium bromide as anhydrous powder or 52% liquid for higher-density completion and workover fluids.',
   },
   {
     question: 'How quickly can you deliver to oilfield locations?',
-    answer: 'Orders ship from Muscat the same day within Muscat, next day to Sohar, and in two to three days to Duqm and Salalah. Remote concession deliveries are scheduled with the site. We also supply the UAE, Saudi Arabia, Qatar, Kuwait and Bahrain by road with a Certificate of Origin.',
+    answer: 'Orders ship from Muscat the same day within Muscat, next day to Sohar, and in two to three days to Duqm and Salalah. Remote concession deliveries are scheduled with the site. We also deliver to the UAE, Saudi Arabia, Qatar, Kuwait and Bahrain within 2–5 business days through our own logistics network, with the origin documents for each product.',
   },
 ];
 
@@ -85,11 +87,17 @@ const breadcrumbItems = [
 ];
 
 const OilfieldChemicalsOman = () => {
+  // /ar renders a fully Arabic body (OilfieldChemicalsOmanAr.tsx); see its header.
+  const { pathname } = useLocation();
+  if (pathname.startsWith('/ar/')) return <OilfieldChemicalsOmanAr />;
+  const arMeta = hubAr.hubPages['oilfield-chemicals-oman'];
   return (
     <div className="min-h-screen bg-background">
       <SEO
         title="Oilfield Chemicals Supplier Oman | Drilling, Brines, Gas"
         description={`${COUNT} oilfield chemicals from Muscat stock: drilling fluids, completion brines, amines, glycols, demulsifiers, corrosion inhibitors. JSRS registered.`}
+        arTitle={arMeta.metaTitle}
+        arDescription={arMeta.metaDescription}
         keywords="oilfield chemicals supplier Oman, drilling fluid chemicals Oman, completion brine Oman, calcium bromide Oman, calcium chloride brine Oman, MDEA supplier Oman, MEG hydrate inhibitor Oman, demulsifier Oman, corrosion inhibitor oilfield Oman, JSRS chemical supplier Oman, PDO chemical supplier"
         ogTitle="Oilfield Chemicals Supplier in Oman | Global Chemicals LLC"
         ogDescription={`${COUNT} oilfield chemicals from Muscat stock, grouped by job: drilling fluids, completion brines, stimulation, gas treating, production chemicals. JSRS registered, ISO 9001:2015.`}
@@ -189,7 +197,7 @@ const OilfieldChemicalsOman = () => {
               </p>
               <p className="text-muted-foreground leading-relaxed">
                 Same day within Muscat, next day to Sohar, two to three days to Duqm and Salalah, with remote
-                concession deliveries scheduled with the site, and by road to the UAE, Saudi Arabia, Qatar, Kuwait and
+                concession deliveries scheduled with the site, and within 2–5 business days through our own logistics network to the UAE, Saudi Arabia, Qatar, Kuwait and
                 Bahrain. Related guides:{' '}
                 <Link to="/chemicals/duqm" className="text-primary hover:underline">Duqm</Link>,{' '}
                 <Link to="/chemicals/sohar" className="text-primary hover:underline">Sohar</Link>,{' '}

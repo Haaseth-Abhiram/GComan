@@ -1,4 +1,6 @@
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
+import HydrochloricAcidCountryAr from '@/pages/HydrochloricAcidCountryAr';
+import hubAr from '@/i18n/locales/hub-pages-ar.json';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
 import { SEO } from '@/components/SEO';
@@ -22,8 +24,8 @@ import { Phone, ArrowRight, Truck, FileCheck2, Factory, ShieldAlert } from 'luci
  * city template (HANDOFF / number-one-plan hard limits). Customers are never
  * named.
  *
- * Lead times, routes and documents restate NitricAcidCountry.tsx (same trucks,
- * same lanes); strengths, SG and packs restate
+ * Lead times (2–5 business days to every GCC destination, owner 2026-11-27) and
+ * documents restate NitricAcidCountry.tsx; strengths, SG and packs restate
  * /products/water-treatment/hydrochloric-acid-industrial and the lab SKU. The
  * one export-specific section is segregation from hypochlorite and alkalis,
  * because HCl usually travels in mixed loads with both.
@@ -38,7 +40,6 @@ type CountryData = {
   description: string;
   intro: string;
   leadTime: string;
-  route: string;
   points: { place: string; time: string }[];
   zones: string[];
   industries: string[];
@@ -54,16 +55,15 @@ const COUNTRIES: Record<HclCountryKey, CountryData> = {
     inName: 'the UAE',
     title: 'Hydrochloric Acid Supplier UAE | HCl 30–33% from Oman',
     description:
-      'Hydrochloric acid 30–33% for Abu Dhabi, Dubai, Sharjah & Fujairah from Muscat stock: carboys, drums, IBCs. Fujairah next day, Dubai 3–5 days. CoA, SDS, GCC CoO.',
+      'Hydrochloric acid 30–33% for Abu Dhabi, Dubai, Sharjah & Fujairah from Muscat stock in 2–5 business days: carboys, drums, IBCs. CoA, SDS, GCC CoO.',
     intro:
-      'Global Chemicals LLC supplies hydrochloric acid (HCl, also sold as muriatic acid) to buyers across the United Arab Emirates from stock in Muscat: technical 30–33% w/w for descaling, resin regeneration, pickling and pH control, and 36–38% ACS laboratory grade. The east coast is the same or next day by road, and Abu Dhabi, Dubai and Sharjah three to five business days.',
-    leadTime: 'Fujairah same or next day · Abu Dhabi, Dubai, Sharjah 3–5 business days',
-    route: 'By road from Muscat, mainly through the Al Wajajah–Hatta crossing, and cleared at the UAE border under GCC customs procedures.',
+      'Global Chemicals LLC supplies hydrochloric acid (HCl, also sold as muriatic acid) to buyers across the United Arab Emirates from stock in Muscat: technical 30–33% w/w for descaling, resin regeneration, pickling and pH control, and 36–38% laboratory grade. Our own logistics network delivers to every emirate within 2–5 business days.',
+    leadTime: 'All emirates 2–5 business days',
     points: [
-      { place: 'Fujairah & east coast', time: 'same or next day by road' },
-      { place: 'Dubai & Sharjah', time: '3–5 business days' },
-      { place: 'Abu Dhabi & ICAD', time: '3–5 business days' },
-      { place: 'Ras Al Khaimah & northern emirates', time: '3–5 business days' },
+      { place: 'Fujairah & east coast', time: '2–5 business days' },
+      { place: 'Dubai & Sharjah', time: '2–5 business days' },
+      { place: 'Abu Dhabi & ICAD', time: '2–5 business days' },
+      { place: 'Ras Al Khaimah & northern emirates', time: '2–5 business days' },
     ],
     zones: ['KEZAD (incl. ICAD)', 'JAFZA', 'Dubai Industrial City', 'Sharjah SAIF Zone', 'Fujairah Free Zone', 'RAKEZ'],
     industries: [
@@ -74,12 +74,12 @@ const COUNTRIES: Record<HclCountryKey, CountryData> = {
       'Pool and building maintenance — pH reduction and masonry cleaning as muriatic acid',
     ],
     documents:
-      'Each load travels with a Certificate of Analysis, a GHS Safety Data Sheet in English and Arabic, an HS-coded commercial invoice and a GCC Certificate of Origin. For free-zone delivery, send the zone and company licence details and the gate paperwork is prepared before dispatch.',
+      'Each load travels with a Certificate of Analysis, a GHS Safety Data Sheet in English (Arabic on request), an HS-coded commercial invoice and the origin documents for the grade (a GCC Certificate of Origin for GCC-made product). For free-zone delivery, send the zone and company licence details and the gate paperwork is prepared before dispatch.',
     faqs: [
       {
         question: 'How fast can you deliver hydrochloric acid to Dubai or Abu Dhabi?',
         answer:
-          'Dubai, Sharjah and Abu Dhabi are three to five business days from Muscat on scheduled departures, with a dedicated truck quoted for urgent loads. Fujairah and the east coast are the same or next day by road.',
+          'Within 2–5 business days from Muscat to Dubai, Sharjah, Abu Dhabi, Fujairah and the northern emirates, delivered through our own logistics network.',
       },
       {
         question: 'Do you supply hydrochloric acid for chiller and cooling-tower descaling in the UAE?',
@@ -89,7 +89,7 @@ const COUNTRIES: Record<HclCountryKey, CountryData> = {
       {
         question: 'Is there customs duty on hydrochloric acid shipped from Oman to the UAE?',
         answer:
-          'Oman and the UAE are both in the GCC customs union, so goods of GCC origin accompanied by a GCC Certificate of Origin are cleared free of customs duty; import VAT is still accounted for by the importer. We arrange the GCC Certificate of Origin with every consignment.',
+          'Oman and the UAE are both in the GCC customs union, so goods of GCC origin accompanied by a GCC Certificate of Origin are cleared free of customs duty; import VAT is still accounted for by the importer. Imported product on which duty was paid at first entry into the GCC travels with the duty-paid entry documents instead.',
       },
     ],
     locationPage: '/chemicals/uae',
@@ -104,15 +104,14 @@ const COUNTRIES: Record<HclCountryKey, CountryData> = {
     inName: 'Saudi Arabia',
     title: 'Hydrochloric Acid Supplier Saudi Arabia | HCl from Oman',
     description:
-      'Hydrochloric acid 30–33% for Dammam, Jubail & Riyadh from Muscat stock: Eastern Province 4–6 days by road. Carboys, drums, IBCs, bulk. CoA, SDS, GCC CoO.',
+      'Hydrochloric acid 30–33% for Dammam, Jubail & Riyadh from Muscat stock in 2–5 business days. Carboys, drums, IBCs, bulk. CoA, SDS, GCC CoO.',
     intro:
-      'Global Chemicals LLC exports hydrochloric acid (HCl) to Saudi Arabia from stock in Muscat: technical 30–33% w/w in carboys, drums, IBCs and bulk, and 36–38% ACS laboratory grade. The Eastern Province is four to six business days by road and Riyadh five to seven, and HCl can share a truck, segregated in its own sealed containers, with the other chemicals a plant buys from us.',
-    leadTime: 'Dammam & Jubail 4–6 business days · Riyadh 5–7',
-    route: 'By road from Muscat for the Eastern Province and Riyadh; Jeddah and Yanbu by sea from Sohar Port, with transit quoted per sailing.',
+      'Global Chemicals LLC exports hydrochloric acid (HCl) to Saudi Arabia from stock in Muscat: technical 30–33% w/w in carboys, drums, IBCs and bulk, and 36–38% laboratory grade. Our own logistics network delivers to the Eastern Province, Riyadh and Jeddah within 2–5 business days, and HCl can share a truck, segregated in its own sealed containers, with the other chemicals a plant buys from us.',
+    leadTime: 'Dammam, Jubail, Riyadh & Jeddah 2–5 business days',
     points: [
-      { place: 'Dammam, Khobar & Jubail', time: '4–6 business days by road' },
-      { place: 'Riyadh', time: '5–7 business days by road' },
-      { place: 'Jeddah & Yanbu', time: 'by sea via Sohar Port, quoted per sailing' },
+      { place: 'Dammam, Khobar & Jubail', time: '2–5 business days' },
+      { place: 'Riyadh', time: '2–5 business days' },
+      { place: 'Jeddah & Yanbu', time: '2–5 business days' },
     ],
     zones: ['Jubail Industrial City', 'Dammam 2nd & 3rd Industrial Cities', 'Riyadh 2nd Industrial City', 'Jeddah Industrial City', 'Yanbu Industrial City'],
     industries: [
@@ -123,12 +122,12 @@ const COUNTRIES: Record<HclCountryKey, CountryData> = {
       'Water and wastewater plants — neutralising alkaline effluent',
     ],
     documents:
-      'Each consignment carries a Certificate of Analysis, a GHS Safety Data Sheet in English and Arabic, an HS-coded commercial invoice and a GCC Certificate of Origin, and we support the conformity documentation your importer files. Tell us the end use and the consignee details when you enquire.',
+      'Each consignment carries a Certificate of Analysis, a GHS Safety Data Sheet in English (Arabic on request), an HS-coded commercial invoice and the origin documents for the grade (a GCC Certificate of Origin for GCC-made product), and we support the conformity documentation your importer files. Tell us the end use and the consignee details when you enquire.',
     faqs: [
       {
         question: 'How long does hydrochloric acid take from Oman to Dammam or Riyadh?',
         answer:
-          'Dammam, Khobar and Jubail are four to six business days by road from Muscat, and Riyadh five to seven. Jeddah and Yanbu are served by sea from Sohar Port, with the transit time quoted for each sailing.',
+          'Within 2–5 business days from Muscat to Dammam, Khobar, Jubail, Riyadh, Jeddah and Yanbu, delivered through our own logistics network.',
       },
       {
         question: 'Do you supply 15% or 28% hydrochloric acid for well treatments?',
@@ -155,23 +154,28 @@ const COMMON_FAQS = (inName: string) => [
   {
     question: `What hydrochloric acid grades can you supply to ${inName}?`,
     answer:
-      'Technical / commercial grade at 30–33% w/w (specific gravity 1.15–1.16 at 25 °C), also sold as muriatic acid, for industrial duties; and laboratory grade at 36–38% ACS reagent, with standardised 0.1N and 1N solutions, in bottles. CAS 7647-01-0.',
+      'Technical / commercial grade at 30–33% w/w (specific gravity 1.15–1.16 at 25 °C), also sold as muriatic acid, for industrial duties; and laboratory grade at 36–38% (ACS reagent specification on request), with standardised 0.1N and 1N solutions, in bottles. CAS 7647-01-0.',
   },
   {
     question: `How is hydrochloric acid transported to ${inName}?`,
     answer:
-      'As UN 1789 hydrochloric acid, Class 8 (corrosive), packing group as stated on the Safety Data Sheet, in UN-approved HDPE carboys, drums and IBCs with closures kept tight, because the acid fumes in humid air and the fumes corrode metal. On a mixed load it is stowed apart from alkalis, nitric acid and other oxidisers, and hypochlorite, each in its own sealed UN container.',
+      'As UN 1789 hydrochloric acid, Class 8 (corrosive), packing group II, in UN-approved HDPE carboys, drums and IBCs with closures kept tight, because the acid fumes in humid air and the fumes corrode metal. On a mixed load it is stowed apart from alkalis, nitric acid and other oxidisers, and hypochlorite, each in its own sealed UN container.',
   },
 ];
 
 const PACKS = [
   { grade: 'Technical / commercial', strength: '30–33% w/w, SG 1.15–1.16', packs: '35 kg carboy · 200–220 L drum · 1,000 L IBC · bulk tanker', link: '/products/water-treatment/hydrochloric-acid-industrial' },
-  { grade: 'Laboratory (ACS)', strength: '36–38%; 0.1N & 1N solutions', packs: '500 mL · 2.5 L · 5 L bottles', link: '/products/lab-chemicals/hydrochloric-acid-lab' },
+  { grade: 'Laboratory', strength: '36–38%; 0.1N & 1N solutions', packs: '500 mL · 2.5 L · 5 L bottles', link: '/products/lab-chemicals/hydrochloric-acid-lab' },
 ];
 
 const OTHER_LABEL: Record<HclCountryKey, string> = { uae: 'the UAE', 'saudi-arabia': 'Saudi Arabia' };
 
 const HydrochloricAcidCountry = ({ country }: { country: HclCountryKey }) => {
+  // /ar renders a fully Arabic body (HydrochloricAcidCountryAr.tsx, 2026-11-27); same
+  // pattern as NitricAcidCountry → NitricAcidCountryAr.
+  const { pathname } = useLocation();
+  if (pathname.startsWith('/ar/')) return <HydrochloricAcidCountryAr country={country} />;
+  const arMeta = hubAr.hubPages[`hydrochloric-acid-${country}` as keyof typeof hubAr.hubPages];
   const c = COUNTRIES[country];
   const url = `https://gcoman.com/chemical-supplier/hydrochloric-acid-${country}`;
   const faqs = [...c.faqs, ...COMMON_FAQS(c.inName)];
@@ -189,6 +193,8 @@ const HydrochloricAcidCountry = ({ country }: { country: HclCountryKey }) => {
         keywords={`hydrochloric acid supplier ${c.name}, hydrochloric acid ${c.name}, HCl supplier ${c.name}, muriatic acid ${c.name}, hydrochloric acid 33% ${c.name}, hydrochloric acid price ${c.name}, HCl ${c.name}`}
         ogTitle={c.title}
         ogDescription={c.description}
+        arTitle={arMeta.metaTitle}
+        arDescription={arMeta.metaDescription}
         ogUrl={url}
         canonical={url}
       />
@@ -231,7 +237,7 @@ const HydrochloricAcidCountry = ({ country }: { country: HclCountryKey }) => {
                 <h2 className="text-2xl font-bold text-foreground mb-3 flex items-center gap-2">
                   <Truck className="w-6 h-6 text-primary" /> How is hydrochloric acid delivered to {c.inName}?
                 </h2>
-                <p className="text-muted-foreground mb-4">{c.route}</p>
+                <p className="text-muted-foreground mb-4">Delivered through our own logistics network across the GCC within 2–5 business days.</p>
                 <div className="overflow-x-auto rounded-lg border border-border">
                   <table className="w-full text-sm">
                     <thead className="bg-muted/50 text-left">
@@ -302,7 +308,7 @@ const HydrochloricAcidCountry = ({ country }: { country: HclCountryKey }) => {
                 gas if they mix, hydrochloric and nitric acid together release chlorine and nitrosyl chloride, and acid
                 meeting caustic soda reacts violently and gives off heat. On a mixed load each
                 product stays in its own sealed UN container, stowed and segregated as its Safety Data Sheet requires,
-                and the same rule applies in your store: separate bunds or containment, never a shared drain, pump or
+                and in your store never keep hydrochloric acid with hypochlorite, caustic soda or nitric acid: separate areas and bunds or containment, never a shared drain, pump or
                 transfer hose. Keep hydrochloric acid in polyethylene, PVC, FRP or rubber-lined equipment, because it
                 attacks mild and stainless steel and releases hydrogen.
               </p>

@@ -21,7 +21,7 @@
         "swimming pool algaecide",
         "quaternary ammonium algaecide Oman"
       ],
-      "longDescription": "Premium Algaecide Liquid supplier in Oman - Global Chemicals LLC provides high-quality quaternary ammonium algaecide for swimming pool maintenance in Muscat, Sohar, Salalah. Our liquid algaecide helps prevent and control green algae and, with shock chlorination and brushing, black and mustard algae. The fast-acting formula creates a protective barrier that prevents algae spores from developing into visible growth. Low-foaming and compatible with all sanitizer systems. Ideal for residential pools, hotel pools, water parks, and public swimming facilities across Oman. In Oman's hot climate, where pool water temperatures regularly reach 30–35°C from May to October, algae growth is an accelerated and persistent challenge for pool operators. Green algae (Chlorophyta), black algae (cyanobacteria), and mustard algae all thrive in warm water — turning pools unusable within days if algaecide treatment lapses. Oman's large hotel and resort sector, private villa pools, and numerous residential compound pools across Muscat, Salalah, and Sohar all require year-round algae prevention. Global Chemicals LLC supplies quaternary ammonium algaecide (DDAC-based, low-foaming) in 1L, 5L, and 20L containers. Technical dosing guidance and pool water testing support available.",
+      "longDescription": "Algacide Liquid is a quaternary ammonium pool algaecide based on didecyldimethylammonium chloride (DDAC, CAS 7173-51-5) at 10–15% active, supplied by Global Chemicals LLC in 1 L, 5 L and 20 L containers for residential, villa, compound, hotel and public pools and water parks across Oman. It supports chlorine rather than replacing it: chlorine kills algae and bacteria, and a small, regular algaecide dose stops algae establishing between shocks, which matters in Gulf pools where summer water temperatures commonly reach 30–35°C.\n\nHow it works. The positively charged quaternary ammonium cation binds to the negatively charged cell walls of algae, disrupts their membranes and stops growth. On its own it prevents green algae; with shock chlorination and hard brushing it helps control mustard and black algae, which resist chlorine alone.\n\nDosing (typical). 100–200 mL per 10,000 litres as an initial dose, then 50 mL per 10,000 litres weekly, added with the pump running. After a shock, add it once free chlorine has fallen back to the normal range, typically 1–3 mg/L for residential pools or as local health guidance specifies. Keep pH at 7.2–7.6 (typical); the product works across about pH 7.2–7.8. Follow the label for the pool volume.\n\nFoaming and compatibility. Quats are surfactants: at the label dose this product is low-foaming, but overdosing, very soft water or heavy agitation from waterfalls and spa jets can make the water foam, so never add extra to clear a problem. Anionic products, including some clarifiers, cleaners and detergents, inactivate quats, so do not add them at the same time. It can be used in chlorine, salt-chlorinator and bromine pools, with each product added separately and never pre-mixed.\n\nSafety. Concentrates are typically harmful if swallowed (H302), corrosive or damaging to the eyes (H314 or H318, depending on strength) and very toxic to aquatic life (H400, H410); classification and transport, often UN 1903 Class 8 or not regulated at low strength, are given in the lot's SDS. Store containers closed and shaded, away from oxidisers and anionic products, and wear gloves and goggles.\n\nEvery lot carries a certificate of analysis and a GHS safety data sheet. GCC orders arrive within 2–5 business days through our own logistics network. For cooling towers, see our Algae Control product.",
       "applications": [
         "Swimming pool algae prevention and treatment",
         "Hotel and resort pool maintenance",
@@ -33,21 +33,35 @@
         "Chlorine shock enhancement"
       ],
       "technicalSpecs": [
-        "Active ingredient: Quaternary ammonium compound 10-15%",
-        "Low-foaming formula",
-        "Compatible with chlorine, bromine, and salt systems",
+        "Active ingredient: Quaternary ammonium compound 10-15% (DDAC, CAS 7173-51-5)",
+        "Low-foaming at label dose; overdosing or soft water can cause foam",
+        "Compatible with chlorine, bromine, and salt systems (add each product separately)",
+        "Inactivated by anionic clarifiers, cleaners and detergents",
         "Dosage: 100-200ml per 10,000 liters initially, 50ml weekly maintenance",
         "pH stability: Effective at pH 7.2-7.8",
+        "Hazard (typical, per SDS): H302, H314 or H318, H400, H410; often UN 1903 Class 8 or not regulated at low strength",
         "Available in 1L, 5L, and 20L containers"
       ],
       "faqs": [
         {
           "question": "What grade and pack sizes of Algacide Liquid are available in Oman?",
-          "answer": "Global Chemicals LLC supplies Algacide Liquid in Oman — Active ingredient: Quaternary ammonium compound 10-15% — available in 1L, 5L, and 20L containers, with same-day delivery in Muscat, next-day dispatch to Sohar, 2–3 days to Salalah, and export across the GCC. Contact us for current pricing and a Certificate of Analysis."
+          "answer": "Algacide Liquid is a quaternary ammonium algaecide based on DDAC (didecyldimethylammonium chloride, CAS 7173-51-5) at 10–15% active, in 1 L, 5 L and 20 L containers. Every lot carries a certificate of analysis and a GHS safety data sheet. It is used in residential, hotel and public pools and water parks across Oman, and GCC orders arrive within 2–5 business days through our own logistics network. Send the pack size and quantity for a quotation."
         },
         {
-          "question": "What is Algacide Liquid used for?",
-          "answer": "Algacide Liquid is commonly used for Swimming pool algae prevention and treatment, Hotel and resort pool maintenance, and Public swimming pool sanitation. Global Chemicals LLC supplies Algacide Liquid across Oman and the wider GCC with full SDS documentation to support these applications."
+          "question": "How much pool algaecide should I add, and when?",
+          "answer": "Typical dosing is 100–200 mL per 10,000 litres as an initial dose, then 50 mL per 10,000 litres weekly to keep algae from returning. Add it with the pump running. After a shock, wait until free chlorine is back in the normal range, typically 1–3 mg/L for residential pools or as local health guidance specifies, and keep pH at 7.2–7.6 (typical). Algaecide does not replace chlorine: hold free chlorine in range at all times."
+        },
+        {
+          "question": "Why does the pool foam after adding algaecide?",
+          "answer": "Quaternary ammonium compounds are surfactants. At the label dose this product is low-foaming, but foam appears when too much is added for the pool volume, when the water is very soft, or where waterfalls and spa jets agitate it. Stop dosing and let the filter run; the foam normally fades as the quat is used up. Reduce the next dose, and recalculate the pool volume if foaming keeps returning."
+        },
+        {
+          "question": "Can algaecide be used with chlorine shock and other pool chemicals?",
+          "answer": "Yes, but not at the same moment. Shock first and add algaecide once free chlorine has fallen back to the normal range, usually the next day, because very high chlorine reduces its effect. Never pre-mix it with chlorine or any other chemical. Do not add anionic clarifiers, cleaners or detergents at the same time, since they inactivate quats. It works in chlorine, salt-chlorinator and bromine pools, with each product added separately."
+        },
+        {
+          "question": "Is pool algaecide hazardous, and how should it be stored?",
+          "answer": "Quat concentrates are typically harmful if swallowed (H302), corrosive or damaging to the eyes (H314 or H318, depending on strength) and very toxic to aquatic life (H400, H410). Transport classification varies with strength, often UN 1903 Class 8 or not regulated, so the lot's SDS governs. Store containers closed and shaded, away from oxidisers and anionic products, keep spills out of drains, and wear gloves and goggles when dosing."
         }
       ],
       "wikiUrl": "https://en.wikipedia.org/wiki/Quaternary_ammonium_cation",
@@ -153,7 +167,7 @@
         "pool treatment Muscat",
         "pool care Oman"
       ],
-      "longDescription": "Complete Swimming Pool Chemicals supplier in Oman - Global Chemicals LLC offers comprehensive range of pool maintenance chemicals for residential, commercial, and public pools in Muscat, Sohar, Salalah. Our complete pool chemical program includes sanitizers (chlorine, bromine), pH adjusters (acid, soda ash), algaecides, clarifiers, shock treatments, and specialty products. We provide technical support and dosing guidance to maintain crystal-clear, safe swimming water. Serving hotels, resorts, private villas, swimming clubs, water parks, and public pools across Oman with quality chemicals and expert advice. Oman's pool chemical market is driven by the country's warm climate, growing hospitality sector, and increasing number of private villa and residential compound pools across Muscat, Salalah, Sohar, Nizwa, and Sur. Maintaining safe pool water requires balanced chemistry across six key parameters: free chlorine (1–3 ppm), pH (7.2–7.6), total alkalinity (80–120 ppm), calcium hardness (200–400 ppm), cyanuric acid (30–50 ppm for outdoor pools), and TDS (total dissolved solids below 2,000 ppm for chlorinated pools). Global Chemicals LLC supplies the complete range of pool chemicals from a single source — chlorine sanitisers (TCCA tablets, calcium hypochlorite, sodium hypochlorite), pH adjusters (sulphuric acid, sodium bisulphate for pH down; soda ash, sodium bicarbonate for pH up), algaecides, clarifiers, sequestrants, and stain removers. Technical water testing and chemical programme design support available.",
+      "longDescription": "Swimming Pool Chemicals supplier in Oman - Global Chemicals LLC supplies pool water treatment chemicals for residential, commercial and public pools in Muscat, Sohar and Salalah, serving hotels, resorts, private villas, swimming clubs, water parks and residential compound pools across Oman. This page is an overview of the product types; each has its own page with grade, packs and handling.\n\nSanitisers: calcium hypochlorite granules, which are unstabilised and used for shock dosing and indoor pools but add calcium hardness; sodium hypochlorite 12–15% (liquid chlorine) for pools with a dosing pump; and TCCA tablets, stabilised with cyanuric acid, for outdoor pools in a feeder or skimmer. pH and alkalinity adjusters: an acid such as hydrochloric or sulphuric acid, or sodium bisulphate, to lower pH; soda ash to raise pH; and sodium bicarbonate to raise total alkalinity. Algaecide prevents algae between chlorine doses, and sodium bisulphite neutralises excess chlorine after superchlorination. For clarifiers and other specialty products, ask with your quote.\n\nWater balance. Typical targets, or as local health guidance specifies: free chlorine 1–3 mg/L (ppm) for residential pools, pH 7.2–7.6, total alkalinity 80–120 mg/L, calcium hardness 200–400 mg/L, and cyanuric acid 30–50 mg/L in outdoor pools on stabilised chlorine. Commercial and public pools follow the limits set by the local authority. Gulf conditions, with water above 30 °C in summer, strong sunlight and dust, raise chlorine demand, so test often and adjust. Too much cyanuric acid slows chlorine's action, which is why many pools use stabilised tablets for daily sanitising and unstabilised calcium hypochlorite for shock.\n\nSafety: never mix pool chemicals. Calcium hypochlorite reacts violently with TCCA, acids, fuels and organic matter, and any hypochlorite mixed with acid releases chlorine gas. Store each product closed, dry, shaded and apart; add chemicals to water, never water to chemicals; and use clean scoops kept for one product. Each product comes with its SDS, and a certificate of analysis with each lot. Tell us the pool type and volume, how it is dosed and what you need with your quote.",
       "applications": [
         "Complete pool water treatment programs",
         "pH and alkalinity balancing",
@@ -162,21 +176,43 @@
         "Water clarification and filtration",
         "Shock treatment and oxidation",
         "Calcium hardness adjustment",
-        "Stain and scale prevention"
+        "Neutralising excess chlorine after superchlorination"
       ],
       "technicalSpecs": [
-        "Complete range: Sanitizers, balancers, algaecides, clarifiers",
-        "Professional-grade formulations",
-        "Compatible product lines",
-        "Technical support included",
-        "Custom treatment programs available",
-        "Available in retail and bulk quantities",
-        "Comprehensive water testing services"
+        "Product types: calcium hypochlorite, sodium hypochlorite 12–15%, TCCA tablets, algaecide, sodium bisulphite, pH and alkalinity adjusters",
+        "Typical targets: free chlorine 1–3 mg/L (residential), pH 7.2–7.6, total alkalinity 80–120 mg/L",
+        "Typical targets: calcium hardness 200–400 mg/L; cyanuric acid 30–50 mg/L (outdoor pools on stabilised chlorine)",
+        "Commercial and public pools: limits as set by local health guidance",
+        "Never mix: calcium hypochlorite reacts violently with TCCA and acids; hypochlorite with acid releases chlorine gas",
+        "SDS with each product; certificate of analysis with each lot",
+        "Grades and packs per product – ask with your quote"
       ],
       "wikiUrl": "https://en.wikipedia.org/wiki/Swimming_pool_sanitation",
       "guideUrl": "/chemical-supplier/pool-chlorine-gcc",
       "guideLabel": "Pool chlorine for Oman, the UAE, Bahrain and the GCC — grades, packs and lead times",
-      "seoDescription": "Swimming pool chemicals in Oman — sanitisers, pH balancers & algaecides for free chlorine 1-3 ppm, pH 7.2-7.6. Full range — request a quote."
+      "seoDescription": "Swimming pool chemicals in Oman — sanitisers, pH balancers & algaecides for free chlorine 1-3 ppm, pH 7.2-7.6. Full range — request a quote.",
+      "faqs": [
+        {
+          "question": "Which pool chemicals does a typical pool need?",
+          "answer": "Most pools need a chlorine sanitiser (TCCA tablets, liquid sodium hypochlorite or calcium hypochlorite), a pH adjuster (acid to lower pH, soda ash to raise it), sodium bicarbonate to raise total alkalinity when it is low, and an algaecide as back-up between chlorine doses. Sodium bisulphite neutralises excess chlorine after superchlorination. A test kit for free chlorine, pH and alkalinity tells you what to add and when."
+        },
+        {
+          "question": "What water balance should a pool be kept at?",
+          "answer": "Typical targets, or as local health guidance specifies, are free chlorine 1–3 mg/L for residential pools, pH 7.2–7.6, total alkalinity 80–120 mg/L, calcium hardness 200–400 mg/L and cyanuric acid 30–50 mg/L in outdoor pools on stabilised chlorine. Commercial and public pools follow the limits set by the local authority. Gulf heat and sunlight raise chlorine demand, so test often in summer and adjust."
+        },
+        {
+          "question": "Which chlorine should I use: tablets, liquid or granules?",
+          "answer": "TCCA tablets in a feeder or skimmer suit outdoor pools without a dosing pump: they dissolve slowly and their cyanuric acid protects chlorine from sunlight, but it builds up and the tablets lower pH. Sodium hypochlorite 12–15% suits pools with a dosing pump; it raises pH and loses strength in storage. Calcium hypochlorite granules are unstabilised, so they suit shock dosing and indoor pools, but they add calcium hardness."
+        },
+        {
+          "question": "Can pool chemicals be mixed or stored together?",
+          "answer": "No. Calcium hypochlorite reacts violently with TCCA, acids, fuels, oils and organic matter, which can cause fire, an explosion or chlorine gas, and any hypochlorite mixed with acid releases chlorine gas. Add each chemical separately to water, never water to the chemical. Use clean scoops kept for one product, and store containers closed, dry, shaded and apart, especially calcium hypochlorite and TCCA."
+        },
+        {
+          "question": "How do I order pool chemicals, and what documents come with them?",
+          "answer": "Tell us the pool type (villa, hotel, public pool or water park), its volume, how chlorine is dosed, and which products and quantities you need; we confirm grades and packs with the quote. Each product has its own page with grade, packs and handling. The SDS comes with each product and a certificate of analysis with each lot. Delivery is across Oman, and to the GCC within 2–5 business days through our own logistics network."
+        }
+      ]
     }
   },
   {
@@ -190,9 +226,10 @@
       "casNumber": "7681-52-9",
       "alternativeNames": [
         "Liquid chlorine",
-        "Bleach",
+        "Pool chlorine liquid",
         "Pool bleach",
-        "Sodium hypochlorite solution"
+        "Sodium hypochlorite solution",
+        "NaOCl"
       ],
       "seoKeywords": [
         "sodium hypochlorite Oman",
@@ -201,36 +238,60 @@
         "swimming pool bleach Muscat",
         "liquid chlorine Oman"
       ],
-      "longDescription": "Sodium Hypochlorite supplier in Oman - Global Chemicals LLC provides liquid chlorine for swimming pool sanitization in Muscat, Sohar, Salalah. Our sodium hypochlorite solution (CAS 7681-52-9, 12–15% available chlorine) gives fast-acting disinfection and shock treatment for pools, eliminating bacteria, viruses and organic contaminants. Being a liquid, it mixes straight into the pool water with nothing to dissolve, and it suits automatic dosing and monitoring systems — ORP/pH controllers that dose chlorine based on real-time water quality measurements. It is an economical choice for large-volume pool operators in Oman — hotels and resorts with multiple pools (some with combined volumes exceeding 500,000 litres), water parks, public swimming pools, pool maintenance companies and FM companies managing multi-pool residential and commercial compounds. The solution is strongly alkaline (pH 11–13), so it pushes pool pH up, and it leaves salt behind as the chlorine is used; plan for regular pH correction. Global Chemicals LLC supplies sodium hypochlorite 12–15% for pool applications in 25L, 60L, and 200L HDPE containers and 1,000L IBC tanks, with a chlorine assay certificate for each batch. Bulk delivery contracts available for large hotel chains and FM companies. Handling: sodium hypochlorite is corrosive (UN 1791, Class 8) and loses strength with heat and sunlight, so store containers vented, shaded and cool and use stock promptly. Never mix it with acids, ammonia, TCCA or other pool chemicals, which releases chlorine gas or reacts violently; dose it separately from pH-reducing acid, and wear gloves and goggles.",
+      "longDescription": "Sodium hypochlorite (NaOCl, CAS 7681-52-9), sold to pools as liquid chlorine, is a clear, pale yellow-green, strongly alkaline solution. It is listed on this page at 12–15% available chlorine, in 25 L, 60 L and 200 L HDPE containers and 1,000 L IBCs, with a chlorine assay certificate for each batch, for hotels and resorts, water parks, public and compound pools, and pool-maintenance and facilities-management companies in Oman and the GCC.\n\nHow it works: in pool water it forms hypochlorous acid (HOCl) and the hypochlorite ion (OCl−), which together are measured as free chlorine. Hypochlorous acid is by far the stronger disinfectant, and the balance between the two depends on pH: at about pH 7.5 roughly half the free chlorine is hypochlorous acid, and the share falls as pH rises. That is why pools are usually held at about pH 7.2–7.6. Free chlorine also reacts with sweat, urine and other nitrogen compounds brought in by bathers to form combined chlorine (chloramines), the cause of the \"chlorine smell\" and of red eyes; shock dosing, or superchlorination, oxidises them.\n\nDosing: as a liquid it needs no dissolving, so it suits metering pumps and automatic ORP/pH controllers on large pools. As a guide, 1 L of 12.5% solution (125 g/L available chlorine) in 10,000 L of water adds about 12.5 mg/L of free chlorine. Public pools commonly run at about 1–3 mg/L free chlorine; follow the range your municipality or operator sets. A typical shock dose is 1–2 L per 10,000 L (about 12–30 mg/L), with bathers kept out until free chlorine is back in the operating range. Unstabilised chlorine is destroyed quickly by strong sunlight, so outdoor pools in the Gulf need more frequent dosing, or a cyanuric acid stabiliser where the local rules allow it.\n\nEffect on water balance: the solution is strongly alkaline (pH about 12–13.5), so every dose pushes pool pH up and it must be brought back with an acid such as hydrochloric acid or sodium bisulphate, dosed separately at a different point. As the chlorine is used it leaves sodium chloride behind, so dissolved solids slowly rise and are controlled by backwashing and fresh-water make-up. Unlike calcium hypochlorite it adds no calcium hardness, and unlike TCCA or dichlor it adds no cyanuric acid.\n\nStrength and storage: hypochlorite slowly breaks down to salt and sodium chlorate, faster when it is warm, in sunlight, more concentrated or contaminated with metals. In a Gulf summer a 12–15% solution can lose a noticeable part of its strength within weeks, and old stock carries more chlorate into the pool. Buy what you will use quickly, keep containers closed with vented caps, upright and shaded, below 25 °C where possible, and dose from fresh stock.\n\nHandling: sodium hypochlorite 12–15% is typically classified as corrosive to metals, causing severe skin burns and eye damage and very toxic to aquatic life (H290, H314, H400, with a long-term aquatic code on most SDSs), and contact with acids liberates toxic gas (EUH031). It travels as Class 8 dangerous goods, UN 1791. Never mix it with acids, which releases chlorine gas; with ammonia or ammonium compounds, which form chloramines; or with TCCA, dichlor or calcium hypochlorite, which can react violently. Keep separate pumps, lines and containers for chlorine and acid, and label them. Wear chemical goggles, PVC or neoprene gloves and protective clothing, and keep an eyewash nearby.\n\nBulk delivery contracts are available for hotel groups and facilities-management companies. Each batch comes with an assay certificate and a GHS safety data sheet. State the pack, the number and volume of your pools and your monthly use with your quote.",
       "applications": [
-        "Swimming pool shock treatment",
-        "Regular pool sanitization",
-        "Algae bloom elimination",
-        "Emergency pool disinfection",
-        "Automatic chlorination systems",
-        "Large commercial pool treatment",
+        "Routine chlorination of swimming pools",
+        "Shock dosing (superchlorination) to remove chloramines",
+        "Algae treatment by superchlorination",
+        "Automatic dosing with ORP/pH controllers",
         "Hotel and resort pool maintenance",
-        "Public pool sanitation"
+        "Water parks and public pools",
+        "Compound and residential pools managed by FM companies",
+        "Emergency disinfection after a contamination incident"
       ],
       "technicalSpecs": [
-        "Available chlorine: 12-15%",
-        "pH: 11-13",
-        "Appearance: Clear yellow-green liquid",
-        "Fast-acting disinfection",
-        "Dosage: 1-2 liters per 10,000 liters for shock",
-        "Compatible with automated dosing systems",
-        "Available in 25L, 60L drums, and bulk",
-        "Hazard: Corrosive — UN 1791, Class 8; never mix with acids or other pool chemicals"
+        "Available chlorine: 12–15%",
+        "pH: typically 12–13.5 (strongly alkaline)",
+        "Appearance: clear, pale yellow-green liquid with a chlorine odour",
+        "Guide: 1 L of 12.5% (125 g/L available chlorine) in 10,000 L adds about 12.5 mg/L free chlorine",
+        "Typical shock dose: 1–2 L per 10,000 L (about 12–30 mg/L)",
+        "Typical pool range: free chlorine about 1–3 mg/L, pH 7.2–7.6 (follow local rules)",
+        "Stability: strength falls with heat, sunlight and metal contamination – store shaded, below 25 °C where possible, and use fresh stock",
+        "Packaging: 25 L, 60 L and 200 L HDPE containers, 1,000 L IBC",
+        "Hazard: H290, H314, H400, EUH031 (full classification on the SDS); UN 1791, Class 8 – never mix with acids, ammonia or other pool chlorine products"
       ],
       "wikiUrl": "https://en.wikipedia.org/wiki/Sodium_hypochlorite",
       "guideUrl": "/chemical-supplier/sodium-hypochlorite-oman",
-      "guideLabel": "Sodium hypochlorite in Oman — every grade, strength and pack size"
+      "guideLabel": "Sodium hypochlorite in Oman — every grade, strength and pack size",
+      "seoDescription": "Pool-grade sodium hypochlorite (liquid chlorine), 12–15% available chlorine, 25 L to 1,000 L IBC. Dosing guide, pH control, safe storage. GCC delivery.",
+      "faqs": [
+        {
+          "question": "How much liquid chlorine do I need to shock a pool?",
+          "answer": "One litre of 12.5% sodium hypochlorite (125 g/L available chlorine) in 10,000 L of water adds about 12.5 mg/L of free chlorine, so a typical shock dose of 1–2 L per 10,000 L gives about 12–30 mg/L. Dose in the evening with the pumps running, keep bathers out, and reopen only when free chlorine is back in your operating range, commonly about 1–3 mg/L. Check the actual strength of your stock, because hypochlorite loses strength in storage."
+        },
+        {
+          "question": "Why does my pool pH keep rising when I use liquid chlorine?",
+          "answer": "Sodium hypochlorite is strongly alkaline (about pH 12–13.5) and contains a little free caustic soda as a stabiliser, so every dose pushes pH up. Correct it with hydrochloric acid or sodium bisulphate, dosed separately at a different point in the circuit, and keep pH at about 7.2–7.6, where the chlorine works best."
+        },
+        {
+          "question": "Liquid chlorine, calcium hypochlorite or TCCA: which should I use?",
+          "answer": "Liquid sodium hypochlorite (12–15%) is easy to meter and adds no calcium or cyanuric acid, but it is weaker per kilogram and loses strength in storage. Calcium hypochlorite (65–70% available chlorine) keeps better as a solid but adds calcium hardness. TCCA (about 90%) is slow-dissolving and acidic and adds cyanuric acid, which protects chlorine from sunlight but builds up over time. Large pools with automatic dosing usually choose liquid. Never mix any two of them."
+        },
+        {
+          "question": "How long does sodium hypochlorite keep in Gulf heat?",
+          "answer": "Not long at full strength. Heat, sunlight and metal contamination speed its breakdown to salt and chlorate, and in a Gulf summer a 12–15% solution can lose a noticeable part of its strength within weeks. Order what you will use quickly, store it closed with vented caps in a shaded, cool place (below 25 °C where possible), and use the oldest stock first."
+        },
+        {
+          "question": "What must never be mixed with liquid chlorine?",
+          "answer": "Acids, including pH-reducer and acid cleaners, because they release chlorine gas; ammonia and ammonium compounds, which form chloramines; and other chlorine products such as TCCA, dichlor or calcium hypochlorite, which can react violently. Use separate pumps, lines and containers for chlorine and acid, and add each to the pool water separately, never to each other."
+        }
+      ]
     }
   },
   {
     "id": "chlorine-tablet-jumbo",
     "title": "Chlorine Tablet Jumbo Size (3 Inch)",
-    "description": "Large 3-inch slow-dissolving chlorine tablets for extended pool protection.",
+    "description": "Jumbo 3-inch TCCA chlorine tablets, 200 g, 90% available chlorine, for slow-release chlorination of large pools in feeders and floating dispensers.",
     "category": "swimming-pool",
     "image": "https://gcoman.com/images/products/granules-flakes.webp",
     "iconName": "Droplets",
@@ -249,37 +310,54 @@
         "jumbo TCCA Oman",
         "3 inch trichlor Muscat"
       ],
-      "longDescription": "Jumbo chlorine tablets are 3-inch (76 mm) trichloroisocyanuric acid (TCCA, CAS 87-90-1) tablets of 200 g with 90% minimum available chlorine, supplied by Global Chemicals LLC from stock in Muscat in 5 kg, 10 kg and 25 kg buckets for hotel, resort, commercial and large residential pools across Oman. Each tablet dissolves over 5–7 days in an automatic feeder or floating dispenser, so a pool of 100,000 litres and more keeps a steady chlorine residual without daily dosing; the usual rate is 1–2 tablets per 10,000 litres per week, adjusted to bather load and the free-chlorine reading.\n\nWhy the jumbo size: the 3-inch format fits the feeders and large floating chlorinators used by the major pool-equipment brands, and one bucket replaces the many 20 g tablets a large pool would otherwise need. TCCA carries its own cyanuric acid, which shields chlorine from the sun and halves the loss rate in Oman's summer light, which is why tablets rather than liquid chlorine are the maintenance choice for outdoor pools.\n\nTwo things to manage. First, every tablet adds cyanuric acid to the water, and above about 80 mg/L the stabiliser slows chlorine's action; test it monthly, keep it at 30–50 mg/L and dilute with fresh water when it climbs. Second, TCCA is acidic (a solution reads about pH 3), so tablet-fed pools drift down in pH and alkalinity and need soda ash or sodium bicarbonate to hold pH 7.2–7.6. For shock treatment use unstabilised calcium hypochlorite, not more tablets.\n\nHandling and storage: TCCA is an oxidiser (UN 2468, Class 5.1). Never mix it with calcium hypochlorite, acids, ammonia or any other pool chemical, in a bucket or a feeder, because the mixture can ignite or release chlorine gas; add tablets only to a feeder that has held TCCA. Keep buckets sealed, dry and out of the sun, away from fuels and metals, and wear gloves and goggles. Every bucket carries a GHS safety data sheet and certificate of analysis.\n\nDelivery is same day within Muscat, next day to Sohar, 2–3 days to Salalah and Duqm, and by road across the GCC with a certificate of origin. Supply contracts are available for hotels, resorts and pool-maintenance companies. Request a quote with the bucket size and monthly quantity.",
+      "longDescription": "Jumbo chlorine tablets are 3-inch (76 mm) tablets of trichloroisocyanuric acid (TCCA, trichlor, C3Cl3N3O3, CAS 87-90-1), 200 g each with 90% minimum available chlorine. Global Chemicals LLC supplies them in 5 kg, 10 kg and 25 kg buckets for hotel, resort, club and large residential pools. A tablet dissolves over about 5–7 days (typical; flow and temperature decide), so a large pool holds a steady residual without daily hand dosing.\n\nThe dose. Each 200 g tablet carries about 180 g of available chlorine. The usual maintenance rate is about one tablet per 20,000 litres per week, the same rate as our 200 g chlorine tablet page (2–3 tablets per 40,000–60,000 litres). One tablet in 20,000 litres supplies about 9 mg/L of chlorine a week, roughly 1.3 mg/L a day, which typically holds free chlorine at 1–3 mg/L in a stabilised outdoor pool. A 100,000 litre pool starts at about five tablets a week. Adjust by test: when heavy bather loads or hot water raise demand, shock with unstabilised chlorine rather than filling the feeder.\n\nThe 3-inch format suits the feeders and large floating dispensers used on bigger pools, and TCCA brings its own cyanuric acid, which shields chlorine from strong Gulf sunlight.\n\nTwo things to manage. Cyanuric acid: each tablet adds about 111 g of it, so the dose above raises stabiliser by about 5.5 mg/L a week. Test it monthly, aim for about 30–50 mg/L, and replace part of the water when it climbs towards 80 mg/L, because high stabiliser slows chlorine down. pH and alkalinity: TCCA is acidic (a saturated solution reads about pH 3, typical), and the pool loses about 0.7 mg/L of total alkalinity as CaCO3 for every 1 mg/L of chlorine used, so tablet pools drift down and need sodium bicarbonate or soda ash to hold pH 7.2–7.6. For shock treatment use calcium hypochlorite or sodium hypochlorite.\n\nHazards and storage. TCCA is typically classified Ox. Sol. 2 H272, Acute Tox. 4 H302, Eye Irrit. 2 H319, STOT SE 3 H335 and Aquatic Acute 1 and Chronic 1 (H400, H410), with EUH031: contact with acids liberates toxic gas. It ships as UN 2468, Class 5.1, PG II. Never mix it with calcium hypochlorite, acids, ammonia or other pool chemicals, in a bucket or a feeder: the mixture can ignite or release chlorine gas. Keep buckets sealed, dry and shaded. Every lot comes with a certificate of analysis and a safety data sheet. GCC delivery in 2–5 business days through our own logistics network.",
       "applications": [
-        "Large swimming pool maintenance",
-        "Automatic chlorine feeder systems",
-        "Floating chlorinator dispensers",
-        "Hotel and resort pools",
-        "Commercial swimming facilities",
-        "Extended-release sanitization",
-        "Low-maintenance pool programs",
-        "Outdoor pool protection in hot climates"
+        "Slow-release chlorination of hotel, resort and club pools",
+        "Large residential and villa-compound pools",
+        "Inline and offline 3-inch tablet feeders",
+        "Large floating chlorine dispensers",
+        "Holding 1–3 mg/L free chlorine between weekly service visits",
+        "Outdoor pools where stabiliser protects chlorine from sunlight",
+        "Pools without an automatic liquid-chlorine dosing pump",
+        "Pool-maintenance contracts that need fewer, larger refills"
       ],
       "technicalSpecs": [
-        "Tablet size: 3 inch (76mm) diameter",
-        "Weight: 200g per tablet",
+        "Active: trichloroisocyanuric acid (TCCA), C3Cl3N3O3",
+        "CAS number: 87-90-1",
         "Available chlorine: 90% minimum",
-        "Dissolution time: 5-7 days in standard conditions",
-        "Contains cyanuric acid stabilizer",
-        "Dosage: 1-2 tablets per 10,000 liters weekly",
-        "Packaging: 5kg, 10kg, 25kg buckets"
+        "Tablet: 3 inch (76 mm) diameter, 200 g",
+        "Available chlorine per tablet: about 180 g",
+        "Dissolution: about 5–7 days in a feeder (typical; depends on flow and temperature)",
+        "Cyanuric acid added: about 111 g per tablet",
+        "Maintenance dose: about 1 tablet per 20,000 L per week (2–3 per 40,000–60,000 L); adjust to free chlorine test",
+        "Packaging: 5 kg, 10 kg and 25 kg buckets",
+        "Hazard: Ox. Sol. 2 H272; Acute Tox. 4 H302; Eye Irrit. 2 H319; STOT SE 3 H335; H400, H410; EUH031",
+        "Transport: UN 2468, Class 5.1, PG II"
       ],
       "faqs": [
         {
-          "question": "What grade and pack sizes of Chlorine Tablet Jumbo Size (3 Inch) are available in Oman?",
-          "answer": "Global Chemicals LLC supplies Chlorine Tablet Jumbo Size (3 Inch) in Oman — Available chlorine: 90% minimum — available in 5kg, 10kg, 25kg buckets, with same-day delivery in Muscat, next-day dispatch to Sohar, 2–3 days to Salalah, and export across the GCC. Contact us for current pricing and a Certificate of Analysis."
+          "question": "How many jumbo chlorine tablets does my pool need?",
+          "answer": "About one 200 g tablet per 20,000 litres per week to start. Each tablet carries about 180 g of available chlorine (200 g × 90%), so one tablet in 20,000 L adds about 9 mg/L a week, roughly 1.3 mg/L a day, which typically holds free chlorine at 1–3 mg/L in a stabilised outdoor pool. A 60,000 L pool takes about three tablets a week and a 100,000 L pool about five. Test free chlorine two or three times a week and adjust; if demand rises sharply, shock with unstabilised chlorine rather than adding tablets."
         },
         {
-          "question": "What is Chlorine Tablet Jumbo Size (3 Inch) used for?",
-          "answer": "Chlorine Tablet Jumbo Size (3 Inch) is commonly used for Large swimming pool maintenance, Automatic chlorine feeder systems, and Floating chlorinator dispensers. Global Chemicals LLC supplies Chlorine Tablet Jumbo Size (3 Inch) across Oman and the wider GCC with full SDS documentation to support these applications."
+          "question": "How long does a 25 kg bucket last?",
+          "answer": "A 25 kg bucket holds about 125 tablets of 200 g. At about one tablet per 20,000 L per week, a 100,000 L pool uses about five tablets a week, so one bucket lasts about 25 weeks; a 5 kg bucket (about 25 tablets) lasts about five weeks on the same pool. Actual use depends on bather load, water temperature and how much chlorine the pool consumes."
+        },
+        {
+          "question": "How fast do tablets raise cyanuric acid?",
+          "answer": "TCCA is about 55% cyanuric acid by mass (129.07 ÷ 232.41), so each 200 g tablet adds about 111 g. At one tablet per 20,000 L per week, that is about 5.5 mg/L a week, so a pool at 30 mg/L reaches 80 mg/L in about nine weeks if no water is lost or replaced. To bring 80 mg/L down to 50 mg/L you need to replace about 37% of the water (1 − 50/80); backwashing and splash-out do part of this."
+        },
+        {
+          "question": "Why does pH and alkalinity fall in a tablet-fed pool?",
+          "answer": "TCCA releases hypochlorous acid, and as that chlorine is used up it leaves acid behind: about 0.7 mg/L of total alkalinity (as CaCO3) is lost for every 1 mg/L of chlorine consumed. At 9 mg/L of chlorine a week, that is about 6 mg/L of alkalinity a week. Sodium bicarbonate restores it at about 168 g per 10,000 L for each 10 mg/L; keep total alkalinity in the range your pool needs and pH at 7.2–7.6."
+        },
+        {
+          "question": "Is TCCA dangerous to store and transport?",
+          "answer": "Yes. It is an oxidiser, typically classified Ox. Sol. 2 H272, Acute Tox. 4 H302, Eye Irrit. 2 H319, STOT SE 3 H335 and very toxic to aquatic life (H400, H410), with EUH031 because contact with acids releases toxic gas. It ships as UN 2468, trichloroisocyanuric acid, dry, Class 5.1, packing group II. Never mix it with calcium hypochlorite, which can cause fire or explosion, or with acids or ammonia products; keep buckets sealed, dry, shaded and away from fuels, and handle tablets with dry gloves and goggles."
         }
       ],
       "wikiUrl": "https://en.wikipedia.org/wiki/Trichloroisocyanuric_acid",
+      "seoDescription": "Jumbo 3-inch TCCA chlorine tablets, 200 g, 90% available chlorine, for pools in Oman and the GCC: about 1 tablet per 20,000 L a week. 5–25 kg buckets.",
       "guideUrl": "/chemical-supplier/pool-chlorine-gcc",
       "guideLabel": "Pool chlorine and calcium hypochlorite for the UAE, Saudi Arabia, Kuwait and the GCC"
     }
@@ -307,7 +385,7 @@
         "HTH Oman",
         "pool shock treatment Muscat"
       ],
-      "longDescription": "Calcium hypochlorite granules (cal-hypo, CAS 7778-54-3) carry 65–70% available chlorine and dissolve in 2–4 hours, giving a pH of 11–12 in solution. Global Chemicals LLC supplies them from stock in Muscat in 1 kg, 5 kg, 25 kg and 50 kg packs to hotels, resorts, public pools, pool-maintenance companies and residential users across Oman. Because cal-hypo contains no cyanuric acid, it is the correct shock chemical: TCCA and dichlor raise the stabiliser level with every dose, cal-hypo does not.\n\nShocking a pool. The shock dose is 150–300 g per 10,000 litres, which raises free chlorine by roughly 10–20 mg/L; use the higher end after algae, heavy bather loads, rain or a long closure, and dose to at least ten times the combined-chlorine reading when the aim is breakpoint chlorination to destroy chloramines, the cause of red eyes and the chlorine smell. Pre-dissolve the granules in a clean plastic bucket of pool water, stir, let the insoluble residue settle, and pour the clear liquid around the pool in the evening with the pump running; never broadcast granules onto a vinyl or dark-coloured surface, which they bleach. Keep bathers out until free chlorine falls below 5 mg/L. Oman's hotel pools, which see hundreds of bathers a day in season, shock weekly or twice weekly; residential pools after storms, parties and visible algae.\n\nSide effects to manage: each shock adds calcium hardness and raises pH, so a cal-hypo-maintained pool needs periodic acid for pH and dilution when hardness passes about 400 mg/L; low-alkalinity water may cloud briefly after dosing. It is also the chemical for clearing cloudy water, opening and closing pools, and emergency disinfection of tanks and lines.\n\nHandling and storage: calcium hypochlorite is an oxidiser (UN 2880, Class 5.1) that reacts violently with acids, TCCA, ammonia, fuels and organic matter. Store it sealed, cool, dry and apart from every other chemical; never add water to the product, always product to water; wear gloves, goggles and a dust mask. Every pack carries a GHS safety data sheet and certificate of analysis giving available chlorine.\n\nDelivery is same day within Muscat, next day to Sohar, two to three days to Salalah and Duqm, and by road across the GCC with the export and customs documents. Request a quote with the pack size and monthly volume; our team advises on dosing and reopening procedures.",
+      "longDescription": "Calcium hypochlorite granules (cal-hypo, CAS 7778-54-3) carry 65–70% available chlorine and dissolve in 2–4 hours; a 1% solution has a pH of about 10.5–11.5. Global Chemicals LLC supplies them from stock in Muscat in 1 kg, 5 kg, 25 kg and 50 kg packs to hotels, resorts, public pools, pool-maintenance companies and residential users across Oman. Because cal-hypo contains no cyanuric acid, it is the usual choice for shock dosing: TCCA and dichlor raise the stabiliser level with every dose, cal-hypo does not.\n\nShocking a pool. The shock dose is 150–300 g per 10,000 litres, which raises free chlorine by roughly 10–20 mg/L; use the higher end after algae, heavy bather loads, rain or a long closure, and dose to at least ten times the combined-chlorine reading when the aim is breakpoint chlorination to destroy chloramines, the cause of red eyes and the chlorine smell. Pre-dissolve the granules in a clean plastic bucket of pool water, stir, let the insoluble residue settle, and pour the clear liquid around the pool in the evening with the pump running; never broadcast granules onto a vinyl or dark-coloured surface, which they bleach. Keep bathers out until free chlorine falls below 5 mg/L. Oman's hotel pools, which see hundreds of bathers a day in season, shock weekly or twice weekly; residential pools after storms, parties and visible algae.\n\nSide effects to manage: each shock adds calcium hardness, about 0.7 mg/L as CaCO3 for every 1 mg/L of chlorine dosed, and raises pH, so a cal-hypo-maintained pool needs periodic acid for pH and dilution when hardness passes about 400 mg/L; water with high alkalinity or calcium hardness may cloud briefly after dosing as calcium carbonate comes out of solution. It is also the chemical for clearing cloudy water, opening and closing pools, and emergency disinfection of tanks and lines.\n\nHandling and storage: calcium hypochlorite is an oxidiser (UN 2880, Class 5.1; the safety data sheet of each lot gives its exact classification) that may intensify fire, causes severe skin burns and eye damage, is harmful if swallowed, is very toxic to aquatic life and releases chlorine gas with acids. It reacts violently with acids, TCCA, ammonia, fuels and organic matter. Store it sealed, cool, dry and apart from every other chemical, in a shaded, ventilated store out of direct sun, and never leave it in a closed vehicle in summer heat, because heat and moisture speed its decomposition; never add water to the product, always product to water; wear gloves, goggles and a dust mask. Every pack carries a GHS safety data sheet and certificate of analysis giving available chlorine.\n\nDelivery is same day within Muscat, next day to Sohar, two to three days to Salalah and Duqm, and across the GCC within 2–5 business days through our own logistics network, with the export and customs documents. Request a quote with the pack size and monthly volume; our team advises on dosing and reopening procedures.",
       "applications": [
         "Swimming pool shock treatment",
         "Algae bloom elimination",
@@ -319,22 +397,36 @@
         "Organic contamination treatment"
       ],
       "technicalSpecs": [
-        "Available chlorine: 65-70%",
-        "Fast-dissolving granular form",
-        "pH: 11-12",
-        "Shock dosage: 150-300g per 10,000 liters",
-        "Dissolves in 2-4 hours",
-        "No chlorine stabilizer - ideal for shock",
-        "Packaging: 1kg, 5kg, 25kg, 50kg bags"
+        "Available chlorine: 65–70%",
+        "Form: fast-dissolving granules",
+        "pH (1% solution): about 10.5–11.5",
+        "Shock dose: 150–300 g per 10,000 L (raises free chlorine by about 10–20 mg/L)",
+        "Dissolves in 2–4 hours",
+        "Stabiliser: none (no cyanuric acid), so it suits shock dosing",
+        "Calcium hardness added: about 0.7 mg/L as CaCO3 per 1 mg/L of chlorine (calculated)",
+        "Packaging: 1 kg, 5 kg, 25 kg, 50 kg bags",
+        "Hazard: oxidiser, UN 2880, Class 5.1; corrosive; releases chlorine gas with acids – see SDS"
       ],
       "faqs": [
         {
-          "question": "What grade and pack sizes of Calcium Hypochlorite Granules are available in Oman?",
-          "answer": "Global Chemicals LLC supplies Calcium Hypochlorite Granules in Oman — Available chlorine: 65-70% — available in 1kg, 5kg, 25kg, 50kg bags, with same-day delivery in Muscat, next-day dispatch to Sohar, two to three days to Salalah, and export across the GCC. Contact us for current pricing and a Certificate of Analysis."
+          "question": "How much calcium hypochlorite do I need to shock a pool?",
+          "answer": "The usual shock dose is 150–300 g per 10,000 L (10 m³), which raises free chlorine by about 10–20 mg/L. To work it out for your pool, multiply the rise you want in mg/L by the pool volume in m³ and divide by the available chlorine as a fraction: raising a 100 m³ pool by 10 mg/L takes about 10 × 100 ÷ 0.65 ≈ 1,540 g of 65% granules. To clear chloramines (red eyes, chlorine smell), dose to at least ten times the combined-chlorine reading. Pre-dissolve in a bucket of pool water, pour the clear liquid in with the pump running, and keep bathers out until free chlorine is back within your operating limit."
         },
         {
-          "question": "What is Calcium Hypochlorite Granules used for?",
-          "answer": "Calcium Hypochlorite Granules is commonly used for Swimming pool shock treatment, Algae bloom elimination, and Cloudy water clarification. Global Chemicals LLC supplies Calcium Hypochlorite Granules across Oman and the wider GCC with full SDS documentation to support these applications."
+          "question": "Calcium hypochlorite, TCCA or sodium hypochlorite: which should I use?",
+          "answer": "Calcium hypochlorite granules are unstabilised, so they suit shock dosing and indoor pools and do not build up cyanuric acid, but they add calcium hardness and raise pH. TCCA tablets are stabilised with cyanuric acid, which protects chlorine from the sun in outdoor pools, but the stabiliser builds up with every dose and the tablets lower pH. Sodium hypochlorite 12–15% is a liquid for dosing pumps; it adds no calcium, raises pH and loses strength in storage, faster in the heat. Many pools use tablets or liquid for routine chlorination and cal-hypo for shock."
+        },
+        {
+          "question": "Does calcium hypochlorite raise calcium hardness and pH?",
+          "answer": "Yes. By calculation, every 1 mg/L of chlorine added as calcium hypochlorite adds about 0.7 mg/L of calcium hardness as CaCO3, so a 10 mg/L shock adds about 7 mg/L, and impurities in the product can add a little more. It also raises pH, so a pool maintained with cal-hypo needs regular acid to hold pH in range and partial draining and refilling when calcium hardness passes about 400 mg/L. Test pH, alkalinity and calcium hardness regularly, especially where the fill water is already hard."
+        },
+        {
+          "question": "Can calcium hypochlorite be mixed with TCCA tablets or other pool chemicals?",
+          "answer": "No. Calcium hypochlorite reacts violently with TCCA and dichlor, acids, ammonia, fuels, oils and organic matter, and the reaction can cause fire, an explosion or a release of chlorine gas. Never put it in a feeder, skimmer or bucket that has held TCCA, never mix it with any other chemical, and always add the product to water, never water to the product. Use clean, dry scoops and containers kept only for cal-hypo."
+        },
+        {
+          "question": "How should calcium hypochlorite be stored in Gulf heat?",
+          "answer": "Keep the containers tightly closed in a cool, dry, shaded and ventilated store, out of direct sun, and never leave them in a closed vehicle or a hot plant room, because heat and moisture speed its decomposition. Store it apart from acids, TCCA, fuels, oils and organic material. It is an oxidiser (UN 2880, Class 5.1) and corrosive, so wear gloves, goggles and a dust mask. Delivery is the same day within Muscat, next day to Sohar, two to three days to Salalah, and to the UAE, Saudi Arabia, Qatar, Kuwait and Bahrain within 2–5 business days through our own logistics network, with a safety data sheet."
         }
       ],
       "wikiUrl": "https://en.wikipedia.org/wiki/Calcium_hypochlorite",
@@ -349,13 +441,14 @@
           "label": "Calcium hypochlorite supplier Bahrain",
           "url": "/chemical-supplier/calcium-hypochlorite-bahrain"
         }
-      ]
+      ],
+      "seoDescription": "Calcium hypochlorite granules, 65–70% available chlorine (CAS 7778-54-3): unstabilised pool shock, 150–300 g per 10,000 L. 1–50 kg packs. GCC delivery."
     }
   },
   {
     "id": "sodium-hypo-chlorite-12-15",
     "title": "Sodium Hypochlorite 12-15% (Pool Grade)",
-    "description": "Concentrated liquid chlorine solution for effective pool water treatment.",
+    "description": "Pool-grade sodium hypochlorite, 12–15% w/v available chlorine (about 120–150 g/L), for dosing pumps, ORP controllers and shock treatment.",
     "category": "swimming-pool",
     "image": "https://gcoman.com/images/products/chemical-drums.webp",
     "iconName": "Droplets",
@@ -374,37 +467,56 @@
         "concentrated chlorine Muscat",
         "liquid sanitizer Oman"
       ],
-      "longDescription": "Pool-grade sodium hypochlorite (NaOCl, CAS 7681-52-9) is liquid chlorine at 12–15% available chlorine (120–150 g/L), pH 12–13 and specific gravity 1.19–1.21, a light yellow-green liquid supplied by Global Chemicals LLC from stock in Muscat in 25 L and 60 L containers, 200 L drums and 1,000 L IBCs, with supply contracts for hotels, resorts, water parks and facilities-management companies across Oman. The full grade list, storage guidance and FAQs are on the sodium hypochlorite supplier guide linked on this page.\n\nIt is the professional sanitiser for pools on automatic dosing: ORP controllers, peristaltic and diaphragm pumps and wall-mounted dispensers all meter it directly from the container, it disperses instantly with no undissolved residue, and it adds neither calcium hardness nor cyanuric acid, so a pool on liquid chlorine does not drift the way cal-hypo and tablet pools do. Each litre of 12% product raises free chlorine in 10,000 litres by about 12 mg/L: a shock dose is 0.8–1.5 L per 10,000 litres, and routine daily top-up is a fraction of that, set by the controller to hold 1–3 mg/L free chlorine. Because the solution is strongly alkaline, a liquid-chlorine pool needs regular acid to hold pH 7.2–7.6, which is why most dosing systems pair a hypochlorite pump with an acid pump.\n\nStrength and storage. Hypochlorite loses available chlorine every day, and heat and sunlight speed the loss: a 12–15% product can lose a third of its strength in a month in an unshaded Omani plant room in summer. Buy quantities you will use within weeks, store containers closed in the shade or indoors, keep them off hot floors, and check the assay on the certificate against the date. Our stock turns over continuously and each delivery carries its assay certificate.\n\nHandling: sodium hypochlorite is corrosive to eyes and skin and releases chlorine gas on contact with acid. Store it apart from acids and from calcium hypochlorite and TCCA, never mix chlorine products, use chemical-resistant pumps and lines, and wear gloves, goggles and a face shield. A GHS safety data sheet ships with every delivery.\n\nDelivery is same day within Muscat, next day to Sohar, 2–3 days to Salalah and Duqm, and by road across the GCC with a certificate of origin. Request a quote with the pack size and weekly or monthly volume.",
+      "longDescription": "Pool-grade sodium hypochlorite (NaOCl, CAS 7681-52-9) is liquid chlorine at 12–15% w/v available chlorine, that is about 120–150 grams of available chlorine per litre, with pH 12–13 and specific gravity 1.19–1.21 (typical). Global Chemicals LLC supplies this pale yellow-green liquid in 25 L and 60 L containers, 200 L drums and 1,000 L IBCs for hotels, resorts, water parks, clubs and facilities-management companies. Because the strength is stated per litre, it is not a ppm figure; by weight, 120–150 g/L at that density is roughly 10–12.5% w/w.\n\nIt is the sanitiser for pools on automatic dosing: ORP controllers and dosing pumps meter it straight from the drum or IBC, and it adds neither calcium hardness nor cyanuric acid. One litre of 12% product in 10,000 litres raises free chlorine by about 12 mg/L (120 g ÷ 10,000 L); one litre of 15% product raises it by about 15 mg/L.\n\nDoses. A shock dose is 0.8–1.5 L per 10,000 litres, which gives about 10–18 mg/L at 12% and 12–22 mg/L at 15%. Routine dosing replaces what the pool uses: a pool consuming 1–2 mg/L a day needs about 85–170 mL of 12% product per 10,000 litres a day, set by the controller to hold 1–3 mg/L free chlorine. The product is strongly alkaline and carries some excess caustic, so liquid-chlorine pools tend to drift up in pH; most dosing systems pair the chlorine pump with an acid pump to hold pH 7.2–7.6.\n\nStrength falls with time. Hypochlorite decomposes in storage, to salt, oxygen and some chlorate, faster with heat, sunlight, metal contamination and higher starting strength. In a hot GCC summer plant room a 15% product can lose a noticeable share of its strength within weeks (typical). Buy what you will use within a few weeks, store it closed and shaded, keep it off hot floors, check the assay date on the certificate, and recalculate the dose from the actual strength: a drum that has fallen from 12% to 10% needs about 20% more volume.\n\nHazards and transport. Sodium hypochlorite 12–15% is typically classified Skin Corr. 1B H314 (causes severe skin burns and eye damage), Aquatic Acute 1 H400 and Aquatic Chronic 1 H410, with EUH031: contact with acids liberates toxic gas; many suppliers also add H290 (may be corrosive to metals). It ships as UN 1791, hypochlorite solution, Class 8, PG III. Keep it apart from acids, calcium hypochlorite and TCCA, never mix chlorine products and wear gloves, goggles and a face shield. Every lot comes with a certificate of analysis and a safety data sheet. GCC delivery in 2–5 business days through our own logistics network.",
       "applications": [
-        "Automatic pool chlorination systems",
-        "Large commercial pool treatment",
-        "Hotel and resort pool programs",
-        "Water park sanitization",
-        "Shock treatment and super chlorination",
-        "Bulk pool maintenance contracts",
-        "Municipal pool facilities",
-        "Swimming club water treatment"
+        "Automatic chlorination with ORP controllers and dosing pumps",
+        "Hotel, resort and club pools on continuous dosing",
+        "Water parks and large-volume pools",
+        "Shock treatment and super-chlorination",
+        "Restoring chlorine after heavy bather load or contamination",
+        "Indoor pools, where no stabiliser is needed",
+        "Spa and hot-tub chlorination by dosing pump",
+        "Facilities-management and pool-service contracts"
       ],
       "technicalSpecs": [
-        "Available chlorine: 12-15% (120,000-150,000 ppm)",
-        "pH: 12-13",
-        "Specific gravity: 1.19-1.21",
-        "Appearance: Light yellow-green liquid",
-        "Dosage: 0.8-1.5 liters per 10,000 liters",
-        "Compatible with dosing pumps and feeders",
-        "Available in 25L, 60L, 200L, 1000L IBC"
+        "Active: sodium hypochlorite (NaOCl)",
+        "CAS number: 7681-52-9",
+        "Available chlorine: 12–15% w/v (about 120–150 g/L) at dispatch",
+        "Equivalent by weight: roughly 10–12.5% w/w at SG 1.19–1.21",
+        "pH: 12–13",
+        "Specific gravity: 1.19–1.21 (typical)",
+        "Appearance: pale yellow-green liquid",
+        "Strength: falls with storage time; faster with heat and sunlight",
+        "Shock dose: 0.8–1.5 L per 10,000 L",
+        "Routine dose: about 85–170 mL of 12% per 10,000 L per day for 1–2 mg/L consumption (typical)",
+        "Packaging: 25 L, 60 L, 200 L drums, 1,000 L IBC",
+        "Hazard: Skin Corr. 1B H314; Aquatic Acute 1 H400; Aquatic Chronic 1 H410; EUH031 (often also H290)",
+        "Transport: UN 1791, Class 8, PG III"
       ],
       "faqs": [
         {
-          "question": "What grade and pack sizes of Sodium Hypo Chlorite 12-15% are available in Oman?",
-          "answer": "Global Chemicals LLC supplies Sodium Hypo Chlorite 12-15% in Oman — Available chlorine: 12-15% (120,000-150,000 ppm) — available in 25L, 60L, 200L, 1000L IBC, with same-day delivery in Muscat, next-day dispatch to Sohar, 2–3 days to Salalah, and export across the GCC. Contact us for current pricing and a Certificate of Analysis."
+          "question": "What does 12–15% mean, and is it the same as 120,000–150,000 ppm?",
+          "answer": "No. Pool hypochlorite strength is quoted as weight per volume: 12–15% w/v means about 120–150 g of available chlorine in each litre. Ppm is a weight-per-weight figure, and the solution weighs about 1.19–1.21 kg per litre, so by weight the same product is roughly 10–12.5% (120 g ÷ 1,190 g ≈ 10.1%; 150 g ÷ 1,210 g ≈ 12.4%). For dosing, the per-litre figure is the useful one: 1 L of 12% adds about 120 g of chlorine."
         },
         {
-          "question": "What is Sodium Hypo Chlorite 12-15% used for?",
-          "answer": "Sodium Hypo Chlorite 12-15% is commonly used for Automatic pool chlorination systems, Large commercial pool treatment, and Hotel and resort pool programs. Global Chemicals LLC supplies Sodium Hypo Chlorite 12-15% across Oman and the wider GCC with full SDS documentation to support these applications."
+          "question": "How much do I add to shock a 50,000 litre pool?",
+          "answer": "The shock range is 0.8–1.5 L per 10,000 L, so 4–7.5 L for 50,000 L. To raise free chlorine by a set amount, divide the grams needed by the strength: raising 50,000 L by 10 mg/L needs 500 g of chlorine, which is 500 ÷ 120 ≈ 4.2 L of 12% or 500 ÷ 150 ≈ 3.3 L of 15%. Add it with the pump running, spread around the pool or in front of the returns, and keep bathers out until free chlorine is back in the bathing range."
+        },
+        {
+          "question": "How much does a pool use day to day?",
+          "answer": "Enough to replace what sunlight, bathers and organic matter consume, often 1–2 mg/L a day outdoors (typical). That is 10–20 g of chlorine per 10,000 L, or about 85–170 mL of 12% product. A 200,000 L hotel pool would use about 1.7–3.3 L a day. An ORP controller or free-chlorine analyser sets the actual pump rate to hold 1–3 mg/L."
+        },
+        {
+          "question": "Why is my hypochlorite weaker than the label says?",
+          "answer": "Sodium hypochlorite decomposes during storage, and the rate rises steeply with temperature, so a drum kept in a hot plant room or in the sun through a GCC summer can lose a noticeable share of its strength within weeks (typical). Higher-strength product also decomposes faster than weaker product. Use stock within a few weeks, store it shaded and closed, and if a drum has dropped from 12% to 10%, increase the volume by about 20% (12 ÷ 10 = 1.2). Decomposition also forms chlorate, another reason not to store it for long."
+        },
+        {
+          "question": "Is it hazardous to store and ship?",
+          "answer": "Yes. It is typically classified Skin Corr. 1B H314, Aquatic Acute 1 H400 and Aquatic Chronic 1 H410, with EUH031 because contact with acids releases chlorine gas. It ships as UN 1791, hypochlorite solution, Class 8, packing group III. Store it closed, shaded and apart from acids, calcium hypochlorite and TCCA; never let it meet acid in a line or a bund; and wear gloves, goggles and a face shield when connecting drums or IBCs."
         }
       ],
       "wikiUrl": "https://en.wikipedia.org/wiki/Sodium_hypochlorite",
+      "seoDescription": "Sodium hypochlorite 12–15% w/v (120–150 g/L) pool chlorine in Oman and the GCC: shock 0.8–1.5 L per 10,000 L. 25 L to 1,000 L IBC, CoA and SDS.",
       "guideUrl": "/chemical-supplier/sodium-hypochlorite-oman",
       "guideLabel": "Sodium hypochlorite in Oman — every grade, strength and pack size",
       "seoTitle": "Sodium Hypochlorite 12-15% Supplier in Oman — Pool Grade"
@@ -432,7 +544,7 @@
         "liquid sanitizer Muscat",
         "chlorine solution Oman"
       ],
-      "longDescription": "Ready-to-Use Liquid Chlorine supplier in Oman - Global Chemicals LLC offers instant-acting liquid chlorine for swimming pool disinfection in Muscat, Sohar, Salalah. Our liquid chlorine solution provides immediate sanitization without mixing or dissolving. Perfect for emergency treatments, rapid chlorine boost, and automated dosing systems. The liquid format ensures even distribution throughout the pool water and eliminates the risk of undissolved granules. Ideal for residential pools, hotel pools, and commercial facilities requiring quick chlorine response. Convenient handling with no dust or powder residue. Ready-to-use liquid chlorine is the fastest-acting pool sanitiser — ideal for emergency treatment situations where immediate chlorine boost is required without waiting for granules to dissolve or tablets to dissolve slowly from a feeder. Applications include post-storm treatment (rainfall dilutes chlorine and introduces organic contamination), after a pool party or extremely heavy bather load, following an algae bloom onset, or when a pool has been left uncovered and untreated. The liquid format distributes instantly and uniformly throughout the water when poured while the pump is running. Global Chemicals LLC supplies liquid chlorine for swimming pools in convenient 5L, 20L, and 25L containers — easy to transport to site and handle without specialised equipment. Suitable for all pool types including chlorinated, salt-chlorinated, and freshwater systems. Not for use in biguanide (PHMB) pools. Liquid chlorine is a sodium hypochlorite solution: it is corrosive to skin and eyes and releases toxic chlorine gas if it meets acid, including pH-reducing pool acid, so add each chemical to the pool separately, never mix them in a bucket or container, wear gloves and goggles, and store the containers closed, upright and shaded, away from acids.",
+      "longDescription": "Chlorine liquid is a ready-to-use sodium hypochlorite solution (NaOCl, CAS 7681-52-9) at 10–12% available chlorine with a pH of about 11–13, supplied by Global Chemicals LLC in 5 L, 20 L and 25 L containers for residential, villa, compound and hotel pools across Oman. It needs no dissolving, leaves no residue, and adds no cyanuric acid and no calcium hardness, only a little salt. It feeds directly from a dosing pump, which makes it the usual daily sanitiser for pools with automatic dosing and a quick top-up for pools without. For pumps fed from drums or IBCs, see the 12–15% pool-grade sodium hypochlorite.\n\nDosing. One litre of fresh 10–12% liquid in 10,000 litres raises free chlorine by about 10–12 mg/L (typical), so a 1 mg/L top-up needs about 85–100 mL per 10,000 litres and a shock dose is 1–2 litres per 10,000 litres. Pour it slowly in front of a return jet with the pump running, preferably in the evening, and retest after an hour. Hold free chlorine in the normal range, typically 1–3 mg/L for residential pools or as local health guidance specifies, with pH at 7.2–7.6 (typical). Liquid chlorine raises pH a little, so check pH after a shock and correct it separately.\n\nStrength in storage. Hypochlorite solution decomposes gradually, faster in heat and sunlight, so a container kept in summer heat loses a noticeable share of its strength within weeks. Buy what you will use within about a month, store containers closed, upright, shaded and cool, and dose by test result rather than by habit. The certificate of analysis gives the strength at dispatch.\n\nUses: daily sanitising through dosing pumps and feeders, top-ups after heavy bather load, rain or dust storms, shock treatment, the first response to an algae bloom, and super-chlorination of tanks and lines. It suits chlorine and salt-chlorinator pools; it is not for biguanide (PHMB) pools.\n\nSafety: sodium hypochlorite solution typically carries H314 (severe skin burns and eye damage), H400 and H410 (very toxic to aquatic life with long-lasting effects) and EUH031 (contact with acids liberates toxic gas), as given in the SDS. It releases chlorine gas if it meets acid, including pool pH reducer, and reacts with ammonia, so never mix it with other pool chemicals in a bucket or container, add each to the pool separately, and wear gloves and goggles. It travels as UN 1791, Hypochlorite solution, Class 8, with the packing group (typically III) given in section 14 of the SDS.\n\nEvery lot carries a certificate of analysis and a GHS safety data sheet. Delivery covers Oman and the GCC, where orders arrive within 2–5 business days through our own logistics network. Request a quote with the pack size and monthly volume.",
       "applications": [
         "Immediate pool disinfection",
         "Emergency chlorine boost",
@@ -444,22 +556,36 @@
         "Regular maintenance programs"
       ],
       "technicalSpecs": [
-        "Ready-to-use liquid formulation",
+        "Ready-to-use sodium hypochlorite solution (CAS 7681-52-9)",
         "Available chlorine: 10-12%",
         "pH: 11-13",
-        "Instant dissolution - no residue",
+        "1 L in 10,000 L raises free chlorine by about 10–12 mg/L when fresh (typical)",
         "Shock dose: 1-2 liters per 10,000 liters (routine target 1-3 ppm free chlorine)",
-        "Compatible with chlorine-based pool systems",
+        "No dissolving, no residue; adds no cyanuric acid or calcium hardness",
+        "Loses strength in storage, faster in heat; store shaded and use within about a month",
+        "Hazard: H314, H400, H410, EUH031; UN 1791, Class 8 (packing group per SDS, typically III)",
         "Available in 5L, 20L, 25L containers"
       ],
       "faqs": [
         {
           "question": "What grade and pack sizes of Chlorine Liquid are available in Oman?",
-          "answer": "Global Chemicals LLC supplies Chlorine Liquid in Oman — Available chlorine: 10-12% — available in 5L, 20L, 25L containers, with same-day delivery in Muscat, next-day dispatch to Sohar, 2–3 days to Salalah, and export across the GCC. Contact us for current pricing and a Certificate of Analysis."
+          "answer": "Chlorine liquid is sodium hypochlorite solution (CAS 7681-52-9) at 10–12% available chlorine, pH about 11–13, in 5 L, 20 L and 25 L containers. Every lot carries a certificate of analysis giving the strength at dispatch and a GHS safety data sheet. For dosing pumps fed from drums or IBCs, see the 12–15% pool-grade sodium hypochlorite. GCC orders arrive within 2–5 business days through our own logistics network; send the pack size and monthly volume for a quotation."
         },
         {
-          "question": "What is Chlorine Liquid used for?",
-          "answer": "Chlorine Liquid is commonly used for Immediate pool disinfection, Emergency chlorine boost, and Automated dosing and feed systems. Global Chemicals LLC supplies Chlorine Liquid across Oman and the wider GCC with full SDS documentation to support these applications."
+          "question": "How much liquid chlorine should I add per 10,000 litres?",
+          "answer": "Fresh 10–12% liquid raises free chlorine by about 10–12 mg/L per litre in 10,000 litres (typical). A 1 mg/L top-up therefore needs about 85–100 mL per 10,000 litres, and a shock dose is 1–2 litres per 10,000 litres. Pour it in front of a return jet with the pump running, retest after an hour, and keep free chlorine in the normal range, typically 1–3 mg/L for residential pools or as local health guidance specifies, with pH at 7.2–7.6 (typical)."
+        },
+        {
+          "question": "Is liquid chlorine better than chlorine powder or tablets?",
+          "answer": "Each suits a different job. Liquid chlorine adds no cyanuric acid and no calcium hardness, only a little salt, and runs through dosing pumps, but it is bulky and loses strength in storage. Calcium hypochlorite powder or granules (65–70%) carry several times more chlorine per kilogram, keep longer, and add calcium hardness. TCCA tablets add cyanuric acid stabiliser, which slows sunlight loss but builds up over time. Many pools sanitise daily with liquid or tablets and shock weekly with calcium hypochlorite."
+        },
+        {
+          "question": "Why does liquid chlorine lose strength, and how should it be stored?",
+          "answer": "Sodium hypochlorite decomposes slowly to salt and oxygen, and the rate rises sharply with temperature and sunlight, so a container left in summer heat loses a noticeable share of its strength within weeks. Buy what you will use within about a month, keep containers closed, upright, shaded and cool, away from acids and ammonia, and dose by test result rather than a fixed volume. The certificate of analysis gives the strength at dispatch."
+        },
+        {
+          "question": "Is liquid chlorine dangerous to handle?",
+          "answer": "Yes. Sodium hypochlorite solution typically carries H314 (severe skin burns and eye damage), H400 and H410 (very toxic to aquatic life) and EUH031: contact with acids, including pool pH reducer, releases toxic chlorine gas, and it reacts with ammonia. Add each chemical to the pool separately, never mix them in a bucket, wear gloves and goggles, and rinse splashes with plenty of water. It travels as UN 1791, Hypochlorite solution, Class 8, packing group per the SDS (typically III)."
         }
       ],
       "wikiUrl": "https://en.wikipedia.org/wiki/Sodium_hypochlorite",
@@ -470,7 +596,7 @@
   {
     "id": "sodium-bi-sulphite-liquid-pool",
     "title": "Sodium Bi Sulphite Liquid",
-    "description": "Liquid dechlorination agent for reducing excess chlorine levels in pools.",
+    "description": "Sodium bisulphite solution 38–40% for pools: neutralises excess chlorine after shock dosing, dosing faults and before draining.",
     "category": "swimming-pool",
     "image": "https://gcoman.com/images/products/chemical-drums.webp",
     "iconName": "Droplets",
@@ -489,28 +615,54 @@
         "chlorine neutralizer Muscat",
         "dechlorination Oman"
       ],
-      "longDescription": "Liquid sodium bisulphite for pools (NaHSO3, CAS 7631-90-5) is a 38–40% solution, pH 3.5–5.0, supplied by Global Chemicals LLC from stock in Muscat in 5 L, 20 L and 60 L containers to hotels, resorts, water parks and pool-service companies across Oman. It is the chlorine neutraliser: a reducing agent that converts free chlorine to chloride within 15–30 minutes, bringing an over-chlorinated pool back to a swimmable level without waiting days for the sun to do it.\n\nWhen to use it. After a shock treatment, when free chlorine is still above 5 mg/L and bathers are waiting; after a dosing-pump fault or a mis-measured dose; before draining a pool, spa or water-park feature to a drain or soakaway, where chlorinated water is not permitted; before adding chemicals that chlorine would destroy; and when chlorine is high enough to bleach swimwear, irritate eyes or corrode handrails and pump seals. The working rate is about 40 mL per 10,000 litres for each 1 mg/L of free chlorine to be removed, a modest margin over the stoichiometric 29 mL; dose with the pump running, wait 30 minutes and retest, adding a second smaller dose if needed. Dose in steps, because an overdose takes the chlorine to zero, drops the ORP reading, consumes dissolved oxygen and leaves the pool unprotected until chlorine is restored.\n\nSide effects: the solution is acidic and will lower pH a little, so check pH and alkalinity after a large dose; it can also give a faint sulphur-dioxide smell while it reacts. It is compatible with all chlorine types, bromine and ozone systems. For plant-scale dechlorination ahead of reverse-osmosis membranes, see our water-treatment sodium bisulphite page.\n\nStorage and handling: sodium bisulphite oxidises slowly in air and loses strength, so keep containers sealed, cool and shaded and use within a few months; it releases sulphur dioxide on contact with acid or chlorine, so store it apart from both. Wear gloves and goggles and handle it in a ventilated area. Every container carries a GHS safety data sheet and certificate of analysis giving assay.\n\nDelivery is same day within Muscat, next day to Sohar, 2–3 days to Salalah and Duqm, and by road across the GCC with a certificate of origin. Request a quote with the pack size and quantity.",
+      "longDescription": "Liquid sodium bisulphite (sodium hydrogen sulphite, NaHSO3, CAS 7631-90-5) is a 38–40% solution, pH 3.5–5.0, used to neutralise chlorine in swimming pools, spas and water features. Global Chemicals LLC supplies it in 5 L, 20 L and 60 L containers to hotels, resorts, water parks and pool-service companies. It is a reducing agent: it converts free chlorine to chloride, bringing an over-chlorinated pool back to a swimmable level without waiting days for sunlight to break the chlorine down.\n\nThe chemistry and the dose. Bisulphite reacts with hypochlorous acid as HSO3− + HOCl → SO4²− + Cl− + 2H+. One mole of NaHSO3 (104.06 g) removes one mole of chlorine expressed as Cl2 (70.90 g), about 1.47 g per gram of chlorine. Removing 1 mg/L from 10,000 litres means removing 10 g of chlorine, which takes about 14.7 g of NaHSO3. A 38–40% solution at a density of about 1.32–1.36 g/mL (typical) holds roughly 500–545 g of NaHSO3 per litre, so the theoretical volume is about 27–29 mL per 10,000 litres for each 1 mg/L. Bisulphite is also consumed slowly by dissolved oxygen and loses strength in storage, so in practice dose about 40 mL per 10,000 litres per 1 mg/L, roughly 40% over theory.\n\nWhen and how to use it. Use it after a shock treatment when chlorine is still above the bathing range, after a dosing-pump fault or mis-measured dose, and before draining a pool or discharging backwash water where chlorinated water is not permitted. Pre-dilute it, add it in front of a return inlet with the pump running, and retest after about 30 minutes; the reaction is almost instant, the wait is for circulation. Add about three-quarters of the calculated dose first, because an overdose takes chlorine to zero and the leftover bisulphite consumes your next chlorine dose.\n\nSide effects. The reaction releases acid: each 1 mg/L of chlorine removed lowers total alkalinity by up to about 1.4 mg/L as CaCO3, so check pH and alkalinity after a large correction. For plant-scale dechlorination ahead of reverse-osmosis membranes, see our water-treatment sodium bisulphite page.\n\nHazards and storage. Typically classified Acute Tox. 4 H302 (harmful if swallowed) with EUH031: contact with acids liberates toxic sulphur dioxide. It also releases sulphur dioxide with chlorine products, so store it apart from hypochlorite, trichlor and acids. Keep containers sealed, cool and shaded; it oxidises in air and loses strength over months. Wear gloves and goggles. Every lot comes with a certificate of analysis and a safety data sheet. We deliver across the GCC in 2–5 business days through our own logistics network.",
       "applications": [
-        "Excess chlorine neutralization",
-        "Post-shock treatment adjustment",
-        "Over-chlorination correction",
-        "Pre-drain water treatment",
-        "Swimmer comfort restoration",
-        "Equipment protection from high chlorine",
-        "Emergency chlorine reduction",
-        "Water rebalancing after treatment"
+        "Neutralising excess free chlorine after shock dosing",
+        "Correcting over-chlorination after a dosing-pump or feeder fault",
+        "Dechlorinating pool, spa and water-feature water before draining",
+        "Dechlorinating backwash water before discharge",
+        "Bringing chlorine back into the bathing range before reopening",
+        "Protecting swimwear, liners and metal fittings from high chlorine",
+        "Lowering chlorine before adding chlorine-sensitive treatment products",
+        "Reducing chlorine in spas and hot tubs after super-chlorination"
       ],
       "technicalSpecs": [
-        "Active ingredient: Sodium bisulfite 38-40%",
-        "Appearance: Clear to yellow liquid",
-        "pH: 3.5-5.0",
-        "Fast-acting formula",
-        "Dosage: about 40ml reduces 1ppm chlorine in 10,000L",
-        "Complete reaction in 15-30 minutes",
-        "Available in 5L, 20L, 60L containers"
+        "Active ingredient: sodium bisulphite (NaHSO3) 38–40%",
+        "CAS number: 7631-90-5",
+        "Appearance: clear to pale-yellow liquid with a slight sulphur dioxide odour",
+        "pH: 3.5–5.0",
+        "Density: about 1.32–1.36 g/mL at 20 °C (typical)",
+        "Equivalent SO2: about 23–25% (typical)",
+        "Dose: about 28 mL per 10,000 L per 1 mg/L chlorine in theory; about 40 mL in practice",
+        "Reaction: almost instant; retest after about 30 minutes of circulation",
+        "Packaging: 5 L, 20 L, 60 L containers",
+        "Hazard: Acute Tox. 4 H302; EUH031 (contact with acids liberates toxic gas)",
+        "Transport: varies by supplier: UN 2693, Class 8, PG III, or not regulated – see SDS section 14"
+      ],
+      "faqs": [
+        {
+          "question": "How much sodium bisulphite liquid removes 1 ppm of chlorine in 10,000 litres?",
+          "answer": "About 28 mL in theory and about 40 mL in practice. 1 ppm (1 mg/L) in 10,000 L is 10 g of chlorine as Cl2. Bisulphite reacts mole for mole, 104.06 g of NaHSO3 per 70.90 g of Cl2, so 10 g of chlorine needs 10 × 1.47 = 14.7 g of NaHSO3. A 38–40% solution at about 1.34 g/mL holds about 520 g of NaHSO3 per litre, so 14.7 ÷ 520 × 1,000 ≈ 28 mL. The practical figure of about 40 mL allows for oxygen demand and loss of strength in storage."
+        },
+        {
+          "question": "How much do I add to bring a 300,000 litre pool from 8 mg/L to 3 mg/L?",
+          "answer": "You are removing 5 mg/L from a pool of 30 × 10,000 L. At the practical rate of 40 mL per 10,000 L per mg/L, that is 40 × 30 × 5 = 6,000 mL, or 6.0 L (the theoretical figure is 28 × 30 × 5 ≈ 4.2 L). Add about three-quarters first, about 4.5 L, pre-diluted and with the pump running, retest after 30 minutes and add the balance in smaller steps until you reach 3 mg/L."
+        },
+        {
+          "question": "Does sodium bisulphite change pH and alkalinity?",
+          "answer": "Slightly. The reaction HSO3− + HOCl → SO4²− + Cl− + 2H+ releases acid, up to two moles of H+ per mole of chlorine removed, which consumes up to about 1.4 mg/L of total alkalinity (as CaCO3) for each 1 mg/L of chlorine removed. Removing 5 mg/L therefore lowers alkalinity by up to about 7 mg/L; on a pool at 80–120 mg/L that is small, but check pH and alkalinity after a large correction and adjust if needed."
+        },
+        {
+          "question": "What happens if I add too much?",
+          "answer": "Free chlorine reads zero, the pool is unprotected, and the leftover bisulphite (sulphite) reacts with the next chlorine you add. Every 40 mL per 10,000 L of excess will consume roughly 1–1.4 mg/L of chlorine when you re-chlorinate. Do not reopen the pool until you have added chlorine and a stable free chlorine residual in the bathing range holds on retest. Dosing in steps avoids the problem."
+        },
+        {
+          "question": "Is it hazardous, and how should it be stored and shipped?",
+          "answer": "It is typically classified Acute Tox. 4 H302 (harmful if swallowed) with EUH031, because contact with acids releases toxic sulphur dioxide; it also gives off sulphur dioxide with chlorine products, so store it away from hypochlorite, trichlor and acids. Wear gloves and goggles. Keep containers sealed, cool and shaded, as it slowly oxidises and loses strength. Transport classification varies by supplier: many ship it as UN 2693, bisulphites aqueous solution n.o.s., Class 8, packing group III, while others ship it as not regulated. Section 14 of the SDS for the lot states which applies."
+        }
       ],
       "wikiUrl": "https://en.wikipedia.org/wiki/Sodium_bisulfite",
-      "seoDescription": "Sodium bisulphite liquid 38-40% for pools in Oman. Neutralises excess chlorine after shock dosing. Drums, ex-stock Muscat — request a quote.",
+      "seoDescription": "Sodium bisulphite liquid 38–40% for pools in Oman and the GCC: about 40 mL per 10,000 L removes 1 ppm chlorine. 5 L to 60 L, CoA and SDS.",
       "guideUrl": "/chemical-supplier/pool-chlorine-gcc",
       "guideLabel": "Pool chlorine and calcium hypochlorite for the UAE, Saudi Arabia, Kuwait and the GCC"
     }
@@ -537,7 +689,7 @@
         "sodium bisulfite monohydrate Muscat",
         "sodium bisulphite pool Oman"
       ],
-      "longDescription": "Sodium bisulphite powder (CAS 7631-90-5; in commerce the solid is largely sodium metabisulphite, Na2S2O5, which turns into bisulphite as it dissolves) is the powder form of the pool chlorine neutraliser, supplied by Global Chemicals LLC at 95% minimum purity as a white to off-white crystalline powder in 1 kg, 5 kg and 25 kg bags from stock in Muscat. It does the same job as the liquid, converting free chlorine to harmless chloride within minutes, but it stores for years without losing strength, weighs a fraction of the equivalent liquid, and is dosed by the gram, which is why pool-service companies carry it on the van and facilities managers keep it in the plant room for emergencies.\n\nDosing. Dissolve the powder in a bucket of pool water and pour the solution around the pool with the pump running. The working rate is 20–25 g per 10,000 litres for each 1 mg/L of free chlorine to be removed, a modest margin over the stoichiometric 15 g; wait 30 minutes, retest, and add a second, smaller dose only if chlorine is still above target. Work in steps rather than one large dose: an overdose drives chlorine and ORP to zero and leaves the water unprotected until chlorine is re-established. The reaction lowers pH slightly, so check pH and alkalinity afterwards.\n\nUses: reopening a pool after shock treatment, correcting over-chlorination from a pump or controller fault, neutralising water before drain-down to a drain or garden, protecting liners, handrails and seals from sustained high chlorine, and resetting water chemistry before treatments that chlorine would break down. For continuous dechlorination in water-treatment plants and reverse-osmosis pre-treatment, see the water-treatment sodium bisulphite page.\n\nStorage and handling: keep bags sealed and dry; the powder absorbs moisture and oxidises slowly to sulphate if left open, and it smells of sulphur dioxide. Store it away from acids and from chlorine products, which release sulphur dioxide on contact. Wear gloves, goggles and a dust mask when weighing. Every bag carries a GHS safety data sheet and certificate of analysis.\n\nDelivery is same day within Muscat, next day to Sohar, 2–3 days to Salalah and Duqm, and by road across the GCC with a certificate of origin. Request a quote with the pack size and quantity.",
+      "longDescription": "Sodium bisulphite powder (CAS 7631-90-5; in commerce the solid is largely sodium metabisulphite, Na2S2O5, CAS 7681-57-4, which turns into bisulphite as it dissolves; the certificate of analysis states the assay) is the powder form of the pool chlorine neutraliser, supplied by Global Chemicals LLC at 95% minimum purity as a white to off-white crystalline powder in 1 kg, 5 kg and 25 kg bags from stock in Muscat. It does the same job as the liquid, converting free chlorine to harmless chloride within minutes, but it stores for years without losing strength, weighs a fraction of the equivalent liquid, and is dosed by the gram, which is why pool-service companies carry it on the van and facilities managers keep it in the plant room for emergencies.\n\nDosing. Dissolve the powder in a bucket of pool water and pour the solution around the pool with the pump running. The stoichiometric amount for each 1 mg/L of free chlorine in 10,000 litres is about 13.4 g as sodium metabisulphite or 14.7 g as sodium bisulphite (roughly 14–15.5 g of a 95% product); the working rate is 20–25 g, which allows for losses and the oxygen the powder also consumes; wait 30 minutes, retest, and add a second, smaller dose only if chlorine is still above target. Work in steps rather than one large dose: an overdose drives chlorine and ORP to zero and leaves the water unprotected until chlorine is re-established. The reaction is acidic: each 1 mg/L of chlorine removed consumes about 1.4 mg/L of total alkalinity as CaCO3 (theoretical), so check pH and alkalinity afterwards.\n\nUses: reopening a pool after shock treatment, correcting over-chlorination from a pump or controller fault, neutralising water before drain-down to a drain or garden, protecting liners, handrails and seals from sustained high chlorine, and resetting water chemistry before treatments that chlorine would break down. For continuous dechlorination in water-treatment plants and reverse-osmosis pre-treatment, see the water-treatment sodium bisulphite page.\n\nStorage and handling: keep bags sealed and dry; the powder absorbs moisture and oxidises slowly to sulphate if left open, and it smells of sulphur dioxide. Store it away from acids and from chlorine products, which release sulphur dioxide on contact. Sodium metabisulphite is typically labelled H302 (harmful if swallowed), H318 (causes serious eye damage) and EUH031 (contact with acids liberates toxic gas); the solid is generally not regulated for transport, but section 14 of the lot's SDS governs. Wear gloves, goggles and a dust mask when weighing. Every bag carries a GHS safety data sheet and certificate of analysis.\n\nDelivery is same day within Muscat, next day to Sohar, 2–3 days to Salalah and Duqm, and across the GCC within 2–5 business days through our own logistics network. Request a quote with the pack size and quantity.",
       "applications": [
         "Powder form chlorine neutralization",
         "Post-shock chlorine reduction",
@@ -549,22 +701,37 @@
         "Pre-drain water treatment"
       ],
       "technicalSpecs": [
-        "Chemical form: Sodium bisulphite powder (largely sodium metabisulphite, Na2S2O5)",
+        "Chemical form: Sodium bisulphite powder (largely sodium metabisulphite, Na2S2O5, CAS 7681-57-4; listed CAS 7631-90-5 is sodium bisulphite)",
         "Purity: 95% minimum",
         "Appearance: White to off-white crystalline powder",
+        "Theory: about 13.4 g (as Na2S2O5) to 14.7 g (as NaHSO3) removes 1 ppm chlorine in 10,000 L",
         "Dosage: 20-25g reduces 1ppm chlorine in 10,000L",
+        "Alkalinity consumed: about 1.4 mg/L as CaCO3 per 1 mg/L chlorine removed (theoretical)",
         "Dissolves rapidly in water",
-        "Stable powder with long shelf life",
+        "Stable powder with long shelf life when kept sealed and dry",
+        "Hazard: H302, H318, EUH031; solid generally not regulated for transport (SDS section 14 governs)",
         "Packaging: 1kg, 5kg, 25kg bags"
       ],
       "faqs": [
         {
           "question": "What grade and pack sizes of Sodium Bi Sulphite Monohydrate are available in Oman?",
-          "answer": "Global Chemicals LLC supplies Sodium Bi Sulphite Monohydrate in Oman — Purity: 95% minimum — available in 1kg, 5kg, 25kg bags, with same-day delivery in Muscat, next-day dispatch to Sohar, 2–3 days to Salalah, and export across the GCC. Contact us for current pricing and a Certificate of Analysis."
+          "answer": "A white to off-white crystalline powder, 95% minimum purity, in 1 kg, 5 kg and 25 kg bags. Solid sodium bisulphite in commerce is largely sodium metabisulphite (Na2S2O5, CAS 7681-57-4), which forms bisulphite (CAS 7631-90-5) as it dissolves, so both work identically as a dechlorinator. Each lot's certificate of analysis states the assay; if your specification names one compound, ask with your quote. GCC orders arrive within 2–5 business days through our own logistics network."
         },
         {
-          "question": "What is Sodium Bi Sulphite Monohydrate used for?",
-          "answer": "Sodium Bi Sulphite Monohydrate is commonly used for Powder form chlorine neutralization, Post-shock chlorine reduction, and Over-chlorination emergency treatment. Global Chemicals LLC supplies Sodium Bi Sulphite Monohydrate across Oman and the wider GCC with full SDS documentation to support these applications."
+          "question": "How much sodium bisulphite removes 1 ppm of chlorine?",
+          "answer": "In theory, about 13.4 g of sodium metabisulphite or 14.7 g of sodium bisulphite removes 1 mg/L of free chlorine from 10,000 litres, roughly 14–15.5 g of a 95% product. In practice dose 20–25 g per 10,000 litres for each 1 mg/L, since part of the powder also reacts with dissolved oxygen. Dissolve it in a bucket of pool water, pour it around the pool with the pump running, wait 30 minutes and retest before adding more."
+        },
+        {
+          "question": "Can I use it to dechlorinate pool water before draining?",
+          "answer": "Yes. Measure free chlorine, dose about 20–25 g per 10,000 litres for each 1 mg/L to remove, circulate for 30 minutes and retest until chlorine reads zero or meets the limit set by your municipality or site permit. Check pH as well, because the reaction is acidic and a large dose can push pH below the range allowed for discharge. Discharge limits differ by location, so confirm them locally before draining."
+        },
+        {
+          "question": "What happens if I add too much sodium bisulphite?",
+          "answer": "Excess bisulphite consumes the next chlorine you add and strips dissolved oxygen, so chlorine reads zero and the pool is unprotected. Work in steps, retest after 30 minutes, and re-establish free chlorine, typically 1–3 mg/L for residential pools or as local health guidance specifies, before swimmers return. Each 1 mg/L of chlorine removed also consumes about 1.4 mg/L of total alkalinity as CaCO3 (theoretical), so recheck pH (7.2–7.6 typical) and alkalinity."
+        },
+        {
+          "question": "How should sodium bisulphite powder be stored and handled?",
+          "answer": "Keep bags sealed and dry: the powder absorbs moisture, slowly oxidises to sulphate and loses strength, and smells of sulphur dioxide. Store it away from acids, which release sulphur dioxide gas, and away from chlorine products and other oxidisers, which react with it and give off heat. Labels typically carry H302, H318 and EUH031; the solid is generally not regulated for transport, but section 14 of the lot's SDS governs. Wear gloves, goggles and a dust mask when weighing."
         }
       ],
       "wikiUrl": "https://en.wikipedia.org/wiki/Sodium_bisulfite",
@@ -595,7 +762,7 @@
         "trichlor tablets Muscat",
         "symclosene Oman"
       ],
-      "longDescription": "Trichloroisocyanuric acid tablets (TCCA, trichlor, CAS 87-90-1) are stabilised chlorine at 90% minimum available chlorine, pressed in 20 g tablets for small pools and 200 g tablets for feeders, supplied by Global Chemicals LLC from stock in Muscat in 1 kg, 5 kg, 10 kg and 25 kg buckets. They are the maintenance chlorine for outdoor pools in Oman because each tablet releases cyanuric acid as it dissolves, which shields the chlorine from sunlight; unstabilised chlorine in an exposed pool can lose most of its residual in a summer afternoon, stabilised chlorine lasts days.\n\nChoosing the size. The 20 g tablets go in a floating dispenser or the skimmer basket of residential and villa pools, dissolving over three to four days; the 200 g tablets go in automatic erosion feeders on hotel, club and compound pools and last five to seven days (see the jumbo 3-inch page for large feeders). Set the number of tablets by testing rather than by a fixed count, feeding enough to hold 1–3 mg/L free chlorine in the hot season (ten 20 g tablets equal one 200 g). Never put tablets directly on the pool floor or a liner, where they bleach and etch.\n\nWhat to watch. Each tablet adds cyanuric acid, and once it passes about 80 mg/L the stabiliser slows chlorine so much that algae can grow with a normal reading; test it monthly, keep it at 30–50 mg/L and dilute with fresh water when it climbs. TCCA is acidic (pH 2.8–3.2 in solution), so a tablet-fed pool needs sodium bicarbonate or soda ash to hold pH 7.2–7.6 and alkalinity 80–120 mg/L. For shock treatment use unstabilised calcium hypochlorite, not more tablets. Skimmer dosing stops when the pump stops and gives an acidic, high-chlorine slug on restart, so a floater or feeder is better.\n\nHandling and storage: TCCA is an oxidiser (UN 2468, Class 5.1). Never mix it with calcium hypochlorite, acids, ammonia or any other pool chemical, in a bucket or a feeder, because the mixture can ignite or release chlorine gas; keep buckets sealed, dry, cool and out of the sun, away from fuels and metals, and wear gloves and goggles. Every bucket carries a GHS safety data sheet and certificate of analysis.\n\nDelivery is same day within Muscat, next day to Sohar, two to three days to Salalah and Duqm, and by road across the GCC with the export and customs documents. Request a quote with the tablet size, bucket size and monthly quantity.",
+      "longDescription": "Trichloroisocyanuric acid tablets (TCCA, trichlor, CAS 87-90-1) are stabilised chlorine at 90% minimum available chlorine, pressed in 20 g tablets for small pools and 200 g tablets for feeders, supplied by Global Chemicals LLC from stock in Muscat in 1 kg, 5 kg, 10 kg and 25 kg buckets. They are the maintenance chlorine for outdoor pools in Oman because each tablet releases cyanuric acid as it dissolves, which shields the chlorine from sunlight; unstabilised chlorine in an exposed pool can lose most of its residual in a summer afternoon, stabilised chlorine lasts days.\n\nChoosing the size. The 20 g tablets go in a floating dispenser or the skimmer basket of residential and villa pools, dissolving over three to four days; the 200 g tablets go in automatic erosion feeders on hotel, club and compound pools and last five to seven days (see the jumbo 3-inch page for large feeders). Set the number of tablets by testing rather than by a fixed count, feeding enough to hold 1–3 mg/L free chlorine in the hot season (ten 20 g tablets equal one 200 g). Each kilogram of tablets at 90% delivers about 900 g of available chlorine, and on a 100 m³ pool 1 mg/L is 100 g of chlorine, or about 110 g of tablets, so a pool that tests as using 2 mg/L a day needs about 220 g of TCCA a day, about 1.5 kg a week. Never put tablets directly on the pool floor or a liner, where they bleach and etch.\n\nWhat to watch. Each tablet adds cyanuric acid, about 0.6 mg/L for every 1 mg/L of chlorine it delivers, and once it passes about 80 mg/L the stabiliser slows chlorine so much that algae can grow with a normal reading; test it monthly, keep it at 30–50 mg/L and dilute with fresh water when it climbs. TCCA is acidic (pH 2.8–3.2 in solution), so a tablet-fed pool needs sodium bicarbonate or soda ash to hold pH 7.2–7.6 and alkalinity 80–120 mg/L. For shock treatment use unstabilised calcium hypochlorite, not more tablets. Skimmer dosing stops when the pump stops and gives an acidic, high-chlorine slug on restart, so a floater or feeder is better.\n\nHandling and storage: TCCA is an oxidiser (UN 2468, Class 5.1). Never mix it with calcium hypochlorite, acids, ammonia or any other pool chemical, in a bucket or a feeder, because the mixture can ignite or release chlorine gas; keep buckets sealed, dry, cool and out of the sun, away from fuels and metals, and wear gloves and goggles. Every bucket carries a GHS safety data sheet and certificate of analysis.\n\nDelivery is same day within Muscat, next day to Sohar, two to three days to Salalah and Duqm, and across the GCC within 2–5 business days through our own logistics network, with the export and customs documents. Request a quote with the tablet size, bucket size and monthly quantity.",
       "applications": [
         "Continuous pool chlorination",
         "Sun-exposed outdoor pools (stabilised chlorine)",
@@ -608,17 +775,44 @@
       ],
       "technicalSpecs": [
         "Available chlorine: 90% minimum",
-        "Releases cyanuric acid stabilizer as it dissolves",
-        "Tablet sizes: 20g (small), 200g (jumbo)",
-        "Dissolution time: 3-7 days depending on size",
-        "pH: 2.8-3.2 (1% solution)",
-        "Dosage: set by testing to hold 1-3 mg/L free chlorine",
-        "Packaging: 1kg, 5kg, 10kg, 25kg buckets",
-        "Hazard: Oxidiser — UN 2468, Class 5.1; store dry, never mix with other pool chemicals"
+        "Releases cyanuric acid stabiliser as it dissolves",
+        "Tablet sizes: 20 g (small), 200 g (large)",
+        "Dissolution time: 3–7 days depending on size and feeder flow",
+        "pH: 2.8–3.2 (1% solution)",
+        "Dosage: set by testing to hold 1–3 mg/L free chlorine",
+        "Packaging: 1 kg, 5 kg, 10 kg, 25 kg buckets",
+        "Hazard: oxidiser – UN 2468, Class 5.1, PG II; store dry, never mix with other pool chemicals",
+        "Available chlorine of pure TCCA: 91.5% (theoretical)",
+        "Chlorine per kg of tablets: about 900 g; 1 mg/L in 100 m³ needs about 110 g",
+        "Cyanuric acid added: about 0.6 mg/L per mg/L of chlorine delivered"
       ],
       "wikiUrl": "https://en.wikipedia.org/wiki/Trichloroisocyanuric_acid",
       "guideUrl": "/chemical-supplier/pool-chlorine-gcc",
-      "guideLabel": "Pool chlorine for Oman, the UAE, Bahrain and the GCC — grades, packs and lead times"
+      "guideLabel": "Pool chlorine for Oman, the UAE, Bahrain and the GCC — grades, packs and lead times",
+      "formula": "C3Cl3N3O3",
+      "faqs": [
+        {
+          "question": "How many TCCA tablets does my pool need?",
+          "answer": "Work from chlorine use, not a fixed tablet count. One kilogram of tablets at 90% available chlorine delivers about 900 g of chlorine, and raising 100 m³ of water by 1 mg/L takes 100 g of chlorine, or about 110 g of tablets. If testing shows a 100 m³ pool uses 2 mg/L of free chlorine a day in summer, it needs about 220 g of TCCA a day, about 1.5 kg a week; one 200 g tablet delivers about 180 g of chlorine over its five to seven days in a feeder. Load the feeder or floater for that weekly amount, test free chlorine daily in the hot season, and adjust to hold 1–3 mg/L."
+        },
+        {
+          "question": "Why does cyanuric acid build up with tablets, and how do I bring it down?",
+          "answer": "TCCA is about 55% cyanuric acid by weight, and every 1 mg/L of chlorine it delivers leaves about 0.6 mg/L of cyanuric acid behind, which does not evaporate or get used up. The 100 m³ pool above, using 220 g of tablets a day, gains about 1.2 mg/L of cyanuric acid a day, roughly 35–40 mg/L a month before backwashing, splash-out and top-up dilute it. Above about 80 mg/L the chlorine works too slowly and algae can grow with a normal reading. The only practical fix is dilution: replacing half the water halves the level. Keep it at 30–50 mg/L, test it monthly, and switch to unstabilised chlorine for a while when it climbs."
+        },
+        {
+          "question": "TCCA tablets or calcium hypochlorite: which should I use?",
+          "answer": "Use TCCA tablets for steady day-to-day chlorination of outdoor pools, because the cyanuric acid they release protects chlorine from the sun and the tablets dose themselves in a feeder or floater. Use unstabilised calcium hypochlorite or liquid sodium hypochlorite for shock treatment, for indoor pools, and when cyanuric acid is already high. TCCA is acidic and adds no calcium; calcium hypochlorite is alkaline and adds calcium hardness. Never put the two in the same feeder, bucket or skimmer, and never dissolve them together: the mixture can ignite or release chlorine gas."
+        },
+        {
+          "question": "How do I keep pH and alkalinity right in a tablet-fed pool?",
+          "answer": "TCCA is acidic, about pH 2.8–3.2 in a 1% solution, so a tablet-fed pool drifts down in pH and total alkalinity. Test pH two or three times a week and hold it at 7.2–7.6, and test total alkalinity weekly and keep it at 80–120 mg/L. Raise alkalinity with sodium bicarbonate and raise pH with soda ash, adding each in small, pre-dissolved doses with the pump running, then retest. Avoid dosing tablets through the skimmer basket: when the pump stops, the water in the skimmer turns strongly acidic and chlorinated and hits the pump and heater on restart."
+        },
+        {
+          "question": "Is TCCA hazardous, and how is it stored and delivered?",
+          "answer": "Yes. TCCA is an oxidiser transported as UN 2468, Class 5.1, packing group II; it may intensify fire, is harmful if swallowed, irritates the eyes and airways, is very toxic to aquatic life, and releases toxic gas on contact with acids. Keep buckets sealed, cool, dry and out of the sun, away from fuels, acids, ammonia, calcium hypochlorite and other pool chemicals, and wear gloves and goggles. Never add water to tablets in a closed container. Buckets ship same day within Muscat, next day to Sohar, two to three days to Salalah and Duqm, and to the UAE, Saudi Arabia, Qatar, Kuwait and Bahrain within 2–5 business days through our own logistics network, with a safety data sheet and a certificate of analysis."
+        }
+      ],
+      "seoDescription": "TCCA chlorine tablets, 90% available chlorine (CAS 87-90-1), 20 g and 200 g, stabilised for sunny outdoor pools. 1–25 kg buckets. GCC delivery."
     }
   },
   {
@@ -644,7 +838,7 @@
         "calcium hypochlorite powder Muscat",
         "HTH powder Oman"
       ],
-      "longDescription": "Chlorine powder for pools is calcium hypochlorite (CAS 7778-54-3) milled to a fine powder, with 65–70% available chlorine, pH 11–12 in solution and no cyanuric acid stabiliser. Global Chemicals LLC supplies it from stock in Muscat in 500 g, 1 kg, 5 kg, 25 kg and 50 kg packs to pool-maintenance companies, hotels, villa compounds and residential pool owners across Oman. It is the same chemistry as our calcium hypochlorite granules; the powder dissolves fastest and is dosed by weight, while the granules suit users who want less dust and a slower release.\n\nDosing by weight. With a 65% product, 15 g per 10,000 litres raises free chlorine by 1 mg/L, so the shock dose of 150–300 g per 10,000 litres gives a 10–20 mg/L rise; weigh the dose from the pool volume and the chlorine reading rather than guessing. Pre-dissolve the powder in a clean plastic bucket of pool water, stir, let any residue settle, and pour the clear solution around the pool in the evening with the pump running so sunlight does not burn off the chlorine before it works. Never pour powder straight into a skimmer or a feeder that has held TCCA, and never broadcast it onto a liner or a dark surface, which it bleaches.\n\nWhat it is for: the weekly or twice-weekly shock programme of hotel and compound pools, breakpoint chlorination to destroy chloramines (dose at least ten times the combined-chlorine reading), rapid killing of green algae, clearing cloudy water, super-chlorination after parties, rain or heavy use, opening and closing pools, and emergency disinfection of tanks and lines. Because it carries no stabiliser it does not raise cyanuric acid, which stabilised tablets do; because it carries calcium, it raises hardness a little with each dose, which liquid chlorine does not.\n\nHandling and storage: calcium hypochlorite is an oxidiser (Class 5.1; UN 2880 for hydrated or UN 1748 for dry grades, or corrosive UN 3487/UN 3485, as given in section 14 of the SDS) that reacts violently with acids, TCCA, ammonia, fuels and organic matter, and the fine powder is an eye and respiratory irritant. Store it sealed, cool, dry and apart from every other chemical, add product to water and never water to product, and wear gloves, goggles and a dust mask. Every pack carries a GHS safety data sheet and certificate of analysis giving available chlorine.\n\nDelivery is same day within Muscat, next day to Sohar, 2–3 days to Salalah and Duqm, and by road across the GCC with a certificate of origin. Request a quote with the pack size and monthly quantity.",
+      "longDescription": "Chlorine powder for pools is calcium hypochlorite (CAS 7778-54-3) milled to a fine powder, with 65–70% available chlorine, a pH of about 10.5–11.5 in a 1% solution and no cyanuric acid stabiliser. Global Chemicals LLC supplies it from stock in Muscat in 500 g, 1 kg, 5 kg, 25 kg and 50 kg packs to pool-maintenance companies, hotels, villa compounds and residential pool owners across Oman. It is the same chemistry as our calcium hypochlorite granules; the powder dissolves fastest and is dosed by weight, while the granules suit users who want less dust and a slower release.\n\nDosing by weight. With a 65% product, 15 g per 10,000 litres raises free chlorine by 1 mg/L, so the shock dose of 150–300 g per 10,000 litres gives a 10–20 mg/L rise; weigh the dose from the pool volume and the chlorine reading rather than guessing. Pre-dissolve the powder in a clean plastic bucket of pool water, stir, let any residue settle, and pour the clear solution around the pool in the evening with the pump running so sunlight does not burn off the chlorine before it works. Never pour powder straight into a skimmer or a feeder that has held TCCA, and never broadcast it onto a liner or a dark surface, which it bleaches.\n\nWhat it is for: the weekly or twice-weekly shock programme of hotel and compound pools, breakpoint chlorination to destroy chloramines (dose at least ten times the combined-chlorine reading), rapid killing of green algae, clearing cloudy water, super-chlorination after parties, rain or heavy use, opening and closing pools, and emergency disinfection of tanks and lines. Because it carries no stabiliser it does not raise cyanuric acid, which stabilised tablets do; because it carries calcium, it raises hardness a little with each dose, which liquid chlorine does not. Each 1 mg/L of chlorine added from calcium hypochlorite raises calcium hardness by roughly 0.7–0.8 mg/L as CaCO3 (typical), so 1 kg of a 65% product in a 50 m³ pool adds about 13 mg/L of chlorine and about 9–10 mg/L of hardness.\n\nHandling and storage: calcium hypochlorite is an oxidiser (Class 5.1; UN 2880 for hydrated or UN 1748 for dry grades, or corrosive UN 3487/UN 3485, as given in section 14 of the SDS), labelled H272, H302, H314, H400, H410 and EUH031 as given in section 2 of the SDS. It reacts violently with acids, TCCA and other stabilised chlorine, ammonia, fuels, oils and organic matter: mixed with TCCA or acid it can ignite, explode or release toxic chlorine gas. The fine powder is an eye and respiratory irritant. Store it sealed, cool, dry and apart from every other chemical, add product to water and never water to product, and wear gloves, goggles and a dust mask. Every pack carries a GHS safety data sheet and certificate of analysis giving available chlorine.\n\nDelivery is same day within Muscat, next day to Sohar, 2–3 days to Salalah and Duqm, and across the GCC within 2–5 business days through our own logistics network. Request a quote with the pack size and monthly quantity.",
       "applications": [
         "Weekly shock treatment programs",
         "Rapid algae elimination",
@@ -658,20 +852,35 @@
       "technicalSpecs": [
         "Available chlorine: 65-70%",
         "Fine powder - rapid dissolution",
-        "pH: 11-12",
+        "pH (1% solution): about 10.5–11.5",
+        "About 15 g per 10,000 liters raises free chlorine by 1 mg/L (65% product)",
         "Shock dosage: 150-300g per 10,000 liters",
         "Dissolves within minutes when pre-mixed in a bucket",
-        "No built-in stabilizer",
+        "No built-in stabilizer (adds no cyanuric acid)",
+        "Calcium hardness added: about 0.7–0.8 mg/L as CaCO3 per 1 mg/L chlorine (typical)",
+        "Hazard: H272, H302, H314, H400, H410, EUH031; Class 5.1 — UN 2880, UN 1748 or corrosive UN 3487/3485 per SDS section 14",
         "Packaging: 500g, 1kg, 5kg, 25kg, 50kg"
       ],
       "faqs": [
         {
           "question": "What grade and pack sizes of Chlorine Powder are available in Oman?",
-          "answer": "Global Chemicals LLC supplies Chlorine Powder in Oman — Available chlorine: 65-70% — available in 500g, 1kg, 5kg, 25kg, 50kg, with same-day delivery in Muscat, next-day dispatch to Sohar, 2–3 days to Salalah, and export across the GCC. Contact us for current pricing and a Certificate of Analysis."
+          "answer": "Chlorine powder is calcium hypochlorite (CAS 7778-54-3) at 65–70% available chlorine with no stabiliser, in 500 g, 1 kg, 5 kg, 25 kg and 50 kg packs. Every lot carries a certificate of analysis stating available chlorine and a GHS safety data sheet. In Oman, delivery is same day in Muscat, next day to Sohar and 2–3 days to Salalah and Duqm; GCC orders take 2–5 business days through our own logistics network. Send the pack size and monthly quantity for a quotation."
         },
         {
-          "question": "What is Chlorine Powder used for?",
-          "answer": "Chlorine Powder is commonly used for Weekly shock treatment programs, Rapid algae elimination, and Cloudy water clarification. Global Chemicals LLC supplies Chlorine Powder across Oman and the wider GCC with full SDS documentation to support these applications."
+          "question": "How much chlorine powder does it take to shock a 10,000 litre pool?",
+          "answer": "With a 65% product, about 15 g in 10,000 litres raises free chlorine by 1 mg/L. A routine shock of 150–300 g per 10,000 litres lifts it by roughly 10–20 mg/L; to break down chloramines, dose at least ten times the combined-chlorine reading. Pre-dissolve it in a bucket of pool water, pour the clear solution around the pool in the evening with the pump running, and let swimmers back once free chlorine is in the normal range, typically 1–3 mg/L for residential pools or as local health guidance specifies."
+        },
+        {
+          "question": "Does chlorine powder raise calcium hardness, cyanuric acid or pH?",
+          "answer": "It adds no cyanuric acid, so repeated shocks do not build up stabiliser the way TCCA tablets do. It does add calcium: each 1 mg/L of chlorine adds roughly 0.7–0.8 mg/L of calcium hardness as CaCO3 (typical), so 1 kg of a 65% product in a 50,000 litre pool adds about 13 mg/L of chlorine and 9–10 mg/L of hardness. It also nudges pH up; keep pH at 7.2–7.6 (typical) and test hardness monthly where fill water is already hard."
+        },
+        {
+          "question": "Why must chlorine powder never be mixed with TCCA tablets or acid?",
+          "answer": "Calcium hypochlorite is a strong oxidiser. In contact with TCCA or other stabilised chlorine, acids, ammonia, oils, fuels or organic matter it can react violently, catch fire or explode, and with acids it releases toxic chlorine gas. Never put it in a feeder or skimmer that has held tablets, never mix pool chemicals in one bucket, always add the product to water and never water to the product, and store sealed packs cool, dry and apart from every other chemical."
+        },
+        {
+          "question": "How is calcium hypochlorite powder classified and transported?",
+          "answer": "Supply labels typically carry H272, H302, H314, H400, H410 and EUH031. For transport it is a Class 5.1 oxidiser: UN 2880 for hydrated grades containing 5.5–16% water, UN 1748 for dry grades, or UN 3487 / UN 3485 where it is also classed corrosive; section 14 of the lot's SDS states which entry applies. It travels as dangerous goods, segregated from acids, fuels and organic materials, and reaches GCC destinations in 2–5 business days through our own logistics network."
         }
       ],
       "wikiUrl": "https://en.wikipedia.org/wiki/Calcium_hypochlorite",

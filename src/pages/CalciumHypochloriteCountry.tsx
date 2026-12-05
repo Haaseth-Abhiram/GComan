@@ -1,4 +1,6 @@
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
+import CalciumHypochloriteCountryAr from '@/pages/CalciumHypochloriteCountryAr';
+import hubAr from '@/i18n/locales/hub-pages-ar.json';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
 import { SEO } from '@/components/SEO';
@@ -28,7 +30,7 @@ import { Phone, ArrowRight, Truck, FileCheck2, Factory, Scale } from 'lucide-rea
  *
  * Grades, packs and handling restate the calcium hypochlorite product JSON
  * (swimming-pool granules, water-treatment grade) and PoolChlorineGcc.tsx;
- * lanes restate NitricAcidCountry.tsx. The product is imported, so the page
+ * lead times are the owner's 2–5 business days for every GCC destination. The product is imported, so the page
  * promises duty-paid entry documents, not a GCC Certificate of Origin.
  */
 
@@ -41,7 +43,6 @@ type CountryData = {
   description: string;
   intro: string;
   leadTime: string;
-  route: string;
   points: { place: string; time: string }[];
   zones: string[];
   industries: string[];
@@ -59,16 +60,15 @@ const COUNTRIES: Record<CalHypoCountryKey, CountryData> = {
     inName: 'the UAE',
     title: 'Calcium Hypochlorite Supplier UAE | 65–70% Chlorine Granules',
     description:
-      'Calcium hypochlorite 65–70% granules in 45 kg drums for Dubai, Abu Dhabi, Sharjah & Fujairah from Muscat stock. Dubai 3–5 days. Pools, water tanks, disinfection.',
+      'Calcium hypochlorite 65–70% granules in 45 kg drums for Dubai, Abu Dhabi, Sharjah & Fujairah, from Muscat stock in 2–5 business days. Pools & water tanks.',
     intro:
-      'Global Chemicals LLC supplies calcium hypochlorite (cal-hypo, Ca(OCl)2) granules with 65–70% available chlorine to buyers across the United Arab Emirates from stock in Muscat, in 45 kg and 25 kg drums and smaller packs: for pool shock and sanitising, water-tank and drinking-water disinfection, and wastewater. The east coast is the same or next day by road, and Abu Dhabi, Dubai and Sharjah three to five business days.',
-    leadTime: 'Fujairah same or next day · Abu Dhabi, Dubai, Sharjah 3–5 business days',
-    route: 'By road from Muscat, mainly through the Al Wajajah–Hatta crossing, and cleared at the UAE border under GCC customs procedures.',
+      'Global Chemicals LLC supplies calcium hypochlorite (cal-hypo, Ca(OCl)2) granules with 65–70% available chlorine to buyers across the United Arab Emirates from stock in Muscat, in 45 kg and 25 kg drums and smaller packs: for pool shock and sanitising, water-tank and drinking-water disinfection, and wastewater. Our own logistics network delivers to every emirate within 2–5 business days.',
+    leadTime: 'All emirates 2–5 business days',
     points: [
-      { place: 'Fujairah & east coast', time: 'same or next day by road' },
-      { place: 'Dubai & Sharjah', time: '3–5 business days' },
-      { place: 'Abu Dhabi & Al Ain', time: '3–5 business days' },
-      { place: 'Ras Al Khaimah & northern emirates', time: '3–5 business days' },
+      { place: 'Fujairah & east coast', time: '2–5 business days' },
+      { place: 'Dubai & Sharjah', time: '2–5 business days' },
+      { place: 'Abu Dhabi & Al Ain', time: '2–5 business days' },
+      { place: 'Ras Al Khaimah & northern emirates', time: '2–5 business days' },
     ],
     zones: ['Dubai Investments Park', 'Al Quoz', 'Sharjah Industrial Area', 'Mussafah', 'KEZAD', 'Fujairah Free Zone', 'RAKEZ'],
     industries: [
@@ -82,7 +82,7 @@ const COUNTRIES: Record<CalHypoCountryKey, CountryData> = {
       {
         question: 'How fast can you deliver calcium hypochlorite to Dubai or Abu Dhabi?',
         answer:
-          'Dubai, Sharjah and Abu Dhabi are three to five business days from Muscat on scheduled departures, with a dedicated truck quoted for urgent loads. Fujairah and the east coast are the same or next day by road.',
+          'Within 2–5 business days from Muscat to Dubai, Sharjah, Abu Dhabi, Fujairah and the northern emirates, delivered through our own logistics network.',
       },
       {
         question: 'Do you supply calcium hypochlorite in 45 kg drums to UAE distributors?',
@@ -105,19 +105,18 @@ const COUNTRIES: Record<CalHypoCountryKey, CountryData> = {
   bahrain: {
     name: 'Bahrain',
     inName: 'Bahrain',
-    title: 'Calcium Hypochlorite Supplier Bahrain | 65–70%, 3–5 Days',
+    title: 'Calcium Hypochlorite Supplier Bahrain | 65–70%, 2–5 Days',
     description:
-      'Calcium hypochlorite 65–70% granules in 45 kg drums for Manama, Sitra & Amwaj from Muscat stock, 3–5 business days via the King Fahd Causeway. CoA and Arabic SDS.',
+      'Calcium hypochlorite 65–70% granules in 45 kg drums for Manama, Sitra & Amwaj from Muscat stock in 2–5 business days. CoA and Arabic SDS.',
     intro:
-      'Global Chemicals LLC supplies calcium hypochlorite (cal-hypo, Ca(OCl)2) granules with 65–70% available chlorine to Bahrain from stock in Muscat, three to five business days to Manama, Sitra and the islands: in 45 kg and 25 kg drums for pools, water tanks and disinfection. Trucks cross Saudi Arabia under GCC customs transit and enter Bahrain over the King Fahd Causeway.',
-    leadTime: 'Manama, Sitra & Amwaj 3–5 business days',
-    route: 'By road from Muscat through Saudi Arabia under GCC customs transit, entering Bahrain over the King Fahd Causeway.',
+      'Global Chemicals LLC supplies calcium hypochlorite (cal-hypo, Ca(OCl)2) granules with 65–70% available chlorine to Bahrain from stock in Muscat, delivered through our own logistics network within 2–5 business days to Manama, Sitra and the islands: in 45 kg and 25 kg drums for pools, water tanks and disinfection.',
+    leadTime: 'Manama, Sitra & Amwaj 2–5 business days',
     points: [
-      { place: 'Manama & Juffair', time: '3–5 business days' },
-      { place: 'Sitra & Salman Industrial City', time: '3–5 business days' },
-      { place: 'Amwaj, Muharraq & Riffa', time: '3–5 business days' },
+      { place: 'Manama & Juffair', time: '2–5 business days' },
+      { place: 'Sitra & Salman Industrial City', time: '2–5 business days' },
+      { place: 'Amwaj, Muharraq & Riffa', time: '2–5 business days' },
     ],
-    zones: ['Sitra Industrial Area', 'Bahrain International Investment Park (Hidd)', 'Salman Industrial City', 'Mina Salman', 'Askar'],
+    zones: ['Sitra Industrial Area', 'Bahrain International Investment Park (Hidd)', 'Salman Industrial City', 'Askar'],
     industries: [
       'Hotels, resorts and residential towers — pool shock and sanitising',
       'Pool maintenance and facility-management companies',
@@ -129,7 +128,7 @@ const COUNTRIES: Record<CalHypoCountryKey, CountryData> = {
       {
         question: 'How long does calcium hypochlorite take from Oman to Bahrain?',
         answer:
-          'Three to five business days by road from Muscat to Manama, Sitra and the islands, crossing Saudi Arabia under GCC customs transit and entering over the King Fahd Causeway.',
+          'Within 2–5 business days from Muscat to Manama, Sitra and the islands, delivered through our own logistics network.',
       },
       {
         question: 'Which chlorine do Bahrain hotel pools use: calcium hypochlorite or TCCA tablets?',
@@ -167,12 +166,17 @@ const COMMON_FAQS = (inName: string) => [
 const PACKS = [
   { grade: 'Granules (pool shock & disinfection)', strength: '65–70% available chlorine', packs: '1, 5, 25 and 50 kg', link: '/products/swimming-pool/calcium-hypochlorite-granules' },
   { grade: 'Water-treatment grade', strength: '65–75% available chlorine', packs: '25 kg and 45 kg drums', link: '/products/water-treatment/calcium-hypochlorite-water' },
-  { grade: 'TCCA tablets (daily sanitising)', strength: '90% available chlorine, stabilised', packs: '20 g and 200 g tablets in buckets and drums', link: '/products/swimming-pool/tcca-tablet-pool' },
+  { grade: 'TCCA tablets (daily sanitising)', strength: '90% minimum available chlorine, stabilised', packs: '20 g and 200 g tablets in 1, 5, 10 and 25 kg buckets', link: '/products/swimming-pool/tcca-tablet-pool' },
 ];
 
 const OTHER_LABEL: Record<CalHypoCountryKey, string> = { uae: 'the UAE', bahrain: 'Bahrain' };
 
 const CalciumHypochloriteCountry = ({ country }: { country: CalHypoCountryKey }) => {
+  // /ar renders a fully Arabic body (CalciumHypochloriteCountryAr.tsx,
+  // 2026-11-27); same pattern as NitricAcidCountry → NitricAcidCountryAr.
+  const { pathname } = useLocation();
+  if (pathname.startsWith('/ar/')) return <CalciumHypochloriteCountryAr country={country} />;
+  const arMeta = hubAr.hubPages[`calcium-hypochlorite-${country}` as keyof typeof hubAr.hubPages];
   const c = COUNTRIES[country];
   const url = `https://gcoman.com/chemical-supplier/calcium-hypochlorite-${country}`;
   const faqs = [...c.faqs, ...COMMON_FAQS(c.inName)];
@@ -190,6 +194,8 @@ const CalciumHypochloriteCountry = ({ country }: { country: CalHypoCountryKey })
         keywords={`calcium hypochlorite supplier ${c.name}, calcium hypochlorite ${c.name}, cal hypo ${c.name}, calcium hypochlorite 70% ${c.name}, pool chlorine granules ${c.name}, chlorine powder ${c.name}, calcium hypochlorite price ${c.name}`}
         ogTitle={c.title}
         ogDescription={c.description}
+        arTitle={arMeta.metaTitle}
+        arDescription={arMeta.metaDescription}
         ogUrl={url}
         canonical={url}
       />
@@ -232,7 +238,7 @@ const CalciumHypochloriteCountry = ({ country }: { country: CalHypoCountryKey })
                 <h2 className="text-2xl font-bold text-foreground mb-3 flex items-center gap-2">
                   <Truck className="w-6 h-6 text-primary" /> How is calcium hypochlorite delivered to {c.inName}?
                 </h2>
-                <p className="text-muted-foreground mb-4">{c.route}</p>
+                <p className="text-muted-foreground mb-4">Delivered through our own logistics network across the GCC within 2–5 business days.</p>
                 <div className="overflow-x-auto rounded-lg border border-border">
                   <table className="w-full text-sm">
                     <thead className="bg-muted/50 text-left">
@@ -301,8 +307,8 @@ const CalciumHypochloriteCountry = ({ country }: { country: CalHypoCountryKey })
               <p className="text-muted-foreground leading-relaxed max-w-3xl speakable">
                 A kilogram of 65–70% calcium hypochlorite carries about five times the available chlorine of a kilogram of
                 12–15% sodium hypochlorite, so a truck moves far more chlorine per tonne. As a dry solid in sealed drums it
-                also keeps its strength much longer than liquid hypochlorite, which loses strength within weeks in Gulf summer
-                heat. The trade-off is handling: it is an oxidiser that must be kept sealed, dry, shaded and apart from acids,
+                also keeps its strength much longer than liquid hypochlorite, which loses strength steadily in storage, faster in Gulf
+                summer heat. The trade-off is handling: it is an oxidiser that must be kept sealed, dry, shaded and apart from acids,
                 TCCA, fuels and organic matter, and it is always added to water, never water to the product.
               </p>
               <h2 className="text-2xl font-bold text-foreground mt-10 mb-3 flex items-center gap-2">

@@ -25,7 +25,7 @@ const homepageFAQs = [
   },
   {
     question: "Does Global Chemicals LLC supply chemicals to the UAE, Saudi Arabia, Qatar, Kuwait and Bahrain?",
-    answer: "Yes. Global Chemicals LLC exports chemicals to all GCC countries including UAE (Dubai, Abu Dhabi, Sharjah), Saudi Arabia (Riyadh, Jeddah, Dammam), Qatar (Doha, Ras Laffan), Kuwait (Kuwait City, Shuaiba), and Bahrain (Manama). Standard GCC delivery lead times are 3-7 business days. Contact our export team at sales@gcoman.com for pricing and availability."
+    answer: "Yes. Global Chemicals LLC exports chemicals to all GCC countries including UAE (Dubai, Abu Dhabi, Sharjah), Saudi Arabia (Riyadh, Jeddah, Dammam), Qatar (Doha, Ras Laffan), Kuwait (Kuwait City, Shuaiba), and Bahrain (Manama). Our own logistics network delivers to every GCC country within 2–5 business days. Contact our export team at sales@gcoman.com for pricing and availability."
   },
   {
     question: "Is Global Chemicals LLC ISO certified and qualified for GCC supply?",

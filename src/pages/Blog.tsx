@@ -88,7 +88,7 @@ Lead time depends on where the stock sits. For a supplier holding stock in Musca
 
 Can an Oman supplier export to the rest of the GCC?
 
-Yes. Suppliers based in Oman deliver by road to the UAE, Saudi Arabia, Qatar, Kuwait and Bahrain. For export, check that the supplier provides a Certificate of Origin, a commercial invoice and packing list that meet the destination country's rules, Safety Data Sheets in English and Arabic, and correct dangerous goods labelling and documents for road freight across GCC borders.
+Yes. Suppliers based in Oman deliver to the UAE, Saudi Arabia, Qatar, Kuwait and Bahrain; Global Chemicals LLC delivers through its own logistics network across the GCC within 2–5 business days. For export, check that the supplier provides a Certificate of Origin, a commercial invoice and packing list that meet the destination country's rules, Safety Data Sheets in English and Arabic, and correct dangerous goods labelling and transport documents.
 
 Where does Global Chemicals LLC fit?
 
@@ -101,10 +101,12 @@ Global Chemicals LLC is a JSRS-registered, ISO 9001:2015 certified chemical supp
     tags: ['Chemical Suppliers', 'Oman', 'Industry Guide', 'JSRS', 'ISO 9001'],
     icon: TrendingUp,
     relatedProducts: [
-      { url: '/products/soap-detergent/sodium-meta-silicate-pentahydrate', label: 'Sodium Meta Silicate Pentahydrate' },
-      { url: '/products/soap-detergent/glycerine-soap', label: 'Glycerine (Soap & Personal Care Grade)' },
-      { url: '/products/tank-cleaners/alkaleen-cleaner-safety', label: 'Alkaleen Cleaner Safety Liquid' },
-      { url: '/products/tank-cleaners/emulsion-sludge-breaker', label: 'Emulsion Sludge Breaker' },
+      { url: '/products/water-treatment/pac-powder', label: 'Poly Aluminium Chloride Powder' },
+      { url: '/products/water-treatment/calcium-hypochlorite-water', label: 'Calcium Hypochlorite 65–75%' },
+      { url: '/products/ro-chemicals/antiscalant-ro', label: 'Antiscalant RO' },
+      { url: '/products/oilfield/demulsifier-oilfield', label: 'Demulsifier (Crude Oil Emulsion Breaker)' },
+      { url: '/products/oilfield/mdea', label: 'MDEA (Methyl Diethanolamine)' },
+      { url: '/products/oilfield/meg', label: 'MEG (Monoethylene Glycol) — Hydrate Inhibitor Grade' },
     ],
     howTo: {
       name: 'How to Evaluate and Select a Chemical Supplier in Oman for Industrial, Oilfield, or Laboratory Requirements',
@@ -114,7 +116,7 @@ Global Chemicals LLC is a JSRS-registered, ISO 9001:2015 certified chemical supp
       steps: [
         { name: 'Define your chemical requirements by category and priority', text: 'List all chemicals needed by category: water treatment (coagulants, disinfectants, antiscalants), oilfield production (corrosion inhibitors, scale inhibitors, H2S scavengers), laboratory (analytical reagents, HPLC solvents, buffer solutions), industrial lubricants, or food-grade chemicals. Note required grades (technical, AR, HPLC, food-grade, pharmaceutical), packaging (drums, IBC, bulk tanker), and delivery frequency. A clear requirement list allows you to identify whether a single-source or multi-supplier approach is more efficient.' },
         { name: 'Verify JSRS registration for oil and gas sector supply', text: 'For PDO, OQ, or OPAL contractor procurement, only JSRS-registered suppliers are eligible. Check the supplier\'s JSRS certificate for current validity and product scope — registration covers specific product categories, not all chemicals automatically. Cross-reference the supplier name on the JSRS portal to confirm active registration. For non-oil-and-gas procurement, ISO 9001:2015 certification is the minimum quality standard to require.' },
-        { name: 'Assess product range and GCC export capability', text: 'The most capable Oman-based chemical suppliers stock 500+ products across water treatment, oilfield, laboratory, lubricants, food-grade, and agricultural categories. Ask for a product catalogue and confirm availability of your specific chemicals — not just the category. If your operations extend to UAE, Saudi Arabia, Qatar, or Bahrain, confirm the supplier holds export documentation: Certificate of Origin, GHS-compliant labels in English and Arabic, and export-compliant SDS for customs clearance.' },
+        { name: 'Assess product range and GCC export capability', text: 'The most capable Oman-based chemical suppliers carry several hundred products across water treatment, oilfield, laboratory, lubricants, food-grade, and agricultural categories. Ask for a product catalogue and confirm availability of your specific chemicals — not just the category. If your operations extend to UAE, Saudi Arabia, Qatar, or Bahrain, confirm the supplier holds export documentation: Certificate of Origin, GHS-compliant labels in English and Arabic, and export-compliant SDS for customs clearance.' },
         { name: 'Request SDS, CoA, and technical data sheets before ordering', text: 'A compliant chemical supplier must provide: a current GHS-format Safety Data Sheet (SDS) for every product before supply; a batch-specific Certificate of Analysis (CoA) confirming purity and specification; and a Technical Data Sheet (TDS) with dosing recommendations, compatibility notes, and storage requirements. Reject suppliers who cannot provide these documents or who provide outdated MSDS (pre-2015 GHS format) — this indicates inadequate quality management.' },
         { name: 'Confirm logistics capability to your delivery locations', text: 'Verify the supplier can reach your facilities: same-day delivery in Muscat (Ghala, Rusayl, Misfah industrial areas); next-day to Sohar Industrial Port and Barka; 48-hour to Salalah and Duqm Special Economic Zone. For Duqm Refinery and SEZ projects, confirm the supplier has experience with the port logistics and customs requirements specific to Duqm\'s free zone. For bulk deliveries, confirm tanker fleet capacity and hazmat road transport certifications.' },
       ],
@@ -128,15 +130,15 @@ Global Chemicals LLC is a JSRS-registered, ISO 9001:2015 certified chemical supp
 
 Why Water Chemistry Differs in Oman
 
-Muscat's municipal water supply comes primarily from desalination plants at Al Ghubrah and Barka. This desalinated water, while safe for drinking, has unique chemistry: very low hardness (typically 50–80 mg/L as CaCO3), slightly acidic pH (6.5–7.0), and low buffering capacity. When used as cooling water, boiler feed, or process water in industrial facilities, this chemistry creates specific challenges — rapid pH drift, corrosion potential in metal systems, and susceptibility to biological growth in warm conditions.
+Muscat's municipal water supply comes primarily from desalination plants at Al Ghubrah and Barka. This desalinated water, while safe for drinking, has unique chemistry: low hardness and alkalinity compared with groundwater, and low buffering capacity; RO permeate is slightly acidic (pH below 7) until it is remineralised and pH-corrected before distribution. When used as cooling water, boiler feed, or process water in industrial facilities, this chemistry creates specific challenges — rapid pH drift, corrosion potential in metal systems, and susceptibility to biological growth in warm conditions.
 
 Poly Aluminium Chloride (PAC) for Industrial Coagulation
 
-PAC (Poly Aluminium Chloride, CAS 1327-41-9) is the coagulant of choice for industrial water treatment in Oman. Compared to traditional aluminium sulphate (alum), PAC performs better across the wide pH range encountered in Oman's water (6.0–9.0), produces less sludge volume, works effectively at the elevated temperatures found in summer (35–45°C), and delivers faster flocculation — important in high-throughput industrial systems. Standard industrial PAC dosing in Oman ranges from 10–50 mg/L as Al2O3, but jar testing at your actual site conditions is always recommended before setting final dose rates.
+PAC (Poly Aluminium Chloride, CAS 1327-41-9) is the coagulant of choice for industrial water treatment in Oman. Compared to traditional aluminium sulphate (alum), PAC performs better across the wide pH range encountered in Oman's water (6.0–9.0), produces less sludge volume, works effectively at the elevated temperatures found in summer (35–45°C), and delivers faster flocculation — important in high-throughput industrial systems. Standard industrial PAC dosing in Oman ranges from 10–50 mg/L as product (about 1–5 mg/L as Al2O3 for a 10% liquid PAC), but jar testing at your actual site conditions is always recommended before setting final dose rates.
 
 Calcium Hypochlorite and Sodium Hypochlorite for Disinfection
 
-Industrial water systems in Muscat require robust disinfection to prevent Legionella growth, biofilm formation, and microbial contamination. Calcium hypochlorite (Ca(ClO)2, 65–70% available chlorine) is preferred for batch treatment applications — it is stable in Oman's climate for up to 12–18 months when stored properly. Sodium hypochlorite solution (10–12% available chlorine) is ideal for automated dosing pumps but degrades faster in heat: expect a 10–15% chlorine loss per month when stored above 25°C. For Muscat industrial operations, bulk sodium hypochlorite should be ordered in quantities that will be consumed within 30–45 days.
+Industrial water systems in Muscat require robust disinfection to prevent Legionella growth, biofilm formation, and microbial contamination. Calcium hypochlorite (Ca(ClO)2, 65–70% available chlorine) is preferred for batch treatment applications — it is stable in Oman's climate for up to 12–18 months when stored properly. Sodium hypochlorite solution (10–12% available chlorine) is ideal for automated dosing pumps but loses strength steadily in storage, faster in heat: in an unshaded store above 25°C it can lose a noticeable part of its strength within weeks. For Muscat industrial operations, bulk sodium hypochlorite should be ordered in quantities that will be consumed within 30–45 days.
 
 Antiscalants for RO and Heat Exchanger Protection
 
@@ -144,7 +146,7 @@ Scale formation is a major operational risk in Muscat's industrial facilities. C
 
 Corrosion Inhibitors for Metal Systems
 
-Muscat's high-chloride water (from both seawater desalination and brackish aquifers) is corrosive to mild steel, copper, and galvanised steel. Industrial cooling water systems require film-forming corrosion inhibitors — typically molybdate-based or azole-based compounds — to protect heat exchangers, pipework, and pump internals. The target corrosion inhibitor residual should be maintained at 10–20 mg/L for mild steel protection and 5–10 mg/L for copper and copper alloys.
+Muscat's high-chloride water (from both seawater desalination and brackish aquifers) is corrosive to mild steel, copper, and galvanised steel. Industrial cooling water systems require film-forming corrosion inhibitors — typically molybdate-based or azole-based compounds — to protect heat exchangers, pipework, and pump internals. In an open recirculating cooling system, the target inhibitor residual is typically 10–20 mg/L (as MoO4 for a molybdate programme) for mild steel protection and 1–5 mg/L of azole for copper and copper alloys; closed loops run much higher molybdate residuals, typically 100–500 mg/L as MoO4.
 
 Storage and Safety in Oman's Climate
 
@@ -157,14 +159,22 @@ Global Chemicals LLC supplies the complete range of water treatment chemicals to
     category: 'Water Treatment',
     tags: ['Water Treatment', 'Muscat', 'Industrial', 'PAC', 'Antiscalants', 'Oman'],
     icon: Droplets,
+    relatedProducts: [
+      { url: '/products/water-treatment/pac-liquid', label: 'Poly Aluminium Chloride Liquid' },
+      { url: '/products/water-treatment/aluminium-sulphate-liquid', label: 'Aluminium Sulphate - Liquid' },
+      { url: '/products/water-treatment/antiscalant-water', label: 'Antiscalant' },
+      { url: '/products/water-treatment/calcium-hypochlorite-water', label: 'Calcium Hypochlorite 65–75%' },
+      { url: '/products/water-treatment/sodium-hypochlorite', label: 'Sodium Hypochlorite (Municipal Grade)' },
+      { url: '/products/corrosion-inhibitor/corrosion-inhibitor-molybdate', label: 'Corrosion Inhibitor Closed Cooling System Molybdate' },
+    ],
     faqs: [
       {
         question: 'What water treatment chemicals are used in Muscat\'s industrial facilities?',
-        answer: 'Muscat\'s industrial facilities rely on five core water treatment chemical categories. PAC (Poly Aluminium Chloride) for coagulation of suspended solids in cooling and process water. Sodium or calcium hypochlorite for disinfection and Legionella control. Phosphonate-based antiscalants to prevent calcium carbonate and calcium sulphate scale in heat exchangers and RO membranes. Molybdate or azole-based corrosion inhibitors to protect carbon steel and copper pipework from Muscat\'s high-chloride water. Caustic soda (NaOH) for pH correction of desalinated RO permeate from PAEW\'s Al Ghubrah and Barka desalination plants before industrial use.',
+        answer: 'Muscat\'s industrial facilities rely on five core water treatment chemical categories. PAC (Poly Aluminium Chloride) for coagulation of suspended solids in cooling and process water. Sodium or calcium hypochlorite for disinfection and Legionella control. Phosphonate-based antiscalants to prevent calcium carbonate and calcium sulphate scale in heat exchangers and RO membranes. Molybdate or azole-based corrosion inhibitors to protect carbon steel and copper pipework from Muscat\'s high-chloride water. Caustic soda (NaOH) for pH correction of RO permeate and other low-alkalinity water before industrial use.',
       },
       {
         question: 'Why does Oman\'s desalinated water need special chemical treatment?',
-        answer: 'Desalinated seawater from Oman\'s PAEW plants (Al Ghubrah, Barka, Sur, Salalah) has very low hardness (50–80 mg/L as CaCO3), slightly acidic pH (6.5–7.0), and low buffering capacity — properties that differ significantly from natural groundwater. When used in industrial cooling towers, boiler systems, or process equipment, this chemistry causes rapid pH drift, aggressive corrosion of metal surfaces, and susceptibility to biological fouling at Oman\'s high ambient temperatures. Specific chemical programmes — pH stabilisers, corrosion inhibitors, and biocides — must be designed for desalinated water rather than applying standard European or Asian treatment formulations directly.',
+        answer: 'Desalinated seawater from Oman\'s plants (Al Ghubrah, Barka, Sur, Salalah) has low hardness, low alkalinity and low buffering capacity even after remineralisation, and raw RO permeate is slightly acidic — properties that differ significantly from natural groundwater. When used in industrial cooling towers, boiler systems, or process equipment, this chemistry causes rapid pH drift, aggressive corrosion of metal surfaces, and susceptibility to biological fouling at Oman\'s high ambient temperatures. Specific chemical programmes — pH stabilisers, corrosion inhibitors, and biocides — must be designed for desalinated water rather than applying standard European or Asian treatment formulations directly.',
       },
       {
         question: 'What antiscalant dosage is used in Oman\'s cooling tower systems?',
@@ -172,7 +182,7 @@ Global Chemicals LLC supplies the complete range of water treatment chemicals to
       },
       {
         question: 'Which corrosion inhibitor is best for Muscat\'s high-chloride water systems?',
-        answer: 'For Muscat\'s high-chloride industrial water systems — fed by desalinated seawater with elevated residual chloride — molybdate-based or organic azole-phosphonate blended corrosion inhibitors provide the most reliable protection. Molybdate residuals of 10–20 mg/L protect mild steel cooling tower structures and pipework. Benzotriazole (BZT) or tolyltriazole (TT) at 1–5 mg/L protects copper and copper-alloy heat exchanger tubes common in Muscat\'s chiller systems and industrial condensers. Zinc-based inhibitors are effective but being phased out at ISO 14001-certified facilities due to aquatic toxicity discharge concerns under the Ministry of Environment\'s effluent standards.',
+        answer: 'For Muscat\'s high-chloride industrial water systems — fed by desalinated seawater with elevated residual chloride — molybdate-based or organic azole-phosphonate blended corrosion inhibitors provide the most reliable protection. In open cooling towers, molybdate residuals of about 10–20 mg/L as MoO4 in a blended programme protect mild steel structures and pipework; closed chilled-water loops need far more, typically 100–500 mg/L as MoO4. Benzotriazole (BZT) or tolyltriazole (TT) at 1–5 mg/L protects copper and copper-alloy heat exchanger tubes common in Muscat\'s chiller systems and industrial condensers. Zinc-based inhibitors are effective but being phased out at ISO 14001-certified facilities due to aquatic toxicity concerns under environmental discharge limits.',
       },
     ],
     howTo: {
@@ -183,11 +193,11 @@ Global Chemicals LLC supplies the complete range of water treatment chemicals to
       steps: [
         { name: 'Analyse source water quality', text: 'Collect samples of your makeup water (municipal supply, well water, or desalinated supply) and test for pH, total hardness, calcium hardness, alkalinity, turbidity, chloride, silica, iron, and TDS. Muscat\'s desalinated supply typically shows pH 6.5–7.0, very low hardness, and low TDS. Interior groundwater sources may show hardness above 300 mg/L and high silica.' },
         { name: 'Select coagulant based on turbidity', text: 'If source water turbidity exceeds 5 NTU, select a PAC grade suited to your water pH. High basicity PAC (70–75% OH) is most effective for Oman\'s near-neutral pH conditions. Conduct a jar test using your actual source water to determine optimal dose rate (typically 5–50 mg/L). Verify that treated water residual aluminium stays below 0.2 mg/L (WHO guideline).' },
-        { name: 'Set up disinfection dosing', text: 'Install a sodium hypochlorite or calcium hypochlorite dosing system. For continuous treatment, target 0.5–1.0 mg/L free residual chlorine in the distribution or process water. In Oman\'s summer heat, expect higher hypochlorite consumption — sodium hypochlorite degrades at 10–15% per month above 25°C, so order in 30–45 day quantities and store in shaded, cool areas.' },
-        { name: 'Design the antiscalant programme', text: 'For cooling towers and heat exchangers, calculate the Langelier Saturation Index (LSI) at your target cycles of concentration. For Muscat desalinated supply at 5 COC, LSI is typically near 0 — low scaling risk. For groundwater sources with calcium hardness >200 mg/L, select a phosphonate antiscalant (HEDP or PBTC) and dose at 5–15 mg/L. If silica exceeds 100 mg/L in makeup water, add a silica dispersant polymer.' },
-        { name: 'Apply corrosion inhibitor programme', text: 'For systems with carbon steel and copper components, use a multi-metal inhibitor programme. Dose molybdate or azole-phosphonate at 10–20 mg/L for steel protection and benzotriazole (BZT) at 1–5 mg/L for copper alloy protection. For closed-loop systems, maintain inhibitor residuals with monthly testing and top-up doses.' },
-        { name: 'Adjust pH to target range', text: 'Muscat\'s desalinated water is naturally acidic (pH 6.5–7.0). Dose caustic soda (NaOH, liquid 45–50%) via a calibrated metering pump to raise pH to 7.5–8.0 for safe distribution and process use. For RO systems, maintain feed water pH 7.0–7.5 to prevent membrane degradation. Use a continuous pH meter with alarm at the dosing point.' },
-        { name: 'Implement monitoring and record-keeping', text: 'Test circulating water weekly for pH, conductivity, chlorine residual, inhibitor residual, and biological count. For cooling towers, quarterly Legionella culture testing is required under Oman\'s HSE Water Safety Plan framework. Record all results, chemical deliveries, and dosing adjustments in a water treatment log for compliance and troubleshooting purposes.' },
+        { name: 'Set up disinfection dosing', text: 'Install a sodium hypochlorite or calcium hypochlorite dosing system. For continuous treatment, target 0.5–1.0 mg/L free residual chlorine in the distribution or process water. In Oman\'s summer heat, expect higher hypochlorite consumption — sodium hypochlorite can lose a noticeable part of its strength within weeks in the heat, so order in 30–45 day quantities and store in shaded, cool areas.' },
+        { name: 'Design the antiscalant programme', text: 'For cooling towers and heat exchangers, calculate the Langelier Saturation Index (LSI) at your target cycles of concentration. For Muscat desalinated supply at 5 COC, LSI is typically near 0 — low scaling risk. For groundwater sources with calcium hardness >200 mg/L, select a phosphonate antiscalant (HEDP or PBTC) and dose at 5–15 mg/L. If makeup water silica exceeds about 50 mg/L (so circulating silica would approach 150 mg/L), add a silica dispersant polymer.' },
+        { name: 'Apply corrosion inhibitor programme', text: 'For systems with carbon steel and copper components, use a multi-metal inhibitor programme. Dose molybdate or azole-phosphonate at 10–20 mg/L for steel protection and benzotriazole (BZT) at 1–5 mg/L for copper alloy protection. For closed-loop systems, molybdate programmes typically hold 100–500 mg/L as MoO4; maintain the residual with monthly testing and top-up doses.' },
+        { name: 'Adjust pH to target range', text: 'Muscat\'s desalinated water is naturally acidic (pH 6.5–7.0). Dose caustic soda (NaOH, liquid 45–50%) via a calibrated metering pump to raise pH to 7.5–8.0 for safe distribution and process use. For RO systems, keep feed water pH within the membrane manufacturer\'s limits and the range your antiscalant projection assumes. Use a continuous pH meter with alarm at the dosing point.' },
+        { name: 'Implement monitoring and record-keeping', text: 'Test circulating water weekly for pH, conductivity, chlorine residual, inhibitor residual, and biological count. For cooling towers, quarterly Legionella culture testing is widely recommended good practice; confirm what your site HSE plan and local authority require. Record all results, chemical deliveries, and dosing adjustments in a water treatment log for compliance and troubleshooting purposes.' },
       ],
     },
   },
@@ -199,7 +209,7 @@ Global Chemicals LLC supplies the complete range of water treatment chemicals to
 
 Understanding Oman's Agricultural Chemical Regulations
 
-Before purchasing agricultural chemicals in Oman, it is essential to understand the regulatory framework. The Ministry of Agriculture, Fisheries and Water Resources (MAFWR) controls the import and sale of all crop protection products, including herbicides, insecticides, and fungicides. Only registered products with a valid MAFWR permit may be legally sold in Oman. When sourcing agricultural chemicals, always request the registration certificate number from your supplier. Fertilizers and soil conditioners are generally less regulated but must comply with composition standards for nitrogen, phosphorus, and potassium content.
+Before purchasing agricultural chemicals in Oman, it is essential to understand the regulatory framework. The Ministry of Agriculture, Fisheries Wealth and Water Resources (MAFWWR) controls the import and sale of all crop protection products, including herbicides, insecticides, and fungicides. Only registered products with a valid MAFWWR permit may be legally sold in Oman. When sourcing agricultural chemicals, always request the registration certificate number from your supplier. Fertilizers are also regulated by the ministry, including registration and composition standards for nitrogen, phosphorus, and potassium content; confirm the registration with your supplier.
 
 Essential Fertilizers for Oman's Soil Conditions
 
@@ -213,17 +223,17 @@ High soil pH is the single biggest challenge for Oman's inland farming areas. Wh
 
 Irrigation Water Treatment for Agriculture
 
-Oman's irrigation water — whether from wells, aflaj (traditional channels), or treated wastewater — often has high bicarbonate alkalinity that causes scale in drip irrigation systems and raises soil pH. Agricultural-grade phosphoric acid is commonly added to irrigation water at 5–10 mL per 1,000 litres to lower pH to 5.5–6.5 and dissolve calcium and magnesium bicarbonate scale. For drip irrigation systems, ferrous sulphate or citric acid treatments clear blockages caused by iron precipitation and organic buildup.
+Oman's irrigation water — whether from wells, aflaj (traditional channels), or treated wastewater — often has high bicarbonate alkalinity that causes scale in drip irrigation systems and raises soil pH. Agricultural-grade phosphoric acid is commonly injected into irrigation water to lower pH to 5.5–6.5 and dissolve calcium carbonate scale; at 200–600 mg/L bicarbonate this typically takes a few hundred millilitres of 75–85% acid per 1,000 litres, so set the rate by titrating a water sample. For drip irrigation systems, ferrous sulphate or citric acid treatments clear blockages caused by iron precipitation and organic buildup.
 
 Crop Protection: Pesticide Selection and Safety
 
 The most important crop protection products for Oman's commercial agriculture include insecticides for date palm pests (dubas bug, red palm weevil), foliar fungicides for cucumbers, tomatoes, and peppers grown in protected cultivation, post-emergence herbicides for weed management in field crops, and rodenticides for grain and date palm store protection.
 
-All pesticide applications must be carried out in compliance with MAFWR guidelines. Pre-harvest intervals (PHI) must be strictly observed, especially for export crops. Personal protective equipment (PPE) including gloves, goggles, respiratory protection, and chemical-resistant coveralls is mandatory when mixing and applying any pesticide product.
+All pesticide applications must be carried out in compliance with MAFWWR guidelines. Pre-harvest intervals (PHI) must be strictly observed, especially for export crops. Personal protective equipment (PPE) including gloves, goggles, respiratory protection, and chemical-resistant coveralls is mandatory when mixing and applying any pesticide product.
 
 How to Source Agricultural Chemicals in Oman
 
-When selecting an agricultural chemical supplier in Oman, verify that they can supply: MAFWR registration certificates for all crop protection products, original manufacturer technical datasheets and SDS documents, batch-specific certificates of analysis confirming stated active ingredient concentrations, proper labelling in Arabic and English as required by Omani law, and after-sales technical support for application rates and scheduling.
+When selecting an agricultural chemical supplier in Oman, verify that they can supply: MAFWWR registration certificates for all crop protection products, original manufacturer technical datasheets and SDS documents, batch-specific certificates of analysis confirming stated active ingredient concentrations, proper labelling in Arabic and English as required by Omani law, and after-sales technical support for application rates and scheduling.
 
 Global Chemicals LLC supplies agricultural chemicals including fertilizers, soil conditioners, and irrigation water treatment chemicals to farms and agricultural businesses across Oman. Our products are supported by full technical documentation. Contact us at info@gcoman.com or +968 9277 2305 to discuss your requirements.`,
     author: 'Business Development Team',
@@ -234,6 +244,11 @@ Global Chemicals LLC supplies agricultural chemicals including fertilizers, soil
     icon: Leaf,
     relatedProducts: [
       { url: '/products/agro/humic-acid-fertilizer', label: 'Humic Acid (Leonardite Extract)' },
+      { url: '/products/agro/urea-fertilizer', label: 'Urea 46% N Fertilizer' },
+      { url: '/products/agro/dap-fertilizer', label: 'Diammonium Phosphate (DAP 18-46-0)' },
+      { url: '/products/agro/npk-fertilizer', label: 'NPK Compound Fertilizers (Custom Blends)' },
+      { url: '/products/agro/agricultural-gypsum', label: 'Agricultural Gypsum (Calcium Sulphate)' },
+      { url: '/products/agro/zinc-sulphate-agricultural', label: 'Zinc Sulphate Monohydrate (33% Zn) — Agricultural' },
     ],
     howTo: {
       name: 'How to Source Agricultural Chemicals for Oman Farming Operations',
@@ -242,9 +257,9 @@ Global Chemicals LLC supplies agricultural chemicals including fertilizers, soil
       supply: ['Soil test results (pH, nutrient levels, organic matter)', 'Irrigation water analysis (pH, EC, bicarbonate, iron)', 'Crop nutrient requirement guide', 'Ministry of Agriculture registered product list', 'Safety Data Sheets for all chemicals'],
       steps: [
         { name: 'Test soil and irrigation water before selecting chemicals', text: 'Collect soil samples (0–30cm and 30–60cm depth) from representative locations in the farm and send to an accredited laboratory for: pH, electrical conductivity (EC), organic matter, NPK, and micronutrient (Fe, Zn, Mn, B, Cu) analysis. Simultaneously, test irrigation water for pH, EC, calcium, magnesium, bicarbonate, sulphate, sodium, and iron. In Oman\'s interior regions, soil pH often exceeds 8.0 and irrigation water may have 200–600 mg/L bicarbonate — both require corrective chemical inputs before other fertilizers are effective.' },
-        { name: 'Select fertilizers matched to soil deficiency and crop requirements', text: 'Based on soil analysis results, select fertilizers to address identified deficiencies. For Oman\'s alkaline calcareous soils: use sulphate-of-potash (SOP) instead of muriate of potash (MOP) for potassium — chloride from MOP damages microorganism activity in calcareous soil. Use ammonium sulphate or urea for nitrogen (avoid calcium ammonium nitrate in high-pH soils). For phosphorus: diammonium phosphate (DAP) or monoammonium phosphate (MAP) provides both nitrogen and phosphorus. For micronutrient deficiencies caused by high pH: apply EDDHA-chelated iron (Fe-EDDHA) for iron, and sulphate forms of zinc, manganese, and boron.' },
+        { name: 'Select fertilizers matched to soil deficiency and crop requirements', text: 'Based on soil analysis results, select fertilizers to address identified deficiencies. For Oman\'s alkaline calcareous soils: use sulphate-of-potash (SOP) instead of muriate of potash (MOP) for potassium — chloride from MOP adds to soil salinity and harms chloride-sensitive crops. Use ammonium sulphate or urea for nitrogen, incorporated or irrigated in to limit ammonia loss from high-pH soils. For phosphorus: diammonium phosphate (DAP) or monoammonium phosphate (MAP) provides both nitrogen and phosphorus. For micronutrient deficiencies caused by high pH: apply EDDHA-chelated iron (Fe-EDDHA) for iron, and sulphate forms of zinc, manganese, and boron.' },
         { name: 'Treat irrigation water to prevent drip system blockages', text: 'Test irrigation water for pH, bicarbonate, and iron. If bicarbonate exceeds 200 mg/L (common in Oman groundwater), inject agricultural-grade phosphoric acid to lower irrigation water pH to 5.5–6.5, which dissolves bicarbonate scale in drip emitters. If iron exceeds 0.5 mg/L, use a sediment filter and consider chlorine injection (0.5–1.0 mg/L free chlorine at the drip system inlet) to oxidise dissolved iron before it blocks emitters. Flush drip systems with dilute phosphoric acid (pH 4.0) at least quarterly to dissolve calcium and iron deposits.' },
-        { name: 'Verify crop protection products have MAFWR registration', text: 'Only purchase pesticides (insecticides, herbicides, fungicides) that are registered with Oman\'s Ministry of Agriculture, Fisheries and Water Resources (MAFWR). Ask your supplier for the MAFWR registration certificate number for each product. Using an unregistered pesticide is illegal in Oman and voids any food safety certification for exported produce. For date palm pest management (dubas bug, red palm weevil), approved products are listed by the MAFWR. Ensure the product is within its shelf life and the label is in Arabic and English.' },
+        { name: 'Verify crop protection products have MAFWWR registration', text: 'Only purchase pesticides (insecticides, herbicides, fungicides) that are registered with Oman\'s Ministry of Agriculture, Fisheries Wealth and Water Resources (MAFWWR). Ask your supplier for the MAFWWR registration certificate number for each product. Using an unregistered pesticide is illegal in Oman and voids any food safety certification for exported produce. For date palm pest management (dubas bug, red palm weevil), approved products are listed by the MAFWWR. Ensure the product is within its shelf life and the label is in Arabic and English.' },
         { name: 'Follow pre-harvest intervals and safety procedures', text: 'Every registered pesticide has a pre-harvest interval (PHI) — the minimum number of days between last application and harvest. For Oman\'s vegetable and date palm export market, observe PHI strictly: residue testing on exported produce is conducted by UAE and GCC authorities. Apply pesticides early morning (before 8 AM) or late evening to avoid peak heat and UV, which degrade many active ingredients and increase evaporation losses. Always wear appropriate PPE: chemical-resistant gloves, goggles, and respiratory protection when mixing and loading pesticide application equipment.' },
       ],
     },
@@ -253,11 +268,11 @@ Global Chemicals LLC supplies agricultural chemicals including fertilizers, soil
     id: 'water-treatment-trends-2025',
     title: 'Water Treatment Trends in Oman: What to Expect in 2025 and Beyond',
     excerpt: 'Explore the latest innovations in water treatment technology and sustainable practices shaping Oman\'s desalination and wastewater sectors.',
-    content: `Oman has invested more than USD 3 billion in water infrastructure over the past decade, driven by a population growing at 3.5% annually and one of the lowest natural freshwater endowments in the world at approximately 400 cubic metres per capita per year. As the Sultanate pushes toward Vision 2040 targets for water security, several major technical and chemical trends are reshaping how industries and municipalities treat and reuse water across the country.
+    content: `Oman has invested billions of dollars in water infrastructure over the past decade, driven by a growing population and one of the lowest natural freshwater endowments in the world, a few hundred cubic metres per person per year. As the Sultanate pushes toward Vision 2040 targets for water security, several major technical and chemical trends are reshaping how industries and municipalities treat and reuse water across the country.
 
 Expanded Use of Advanced Oxidation Processes
 
-Advanced oxidation processes (AOP) are gaining traction in Oman's municipal and industrial wastewater treatment facilities. Combining ozone with hydrogen peroxide, or UV light with chlorine-based oxidants, AOP systems destroy micropollutants — pharmaceuticals, pesticides, and endocrine disruptors — that biological treatment cannot remove. The Barka and Al Ghubrah desalination-treatment complexes are piloting AOP technologies as part of expanded wastewater reuse programs under PAEW (Public Authority for Electricity and Water) guidelines. For industrial facilities, particularly petrochemical plants in Sohar, AOP offers a path to meeting the stringent treated effluent limits set by the Ministry of Environment and Climate Affairs.
+Advanced oxidation processes (AOP) are gaining traction in Oman's municipal and industrial wastewater treatment facilities. Combining ozone with hydrogen peroxide, or UV light with chlorine-based oxidants, AOP systems destroy micropollutants — pharmaceuticals, pesticides, and endocrine disruptors — that biological treatment cannot remove. For treated-wastewater reuse schemes and for industrial facilities, particularly petrochemical plants in Sohar, AOP offers a path to meeting the treated effluent limits set by Oman's Environment Authority.
 
 Shift to Polymer-Based Flocculants
 
@@ -269,15 +284,15 @@ Online water quality sensors — measuring pH, turbidity, ORP, conductivity, and
 
 Membrane Bioreactor Technology Expansion
 
-Membrane bioreactors (MBR) combine biological wastewater treatment with membrane filtration to produce high-quality effluent suitable for landscape irrigation and industrial reuse. Oman's Northern Batinah Expressway service areas, hotels in Muscat, and industrial parks in Duqm are increasingly adopting MBR systems to achieve treated wastewater reuse targets under the Ministry of Environment's National Wastewater Policy. MBR operation requires specific antifouling and membrane cleaning chemicals — typically sodium hypochlorite (for biofouling control) and citric or oxalic acid (for inorganic scaling) — supplied in precise grades compatible with sensitive membrane materials.
+Membrane bioreactors (MBR) combine biological wastewater treatment with membrane filtration to produce high-quality effluent suitable for landscape irrigation and industrial reuse. Hotels, residential developments and industrial parks in Oman increasingly use MBR systems where treated wastewater is reused. MBR operation requires specific antifouling and membrane cleaning chemicals — typically sodium hypochlorite (for biofouling control) and citric or oxalic acid (for inorganic scaling) — supplied in precise grades compatible with sensitive membrane materials.
 
 Zero Liquid Discharge in Industrial Applications
 
-Zero Liquid Discharge (ZLD) is emerging as a regulatory expectation for large industrial water users in Oman, particularly at Sohar Industrial Port facilities and the Duqm Refinery. ZLD systems recover nearly all process water, concentrating dissolved salts into solid waste. The chemical requirements for ZLD are complex — including antiscalants rated for very high concentration factors, scale inhibitors for brine crystallisers, and specialty anti-corrosion formulations for evaporation systems. Early engagement with a technically capable chemical supplier is essential during ZLD plant design and commissioning.
+Zero Liquid Discharge (ZLD) is increasingly considered by large industrial water users in Oman, for example at major sites in Sohar and Duqm. ZLD systems recover nearly all process water, concentrating dissolved salts into solid waste. The chemical requirements for ZLD are complex — including antiscalants rated for very high concentration factors, scale inhibitors for brine crystallisers, and specialty anti-corrosion formulations for evaporation systems. Early engagement with a technically capable chemical supplier is essential during ZLD plant design and commissioning.
 
 The Sustainability Agenda and Green Chemistry
 
-Oman's environmental regulations are increasingly aligned with international sustainability standards. The Ministry of Environment and Climate Affairs has tightened discharge limits for industrial effluent, and water-intensive industries face growing pressure to reduce consumption and improve treatment quality. Green chemistry approaches — using biodegradable coagulants derived from plant starches, phosphate-free corrosion inhibitors, and enzyme-based scale control — are moving from pilot to operational scale in some Muscat facilities. For procurement teams, specifying "environmentally preferred" chemicals now has both regulatory and corporate sustainability value.
+Oman's environmental regulations are increasingly aligned with international sustainability standards. The Environment Authority (formerly the Ministry of Environment and Climate Affairs) sets the discharge limits for industrial effluent, and water-intensive industries face growing pressure to reduce consumption and improve treatment quality. Green chemistry approaches — using biodegradable coagulants derived from plant starches, phosphate-free corrosion inhibitors, and enzyme-based scale control — are moving from pilot to operational scale in some Muscat facilities. For procurement teams, specifying "environmentally preferred" chemicals now has both regulatory and corporate sustainability value.
 
 Global Chemicals LLC monitors water treatment trends across Oman and the GCC to ensure our product portfolio meets current and emerging requirements. Our technical team can advise on chemical selection for new water treatment system designs, upgrades, or compliance requirements. Contact us at info@gcoman.com for a consultation.`,
     author: 'Global Chemicals Technical Team',
@@ -287,9 +302,12 @@ Global Chemicals LLC monitors water treatment trends across Oman and the GCC to 
     tags: ['Desalination', 'Innovation', 'Sustainability', 'MBR', 'Oman', 'Wastewater'],
     icon: Droplets,
     relatedProducts: [
-      { url: '/products/water-treatment/soda-ash-water', label: 'Soda Ash' },
-      { url: '/products/water-treatment/sodium-meta-silicate', label: 'Sodium Meta Silicate' },
-      { url: '/products/water-treatment/activated-carbon-water', label: 'Activated Carbon (Water Treatment Grade)' },
+      { url: '/products/soap-detergent/hydrogen-peroxide-50', label: 'Hydrogen Peroxide 50%' },
+      { url: '/products/water-treatment/ferric-chloride-liquid', label: 'Ferric Chloride Liquid 40%' },
+      { url: '/products/water-treatment/polyelectrolyte', label: 'Polyelectrolyte' },
+      { url: '/products/water-treatment/sodium-hypochlorite', label: 'Sodium Hypochlorite (Municipal Grade)' },
+      { url: '/products/ro-chemicals/citric-acid-liquid-ro', label: 'Citric Acid Liquid (RO Membrane Cleaning Grade)' },
+      { url: '/products/ro-chemicals/antiscalant-ro', label: 'Antiscalant RO' },
     ],
     howTo: {
       name: 'How to Evaluate and Adopt Advanced Water Treatment Technologies for Industrial Facilities in Oman',
@@ -297,8 +315,8 @@ Global Chemicals LLC monitors water treatment trends across Oman and the GCC to 
       totalTime: 'PT3H',
       supply: ['Current water quality test reports (pH, turbidity, TDS, hardness, chloride)', 'Process flow diagram of existing treatment system', 'Chemical supplier with AOP and membrane-grade chemical range', 'Online sensors (pH, ORP, turbidity, conductivity) for smart dosing integration'],
       steps: [
-        { name: 'Audit current treatment performance against MECA discharge limits', text: 'Collect treated effluent samples quarterly and compare results against Oman\'s Ministry of Environment and Climate Affairs (MECA) discharge standards. Identify which parameters — BOD, suspended solids, phosphate, heavy metals — are closest to or exceeding limits. This audit establishes the technical gap and business case for upgrading to advanced treatment.' },
-        { name: 'Assess feasibility of Advanced Oxidation Processes (AOP)', text: 'AOP systems combining ozone with hydrogen peroxide, or UV with chlorine, destroy micropollutants (pharmaceuticals, endocrine disruptors) that biological treatment cannot remove. Evaluate if your facility generates pharmaceutical or pesticide-contaminated wastewater. For petrochemical facilities in Sohar or industrial estates in Rusayl, AOP is increasingly required under MECA\'s tightening effluent limits. Request AOP pilot test data from your chemical and equipment supplier.' },
+        { name: 'Audit current treatment performance against Environment Authority discharge limits', text: 'Collect treated effluent samples quarterly and compare results against the discharge standards of Oman\'s Environment Authority (formerly MECA). Identify which parameters — BOD, suspended solids, phosphate, heavy metals — are closest to or exceeding limits. This audit establishes the technical gap and business case for upgrading to advanced treatment.' },
+        { name: 'Assess feasibility of Advanced Oxidation Processes (AOP)', text: 'AOP systems combining ozone with hydrogen peroxide, or UV with chlorine, destroy micropollutants (pharmaceuticals, endocrine disruptors) that biological treatment cannot remove. Evaluate if your facility generates pharmaceutical or pesticide-contaminated wastewater. For petrochemical facilities in Sohar or industrial estates in Rusayl, AOP can be needed to meet the Environment Authority\'s effluent limits. Request AOP pilot test data from your chemical and equipment supplier.' },
         { name: 'Evaluate polymer flocculants to reduce sludge volume', text: 'If your facility uses alum or ferric chloride coagulants, conduct a jar test comparison with poly-acrylamide or anionic polymer flocculants. Polymer flocculants reduce sludge volume by 30–50% versus inorganic coagulants, directly cutting sludge disposal costs. Note: polymer flocculants are more sensitive to water chemistry and require careful dose optimisation with technical supplier support.' },
         { name: 'Integrate real-time water quality sensors with dosing systems', text: 'Install online sensors measuring pH, turbidity, ORP, conductivity, and residual chlorine at key points in the treatment system. Connect sensor outputs to SCADA for automated chemical dosing adjustment. Smart dosing reduces chemical consumption 10–20% by matching dose to actual water quality rather than fixed rates. For new systems, specify sensor compatibility with your intended chemical programme.' },
         { name: 'Select membrane-compatible chemicals for MBR or RO systems', text: 'If adopting Membrane Bioreactor (MBR) technology — increasingly required in Duqm, hotel zones, and industrial parks — specify membrane-grade chemicals. Use sodium hypochlorite (NaOCl, 0.05–0.2% solution) for biofouling control and citric acid or oxalic acid for inorganic scale removal. Avoid incompatible oxidising agents or excessive chlorine concentrations that degrade membrane polymers. Confirm chemical compatibility with the membrane manufacturer before purchase.' },
@@ -320,7 +338,7 @@ For example: if a European machine specification calls for an ISO VG 46 hydrauli
 
 Key Lubricant Types for Oman's Industries
 
-Hydraulic oils: ISO VG 46 or 68 anti-wear hydraulic oils (zinc-containing ZDDP formulations) for most industrial hydraulic systems. High-water-content (HWF) hydraulic fluids for fire-resistant applications near furnaces or hot metal operations in Sohar's steel complex. Compressor oils: Synthetic polyalphaolefin (PAO) or diester-based compressor oils for high-temperature compressors (e.g., air compressors in PDO wellsites). Mineral-based oils degrade more rapidly in compressors operating at 80–100°C outlet temperatures, increasing acid formation and varnish deposits. Gear oils: Synthetic ISO VG 220–460 gear oils with EP (extreme pressure) additives for gearboxes in cement plants, port cranes, mining equipment, and belt conveyor drives. Turbine oils: ISO VG 46 or 68 rust-and-oxidation (R&O) inhibited turbine oils for steam turbines at Oman's power stations and gas turbine-driven compressor trains. Greases: Lithium complex or calcium sulphonate complex NLGI 2 greases for general bearings; polyurea greases for electric motor bearings operating at high temperatures.
+Hydraulic oils: ISO VG 46 or 68 anti-wear hydraulic oils (zinc-containing ZDDP formulations) for most industrial hydraulic systems. Water-based fire-resistant hydraulic fluids (HFA high-water-content or HFC water-glycol) for applications near furnaces or hot metal operations in Sohar's steel complex. Compressor oils: Synthetic polyalphaolefin (PAO) or diester-based compressor oils for high-temperature compressors (e.g., air compressors in PDO wellsites). Mineral-based oils degrade more rapidly in compressors operating at 80–100°C outlet temperatures, increasing acid formation and varnish deposits. Gear oils: Synthetic ISO VG 220–460 gear oils with EP (extreme pressure) additives for gearboxes in cement plants, port cranes, mining equipment, and belt conveyor drives. Turbine oils: ISO VG 46 or 68 rust-and-oxidation (R&O) inhibited turbine oils for steam turbines at Oman's power stations and gas turbine-driven compressor trains. Greases: Lithium complex or calcium sulphonate complex NLGI 2 greases for general bearings; polyurea greases for electric motor bearings operating at high temperatures.
 
 Brand Selection: Shell, Mobil, Castrol, and Total in Oman
 
@@ -334,7 +352,7 @@ Lubricant Storage in Oman's Heat
 
 Lubricants must be stored in covered, shaded areas. Storing drums in direct sunlight can cause internal pressure buildup and seal failure on drum bungs. Thermal cycling — from 50°C daytime to 25°C at night — causes water condensation inside partially empty drums. Store drums on their side with bungs at 3 and 9 o'clock positions, or in a temperature-controlled storage area to maximise shelf life (typically 2 years from manufacture date for mineral oils, 3 years for synthetics).
 
-Global Chemicals LLC supplies Shell, Mobil, Castrol, and Total lubricants to industries across Oman including oil & gas, manufacturing, power, ports, and construction. Contact us at +968 9277 2305 or info@gcoman.com for pricing, technical advice, and bulk supply agreements.`,
+Global Chemicals LLC supplies Shell, Mobil, Castrol and GP lubricants to industries across Oman including oil & gas, manufacturing, power, ports, and construction. Contact us at +968 9277 2305 or info@gcoman.com for pricing, technical advice, and bulk supply agreements.`,
     author: 'Lubrication Specialists',
     date: '2024-12-10',
     readTime: '8 min read',
@@ -342,9 +360,10 @@ Global Chemicals LLC supplies Shell, Mobil, Castrol, and Total lubricants to ind
     tags: ['Lubricants', 'Maintenance', 'Best Practices', 'Shell', 'Mobil', 'Oman'],
     icon: Factory,
     relatedProducts: [
-      { url: '/products/solvents/mineral-spirits', label: 'Mineral Spirits' },
-      { url: '/products/solvents/naphtha-industrial', label: 'Naphtha (Industrial Grade)' },
-      { url: '/products/chlorinated/trichloroethylene', label: 'Trichloroethylene (TCE)' },
+      { url: '/products/lubricants/shell-lubricants', label: 'Shell Lubricants' },
+      { url: '/products/lubricants/mobil-lubricants', label: 'Mobil Lubricants' },
+      { url: '/products/lubricants/castrol-lubricants', label: 'Castrol Lubricants' },
+      { url: '/products/additives/additives', label: 'Industrial Additives' },
     ],
     howTo: {
       name: 'How to Select the Right Industrial Lubricant for Oman\'s Climate and Equipment',
@@ -372,7 +391,7 @@ Green chemistry does not mean sacrificing performance. It means selecting produc
 
 Phosphate-Free Water Treatment Chemicals
 
-Traditional cooling water corrosion inhibitors rely on orthophosphate as the primary inhibitor. While effective, phosphate discharge can contribute to eutrophication in coastal receiving waters — an increasing concern near Oman's marine-sensitive coastline in Muscat Bay and near Sohar Port. Modern phosphate-free corrosion inhibitors using molybdate, silicate, and organic azole compounds are now available and provide equivalent steel and copper protection with significantly lower environmental impact. The Ministry of Environment and Climate Affairs' discharge standards are moving toward lower phosphate limits in industrial effluent, making this switch both an environmental and compliance decision.
+Traditional cooling water corrosion inhibitors rely on orthophosphate as the primary inhibitor. While effective, phosphate discharge can contribute to eutrophication in coastal receiving waters — an increasing concern near Oman's marine-sensitive coastline in Muscat Bay and near Sohar Port. Modern phosphate-free corrosion inhibitors using molybdate, silicate, and organic azole compounds are now available and provide equivalent steel and copper protection with significantly lower environmental impact. Where an Environment Authority discharge permit limits phosphate, this switch is both an environmental and compliance decision.
 
 Biodegradable Cleaning and Degreasing Chemicals
 
@@ -393,16 +412,21 @@ Global Chemicals LLC supplies environmentally preferred chemical alternatives in
     category: 'Sustainability',
     tags: ['Green Chemistry', 'Environment', 'Regulations', 'ISO 14001', 'Oman'],
     icon: Leaf,
+    relatedProducts: [
+      { url: '/products/corrosion-inhibitor/sodium-molybdate', label: 'Sodium Molybdate' },
+      { url: '/products/corrosion-inhibitor/corrosion-inhibitor-molybdate', label: 'Corrosion Inhibitor Closed Cooling System Molybdate' },
+      { url: '/products/soap-detergent/hydrogen-peroxide-50', label: 'Hydrogen Peroxide 50%' },
+    ],
     howTo: {
       name: 'How to Transition to Green Chemistry Alternatives for Industrial Chemical Procurement in Oman',
       description: 'Practical step-by-step guide for procurement and operations teams in Oman to audit hazardous chemical inventories and switch to environmentally preferred alternatives without compromising process performance.',
       totalTime: 'PT4H',
       supply: ['Current chemical inventory register with SDS for each product', 'REACH compliance statements from current suppliers', 'ISO 14001 environmental management documentation (if applicable)', 'Green chemistry alternative product datasheets from suppliers'],
       steps: [
-        { name: 'Audit chemical inventory for priority hazardous substances', text: 'Review your chemical inventory register and flag products containing: SVHC (Substances of Very High Concern) under REACH, chlorinated solvents (trichloroethylene, perchloroethylene — classified carcinogenic and persistent), glutaraldehyde biocides (acutely toxic, restricted under EU BPR), and orthophosphate-based corrosion inhibitors (eutrophication risk in coastal discharge). Oman\'s Ministry of Environment and Climate Affairs MECA discharge standards increasingly mirror EU effluent limits for these substances.' },
-        { name: 'Replace orthophosphate corrosion inhibitors with phosphate-free alternatives', text: 'Contact your chemical supplier for phosphate-free corrosion inhibitor alternatives using molybdate, silicate, or organic azole-phosphonate blends. Request field performance data showing equivalent corrosion protection rates (typically <0.1 mm/year on mild steel and <0.01 mm/year on copper). Pilot the alternative in one cooling system before fleet-wide changeover. Notify your environmental compliance team that effluent phosphate levels will decrease — relevant for MECA environmental reporting.' },
+        { name: 'Audit chemical inventory for priority hazardous substances', text: 'Review your chemical inventory register and flag products containing: SVHC (Substances of Very High Concern) under REACH, chlorinated solvents (trichloroethylene, perchloroethylene — classified carcinogenic and persistent), glutaraldehyde biocides (toxic if inhaled and a respiratory sensitiser), and orthophosphate-based corrosion inhibitors (eutrophication risk in coastal discharge). Check how your Environment Authority discharge permit treats these substances.' },
+        { name: 'Replace orthophosphate corrosion inhibitors with phosphate-free alternatives', text: 'Contact your chemical supplier for phosphate-free corrosion inhibitor alternatives using molybdate, silicate, or organic azole-phosphonate blends. Request field performance data showing equivalent corrosion protection rates (typically <0.1 mm/year on mild steel and <0.01 mm/year on copper). Pilot the alternative in one cooling system before fleet-wide changeover. Notify your environmental compliance team that effluent phosphate levels will decrease — relevant for Environment Authority reporting.' },
         { name: 'Switch from chlorinated solvents to biodegradable degreasers', text: 'Identify all applications using chlorinated solvents or petroleum naphtha degreasers — equipment cleaning, tank degreasing, maintenance washing. For each application, test a biodegradable aqueous degreaser based on citrus terpenes, modified alcohols, or enzyme systems. Confirm cleaning performance meets your maintenance specification before removing the old solvent. Biodegradable degreasers produce effluent treatable in standard biological wastewater systems, eliminating the segregated hazardous effluent stream.' },
-        { name: 'Substitute low-hazard biocides for cooling water treatment', text: 'Replace glutaraldehyde or DBNPA biocides with isothiazolinone-based (CMIT/MIT) or hydrogen peroxide-based oxidising biocides. Both provide effective Legionella and biofilm control with lower acute toxicity worker risk. Verify that the replacement biocide is registered for your application under GSO Gulf Standards Organisation chemical regulation before use. Conduct a Legionella risk assessment for the first 3 months after changeover to confirm microbiological efficacy.' },
+        { name: 'Substitute low-hazard biocides for cooling water treatment', text: 'Replace glutaraldehyde or DBNPA biocides with isothiazolinone-based (CMIT/MIT) or hydrogen peroxide-based oxidising biocides. Both provide effective Legionella and biofilm control with lower acute toxicity worker risk. Verify that the replacement biocide is approved for your application by the relevant national authority before use. Conduct a Legionella risk assessment for the first 3 months after changeover to confirm microbiological efficacy.' },
         { name: 'Document changes for ISO 14001 Environmental Management System', text: 'Update your chemical register, process risk assessments, and environmental aspects register to reflect the new products. For ISO 14001-certified facilities, prepare a "Significant Environmental Aspect" update showing reduced hazardous substance use and lower environmental discharge loads. Request REACH compliance statements and environmental product declarations from your green chemistry supplier for EMS documentation. This positions your organisation for audit-ready ISO 14001 compliance and potential LEED or Estidama environmental rating points.' },
       ],
     },
@@ -411,19 +435,19 @@ Global Chemicals LLC supplies environmentally preferred chemical alternatives in
     id: 'lab-chemical-safety',
     title: 'Laboratory Chemical Safety: Essential Protocols for Omani Labs',
     excerpt: 'Critical safety guidelines and best practices for handling laboratory chemicals in research and industrial settings across Oman.',
-    content: `Laboratory chemical safety in Oman must comply with both international best practices and national regulatory requirements set by the Ministry of Manpower (occupational health) and the Ministry of Environment and Climate Affairs (chemical storage and disposal). Whether you operate a quality control laboratory in an industrial facility, a research laboratory at Sultan Qaboos University, or a testing facility at an Oman Accreditation Service (OAS)-accredited laboratory, the same fundamental principles of chemical safety apply.
+    content: `Laboratory chemical safety in Oman must comply with both international best practices and national regulatory requirements set by the Ministry of Labour (occupational health, formerly the Ministry of Manpower) and the Environment Authority (chemical storage and disposal). Whether you operate a quality control laboratory in an industrial facility, a research laboratory at Sultan Qaboos University, or a testing facility at an Oman Accreditation Service (OAS)-accredited laboratory, the same fundamental principles of chemical safety apply.
 
 Chemical Inventory and SDS Management
 
-The foundation of laboratory safety is knowing exactly what chemicals are present, in what quantities, and what hazards they pose. Every laboratory chemical must have a current Safety Data Sheet (SDS/MSDS) — in English and Arabic where possible — accessible within 30 seconds of the work area (GHS Section 16 requirement). A chemical inventory register should record: chemical name (IUPAC name and common name), CAS registry number, quantity on hand, storage location, hazard classification (GHS pictograms and signal words), and the date of purchase and expiry date.
+The foundation of laboratory safety is knowing exactly what chemicals are present, in what quantities, and what hazards they pose. Every laboratory chemical must have a current Safety Data Sheet (SDS/MSDS) — in English and Arabic where possible — accessible within 30 seconds of the work area. A chemical inventory register should record: chemical name (IUPAC name and common name), CAS registry number, quantity on hand, storage location, hazard classification (GHS pictograms and signal words), and the date of purchase and expiry date.
 
-The GHS (Globally Harmonised System) hazard classification system is mandatory for chemical suppliers selling into Oman, as required by the Gulf Standards Organisation (GSO) regulation GSO OHSAS 18001 and aligned with international ILO standards. When receiving chemical deliveries, verify that GHS-compliant labels are present on all containers before accepting the delivery.
+GCC labelling and SDS standards issued by the GCC Standardization Organization (GSO) are based on the GHS (Globally Harmonised System), so chemical suppliers selling into Oman are expected to provide GHS-format labels and SDS. When receiving chemical deliveries, verify that GHS-compliant labels are present on all containers before accepting the delivery.
 
 Chemical Storage Segregation in Oman's Climate
 
-Oman's high ambient temperatures create specific storage hazards. Key segregation rules for Omani laboratory environments include: acids and bases must never share the same storage cabinet (violent neutralisation reaction if containers are damaged); oxidising acids (nitric acid, perchloric acid) must be stored separately from organic acids and all flammable materials; flammable solvents (acetone, ethanol, hexane, toluene) require explosion-proof refrigerators below 25°C — standard domestic refrigerators with internal ignition sources are prohibited; highly toxic chemicals (cyanides, mercury compounds, concentrated acids) require secure locked storage; and light-sensitive reagents (silver nitrate, some photographic chemicals) require amber glass containers in dark storage.
+Oman's high ambient temperatures create specific storage hazards. Key segregation rules for Omani laboratory environments include: acids and bases must never share the same storage cabinet (violent neutralisation reaction if containers are damaged); oxidising acids (nitric acid, perchloric acid) must be stored separately from organic acids and all flammable materials; flammable solvents (acetone, ethanol, hexane, toluene) require explosion-proof refrigerators below 25°C — standard domestic refrigerators with internal ignition sources are prohibited; highly toxic chemicals (cyanides, mercury compounds) require secure locked storage; and light-sensitive reagents (silver nitrate, some photographic chemicals) require amber glass containers in dark storage.
 
-For laboratory reagent chemicals ordered in Oman, ensure your supplier provides the correct GHS hazard labels, a batch-specific certificate of analysis (CoA) confirming purity and specification, and the current SDS version (not outdated MSDS from before 2013 GHS adoption).
+For laboratory reagent chemicals ordered in Oman, ensure your supplier provides the correct GHS hazard labels, a batch-specific certificate of analysis (CoA) confirming purity and specification, and the current SDS version (a 16-section GHS-format SDS, not an outdated old-format MSDS).
 
 Personal Protective Equipment (PPE) Requirements
 
@@ -437,7 +461,7 @@ Every Omani laboratory should have a written emergency response plan covering: c
 
 Reporting and Compliance
 
-Under Oman's Chemical Safety Law and GCC chemical regulations aligned with the Rotterdam Convention, laboratories must maintain records of: all scheduled/controlled chemical receipts and disposals, any chemical accidents or near-misses (reportable to the Ministry of Manpower for occupational incidents), and disposal of hazardous chemical waste (must be collected by licensed hazardous waste contractors — illegal dumping carries significant penalties).
+Under Oman's hazardous chemicals and occupational safety rules, laboratories should maintain records of: all scheduled/controlled chemical receipts and disposals, any chemical accidents or near-misses (occupational incidents are reportable to the Ministry of Labour), and disposal of hazardous chemical waste (must be collected by licensed hazardous waste contractors — illegal dumping carries significant penalties).
 
 Global Chemicals LLC supplies laboratory chemicals including analytical reagents, HPLC solvents, buffer solutions, AR-grade acids and bases, and laboratory standards to laboratories across Oman. All products are supplied with current SDS and certificates of analysis. Contact our laboratory chemicals team at info@gcoman.com or +968 9277 2305.`,
     author: 'Safety & Compliance Team',
@@ -447,11 +471,12 @@ Global Chemicals LLC supplies laboratory chemicals including analytical reagents
     tags: ['Laboratory', 'Safety', 'Compliance', 'GHS', 'SDS', 'Oman'],
     icon: Beaker,
     relatedProducts: [
-      { url: '/products/lab-chemicals/sodium-hydroxide-pellets-lab', label: 'Sodium Hydroxide Pellets (Lab Grade)' },
-      { url: '/products/lab-chemicals/sulfuric-acid-lab', label: 'Sulfuric Acid (Lab Grade)' },
-      { url: '/products/lab-chemicals/isopropanol-lab', label: 'Isopropanol (Lab Grade)' },
-      { url: '/products/lab-chemicals/dichloromethane-lab', label: 'Dichloromethane (Lab Grade)' },
-      { url: '/products/lab-chemicals/diethyl-ether-lab', label: 'Diethyl Ether (Lab Grade)' },
+      { url: '/products/lab-chemicals/sodium-hydroxide-pellets-lab', label: 'Sodium Hydroxide Pellets (Laboratory Grade)' },
+      { url: '/products/lab-chemicals/sulfuric-acid-lab', label: 'Sulfuric Acid (Laboratory Grade)' },
+      { url: '/products/lab-chemicals/nitric-acid-lab', label: 'Nitric Acid (Laboratory Grade)' },
+      { url: '/products/lab-chemicals/acetone-lab', label: 'Acetone (Laboratory Grade)' },
+      { url: '/products/lab-chemicals/hexane-lab', label: 'Hexane (Laboratory Grade)' },
+      { url: '/products/lab-chemicals/isopropanol-lab', label: 'Isopropanol (Laboratory Grade)' },
     ],
     howTo: {
       name: 'How to Set Up Safe Chemical Storage in an Omani Laboratory',
@@ -459,12 +484,12 @@ Global Chemicals LLC supplies laboratory chemicals including analytical reagents
       totalTime: 'PT4H',
       supply: ['GHS-compliant chemical labels and SDS folders', 'Acid storage cabinet (polyethylene)', 'Flammable solvent cabinet (explosion-proof)', 'Chemical-resistant gloves (nitrile and butyl rubber)', 'Splash goggles', 'Spill kit (acid neutraliser, base neutraliser, absorbent)', 'Eyewash station'],
       steps: [
-        { name: 'Compile a complete chemical inventory', text: 'List every chemical in the laboratory by IUPAC name, common name, CAS number, quantity, and GHS hazard classification. Identify all Class 1 and 2 hazardous substances (flammable, corrosive, toxic, oxidising). In Oman, this inventory is required for Ministry of Manpower OSH inspections and must be updated whenever new chemicals arrive.' },
-        { name: 'Obtain current SDS for all chemicals', text: 'Download the latest GHS-format SDS (post-2013) for every chemical from the manufacturer or supplier. Store SDS in a ring-binder at the laboratory entrance and as a digital backup. Ensure all SDS are in English; Arabic translations improve compliance with GSO Gulf Standards Organisation requirements. Reject SDS older than the GHS adoption date of 2015 in Oman.' },
+        { name: 'Compile a complete chemical inventory', text: 'List every chemical in the laboratory by IUPAC name, common name, CAS number, quantity, and GHS hazard classification. Identify all Class 1 and 2 hazardous substances (flammable, corrosive, toxic, oxidising). In Oman, keep this inventory ready for Ministry of Labour OSH inspections and must be updated whenever new chemicals arrive.' },
+        { name: 'Obtain current SDS for all chemicals', text: 'Download the latest GHS-format SDS for every chemical from the manufacturer or supplier. Store SDS in a ring-binder at the laboratory entrance and as a digital backup. Ensure all SDS are in English; Arabic versions help meet GCC labelling and SDS expectations. Replace any old-format MSDS that is not in the 16-section GHS layout.' },
         { name: 'Segregate chemicals by hazard class', text: 'Never store acids and bases in the same cabinet — a broken container can cause a violent neutralisation reaction with heat and fume generation. Flammable solvents (acetone, ethanol, hexane, toluene) must be stored in a dedicated explosion-proof cabinet, away from oxidisers and ignition sources. Oxidising acids (nitric, perchloric) must be separated from organic acids and all flammables. In Oman\'s hot climate, keep all flammables away from south-facing walls and direct sunlight.' },
-        { name: 'Label all containers with GHS-compliant labels', text: 'Every chemical container — including decanted secondary containers — must bear a GHS-compliant label showing: chemical identity, supplier name, hazard pictograms, signal word (Danger or Warning), hazard statements (H-codes), and precautionary statements (P-codes). In Oman, GHS labelling is mandated by the Gulf Standards Organisation chemical regulation. Unlabelled containers must never be left in a laboratory, even overnight.' },
-        { name: 'Install eyewash station and emergency shower', text: 'Install a plumbed eyewash station within 10 seconds of every chemical handling area, per ANSI Z358.1 standard (adopted in Oman OSH regulations). Test eyewash weekly to ensure unobstructed flow and clean water. Install an emergency shower within 10 seconds reach for body exposure to corrosive chemicals — critical for laboratories handling concentrated acids, bases, or corrosive solvents. In Oman, deionised water systems should route through the eyewash if available.' },
-        { name: 'Prepare spill kits for each hazard class', text: 'Assemble dedicated spill kits for: acidic spills (sodium bicarbonate neutraliser, acid-compatible absorbent material, face shield, butyl gloves); alkaline spills (citric acid or boric acid neutraliser, absorbent, PPE); solvent spills (dry absorbent sand or zeolite, no water — reduces vapour spread; non-sparking scoop; fire extinguisher nearby). Post spill response laminated cards at each kit location. In Oman, chemical spills must be reported to the Ministry of Environment and Climate Affairs if above threshold quantities.' },
+        { name: 'Label all containers with GHS-compliant labels', text: 'Every chemical container — including decanted secondary containers — must bear a GHS-compliant label showing: chemical identity, supplier name, hazard pictograms, signal word (Danger or Warning), hazard statements (H-codes), and precautionary statements (P-codes). GCC labelling standards are based on the GHS. Unlabelled containers must never be left in a laboratory, even overnight.' },
+        { name: 'Install eyewash station and emergency shower', text: 'Install a plumbed eyewash station within 10 seconds of every chemical handling area, per ANSI Z358.1. Test eyewash weekly to ensure unobstructed flow and clean water. Install an emergency shower within 10 seconds reach for body exposure to corrosive chemicals — critical for laboratories handling concentrated acids, bases, or corrosive solvents. In Oman\'s summer, shade or temper the supply so the flushing water stays tepid (ANSI Z358.1: 16–38°C).' },
+        { name: 'Prepare spill kits for each hazard class', text: 'Assemble dedicated spill kits for: acidic spills (sodium bicarbonate neutraliser, acid-compatible absorbent material, face shield, butyl gloves); alkaline spills (citric acid or boric acid neutraliser, absorbent, PPE); solvent spills (dry absorbent sand or zeolite, no water — reduces vapour spread; non-sparking scoop; fire extinguisher nearby). Post spill response laminated cards at each kit location. In Oman, report significant chemical spills to the Environment Authority as your permit requires.' },
         { name: 'Train staff and test emergency response', text: 'Conduct a laboratory safety induction for every new staff member before they handle chemicals, covering SDS location, PPE selection, spill response, eyewash location, and evacuation routes. Conduct an annual fire drill and a simulated chemical spill exercise. Record attendance and outcomes. Under Oman\'s Ministerial Decision 286/2008 on workplace safety, employers are legally required to provide chemical safety training and maintain records.' },
       ],
     },
@@ -473,7 +498,7 @@ Global Chemicals LLC supplies laboratory chemicals including analytical reagents
     id: 'oil-gas-chemicals-trends',
     title: 'Oil & Gas Chemical Innovations: Enhancing Production in Oman',
     excerpt: 'Latest developments in oilfield chemicals, enhanced oil recovery, and production optimization technologies for Oman\'s petroleum sector.',
-    content: `Oman's oil and gas sector contributes approximately 45% of government revenue and remains the cornerstone of the national economy despite Vision 2040's diversification ambitions. With major production assets operated by Petroleum Development Oman (PDO), OQ (formerly OmanOil), Mitsui, and Shell, and a growing services sector around Duqm Refinery and Salalah LNG, the demand for oilfield production chemicals is both substantial and technically demanding.
+    content: `Oman's oil and gas sector contributes the majority of government revenue and remains the cornerstone of the national economy despite Vision 2040's diversification ambitions. With major production assets operated by Petroleum Development Oman (PDO), OQ (formerly Oman Oil Company), Occidental, BP and others, and a growing downstream sector around Duqm Refinery, Sohar and Oman LNG at Qalhat, the demand for oilfield production chemicals is both substantial and technically demanding.
 
 Corrosion Inhibitors: The Critical Protection Layer
 
@@ -481,7 +506,7 @@ Corrosion is the single largest cause of unplanned downtime in Oman's oil and ga
 
 Scale Inhibitors for High-Salinity Production Water
 
-Mineral scale deposition — primarily calcium carbonate, barium sulphate, and strontium sulphate — is a major operational challenge in Oman's water-flood enhanced recovery operations. When incompatible injection water (typically seawater from the Arabian Sea) contacts high-salinity formation water, scale precipitates rapidly in perforations, tubing, and surface equipment. Continuous injection of scale inhibitors at 20–100 ppm is standard practice at PDO's Marmul and Nimr fields. Phosphonate-based scale inhibitors (HEDP, DTPMP) are the workhorse products, with polymer-based inhibitors (polyacrylate, polyaspartate) used where phosphonate-barium co-precipitation is a risk.
+Mineral scale deposition — primarily calcium carbonate, barium sulphate, and strontium sulphate — is a major operational challenge in Oman's water-flood enhanced recovery operations. When incompatible waters mix — for example sulphate-bearing injection or aquifer water meeting barium- and strontium-rich formation water — scale precipitates rapidly in perforations, tubing, and surface equipment. Continuous injection of scale inhibitors at 20–100 ppm is standard practice in waterflood operations. Phosphonate-based scale inhibitors (HEDP, DTPMP) are the workhorse products, with polymer-based inhibitors (polyacrylate, polyaspartate) used where phosphonate-barium co-precipitation is a risk.
 
 Demulsifiers for Crude Oil Dehydration
 
@@ -489,19 +514,19 @@ Oman's produced crude, particularly from carbonate reservoirs, forms tight water
 
 H2S Scavengers for Sour Service
 
-Oman's Rima and Al Noor fields in South Oman produce sour gas with H2S concentrations that must be reduced before processing or pipeline transportation. H2S scavengers — typically triazine (MEA triazine) for liquid phase scavenging in flowlines, and iron sponge or redox-based materials for gas phase — are consumed chemicals that must be reliably supplied. MEA-triazine is the most common liquid H2S scavenger, reacting at 30–100 mg/L doses depending on H2S concentration and contact time. Reliable supply logistics matter as much as chemical quality: a single day's shortage can require production curtailment.
+Several fields in Oman produce sour gas or sour crude with H2S concentrations that must be reduced before processing or pipeline transportation. H2S scavengers — typically triazine (MEA triazine) for liquid phase scavenging in flowlines, and iron sponge or redox-based materials for gas phase — are consumed chemicals that must be reliably supplied. MEA-triazine is the most common liquid H2S scavenger; its dose is set by the H2S load and contact time (in theory roughly 2–3 kg of active triazine per kg of H2S removed, more in practice). Reliable supply logistics matter as much as chemical quality: a single day's shortage can require production curtailment.
 
 Drag Reducing Agents for Pipeline Efficiency
 
-Pipeline transportation from South Oman fields to Mina Al Fahal terminal involves long-distance crude pipelines. Drag reducing agents (DRA) — high-molecular-weight polyalphaolefin polymers — reduce turbulent flow friction in pipelines, allowing either higher throughput at the same pressure or the same throughput at reduced pump energy. DRA can reduce pumping energy by 20–40% in turbulent flow regimes. As Oman's mature fields produce lighter, lower-viscosity crudes, DRA effectiveness has increased, making it an attractive operational cost-saving chemical for pipeline operators.
+Pipeline transportation from South Oman fields to Mina Al Fahal terminal involves long-distance crude pipelines. Drag reducing agents (DRA) — high-molecular-weight polyalphaolefin polymers — reduce turbulent flow friction in pipelines, allowing either higher throughput at the same pressure or the same throughput at reduced pump energy. DRA can reduce pumping energy by 20–40% in turbulent flow regimes. DRA works best in lighter, lower-viscosity crudes in turbulent flow, which makes it an attractive operational cost-saving chemical for pipeline operators.
 
 EOR Chemicals and Oman's Enhanced Recovery Programs
 
-PDO's Marmul Polymer Flood Project is one of the largest polymer EOR projects in the world, using partially hydrolysed polyacrylamide (HPAM) injected into carbonate reservoirs to improve water-flooding sweep efficiency. As polymer flooding expands to additional South Oman fields, demand for high-quality HPAM and associated chemicals (biocides to prevent polymer degradation, iron control agents to prevent polymer precipitation by iron ions) will grow substantially through 2026–2030.
+PDO's Marmul Polymer Flood Project is one of the largest polymer EOR projects in the world, using partially hydrolysed polyacrylamide (HPAM) injected into the field's sandstone reservoirs to improve water-flooding sweep efficiency. As polymer flooding expands to additional South Oman fields, demand for high-quality HPAM and associated chemicals (biocides to prevent polymer degradation, iron control agents to prevent polymer precipitation by iron ions) will grow substantially through 2026–2030.
 
 JSRS Certification: The Key to Oman Oil & Gas Chemical Supply
 
-Suppliers selling chemicals to PDO, OQ, and their contractors must hold current JSRS (Joint Supplier Registration System) certification. JSRS is Oman's pre-qualification system for oil and gas sector supply chain. Without JSRS, a chemical supplier cannot participate in PDO or OQ competitive tenders. Global Chemicals LLC is JSRS-certified and ICV compliant, meeting all pre-qualification requirements for Oman's oil & gas sector supply chain.
+Suppliers selling chemicals to PDO, OQ, and their contractors must hold current JSRS (Joint Supplier Registration System) registration. JSRS is Oman's pre-qualification system for oil and gas sector supply chain. Without JSRS, a chemical supplier cannot participate in PDO or OQ competitive tenders. Global Chemicals LLC is JSRS-registered and ICV compliant, meeting the pre-qualification requirements for Oman's oil & gas sector supply chain.
 
 Contact our oilfield chemicals team at sales@gcoman.com or +968 9277 2305 to discuss your production chemical requirements, JSRS documentation, and supply logistics for both onshore field operations and Mina Al Fahal terminal deliveries.`,
     author: 'Oil & Gas Specialists',
@@ -511,11 +536,11 @@ Contact our oilfield chemicals team at sales@gcoman.com or +968 9277 2305 to dis
     tags: ['Oilfield', 'Production', 'Innovation', 'PDO', 'JSRS', 'Oman', 'EOR'],
     icon: TrendingUp,
     relatedProducts: [
-      { url: '/products/oilfield/sodium-thiosulphate-liquid', label: 'Sodium Thiosulphate Liquid' },
-      { url: '/products/oilfield/magnesium-oxide', label: 'Magnesium Oxide' },
-      { url: '/products/oilfield/hydrazine-hydrate', label: 'Hydrazine Hydrate (Oilfield Boiler Grade)' },
-      { url: '/products/oilfield/soda-ash-dense', label: 'Soda Ash Dense (Drilling Fluid Grade)' },
+      { url: '/products/oilfield/demulsifier-oilfield', label: 'Demulsifier (Crude Oil Emulsion Breaker)' },
       { url: '/products/oilfield/reverse-demulsifier', label: 'Reverse Demulsifier (Produced Water Clarifier)' },
+      { url: '/products/oilfield/corrosion-inhibitor', label: 'Corrosion Inhibitor (Oilfield Grade)' },
+      { url: '/products/oilfield/citric-acid-liquid', label: 'Citric Acid Liquid (Oilfield Acidizing Grade)' },
+      { url: '/products/oilfield/sodium-thiosulphate-liquid', label: 'Sodium Thiosulphate Liquid' },
     ],
     faqs: [
       {
@@ -524,28 +549,28 @@ Contact our oilfield chemicals team at sales@gcoman.com or +968 9277 2305 to dis
       },
       {
         question: 'How are scale inhibitors dosed in Oman\'s water-flood enhanced recovery fields?',
-        answer: 'In PDO\'s water-flood fields at Marmul and Nimr, incompatible seawater injection (from the Arabian Sea) contacts high-salinity formation water, precipitating calcium carbonate, barium sulphate, and strontium sulphate scale in perforations, tubing, and surface equipment. Continuous injection of phosphonate-based scale inhibitors (HEDP, DTPMP) at 20–100 ppm into the injection water stream is standard practice. Where barium sulphate co-precipitation with phosphonate is a risk, polymer-based inhibitors (polyacrylate or polyaspartate) are substituted. Squeeze treatments — injecting concentrated inhibitor into the formation to provide slow-release downhole protection — are used in PDO\'s Minisas and Al Noor fields for single-well applications.',
+        answer: 'In waterflood fields, injection or aquifer water that is incompatible with high-salinity formation water mixes with it, precipitating calcium carbonate, barium sulphate, and strontium sulphate scale in perforations, tubing, and surface equipment. Continuous injection of phosphonate-based scale inhibitors (HEDP, DTPMP) at 20–100 ppm into the injection water stream is standard practice. Where barium sulphate co-precipitation with phosphonate is a risk, polymer-based inhibitors (polyacrylate or polyaspartate) are substituted. Squeeze treatments — injecting concentrated inhibitor into the formation to provide slow-release downhole protection — are used for single-well applications.',
       },
       {
         question: 'What is MEA-triazine and how is it used as an H2S scavenger in Oman?',
-        answer: 'MEA-triazine (monoethanolamine triazine) is the most widely used liquid H2S scavenger in Oman\'s sour oilfield operations. It reacts chemically with hydrogen sulphide in flowlines and process vessels, converting it to non-volatile dithiazine compounds that are removed with produced water. In PDO\'s Rima and Al Noor fields in South Oman, MEA-triazine is continuously injected at 30–100 mg/L doses into sour gas flowlines before gas processing, with dose rate determined by H2S concentration and contact time. Reliable supply is critical — a single day\'s shortage can require well shut-in or production curtailment. Global Chemicals LLC maintains buffer stock in Muscat to support PDO contractor demand.',
+        answer: 'MEA-triazine (monoethanolamine triazine) is the most widely used liquid H2S scavenger in Oman\'s sour oilfield operations. It reacts chemically with hydrogen sulphide in flowlines and process vessels, converting it to non-volatile dithiazine compounds that are removed with produced water. In sour fields, MEA-triazine is continuously injected into flowlines before gas processing, with the dose set by the H2S load and contact time. Reliable supply is critical — a single day\'s shortage can require well shut-in or production curtailment.',
       },
       {
-        question: 'What JSRS certification is required to supply chemicals to PDO and OQ in Oman?',
-        answer: 'JSRS (Joint Supplier Registration System) is Oman\'s mandatory pre-qualification standard, jointly operated by PDO and the Ministry of Energy and Minerals. Without active JSRS registration, a chemical supplier cannot participate in PDO, OQ, or OPAL competitive tenders or be listed on approved vendor lists for project chemical supply. JSRS registration requires: ISO 9001:2015 quality management certification, demonstrated financial stability, an audited HSE performance record, and ICV (In-Country Value) compliance confirming Oman employment and procurement content. Global Chemicals LLC holds current JSRS registration covering industrial chemicals, water treatment chemicals, oilfield production chemicals, and laboratory reagents — making us a compliant single-source supplier for oil and gas operators across Oman.',
+        question: 'What JSRS registration is required to supply chemicals to PDO and OQ in Oman?',
+        answer: 'JSRS (Joint Supplier Registration System) is the supplier pre-qualification system used by Oman\'s oil and gas operators, overseen by the Ministry of Energy and Minerals. Without active JSRS registration, a chemical supplier cannot participate in PDO, OQ, or OPAL competitive tenders or be listed on approved vendor lists for project chemical supply. JSRS registration involves submitting company, financial, HSE, quality (for example ISO 9001) and ICV (In-Country Value) information. Global Chemicals LLC holds current JSRS registration covering industrial chemicals, water treatment chemicals, oilfield production chemicals, and laboratory reagents — making us a compliant single-source supplier for oil and gas operators across Oman.',
       },
     ],
     howTo: {
       name: 'How to Select and Source Oilfield Production Chemicals for Operations in Oman',
-      description: 'Step-by-step process for oil and gas procurement teams to identify production chemistry challenges, select the right chemical solutions, and qualify JSRS-certified suppliers for Oman\'s oil and gas sector.',
+      description: 'Step-by-step process for oil and gas procurement teams to identify production chemistry challenges, select the right chemical solutions, and qualify JSRS-registered suppliers for Oman\'s oil and gas sector.',
       totalTime: 'PT3H',
-      supply: ['Well completion reports showing H2S/CO2 concentrations and water-cut data', 'Formation water chemistry analysis (calcium, barium, strontium, sulphate)', 'JSRS-certified chemical supplier list from PDO or OQ vendor portal', 'Corrosion coupon data and scaling history from existing wells'],
+      supply: ['Well completion reports showing H2S/CO2 concentrations and water-cut data', 'Formation water chemistry analysis (calcium, barium, strontium, sulphate)', 'JSRS-registered chemical supplier list from PDO or OQ vendor portal', 'Corrosion coupon data and scaling history from existing wells'],
       steps: [
         { name: 'Identify the dominant production chemistry challenges for each asset', text: 'Review well completion data, produced water chemistry, and corrosion inspection records to classify each well or field by primary challenge: H2S/CO2 corrosion severity, mineral scale type (carbonate, sulphate, or mixed), produced water BS&W targets for crude dehydration, and Legionella or biofilm risk in injection water systems. Different challenges require different chemical families — one-size-fits-all programmes miss the field-specific chemistry that determines success.' },
         { name: 'Select corrosion inhibitor chemistry matched to H2S and water-cut profile', text: 'For high-water-cut wells above 80% (common in PDO\'s South Oman mature fields), select quaternary ammonium film-forming inhibitors for water-wet steel surfaces. For multiphase flow with oil-water interface, imidazoline derivatives protect both the aqueous and hydrocarbon phases. For downhole temperatures above 120°C (deeper PDO wells), TOFA-based inhibitors provide thermal stability that standard inhibitors cannot. Dose continuously at 20–100 ppm via downhole injection mandrels or wellhead chemical injection pumps.' },
         { name: 'Determine scale inhibitor treatment method — continuous injection or squeeze', text: 'For multi-well pads or field-wide water-flood operations (Marmul, Nimr), continuous injection of phosphonate scale inhibitors (HEDP or DTPMP) at 20–100 ppm into injection water is most cost-effective. For single wells with production tubing scaling risk, a scale inhibitor squeeze treatment — injecting concentrated inhibitor into the near-wellbore formation for slow-release over 3–12 months — avoids daily chemical logistics. Select inhibitor chemistry based on compatibility with formation water ions; barium-rich formations require polymer-based inhibitors (polyacrylate, polyaspartate) to avoid phosphonate-barium co-precipitation.' },
-        { name: 'Qualify H2S scavenger supply chain for continuous operations', text: 'MEA-triazine (monoethanolamine triazine) is the standard liquid H2S scavenger for Oman sour oilfield operations. Before awarding a supply contract, verify the supplier maintains buffer stock in Muscat for emergency call-off; standard 3–5 day lead time from overseas is insufficient for production-critical chemicals. Confirm triazine concentration (typically 40–50% active), shelf life (6 months maximum before triazine oligomerisation reduces scavenging capacity), and logistics to your specific field location — Rima and Al Noor fields require reliable road tanker logistics to remote South Oman.' },
-        { name: 'Verify JSRS certification and ICV compliance before awarding contracts', text: 'Only suppliers holding current JSRS registration are eligible for PDO, OQ, and OPAL chemical supply contracts. Request the supplier\'s JSRS certificate and verify its current validity on the JSRS portal. Additionally, confirm ICV (In-Country Value) compliance — Oman\'s NTOCP programme requires major oil and gas sector suppliers to demonstrate local employment, training, and procurement content. A supplier without JSRS cannot participate in tenders regardless of product quality or price competitiveness. Include JSRS and ICV documentation requirements in your RFQ specification.' },
+        { name: 'Qualify H2S scavenger supply chain for continuous operations', text: 'MEA-triazine (monoethanolamine triazine) is the standard liquid H2S scavenger for Oman sour oilfield operations. Before awarding a supply contract, verify the supplier maintains buffer stock in Muscat for emergency call-off; overseas lead times of several weeks are too long for production-critical chemicals. Confirm triazine concentration (typically 40–50% active), shelf life (check the stated shelf life; triazine products can degrade in prolonged hot storage), and logistics to your specific field location — Rima and Al Noor fields require reliable road tanker logistics to remote South Oman.' },
+        { name: 'Verify JSRS registration and ICV compliance before awarding contracts', text: 'Only suppliers holding current JSRS registration are eligible for PDO, OQ, and OPAL chemical supply contracts. Request the supplier\'s JSRS certificate and verify its current validity on the JSRS portal. Additionally, confirm ICV (In-Country Value) compliance — Oman\'s In-Country Value programme for the oil and gas sector expects suppliers to demonstrate local employment, training, and procurement content. A supplier without JSRS cannot participate in tenders regardless of product quality or price competitiveness. Include JSRS and ICV documentation requirements in your RFQ specification.' },
       ],
     },
   },
@@ -557,13 +582,13 @@ Contact our oilfield chemicals team at sales@gcoman.com or +968 9277 2305 to dis
 
 Understanding Cooling Tower Water Chemistry in Oman
 
-Cooling towers concentrate dissolved minerals as water evaporates. Each cycle of concentration (COC) doubles the mineral content relative to the makeup water. At typical Oman operating conditions (3–5 cycles of concentration), the dissolved calcium, magnesium, silica, chloride, and sulphate levels in circulating cooling water are 3–5 times those of the fresh makeup water. This creates the conditions for scale formation (calcium carbonate and calcium sulphate on heat exchanger surfaces), corrosion (chloride attack on copper alloys and mild steel), and biological growth (Legionella in warm, nutrient-rich water droplets).
+Cooling towers concentrate dissolved minerals as water evaporates. The cycles of concentration (COC) is the ratio of the mineral content of the circulating water to that of the makeup water. At typical Oman operating conditions (3–5 cycles of concentration), the dissolved calcium, magnesium, silica, chloride, and sulphate levels in circulating cooling water are 3–5 times those of the fresh makeup water. This creates the conditions for scale formation (calcium carbonate and calcium sulphate on heat exchanger surfaces), corrosion (chloride attack on copper alloys and mild steel), and biological growth (Legionella in warm, nutrient-rich water droplets).
 
 Scale Control Chemicals
 
 Calcium carbonate scale is the most common cooling tower deposit in Oman. Makeup water from Muscat's desalination supply has low hardness, but groundwater used in Sohar, Salalah, and interior locations can have calcium hardness above 300 mg/L CaCO3 — creating severe scaling risk at 3+ COC. The Langelier Saturation Index (LSI) is the standard calculation for predicting CaCO3 scaling tendency. For Oman's high-temperature operations (condenser water typically 40–50°C in summer), maintaining LSI between 0 and +0.5 requires antiscalant treatment.
 
-Phosphonate antiscalants (HEDP, PBTC, AMP) at 5–15 mg/L are the most effective for Oman's conditions, preventing both calcium carbonate and calcium sulphate scale. For high-silica groundwater sources above 100 mg/L SiO2, silica-dispersant polymers must be added alongside phosphonate antiscalants.
+Phosphonate antiscalants (HEDP, PBTC, AMP) at 5–15 mg/L are the most effective for Oman's conditions, preventing both calcium carbonate and calcium sulphate scale. For groundwater makeup above about 50 mg/L SiO2 (circulating silica approaching 150 mg/L at 3 cycles), silica-dispersant polymers must be added alongside phosphonate antiscalants.
 
 Corrosion Inhibitors for Metal Protection
 
@@ -571,7 +596,7 @@ Cooling tower systems in Oman typically contain carbon steel (structure, piping,
 
 Biocide Programme for Legionella Control
 
-Legionella pneumophila thrives in warm water between 20–45°C — exactly the conditions found in Oman's cooling tower basins. The Health, Safety & Environment framework for Oman requires cooling tower operators to implement a Water Safety Plan (WSP) addressing Legionella risk. A compliant biocide programme includes: oxidising biocide (sodium hypochlorite, chlorine dioxide, or bromine-based) as the primary continuous treatment maintaining 0.5–1.0 mg/L residual; non-oxidising biocide (isothiazolinone, glutaraldehyde, or DBNPA) alternated on a 7–14 day rotation to prevent resistance development; monthly Legionella risk assessment and quarterly Legionella culture testing of circulating water (target: <100 cfu/L, action threshold >1,000 cfu/L).
+Legionella pneumophila thrives in warm water between 20–45°C — exactly the conditions found in Oman's cooling tower basins. Good practice, and many site HSE systems in Oman, call for a written Water Safety Plan (WSP) or Legionella risk assessment for every cooling tower. A sound biocide programme includes: oxidising biocide (sodium hypochlorite, chlorine dioxide, or bromine-based) as the primary continuous treatment maintaining 0.5–1.0 mg/L residual; non-oxidising biocide (isothiazolinone, glutaraldehyde, or DBNPA) alternated on a 7–14 day rotation to prevent resistance development; a regularly reviewed Legionella risk assessment and quarterly Legionella culture testing of circulating water (target: <100 cfu/L, action threshold >1,000 cfu/L).
 
 Blowdown Management and Water Conservation
 
@@ -590,10 +615,11 @@ Global Chemicals LLC supplies cooling tower treatment chemicals — antiscalants
     icon: Droplets,
     relatedProducts: [
       { url: '/products/cooling-water/algae-control', label: 'Algae Control' },
+      { url: '/products/cooling-water/biocide-cooling', label: 'Biocide (Cooling Tower Grade)' },
+      { url: '/products/water-treatment/sodium-hypochlorite', label: 'Sodium Hypochlorite (Municipal Grade)' },
+      { url: '/products/cooling-water/hardness-control-boiler', label: 'Boiler & Cooling Tower Scale Inhibitor (Hardness Control Treatment)' },
+      { url: '/products/corrosion-inhibitor/corrosion-inhibitor-multi-metal', label: 'Corrosion Inhibitor For Multi Metal Cooling Water' },
       { url: '/products/cooling-water/antifouling-liquid', label: 'Antifouling Liquid' },
-      { url: '/products/corrosion-inhibitor/corrosion-inhibitor-multi-metal', label: 'Corrosion Inhibitor (Multi Metal Cooling Water)' },
-      { url: '/products/corrosion-inhibitor/ph-booster-corrosion-inhibitor', label: 'pH Booster cum Corrosion Inhibitor' },
-      { url: '/products/corrosion-inhibitor/oxygen-scavenger', label: 'Oxygen Scavenger' },
     ],
     faqs: [
       {
@@ -602,11 +628,11 @@ Global Chemicals LLC supplies cooling tower treatment chemicals — antiscalants
       },
       {
         question: 'How do you prevent Legionella in cooling towers in Oman\'s hot climate?',
-        answer: 'Legionella pneumophila thrives between 20–45°C — the temperature range of virtually every cooling tower basin in Oman during summer. Prevention requires a three-part approach mandated by Oman\'s HSE Water Safety Plan framework. First, maintain continuous oxidising biocide residual (0.5–1.0 mg/L free chlorine or equivalent) in circulating water. Second, rotate non-oxidising biocides (isothiazolinone, DBNPA, or glutaraldehyde) every 7–14 days to prevent resistance. Third, conduct quarterly Legionella culture testing — target below 100 cfu/L with an immediate action threshold of 1,000 cfu/L. Muscat hotel and hospital cooling towers serving PAEW-connected facilities are subject to additional regulatory inspection.',
+        answer: 'Legionella pneumophila thrives between 20–45°C — the temperature range of virtually every cooling tower basin in Oman during summer. Prevention follows a three-part approach set out in a site Water Safety Plan. First, maintain continuous oxidising biocide residual (0.5–1.0 mg/L free chlorine or equivalent) in circulating water. Second, rotate non-oxidising biocides (isothiazolinone, DBNPA, or glutaraldehyde) every 7–14 days to prevent resistance. Third, conduct quarterly Legionella culture testing — target below 100 cfu/L with an immediate action threshold of 1,000 cfu/L. Hotels and hospitals should also check any inspection requirements set by their local authority.',
       },
       {
         question: 'What is the recommended cycles of concentration (COC) for cooling towers in Oman?',
-        answer: 'The optimal cycles of concentration (COC) for most Oman cooling tower systems is 3–5 cycles, balancing water conservation with scale and corrosion control. At Muscat\'s desalinated municipal supply (low hardness, low scaling risk), operating at 5 COC is feasible with correct antiscalant treatment, conserving scarce water resources in line with PAEW water conservation objectives. For systems using higher-hardness groundwater in Sohar, Salalah, or interior Oman locations (calcium hardness above 200 mg/L), limiting COC to 3–4 is prudent. Online conductivity controllers automate blowdown to maintain target COC, eliminating guesswork and minimising both water waste and over-concentration.',
+        answer: 'The optimal cycles of concentration (COC) for most Oman cooling tower systems is 3–5 cycles, balancing water conservation with scale and corrosion control. At Muscat\'s desalinated municipal supply (low hardness, low scaling risk), operating at 5 COC is feasible with correct antiscalant treatment, conserving scarce water resources. For systems using higher-hardness groundwater in Sohar, Salalah, or interior Oman locations (calcium hardness above 200 mg/L), limiting COC to 3–4 is prudent. Online conductivity controllers automate blowdown to maintain target COC, eliminating guesswork and minimising both water waste and over-concentration.',
       },
       {
         question: 'How does Oman\'s extreme heat affect cooling tower chemical dosing requirements?',
@@ -621,11 +647,11 @@ Global Chemicals LLC supplies cooling tower treatment chemicals — antiscalants
       steps: [
         { name: 'Analyse makeup water quality', text: 'Collect makeup water samples and test for pH, total hardness, calcium hardness, M-alkalinity, chloride, sulphate, silica, iron, and TDS. Calculate the Langelier Saturation Index (LSI) at your target cycles of concentration (COC). For Muscat desalinated supply at 5 COC, LSI is typically 0 to +0.2 — manageable with antiscalant. For Sohar or Salalah groundwater with calcium hardness above 200 mg/L, LSI at 4 COC may exceed +2, requiring significant antiscalant and blowdown management.' },
         { name: 'Set target cycles of concentration', text: 'Select your operating COC based on makeup water quality and water conservation targets. For Muscat desalinated supply (low hardness, low scaling risk), operating at 4–5 COC is feasible and conserves scarce water. For high-hardness groundwater sources, limit to 3 COC to avoid scale. Install an online conductivity controller with automatic blowdown valve to maintain target COC consistently without manual intervention.' },
-        { name: 'Commission antiscalant dosing', text: 'Install a chemical dosing pump on the makeup water line and dose phosphonate antiscalant (HEDP or PBTC) at 5–15 mg/L. For makeup water with silica above 80 mg/L SiO2, add a silica dispersant polymer alongside the phosphonate. Set the pump for flow-paced dosing using a signal from the makeup water flow meter — this ensures dose tracks actual water consumption and maintains correct concentration in the circulating water.' },
+        { name: 'Commission antiscalant dosing', text: 'Install a chemical dosing pump on the makeup water line and dose phosphonate antiscalant (HEDP or PBTC) at 5–15 mg/L. For makeup water with silica above about 50 mg/L SiO2, add a silica dispersant polymer alongside the phosphonate. Set the pump for flow-paced dosing using a signal from the makeup water flow meter — this ensures dose tracks actual water consumption and maintains correct concentration in the circulating water.' },
         { name: 'Set up multi-metal corrosion inhibitor', text: 'Install a second dosing pump for the corrosion inhibitor on the circulating water line (or makeup water line with high-enough retention time). Dose molybdate or azole-phosphonate inhibitor at 10–20 mg/L in the circulating water for carbon steel protection. For systems with copper or copper-alloy heat exchanger tubes (common in Muscat hotel and commercial building chillers), add benzotriazole (BZT) at 1–5 mg/L for copper protection.' },
-        { name: 'Establish oxidising biocide programme', text: 'Install a sodium hypochlorite or chlorine dioxide dosing system on the circulating water return. For Oman\'s summer conditions (water temperature 40–50°C at basin), maintain continuous free chlorine residual of 0.5–1.0 mg/L. In summer, increase chlorine dosing frequency — sodium hypochlorite degrades faster at high temperatures. Maintain circulating water pH at 7.0–8.0 to maximise hypochlorous acid (active biocide) fraction.' },
-        { name: 'Set up rotating non-oxidising biocide schedule', text: 'Programme a third dosing pump for non-oxidising biocide (isothiazolinone CMIT/MIT or DBNPA) on a 7–14 day rotation. Slug-dose the non-oxidising biocide at 50–100 mg/L for 4–6 hours, then resume normal chlorine treatment. This rotation prevents biocide-resistant Legionella strains from developing — a critical requirement under Oman\'s HSE Water Safety Plan framework for Legionella control.' },
-        { name: 'Implement monitoring and Legionella testing programme', text: 'Test circulating water weekly for: pH (target 7.0–8.0), conductivity (to verify COC), free chlorine residual (0.5–1.0 mg/L), inhibitor residual, and turbidity. Conduct quarterly Legionella culture testing at an OAS-accredited laboratory — target below 100 cfu/L, mandatory immediate action threshold at 1,000 cfu/L. In Oman\'s summer (May–October), consider increasing Legionella testing to every 6 weeks. Record all results in a written Water Safety Plan document.' },
+        { name: 'Establish oxidising biocide programme', text: 'Install a sodium hypochlorite or chlorine dioxide dosing system on the circulating water return. For Oman\'s summer conditions (hot return water 40–50°C), maintain continuous free chlorine residual of 0.5–1.0 mg/L. In summer, increase chlorine dosing frequency — sodium hypochlorite degrades faster at high temperatures. Maintain circulating water pH at 7.0–8.0 to maximise hypochlorous acid (active biocide) fraction.' },
+        { name: 'Set up rotating non-oxidising biocide schedule', text: 'Programme a third dosing pump for non-oxidising biocide (isothiazolinone CMIT/MIT or DBNPA) on a 7–14 day rotation. Slug-dose the non-oxidising biocide at 50–100 mg/L for 4–6 hours, then resume normal chlorine treatment. This rotation prevents biocide-resistant Legionella strains from developing — a standard element of a Legionella Water Safety Plan.' },
+        { name: 'Implement monitoring and Legionella testing programme', text: 'Test circulating water weekly for: pH (target 7.0–8.0), conductivity (to verify COC), free chlorine residual (0.5–1.0 mg/L), inhibitor residual, and turbidity. Conduct quarterly Legionella culture testing at an OAS-accredited laboratory — target below 100 cfu/L, immediate action threshold at 1,000 cfu/L. In Oman\'s summer (May–October), consider increasing Legionella testing to every 6 weeks. Record all results in a written Water Safety Plan document.' },
       ],
     },
   },
@@ -656,17 +682,17 @@ For food-grade applications (food processing, pharmaceutical), food-grade causti
 
 Main Applications of Caustic Soda in Oman
 
-Water treatment is the largest use sector in Oman: caustic soda is dosed into desalinated water to raise pH from the naturally acidic range (6.5–7.0) of RO permeate to the target distribution range of 7.5–8.0, and to maintain alkalinity for corrosion protection in distribution networks. Oil & gas uses caustic soda for produced water pH adjustment, desalting operations at refinery crude units, and catalyst preparation. Chemical manufacturing uses NaOH as a base reactant in the production of sodium hypochlorite (bleach), sodium phosphates, and numerous other sodium salts. Sohar Aluminium uses caustic soda extensively in the Bayer Process to refine bauxite ore into alumina as part of its aluminium smelting operations.
+Water treatment is a major use sector in Oman: caustic soda is dosed into desalinated water to raise pH from the naturally acidic range (6.5–7.0) of RO permeate to the target distribution range of 7.5–8.0, and to maintain alkalinity for corrosion protection in distribution networks. Oil & gas uses caustic soda for produced water pH adjustment, desalting operations at refinery crude units, and catalyst preparation. Chemical manufacturing uses NaOH as a base reactant in the production of sodium hypochlorite (bleach), sodium phosphates, and numerous other sodium salts.
 
 Caustic Soda Pricing in Oman
 
-Caustic soda is a global commodity chemical with prices driven by chlor-alkali production economics (NaOH is co-produced with chlorine). In 2024–2026, Middle East delivered prices for liquid caustic soda (50% solution) have ranged from USD 180–280 per dry metric tonne, depending on global supply conditions and shipping costs from production centres in Saudi Arabia (Saudi Aramco Chemicals), UAE (Tasnee), and imports from Europe and Asia. Flakes and pearls typically trade at a 20–30% premium over equivalent liquid quantities on a dry-weight basis due to higher packaging and handling costs.
+Caustic soda is a global commodity chemical with prices driven by chlor-alkali production economics (NaOH is co-produced with chlorine), regional supply and freight. Prices move with global supply conditions, so ask for a current quote rather than relying on published figures. Flakes and pearls typically cost more than liquid per tonne of NaOH on a dry-weight basis because of the extra evaporation, packaging and handling.
 
 When requesting a caustic soda quote from Oman-based suppliers, specify: form (flakes, pearls, or liquid solution and concentration), quantity (MT or drums), delivery location (Muscat, Sohar, Salalah, Duqm, or other), required delivery lead time, and whether food-grade documentation is required.
 
 Caustic Soda Storage and Handling Safety
 
-Caustic soda is classified as a corrosive substance (GHS Hazard Category 1, Skin Corrosion). Contact with skin or eyes causes severe chemical burns. Inhalation of dust (flakes/pearls) or aerosol (liquid) causes respiratory irritation and lung damage at high concentrations. Mandatory PPE for caustic soda handling: chemical-resistant gloves (neoprene or butyl rubber — nitrile is insufficient for concentrated NaOH), full-face shield or splash goggles, chemical-resistant apron, and safety boots.
+Caustic soda is classified as a corrosive substance (GHS Hazard Category 1, Skin Corrosion). Contact with skin or eyes causes severe chemical burns. Inhalation of dust (flakes/pearls) or aerosol (liquid) causes respiratory irritation and lung damage at high concentrations. Mandatory PPE for caustic soda handling: chemical-resistant gloves (neoprene, nitrile or butyl rubber rated for concentrated NaOH), full-face shield or splash goggles, chemical-resistant apron, and safety boots.
 
 Liquid caustic soda (45–50%) must be stored in HDPE or mild steel tanks — never aluminium, zinc, or tin (NaOH dissolves these metals, generating hydrogen gas). Storage temperature should not fall below 12°C (the freezing point of 50% NaOH solution) — insulated or heated storage is required in cooler interior locations. Caustic soda is hygroscopic and will absorb CO2 from air, forming sodium carbonate — keep containers sealed when not in use.
 
@@ -677,26 +703,32 @@ Global Chemicals LLC supplies caustic soda flakes, pearls, and liquid solution t
     category: 'Industrial Chemicals',
     tags: ['Caustic Soda', 'Sodium Hydroxide', 'NaOH', 'Chemical Supplier', 'Oman', 'Industrial'],
     icon: Beaker,
+    relatedProducts: [
+      { url: '/products/water-treatment/caustic-soda-flakes', label: 'Caustic Soda Flakes' },
+      { url: '/products/water-treatment/caustic-soda-liquid', label: 'Caustic Soda Liquid' },
+      { url: '/products/water-treatment/caustic-soda-prills', label: 'Caustic Soda Prills' },
+      { url: '/products/food-beverage/caustic-soda-liquid-food', label: 'Caustic Soda Liquid (Food Grade)' },
+    ],
     faqs: [
       {
         question: 'What is caustic soda (NaOH) and what is it used for in Oman?',
-        answer: 'Caustic soda (sodium hydroxide, NaOH) is one of the strongest industrial alkalis, with a 1% solution reaching pH 13. In Oman it is used across water treatment (pH correction of desalinated RO permeate), oil and gas (produced water neutralisation, refinery desalting at Sohar Refinery), food and beverage manufacturing (CIP cleaning), soap and detergent production, and chemical synthesis. It is the highest-volume commodity alkali chemical in Oman\'s B2B market, with significant consumption at Sohar Aluminium for the Bayer Process and at PAEW water treatment facilities across the Sultanate.',
+        answer: 'Caustic soda (sodium hydroxide, NaOH) is one of the strongest industrial alkalis, with a 1% solution reaching pH 13. In Oman it is used across water treatment (pH correction of desalinated RO permeate), oil and gas (produced water neutralisation, refinery crude-unit operations), food and beverage manufacturing (CIP cleaning), soap and detergent production, and chemical synthesis. It is one of the highest-volume commodity alkalis in Oman\'s B2B market, with significant consumption in water treatment across the Sultanate.',
       },
       {
         question: 'What caustic soda grades are available from suppliers in Oman?',
-        answer: 'Caustic soda is available in Oman in three physical forms: flakes (98–99% NaOH), pearls (98–99% NaOH, lower dust than flakes), and liquid solution (45–50% NaOH), which is the most common form for industrial water treatment and continuous-dosing applications. For food processing facilities in Rusayl and Barka, food-grade caustic soda (NaOH FCC / E524) is available with certified low heavy-metal content and Halal documentation. Always request the batch Certificate of Analysis confirming actual purity when ordering food-grade material.',
+        answer: 'Caustic soda is available in Oman in three physical forms: flakes (98–99% NaOH), pearls (98–99% NaOH, lower dust than flakes), and liquid solution (45–50% NaOH), which is the most common form for industrial water treatment and continuous-dosing applications. For food processing facilities in Rusayl and Barka, food-grade caustic soda (NaOH FCC / E524) is available with certified low heavy-metal content; ask with your quote if you need Halal documentation. Always request the batch Certificate of Analysis confirming actual purity when ordering food-grade material.',
       },
       {
         question: 'How is caustic soda used in water treatment plants in Oman?',
-        answer: 'In Oman\'s water treatment plants, caustic soda (liquid NaOH, 45–50%) is dosed to raise pH from the naturally acidic range of RO permeate (pH 6.5–7.0, common at Al Ghubrah and Barka desalination plants) to the safe distribution target of 7.5–8.0 per PAEW guidelines. It also re-mineralises treated water and maintains carbonate alkalinity, which protects distribution pipework from corrosion. Dosing is typically automated via chemical metering pumps at 5–20 mg/L depending on permeate pH and target alkalinity.',
+        answer: 'In Oman\'s water treatment plants, caustic soda (liquid NaOH, 45–50%) is dosed to raise pH from the naturally acidic range of RO permeate (pH 6.5–7.0) to a distribution target of about 7.5–8.0. Together with lime or calcite remineralisation, it helps set the carbonate alkalinity that protects distribution pipework from corrosion. Dosing is typically automated via chemical metering pumps at 5–20 mg/L depending on permeate pH and target alkalinity.',
       },
       {
         question: 'What are the storage requirements for caustic soda liquid in Oman\'s climate?',
-        answer: 'Liquid caustic soda (45–50% NaOH) must be stored in HDPE or mild steel tanks — never aluminium or zinc, which dissolve in NaOH and generate hydrogen gas. In Oman\'s summer conditions, storage temperature must not fall below 12°C (the freezing point of 50% NaOH) — insulated or trace-heated tanks are required at inland locations in Al Dakhiliyah and Al Wusta where winter nights can be cold. Tanks should be sealed at all times to prevent CO2 absorption (which converts NaOH to sodium carbonate) and sited in bunded areas away from direct sunlight.',
+        answer: 'Liquid caustic soda (45–50% NaOH) must be stored in HDPE or mild steel tanks — never aluminium or zinc, which dissolve in NaOH and generate hydrogen gas. Storage temperature must not fall below 12°C (the freezing point of 50% NaOH) — insulated or trace-heated tanks are required at inland locations in Al Dakhiliyah and Al Wusta where winter nights can be cold. Tanks should be sealed at all times to prevent CO2 absorption (which converts NaOH to sodium carbonate) and sited in bunded areas away from direct sunlight.',
       },
       {
         question: 'How do I safely handle caustic soda in industrial operations?',
-        answer: 'Caustic soda is classified GHS Hazard Category 1 (Skin Corrosion) and causes severe chemical burns on contact. Mandatory PPE for all caustic soda handling in Oman industrial facilities: neoprene or butyl rubber gloves (nitrile is insufficient for concentrated NaOH), full-face shield or chemical splash goggles, chemical-resistant apron, and safety boots. Emergency eyewash stations must be located within 10 seconds of the dosing area (ANSI Z358.1). All staff handling caustic soda must receive SDS training. An Arabic-language SDS must be available at the work area as required by GCC chemical safety regulations.',
+        answer: 'Caustic soda is classified GHS Hazard Category 1 (Skin Corrosion) and causes severe chemical burns on contact. Mandatory PPE for all caustic soda handling in Oman industrial facilities: neoprene, nitrile or butyl rubber gloves rated for concentrated NaOH, full-face shield or chemical splash goggles, chemical-resistant apron, and safety boots. Emergency eyewash stations must be located within 10 seconds of the dosing area (ANSI Z358.1). All staff handling caustic soda must receive SDS training. Keep the SDS in English and Arabic at the work area.',
       },
     ],
     howTo: {
@@ -705,13 +737,13 @@ Global Chemicals LLC supplies caustic soda flakes, pearls, and liquid solution t
       totalTime: 'PT45M',
       supply: ['Caustic soda flakes or pearls (NaOH 98–99%)', 'HDPE mixing tank', 'Chemical dosing pump', 'Neoprene or butyl rubber gloves', 'Full-face shield', 'Chemical-resistant apron', 'pH meter', 'Safety boots', 'Eyewash station within 10 seconds of work area'],
       steps: [
-        { name: 'Don full personal protective equipment', text: 'Before handling caustic soda, put on neoprene or butyl rubber gloves (not nitrile — insufficient for concentrated NaOH), full-face shield with chemical splash protection, chemical-resistant apron, and safety boots. Confirm that the eyewash station is within 10 seconds of your work area and is operational. Have a colleague present when working with caustic soda in case of emergency.' },
+        { name: 'Don full personal protective equipment', text: 'Before handling caustic soda, put on neoprene, nitrile or butyl rubber gloves rated for concentrated NaOH, full-face shield with chemical splash protection, chemical-resistant apron, and safety boots. Confirm that the eyewash station is within 10 seconds of your work area and is operational. Have a colleague present when working with caustic soda in case of emergency.' },
         { name: 'Prepare the HDPE dissolution tank', text: 'Use a clean HDPE (High Density Polyethylene) or mild steel tank — never aluminium, zinc, or tin, which react with NaOH producing hydrogen gas. Ensure the tank is sized for at least the full batch volume plus 20% headspace. Check that the tank drain valve is closed and the overflow pipe is directed to a safe bunded area.' },
         { name: 'Add water to the tank first', text: 'Always add caustic soda to water, never water to caustic soda. Fill the tank with the required volume of clean water first (ideally at ambient temperature, not hot). Caustic soda dissolution is strongly exothermic — the solution will heat up significantly. Starting with water in the tank and adding solid NaOH slowly distributes the heat safely.' },
-        { name: 'Add caustic soda flakes slowly and with agitation', text: 'Slowly add the measured weight of caustic soda flakes or pearls to the water while stirring with a chemical-resistant paddle or running the tank agitator. Add in batches — do not dump the full quantity at once. Monitor temperature: if the solution exceeds 70°C, stop adding NaOH and allow it to cool before continuing. A 30% NaOH solution in water will typically reach 50–60°C during dissolution.' },
+        { name: 'Add caustic soda flakes slowly and with agitation', text: 'Slowly add the measured weight of caustic soda flakes or pearls to the water while stirring with a chemical-resistant paddle or running the tank agitator. Add in batches — do not dump the full quantity at once. Monitor temperature: if the solution exceeds 70°C, stop adding NaOH and allow it to cool before continuing. A 10% solution made in one go warms by roughly 25–30°C, and a 30% solution can heat towards boiling if the flakes are added quickly, so add slowly and let it cool between additions.' },
         { name: 'Allow to cool and verify concentration', text: 'Allow the dissolved caustic soda solution to cool to below 40°C before transferring to dosing tanks or pumping to the process. If needed, measure the solution strength using a hydrometer or refractometer, or verify by pH test: a 1% NaOH solution has a pH of approximately 13, a 10% solution has pH above 14. Adjust with additional water if the solution is more concentrated than required.' },
         { name: 'Set up the chemical dosing pump', text: 'Transfer the dissolved NaOH solution to a HDPE storage/day tank connected to your chemical dosing pump. Set pump flow rate based on your calculated dose requirement (typically 5–20 mg/L for pH correction in Oman\'s desalinated water treatment). Use a flow pacing signal from the water meter if available — this automatically adjusts dose as flow rate changes.' },
-        { name: 'Verify pH target and log the operation', text: 'After starting the dosing pump, measure the treated water pH downstream at a representative sample point. For Oman desalinated water (pH 6.5–7.0 feed), target treated water pH 7.5–8.0. Adjust pump speed as needed. Record the batch weight dissolved, solution strength, dose rate, and treated water pH in your chemical dosing log. SDS and batch CoA must be kept at the work area as required by GCC chemical safety regulations.' },
+        { name: 'Verify pH target and log the operation', text: 'After starting the dosing pump, measure the treated water pH downstream at a representative sample point. For Oman desalinated water (pH 6.5–7.0 feed), target treated water pH 7.5–8.0. Adjust pump speed as needed. Record the batch weight dissolved, solution strength, dose rate, and treated water pH in your chemical dosing log. Keep the SDS and batch CoA at the work area.' },
       ],
     },
   },
@@ -727,13 +759,13 @@ Poly Aluminium Chloride (chemical formula [Al2(OH)nCl6-n]m, CAS 1327-41-9) is an
 
 PAC Grades: Basicity and Aluminium Content
 
-The key specification differences in PAC products relate to basicity (% OH) and Al2O3 content. Basicity ranges from low (10–40%) to high (70–83%). Low basicity PAC is more acidic and effective for raw water with high organic content (colour, humic acids). High basicity PAC (70–83%) — sometimes called PAX or PAFC when it also contains ferric — is more effective for turbidity removal and works better at lower temperatures. For Oman's desalinated water treatment (very low turbidity, near-neutral pH), high basicity PAC at 70–75% is generally optimal.
+The key specification differences in PAC products relate to basicity (% OH) and Al2O3 content. Basicity ranges from low (10–40%) to high (70–83%). Low basicity PAC is more acidic and effective for raw water with high organic content (colour, humic acids). High basicity PAC (70–83%) is more effective for turbidity removal and works better at lower temperatures. For Oman's desalinated water treatment (very low turbidity, near-neutral pH), high basicity PAC at 70–75% is generally optimal.
 
 Liquid PAC vs Powder PAC
 
 | Factor | Liquid PAC | Powder PAC |
 |---|---|---|
-| Al2O3 content | 10–12% (150–200 g/L aluminium) | 28–31% |
+| Al2O3 content | 10–12% (roughly 120–150 g/L as Al2O3, about 65–80 g/L as Al) | 28–31% |
 | Supplied in | 25 L jerricans, 200 L drums, 1,000 L IBCs, or bulk tanker | Sealed bags |
 | Preparation before dosing | None — pumped directly | Must be dissolved in water; mixing tank required |
 | Best suited to | Plants with dosing pump systems | Remote locations, or where storage space is limited |
@@ -771,7 +803,7 @@ The only scenario where alum remains competitive is on a cost-per-dose basis for
 
 PAC Storage and Handling
 
-Liquid PAC (pH 3.5–5.0, corrosive) must be stored in HDPE or FRP (fibreglass) tanks — never in plain mild steel (corrosion) or concrete (dissolved by acid). Storage above 40°C (common in Oman summer) causes gradual decomposition and colour change (yellow to brown) without necessarily affecting performance, but very long storage above 50°C is not recommended. Keep containers sealed to prevent CO2 absorption. Powder PAC is hygroscopic — store in sealed bags in a cool, dry area. Use within 12 months of manufacture date.
+Liquid PAC (pH 3.5–5.0, corrosive) must be stored in HDPE or FRP (fibreglass) tanks — never in plain mild steel (corrosion) or concrete (dissolved by acid). Storage above 40°C (common in Oman summer) causes gradual decomposition and colour change (yellow to brown) without necessarily affecting performance, but very long storage above 50°C is not recommended. Keep containers sealed to prevent evaporation and contamination. Powder PAC is hygroscopic — store in sealed bags in a cool, dry area. Use within 12 months of manufacture date.
 
 Global Chemicals LLC is a major PAC supplier in Oman, stocking both liquid PAC (10–12% Al2O3) and powder PAC (28–31% Al2O3) at our Muscat warehouse for same-day or next-day delivery. We supply municipal water authorities, industrial facilities, hotels, swimming pools, and food processing plants across Oman and export to UAE, Saudi Arabia, Qatar, Kuwait, and Bahrain. Contact us for competitive bulk pricing at info@gcoman.com or +968 9277 2305.`,
     author: 'Global Chemicals Technical Team',
@@ -780,10 +812,16 @@ Global Chemicals LLC is a major PAC supplier in Oman, stocking both liquid PAC (
     category: 'Water Treatment',
     tags: ['PAC', 'Poly Aluminium Chloride', 'Water Treatment', 'Coagulant', 'Oman', 'Muscat'],
     icon: Droplets,
+    relatedProducts: [
+      { url: '/products/water-treatment/pac-powder', label: 'Poly Aluminium Chloride Powder' },
+      { url: '/products/water-treatment/pac-liquid', label: 'Poly Aluminium Chloride Liquid' },
+      { url: '/products/water-treatment/aluminium-sulphate-liquid', label: 'Aluminium Sulphate - Liquid' },
+      { url: '/products/water-treatment/polyelectrolyte', label: 'Polyelectrolyte' },
+    ],
     faqs: [
       {
         question: 'What is PAC (Poly Aluminium Chloride) and how does it work in water treatment?',
-        answer: 'PAC (Poly Aluminium Chloride, CAS 1327-41-9) is a pre-polymerised inorganic coagulant that destabilises suspended particles and colloids in water, allowing them to aggregate into larger floc that settles or filters out. Unlike traditional alum, PAC arrives in a partially hydrolysed form that reacts faster and works across a wider pH range (5.5–9.0). In Oman\'s water treatment sector, PAC is the dominant coagulant at both PAEW municipal plants and industrial effluent systems because it handles the variable pH of desalinated and brackish source water without the performance drop alum experiences above pH 7.5.',
+        answer: 'PAC (Poly Aluminium Chloride, CAS 1327-41-9) is a pre-polymerised inorganic coagulant that destabilises suspended particles and colloids in water, allowing them to aggregate into larger floc that settles or filters out. Unlike traditional alum, PAC arrives in a partially hydrolysed form that reacts faster and works across a wider pH range (5.5–9.0). In Oman\'s water treatment sector, PAC is the dominant coagulant at both municipal plants and industrial effluent systems because it handles the variable pH of desalinated and brackish source water without the performance drop alum experiences above pH 7.5.',
       },
       {
         question: 'What is the difference between liquid PAC and powder PAC?',
@@ -795,11 +833,11 @@ Global Chemicals LLC is a major PAC supplier in Oman, stocking both liquid PAC (
       },
       {
         question: 'What is the correct PAC dosing rate for municipal water treatment in Oman?',
-        answer: 'For Muscat\'s municipal water supply (desalinated origin, low turbidity under 5 NTU), liquid PAC dosing typically ranges from 5–15 mg/L as product. Groundwater sources with higher turbidity (50–200 NTU) used in Sohar, Salalah, and interior governorates may require 20–50 mg/L. Jar testing at actual site conditions is mandatory before setting final dose rates — WHO guidance requires that treated water residual aluminium stays below 0.2 mg/L. PAEW contractor and PDO facility operators in Oman typically specify jar test results as part of chemical procurement documentation.',
+        answer: 'For Muscat\'s municipal water supply (desalinated origin, low turbidity under 5 NTU), liquid PAC dosing typically ranges from 5–15 mg/L as product. Groundwater sources with higher turbidity (50–200 NTU) used in Sohar, Salalah, and interior governorates may require 20–50 mg/L. Jar testing at actual site conditions is mandatory before setting final dose rates — WHO guidance puts practicable residual aluminium levels at or below 0.1–0.2 mg/L. Many plant operators in Oman ask for jar test results as part of chemical procurement documentation.',
       },
       {
         question: 'Where can I buy PAC in Oman with same-day delivery?',
-        answer: 'Global Chemicals LLC stocks both liquid PAC (10–12% Al2O3) and powder PAC (28–31% Al2O3) at our Muscat warehouse and offers same-day delivery within Muscat Governorate and next-day delivery to Sohar, Rusayl Industrial Estate, Barka, and Salalah. We supply PAEW-contracted water treatment facilities, industrial effluent plants, hotels, swimming pools, and food processing companies across Oman. Bulk tanker delivery of liquid PAC is available for large municipal facilities. Contact us at info@gcoman.com or +968 9277 2305 for pricing and availability confirmation.',
+        answer: 'Global Chemicals LLC stocks both liquid PAC (10–12% Al2O3) and powder PAC (28–31% Al2O3) at our Muscat warehouse and offers same-day delivery within Muscat Governorate and next-day delivery to Sohar, Rusayl Industrial Estate and Barka, and two to three days to Salalah. We supply water treatment facilities, industrial effluent plants, hotels, swimming pools, and food processing companies across Oman. Bulk tanker delivery of liquid PAC is available for large municipal facilities. Contact us at info@gcoman.com or +968 9277 2305 for pricing and availability confirmation.',
       },
     ],
     howTo: {
@@ -808,10 +846,10 @@ Global Chemicals LLC is a major PAC supplier in Oman, stocking both liquid PAC (
       totalTime: 'PT1H',
       supply: ['Jar test apparatus (6-place gang stirrer)', 'Raw water sample from your source', 'PAC solution (1% stock solution of your product grade)', 'Graduated pipettes or burettes', 'pH meter', 'Turbidimeter or turbidity tubes', 'Stopwatch', 'Beakers (6 × 1-litre)', 'Residual aluminium test kit (optional)'],
       steps: [
-        { name: 'Prepare PAC stock solution', text: 'Dilute your PAC product (liquid or dissolved powder) to a 1% Al2O3 stock solution using clean water. For liquid PAC (10% Al2O3), mix 1 part PAC with 9 parts water by volume to make 1%. Label clearly. This allows accurate small-volume additions during the jar test.' },
-        { name: 'Collect fresh raw water samples', text: 'Collect water samples directly from your intake or process water source — ideally on the same day as testing since water quality changes. For Muscat facilities using PAEW supply, collect at the inlet to your storage or process tank. For groundwater, collect from the pump outlet. Record pH, turbidity, temperature, and hardness of the raw water before starting.' },
+        { name: 'Prepare PAC stock solution', text: 'Make a 1% stock solution of your PAC product as supplied: weigh 10 g of liquid PAC or powder and make up to 1 litre with clean water, so each 1 mL of stock in a 1-litre beaker adds 10 mg/L as product. Label clearly. This allows accurate small-volume additions during the jar test.' },
+        { name: 'Collect fresh raw water samples', text: 'Collect water samples directly from your intake or process water source — ideally on the same day as testing since water quality changes. For Muscat facilities on municipal supply, collect at the inlet to your storage or process tank. For groundwater, collect from the pump outlet. Record pH, turbidity, temperature, and hardness of the raw water before starting.' },
         { name: 'Set up six beakers with equal water volumes', text: 'Fill six 1-litre beakers with 1,000 mL each of the raw water sample. Keep temperature consistent across all beakers (avoid direct sunlight during the test). Label beakers 1–6 corresponding to your six PAC dose levels.' },
-        { name: 'Add increasing PAC doses to each beaker', text: 'Select a dose range spanning your expected optimum. For low-turbidity Muscat desalinated supply, try doses of 5, 10, 15, 20, 30, and 50 mg/L (as product). For higher turbidity groundwater or effluent, try 10, 20, 30, 50, 75, and 100 mg/L. Using your 1% stock solution, calculate and add the correct volume to each beaker (e.g., 5 mg/L dose = 5 mL of 1% PAC per 1L beaker).' },
+        { name: 'Add increasing PAC doses to each beaker', text: 'Select a dose range spanning your expected optimum. For low-turbidity Muscat desalinated supply, try doses of 5, 10, 15, 20, 30, and 50 mg/L (as product). For higher turbidity groundwater or effluent, try 10, 20, 30, 50, 75, and 100 mg/L. Using your 1% stock solution, calculate and add the correct volume to each beaker (e.g., a 5 mg/L dose = 0.5 mL of the 1% stock per 1 L beaker; 50 mg/L = 5 mL).' },
         { name: 'Rapid mix then slow mix', text: 'Simultaneously start all six stirrers at high speed (100–150 rpm) for 1 minute to simulate rapid mixing at the dosing point. Then reduce speed to 30–40 rpm for 15–20 minutes to simulate flocculation. Observe floc formation — good PAC performance shows visible white or light-coloured floc forming within the first few minutes at 30 rpm.' },
         { name: 'Allow to settle and measure turbidity', text: 'Stop stirring and allow beakers to settle for 20–30 minutes undisturbed. Carefully collect a sample from the middle of each beaker (not from the settled sludge). Measure the turbidity of each settled sample using a turbidimeter or turbidity tube. The dose that gives the lowest turbidity at the lowest chemical cost is your preliminary optimum dose.' },
         { name: 'Verify pH and residual aluminium', text: 'Measure pH of the supernatant from each beaker. PAC has an acidic reaction — at high doses, pH may drop below 6.5 in low-alkalinity water. If pH drops below 6.5 at the optimum dose, you may need pH correction with caustic soda after coagulation. Optionally test residual aluminium — WHO drinking water guideline is <0.2 mg/L Al. Repeat the jar test seasonally as raw water quality changes throughout Oman\'s year.' },
@@ -826,7 +864,7 @@ Global Chemicals LLC is a major PAC supplier in Oman, stocking both liquid PAC (
 
 Why UAE Companies Source Chemicals from Oman
 
-There are several strong commercial reasons why UAE businesses — particularly in Abu Dhabi, Dubai, and Sharjah — prefer to source chemicals from Oman rather than importing directly from Europe, India, or China. First, the logistics are significantly faster. Road freight from Muscat to Dubai typically takes 4–6 hours for urgent loads, and regular scheduled trucking services make 1–3 business day delivery standard for most product categories. Second, the cost basis is often more competitive. Oman-based distributors buy in large regional volumes and can offer pricing that matches or beats importers shipping smaller quantities from origin. Third, documentation is aligned: Oman and UAE customs share GCC harmonised tariff codes, Certificate of Origin is straightforward under the GCC trade agreement, and MSDS/SDS documentation in English is standard.
+There are several strong commercial reasons why UAE businesses — particularly in Abu Dhabi, Dubai, and Sharjah — prefer to source chemicals from Oman rather than importing directly from Europe, India, or China. First, delivery is significantly faster: Global Chemicals LLC delivers from Muscat to every emirate through its own logistics network within 2–5 business days. Second, the cost basis is often more competitive. Oman-based distributors buy in large regional volumes and can offer pricing that matches or beats importers shipping smaller quantities from origin. Third, documentation is aligned: Oman and UAE customs apply the GCC common customs tariff, goods of GCC national origin move duty-free with a Certificate of Origin, and MSDS/SDS documentation in English is standard.
 
 Key Chemicals Exported from Oman to UAE
 
@@ -836,7 +874,7 @@ Global Chemicals LLC's most active UAE export product categories include:
 
 **Industrial Lubricants**: Shell Rimula, Mobil Delvac, Castrol Optigear, and other branded lubricants are widely requested from UAE maintenance teams seeking competitive pricing for bulk quantities.
 
-**Oilfield and Process Chemicals**: Demulsifiers, H2S scavengers, scale inhibitors, wax inhibitors, and drilling chemicals for ADNOC contractors and other upstream operators in Abu Dhabi. Being JSRS-certified and ISO 9001 accredited means Global Chemicals LLC meets the supplier qualification requirements accepted across GCC national energy companies.
+**Oilfield and Process Chemicals**: Demulsifiers, H2S scavengers, scale inhibitors, wax inhibitors, and drilling chemicals for ADNOC contractors and other upstream operators in Abu Dhabi. Global Chemicals LLC is JSRS-registered in Oman and ISO 9001 certified; ADNOC and other national energy companies run their own vendor registration, so ask us for the documents your contract requires.
 
 **Laboratory Chemicals**: AR grade solvents, HPLC-grade reagents, buffer solutions, indicators, and specialty analytical chemicals for QC labs, research institutions, and universities in Dubai and Abu Dhabi.
 
@@ -844,25 +882,23 @@ Global Chemicals LLC's most active UAE export product categories include:
 
 Logistics: Oman to UAE
 
-The primary route for chemical exports from Muscat to Dubai and Abu Dhabi is via the Al Hili / Hatta road crossing, one of the most active commercial freight routes in the GCC. This route is straightforward for non-hazardous and many classified hazardous chemicals, provided proper UN dangerous goods documentation, ADR labelling, and driver training certificates are in order.
+Global Chemicals LLC delivers to the UAE through its own logistics network, for non-hazardous and classified hazardous chemicals alike, with proper UN dangerous goods documentation and labelling on every load.
 
 Typical lead times from Muscat warehouse dispatch to UAE customer delivery:
-- Dubai / Sharjah: 1–2 business days (road freight, standard)
-- Abu Dhabi: 1–2 business days
-- Al Ain: 1 business day (via Hatta crossing)
-- Fujairah / Ras Al Khaimah: 2–3 business days
-
-For time-critical requirements, air freight from Muscat International Airport to Dubai International Airport (DXB) or Dubai South (DWC) is available for smaller, high-value shipments.
+- Dubai / Sharjah: 2–5 business days
+- Abu Dhabi: 2–5 business days
+- Al Ain: 2–5 business days
+- Fujairah / Ras Al Khaimah: 2–5 business days
 
 Documentation Required for UAE Import
 
 UAE customs require the following documentation for chemical imports from Oman:
 - Commercial invoice (in AED or USD)
 - Packing list
-- Certificate of Origin (Oman Chamber of Commerce certified, preferably UAE Embassy attested for first-time shipments)
+- Certificate of Origin (Oman Chamber of Commerce certified; only goods of GCC origin qualify for duty-free entry)
 - Safety Data Sheet (SDS/MSDS) — English and Arabic preferred
 - Certificate of Analysis (CoA) for the specific batch
-- For restricted chemicals: UAE Ministry of Economy import permit
+- For restricted chemicals: an import permit from the competent UAE authority (for many hazardous chemicals, the Ministry of Climate Change and Environment)
 
 Global Chemicals LLC prepares all standard export documentation as part of every shipment — no additional administrative burden on the UAE buyer.
 
@@ -875,6 +911,13 @@ UAE procurement teams can request a quote by emailing sales@gcoman.com with the 
     category: 'Industry Guide',
     tags: ['Chemical Exporter', 'Oman to UAE', 'Dubai', 'Abu Dhabi', 'GCC Export', 'Chemical Supplier'],
     icon: Globe2,
+    relatedProducts: [
+      { url: '/products/water-treatment/pac-powder', label: 'Poly Aluminium Chloride Powder' },
+      { url: '/products/water-treatment/caustic-soda-liquid', label: 'Caustic Soda Liquid' },
+      { url: '/products/water-treatment/sodium-hypochlorite', label: 'Sodium Hypochlorite (Municipal Grade)' },
+      { url: '/products/water-treatment/calcium-hypochlorite-water', label: 'Calcium Hypochlorite 65–75%' },
+      { url: '/products/oilfield/demulsifier-oilfield', label: 'Demulsifier (Crude Oil Emulsion Breaker)' },
+    ],
     howTo: {
       name: 'How to Order Chemicals from Oman for Delivery to UAE (Dubai and Abu Dhabi)',
       description: 'Step-by-step process for UAE procurement teams to source chemicals from Global Chemicals LLC in Muscat, Oman, covering documentation, logistics, and lead times for delivery to Dubai and Abu Dhabi.',
@@ -883,9 +926,9 @@ UAE procurement teams can request a quote by emailing sales@gcoman.com with the 
       steps: [
         { name: 'Identify the chemical specification and quantity needed', text: 'Prepare a clear specification for the chemical required: chemical name (both common name and IUPAC name), CAS registry number, grade (technical, food, laboratory, pharma), and physical form (liquid, powder, granules). For laboratory chemicals, specify the required purity grade (ACS, AR, LR) and brand preference if any. For industrial chemicals, specify the minimum active content percentage and any special requirements (food-grade, REACH-compliant, halal-certified). Minimum order quantities from Global Chemicals LLC Muscat start at 1 unit (drum, bag, or IBC) for stock items.' },
         { name: 'Request a quote by email or WhatsApp', text: 'Email sales@gcoman.com or send a WhatsApp message to +968 9277 2305 with your chemical specification, quantity, UAE delivery address (city level is sufficient for initial quote), and preferred incoterms (DAP — Delivered at Place — is the most convenient for UAE buyers, where Global Chemicals LLC handles Oman export and UAE import logistics). Quotes for standard stock items are returned within 4–6 working hours. For non-stock items, a 2–3 business day response time applies while availability and lead time are confirmed.' },
-        { name: 'Review documentation requirements', text: 'For UAE customs clearance, prepare or request from Global Chemicals LLC: commercial invoice (in USD or AED), packing list, Certificate of Origin (Oman Chamber of Commerce certified — UAE Embassy attestation is generally not required for GCC trade under the GCC Customs Union agreement), Safety Data Sheet (SDS) in English, and Certificate of Analysis (CoA) for the specific production batch. For restricted chemicals (acids, alkalis above certain concentrations, pesticides), a UAE Ministry of Economy import permit may be required — Global Chemicals LLC can advise on whether your specific product requires one.' },
-        { name: 'Confirm logistics and lead times', text: 'Road freight from Muscat to Dubai via the Hatta/Al Hili crossing is the standard route — typical transit time is 1–2 business days for Dubai and Sharjah, and 1–2 business days for Abu Dhabi after dispatch. For urgent requirements, air freight from Muscat International Airport to DXB or DWC is available for smaller, high-value shipments — consult Global Chemicals LLC export team for air freight eligibility (not all chemicals are air-freightable due to dangerous goods regulations). For large volumes (5+ tonnes), sea freight via Muttrah Port to Jebel Ali is the most economical option with 3–5 day transit time.' },
-        { name: 'Place order and track shipment', text: 'Confirm the order by purchase order (PO) email to sales@gcoman.com or via WhatsApp. Global Chemicals LLC prepares all export documents, books the freight carrier, and shares the tracking reference number, estimated dispatch date, and estimated delivery date once goods are ready. For first-time orders, payment in advance (TT bank transfer) is standard; credit terms of 30–45 days are available for established UAE customers with trade references. Real-time shipment tracking links are shared via WhatsApp for time-sensitive deliveries.' },
+        { name: 'Review documentation requirements', text: 'For UAE customs clearance, prepare or request from Global Chemicals LLC: commercial invoice (in USD or AED), packing list, Certificate of Origin (Oman Chamber of Commerce certified — UAE Embassy attestation is generally not required for GCC trade under the GCC Customs Union agreement), Safety Data Sheet (SDS) in English, and Certificate of Analysis (CoA) for the specific production batch. For restricted chemicals (acids, alkalis above certain concentrations, pesticides), an import permit from the competent UAE authority (for example the Ministry of Climate Change and Environment) may be required — Global Chemicals LLC can advise on whether your specific product requires one.' },
+        { name: 'Confirm logistics and lead times', text: 'Global Chemicals LLC delivers from its Muscat warehouse through its own logistics network to Dubai, Sharjah, Abu Dhabi and every other emirate within 2–5 business days after dispatch, for small orders and full loads alike. Confirm the delivery address and any free-zone gate requirements when you place the order.' },
+        { name: 'Place order and track shipment', text: 'Confirm the order by purchase order (PO) email to sales@gcoman.com or via WhatsApp. Global Chemicals LLC prepares all export documents, schedules the delivery, and shares the tracking reference number, estimated dispatch date, and estimated delivery date once goods are ready. For first-time orders, payment in advance (TT bank transfer) is standard; credit terms of 30–45 days are available for established UAE customers with trade references. Real-time shipment tracking links are shared via WhatsApp for time-sensitive deliveries.' },
       ],
     },
   },
@@ -893,41 +936,36 @@ UAE procurement teams can request a quote by emailing sales@gcoman.com with the 
     id: 'chemical-exporter-oman-saudi-arabia-qatar-kuwait',
     title: 'Chemical Supply from Oman to Saudi Arabia, Qatar & Kuwait: Export Guide 2026',
     excerpt: 'Exporting chemicals from Muscat to Saudi Arabia, Qatar, and Kuwait — lead times, documentation, product availability, and how to get a quote.',
-    content: `Oman's strategic location at the southeastern tip of the Arabian Peninsula, combined with its deep integration into GCC trade frameworks, makes it an efficient and well-positioned source for chemical supply across the broader Gulf region. While UAE supply from Oman is the most common GCC export route, Global Chemicals LLC regularly exports chemicals to Saudi Arabia, Qatar, and Kuwait — serving procurement teams who value competitive Omani pricing, reliable supply chains, and the ability to consolidate multi-country GCC orders through a single supplier.
+    content: `Oman's strategic location at the southeastern tip of the Arabian Peninsula, combined with its deep integration into GCC trade frameworks, makes it an efficient and well-positioned source for chemical supply across the broader Gulf region. While the UAE is the most common GCC export market for Oman, Global Chemicals LLC regularly exports chemicals to Saudi Arabia, Qatar, and Kuwait — serving procurement teams who value competitive Omani pricing, reliable supply chains, and the ability to consolidate multi-country GCC orders through a single supplier.
 
 Exporting Chemicals from Oman to Saudi Arabia
 
-Saudi Arabia is the largest chemical market in the Middle East, driven by the world's largest oil & gas infrastructure (Saudi Aramco), massive water desalination capacity, Vision 2030 industrial diversification initiatives, and one of the region's fastest-growing construction sectors. From our Muscat base, Global Chemicals LLC exports chemicals to Riyadh (central distribution), Jeddah (western region), Dammam and Al Khobar (Eastern Province, closest to Oman via GCC road network), Jubail Industrial City, and Yanbu Industrial City.
+Saudi Arabia is the largest chemical market in the Middle East, driven by the world's largest oil & gas infrastructure (Saudi Aramco), massive water desalination capacity, Vision 2030 industrial diversification initiatives, and one of the region's fastest-growing construction sectors. From our Muscat base, Global Chemicals LLC exports chemicals to Riyadh (central distribution), Jeddah (western region), Dammam and Al Khobar (Eastern Province), Jubail Industrial City, and Yanbu Industrial City.
 
 Key products exported to Saudi Arabia include: water treatment chemicals (PAC, antiscalants, biocides) for Saudi Aramco facility contractors, industrial lubricants for maintenance operations, laboratory chemicals for QA/QC departments, and specialty oilfield chemicals for upstream operations and midstream processing.
 
-Logistics and lead times for Saudi Arabia:
-- Dammam / Al Khobar (Eastern Province): 2–3 business days via GCC road freight
-- Riyadh: 3–4 business days
-- Jeddah: 4–5 business days (or air freight for urgent requirements)
+Lead times for Saudi Arabia, through our own logistics network:
+- Dammam / Al Khobar (Eastern Province): 2–5 business days
+- Riyadh: 2–5 business days
+- Jeddah: 2–5 business days
 
-Saudi customs require: commercial invoice, packing list, CoO (Saudi Chamber attestation for first shipment), SASO/SFDA compliance (for regulated chemical categories), SDS in Arabic, and MSDS. Global Chemicals LLC prepares all documentation and can advise on Saudi import permit requirements for specific product categories.
+Saudi customs require: commercial invoice, packing list, a certificate of origin from the Oman Chamber of Commerce, SASO (SABER) or SFDA conformity for regulated product categories, and an SDS in Arabic and English. Global Chemicals LLC prepares all documentation and can advise on Saudi import permit requirements for specific product categories.
 
 Exporting Chemicals from Oman to Qatar
 
-Qatar's chemical demand is heavily concentrated around QatarEnergy (formerly Qatar Petroleum) operations in Ras Laffan Industrial City, the world's largest single LNG processing complex, plus growing construction and infrastructure demand in Doha driven by post-World Cup development. Oman and Qatar do not share a land border — GCC exports from Oman to Qatar move via road through Saudi Arabia, or by sea freight from Port of Sohar or Muscat (Port Sultan Qaboos) to Doha's Hamad Port.
+Qatar's chemical demand is heavily concentrated around QatarEnergy (formerly Qatar Petroleum) operations in Ras Laffan Industrial City, the world's largest single LNG processing complex, plus growing construction and infrastructure demand in Doha driven by post-World Cup development. Global Chemicals LLC delivers to Doha and Ras Laffan through its own logistics network.
 
 Products commonly exported to Qatar: oilfield production chemicals (for QatarEnergy contractors), water treatment chemicals for industrial cooling and process water systems, laboratory analytical chemicals for QatarEnergy QC labs, and industrial lubricants for maintenance and operational teams.
 
-Lead times for Qatar from Muscat:
-- Sea freight (Muscat / Sohar to Hamad Port, Doha): 3–5 business days
-- Road freight via Saudi Arabia: 4–6 business days
-- Air freight (urgent): 1–2 business days
+Lead time for Qatar from Muscat: 2–5 business days to Doha and Ras Laffan.
 
 Exporting Chemicals from Oman to Kuwait
 
-Kuwait's chemical market is driven by Kuwait Oil Company (KOC) and Kuwait National Petroleum Company (KNPC) operations, extensive desalination infrastructure operated by the Ministry of Electricity and Water, and growing manufacturing and construction sectors. Supply from Oman to Kuwait moves by road through Saudi Arabia or by sea from Omani ports.
+Kuwait's chemical market is driven by Kuwait Oil Company (KOC) and Kuwait National Petroleum Company (KNPC) operations, extensive desalination infrastructure operated by the Ministry of Electricity and Water, and growing manufacturing and construction sectors. Global Chemicals LLC delivers to Kuwait through its own logistics network.
 
-Lead times for Kuwait from Muscat:
-- Sea freight (Muscat to Kuwait Shuaiba Port): 4–6 business days
-- Road freight via Saudi Arabia: 5–7 business days
+Lead time for Kuwait from Muscat: 2–5 business days to Kuwait City, Shuaiba and Ahmadi.
 
-Key products for Kuwait: corrosion inhibitors and scale inhibitors for KOC facility contractors, water treatment chemicals for KNPC desalination operations, and laboratory chemicals for refinery QC laboratories.
+Key products for Kuwait: corrosion inhibitors and scale inhibitors for KOC facility contractors, water treatment chemicals for refinery and desalination water systems, and laboratory chemicals for refinery QC laboratories.
 
 GCC Export Documentation — Single-Window Overview
 
@@ -939,7 +977,7 @@ For all three markets (Saudi Arabia, Qatar, Kuwait), the core documentation pack
 4. Safety Data Sheet (SDS/MSDS) — English and Arabic
 5. Certificate of Analysis (CoA) — batch-specific from manufacturer
 6. Technical Data Sheet (TDS)
-7. Dangerous Goods Declaration (for classified chemicals shipped by road or sea)
+7. Dangerous Goods Declaration (for classified chemicals)
 
 For regulated product categories (certain acids, biocides, agricultural chemicals), our export team guides customers through the destination country import permit process.
 
@@ -954,6 +992,11 @@ Global Chemicals LLC ships to all 6 GCC countries from our Muscat warehouse. We 
     category: 'Industry Guide',
     tags: ['Chemical Exporter', 'Saudi Arabia', 'Qatar', 'Kuwait', 'GCC Export', 'Oman Chemical Supplier'],
     icon: Globe2,
+    relatedProducts: [
+      { url: '/products/water-treatment/pac-powder', label: 'Poly Aluminium Chloride Powder' },
+      { url: '/products/ro-chemicals/antiscalant-ro', label: 'Antiscalant RO' },
+      { url: '/products/oilfield/corrosion-inhibitor', label: 'Corrosion Inhibitor (Oilfield Grade)' },
+    ],
     relatedLocations: [
       { slug: 'riyadh', label: 'Riyadh' },
       { slug: 'jeddah', label: 'Jeddah' },
@@ -967,13 +1010,13 @@ Global Chemicals LLC ships to all 6 GCC countries from our Muscat warehouse. We 
       name: 'How to Order Chemicals from Oman for Delivery to Saudi Arabia, Qatar, or Kuwait',
       description: 'Step-by-step guide for GCC procurement teams to source and import chemicals from Global Chemicals LLC in Muscat, Oman, to Saudi Arabia, Qatar, or Kuwait.',
       totalTime: 'PT45M',
-      supply: ['Chemical name, CAS number, and required grade', 'Delivery destination (city and address)', 'Import permit for restricted chemicals (if applicable)', 'Bill of lading requirements for your country', 'Payment method (TT wire transfer or LC)'],
+      supply: ['Chemical name, CAS number, and required grade', 'Delivery destination (city and address)', 'Import permit for restricted chemicals (if applicable)', 'Transport document requirements for your country', 'Payment method (TT wire transfer or LC)'],
       steps: [
-        { name: 'Submit your chemical enquiry with complete specification', text: 'Contact Global Chemicals LLC export team at sales@gcoman.com with: chemical name and CAS number, required purity grade (technical, industrial, laboratory, food), quantity, delivery destination (city level is sufficient initially), and desired delivery timeline. For Saudi Arabia, specify whether the end user is a Saudi Aramco contractor (may have specific approved product list requirements), a Vision 2030 industrial project, or a general commercial buyer. For Qatar, mention if the end destination is Ras Laffan Industrial City (RLIC) or the main Doha market, as RLIC has specific QAFCO/QP contractor requirements.' },
-        { name: 'Understand country-specific import requirements', text: 'Saudi Arabia requires: Saudi Food and Drug Authority (SFDA) approval for food-grade and cosmetic chemicals; Saudi Aramco or SABIC approved vendor qualification for chemicals entering their supply chain; SASO (Saudi Standards, Metrology and Quality Organisation) conformity certificate for some product categories. Qatar requires: Ministry of Public Health permit for restricted substances; MMUP (Ministry of Municipality) approval for construction chemicals. Kuwait requires: Ministry of Commerce import certificate for classified chemicals. Global Chemicals LLC can advise on which of your specific chemicals require pre-import permits for your destination country.' },
-        { name: 'Review logistics routing and lead times', text: 'From Muscat, the primary export routes to GCC markets are: Saudi Arabia Eastern Province (Dammam, Al Khobar, Jubail) — GCC road freight via Qatar/Saudi border crossing, 2–4 business days; Saudi Arabia Riyadh — 3–5 business days by road; Jeddah — 5–7 business days by road or 5–7 days by sea via Jebel Ali. Qatar (Doha, Ras Laffan) — road freight via Saudi Arabia, 3–5 business days, or sea freight via Hamad Port, 5–8 days. Kuwait — road freight 5–7 business days via Saudi Arabia or sea via Shuwaikh Port, 7–10 days. For urgent air freight requirements, Global Chemicals LLC can ship from Muscat International Airport.' },
-        { name: 'Prepare GCC export documentation', text: 'Standard documentation required for Saudi, Qatar, and Kuwait chemical imports from Oman: commercial invoice with harmonised tariff (HS) code, detailed packing list, Certificate of Origin from Oman Chamber of Commerce (GCC preferential tariff applies to GCC member country exports — 0% duty for qualifying goods), Certificate of Analysis from an accredited laboratory, Material Safety Data Sheet (MSDS/SDS) in English and Arabic, and dangerous goods declaration if the chemical is ADR/IMDG classified. For Saudi Arabia, certain chemicals require SABER electronic conformity certificate. Global Chemicals LLC prepares all standard documents as part of the shipment.' },
-        { name: 'Confirm payment and place the order', text: 'For first orders from Saudi Arabia, Qatar, or Kuwait, payment by advance TT bank transfer (USD or OMR) is standard. For established GCC customers with track record, 30–45 day credit terms or Letter of Credit (LC at sight) can be arranged. To place the order, confirm by PO email to sales@gcoman.com. An order confirmation with commercial invoice, dispatch schedule, and estimated delivery date is sent within 24 hours. Tracking details and shipping documentation (Bill of Lading, Certificate of Origin, CoA) are forwarded electronically on dispatch day. Contact the WhatsApp line +968 9277 2305 for expedited order handling.' },
+        { name: 'Submit your chemical enquiry with complete specification', text: 'Contact Global Chemicals LLC export team at sales@gcoman.com with: chemical name and CAS number, required purity grade (technical, industrial, laboratory, food), quantity, delivery destination (city level is sufficient initially), and desired delivery timeline. For Saudi Arabia, specify whether the end user is a Saudi Aramco contractor (may have specific approved product list requirements), a Vision 2030 industrial project, or a general commercial buyer. For Qatar, mention if the end destination is Ras Laffan Industrial City (RLIC) or the main Doha market, as RLIC has specific QatarEnergy site and contractor requirements.' },
+        { name: 'Understand country-specific import requirements', text: 'Saudi Arabia requires: Saudi Food and Drug Authority (SFDA) approval for food-grade and cosmetic chemicals; Saudi Aramco or SABIC approved vendor qualification for chemicals entering their supply chain; SASO (Saudi Standards, Metrology and Quality Organisation) conformity certificate for some product categories. Qatar and Kuwait both require import permits for hazardous and restricted chemicals from their competent authorities (in Qatar, chemical import permits typically sit with the Ministry of Environment and Climate Change); requirements change, so confirm them for each product. Global Chemicals LLC can advise on which of your specific chemicals require pre-import permits for your destination country.' },
+        { name: 'Confirm lead times', text: 'Global Chemicals LLC delivers from Muscat through its own logistics network to Saudi Arabia (Dammam, Al Khobar, Jubail, Riyadh, Jeddah), Qatar (Doha, Ras Laffan) and Kuwait within 2–5 business days. Confirm the delivery address and any site access requirements when you place the order.' },
+        { name: 'Prepare GCC export documentation', text: 'Standard documentation required for Saudi, Qatar, and Kuwait chemical imports from Oman: commercial invoice with harmonised tariff (HS) code, detailed packing list, Certificate of Origin from Oman Chamber of Commerce (0% GCC duty applies only to goods of GCC national origin), Certificate of Analysis from the manufacturer, Material Safety Data Sheet (MSDS/SDS) in English and Arabic, and dangerous goods declaration if the chemical is classified as dangerous goods for road transport (ADR). For Saudi Arabia, certain chemicals require SABER electronic conformity certificate. Global Chemicals LLC prepares all standard documents as part of the shipment.' },
+        { name: 'Confirm payment and place the order', text: 'For first orders from Saudi Arabia, Qatar, or Kuwait, payment by advance TT bank transfer (USD or OMR) is standard. For established GCC customers with track record, 30–45 day credit terms or Letter of Credit (LC at sight) can be arranged. To place the order, confirm by PO email to sales@gcoman.com. An order confirmation with commercial invoice, dispatch schedule, and estimated delivery date is sent within 24 hours. Tracking details and shipping documentation (transport document, Certificate of Origin, CoA) are forwarded electronically on dispatch day. Contact the WhatsApp line +968 9277 2305 for expedited order handling.' },
       ],
     },
   },
@@ -1100,7 +1143,7 @@ Which documents should a chemical supplier give you?
 
 Every delivery of an industrial chemical should come with documents that let your QA, HSE and finance teams sign it off without chasing the supplier. Ask for these at the quotation stage, not after delivery. The Safety Data Sheet (SDS) is the GHS-format hazard and handling document, and it is the document the Environment Authority expects permit holders to keep; ask for English and Arabic versions if your site's HSE plan requires both. The Certificate of Analysis (CoA) is batch-specific and shows that the delivered lot meets the ordered specification, such as concentration, purity or impurities. The Technical Data Sheet (TDS) gives the product's typical properties and is used to approve a product against a material specification. For cross-border GCC deliveries add the commercial invoice, packing list and a certificate of origin attested by the Oman Chamber of Commerce and Industry, and for food-contact chemicals ask for a Halal certificate where it applies.
 
-For oil and gas buyers there is a separate qualification layer: suppliers to PDO, OQ and their contractors are pre-qualified through JSRS, the Joint Supplier Registration System, together with ISO 9001 and In-Country Value documentation. Our guide to JSRS-certified chemical supply covers that process step by step.
+For oil and gas buyers there is a separate qualification layer: suppliers to PDO, OQ and their contractors are pre-qualified through JSRS, the Joint Supplier Registration System, together with ISO 9001 and In-Country Value documentation. Our JSRS supplier guide covers that process step by step.
 
 How are bulk chemical orders specified and quoted?
 
@@ -1112,7 +1155,7 @@ For continuous consumption, a blanket purchase order or annual supply agreement 
 
 How long does delivery take in Oman and across the GCC?
 
-From stock in Muscat, deliveries inside Muscat can usually be made the same day and to Sohar the next day. Road freight to the rest of the GCC typically takes about 2 to 7 business days depending on the destination, with the UAE the shortest route and Saudi Arabia the longest; air freight is used for urgent small quantities. Our Middle East supply page lists the lead time, Incoterms and documents for each destination.
+From stock in Muscat, deliveries inside Muscat can usually be made the same day and to Sohar the next day. Delivery to the rest of the GCC is within 2–5 business days through our own logistics network. Our Middle East supply page lists the lead time, Incoterms and documents for each destination.
 
 How do you check that a chemical supplier is legitimate?
 
@@ -1182,7 +1225,7 @@ The term "food grade" indicates that a chemical meets purity and specification s
 
 FCC (Food Chemicals Codex): The primary international standard for food-grade chemical purity, published by the US Pharmacopeial Convention. Oman's food manufacturers should specify FCC grade for all cleaning and processing chemicals.
 
-Halal Certification: Required for all food-contact chemicals used in halal-certified food operations in Oman. Particularly critical for ethanol (must be fermentation-derived, not petroleum-derived), animal-derived fats in lubricants, and certain enzyme preparations.
+Halal Certification: Halal-certified food operations in Oman usually require Halal documentation for food-contact chemicals. Particularly important for ethanol (acceptability depends on its source and on the certifying body's rules), animal-derived fats in lubricants, and certain enzyme preparations.
 
 NSF International H1 / H2: Relevant for food-grade lubricants used in food plant machinery where incidental food contact is possible (H1) or in areas with no food contact (H2).
 
@@ -1190,17 +1233,17 @@ Key Food Grade Chemicals for Oman Food Manufacturers
 
 Caustic Soda — Food Grade (Sodium Hydroxide, NaOH): The most widely used CIP (Clean-in-Place) chemical in Oman's food, dairy, and beverage processing facilities. Food-grade caustic soda at 99% minimum purity, with certified low heavy metal content, is used for alkaline cleaning of processing equipment, pipelines, tanks, and heat exchangers. It removes fats, proteins, and organic soils effectively at 65–75°C. Technical-grade caustic soda produced by mercury-cell electrolysis contains trace mercury and must NOT be used in food applications — always specify food-grade or membrane-grade NaOH.
 
-Sodium Hypochlorite — Food Grade: Used as a sanitiser and surface disinfectant on food contact surfaces and equipment. Food-grade sodium hypochlorite at 10–12% available chlorine meets FCC purity requirements. Diluted to 50–200 mg/L available chlorine for surface sanitising (with 30-second contact time), or 1–5 mg/L for potable water treatment within the food plant.
+Sodium Hypochlorite — Food Grade: Used as a sanitiser and surface disinfectant on food contact surfaces and equipment. Food-grade sodium hypochlorite is supplied at 5–12.5% available chlorine. Diluted to 50–200 mg/L available chlorine for sanitising pre-cleaned surfaces (typically 1–2 minutes contact), or 1–5 mg/L for potable water treatment within the food plant.
 
-Citric Acid — Anhydrous and Monohydrate, Food Grade: Used as an acidulant in food and beverage manufacturing, a natural descaling agent for CIP acid wash cycles, and a pH adjuster for processing water. The dominant acid for dairy and beverage CIP systems. Food-grade citric acid (FCC / E330) is produced by fermentation from sugar substrates and is Halal-certified by default.
+Citric Acid — Anhydrous and Monohydrate, Food Grade: Used as an acidulant in food and beverage manufacturing, a natural descaling agent for CIP acid wash cycles, and a pH adjuster for processing water. The dominant acid for dairy and beverage CIP systems. Food-grade citric acid (E330; FCC or JECFA specification) is produced by fermentation from sugar substrates; ask for the lot's Halal certificate if your operation needs one.
 
 Phosphoric Acid — Food Grade: Used as an acidulant in beverage manufacturing, particularly carbonated drinks, and as a dairy equipment acid rinse in CIP systems. Food-grade phosphoric acid at 75–85% concentration is the standard form for beverage applications.
 
-Ethanol — Food Grade (96–99%): Used as a hand sanitiser, surface disinfectant, and extraction solvent in food processing. Must be fermentation-derived (from grain, sugar cane, or molasses) for Halal compliance — synthetic ethanol from petrochemical processes is haram under most halal certification bodies' rulings.
+Ethanol — Food Grade (96–99%): Used as a hand sanitiser, surface disinfectant, and extraction solvent in food processing. Halal acceptability depends on the ethanol's source and on the certifying body's rules, so ask for the Halal statement for the specific lot.
 
 Propylene Glycol — Food Grade (USP/FCC): Used as a humectant, flavour carrier, solvent, and antifreeze in food refrigeration systems (food-grade glycol for glycol chillers). Classified GRAS (Generally Recognised as Safe) by the US FDA.
 
-Hydrogen Peroxide — Food Grade (35%): Used as a sterilant for aseptic packaging, food contact surfaces, and dairy processing equipment. Food-grade H2O2 must be stabiliser-free at the food-grade specification — technical grades contain stabilisers incompatible with food contact.
+Hydrogen Peroxide — Food Grade (35%): Used as a sterilant for aseptic packaging, food contact surfaces, and dairy processing equipment. Food-grade H2O2 contains only low levels of stabilisers permitted for food contact, whereas technical grades may contain stabilisers that are not.
 
 Standard CIP Program for Oman Food Facilities
 
@@ -1213,7 +1256,7 @@ A CIP program for Oman food plants operating at up to 40°C ambient temperature:
 6. Sanitise with 100–200 mg/L sodium hypochlorite or 100–200 mg/L food-grade peracetic acid
 7. Final flush before production restart
 
-Global Chemicals LLC supplies a comprehensive range of food-grade chemicals to Oman's food and beverage manufacturers in Rusayl, Sohar, Barka, and across the Sultanate. All food-grade products are supplied with FCC/USP certificates, Halal certificates where applicable, Safety Data Sheets in English and Arabic, and batch-specific Certificates of Analysis. Contact us at info@gcoman.com or +968 9277 2305 for pricing, availability, and technical consultation.`,
+Global Chemicals LLC supplies a comprehensive range of food-grade chemicals to Oman's food and beverage manufacturers in Rusayl, Sohar, Barka, and across the Sultanate. Food-grade products are supplied with a batch-specific Certificate of Analysis and Safety Data Sheets in English and Arabic; ask with your quote for FCC/USP conformity and Halal documentation. Contact us at info@gcoman.com or +968 9277 2305 for pricing, availability, and technical consultation.`,
     author: 'Global Chemicals Technical Team',
     date: '2026-03-28',
     readTime: '10 min read',
@@ -1221,6 +1264,10 @@ Global Chemicals LLC supplies a comprehensive range of food-grade chemicals to O
     tags: ['Food Grade Chemicals', 'HACCP', 'Halal', 'CIP', 'Oman', 'Food Manufacturing', 'Caustic Soda'],
     icon: Leaf,
     relatedProducts: [
+      { url: '/products/food-beverage/caustic-soda-liquid-food', label: 'Caustic Soda Liquid (Food Grade)' },
+      { url: '/products/food-beverage/citric-acid-anhydrous-food', label: 'Citric Acid Anhydrous (Food Grade)' },
+      { url: '/products/food-beverage/propylene-glycol-food', label: 'Propylene Glycol USP (Food Grade)' },
+      { url: '/products/food-beverage/sodium-hypochlorite-food', label: 'Sodium Hypochlorite (Food Grade)' },
       { url: '/products/food-beverage/xanthan-gum', label: 'Xanthan Gum (Food Grade)' },
       { url: '/products/food-beverage/potassium-sorbate', label: 'Potassium Sorbate (Food Grade)' },
     ],
@@ -1236,7 +1283,7 @@ Global Chemicals LLC supplies a comprehensive range of food-grade chemicals to O
         { name: 'Monitor and control CIP temperature', text: 'Install calibrated temperature sensors (PT100 or thermocouple) at the CIP return line to verify that the cleaning solution maintains 70–75°C throughout the caustic cycle. Below 60°C, protein and fat removal efficiency drops sharply, risking inadequate cleaning. In Oman\'s summer, supply water temperatures above 30°C mean less heating energy is required; in winter, additional steam or electric heating may be needed to maintain target temperature. Log temperature data for HACCP records.' },
         { name: 'Validate rinse completion before resuming production', text: 'After the final water rinse, test drain conductivity to confirm it equals incoming feed water conductivity (no caustic or acid residue). Test pH at the drain — should be 6.5–7.5. Where required by HACCP critical control point plans, test for residual sanitiser: sodium hypochlorite should be below 0.5 mg/L free chlorine at the drain after final flush; peracetic acid should be below 0.5 mg/L. Document rinse completion results. Failure to complete final rinse must trigger a HACCP non-conformance report.' },
         { name: 'Store food-grade chemicals separately from technical-grade', text: 'Establish a dedicated chemical store for food-grade chemicals, physically separated from technical-grade chemicals used in non-food areas of the plant. Label shelves clearly: "Food Grade Only" vs "Industrial Use". Do not reuse food-grade chemical containers for technical chemicals. In Oman\'s food manufacturing sector, cross-contamination between food-grade and non-food chemicals is a HACCP critical hazard. Implement a first-in-first-out (FIFO) stock rotation system and record delivery dates, batch numbers, and quantities used for full traceability.' },
-        { name: 'Review CIP effectiveness quarterly', text: 'Assess CIP programme effectiveness quarterly by: reviewing microbiological rinse water test results (coliform and TVC counts post-CIP should be <1 CFU/100mL); inspecting equipment internal surfaces visually during scheduled maintenance; reviewing chemical consumption against production throughput (unexplained caustic or acid overconsumption suggests pump or pipeline issues); and reviewing any positive pathogen environmental monitoring results. Update CIP programme documentation in the HACCP management system after any significant changes to equipment, products, or chemical suppliers.' },
+        { name: 'Review CIP effectiveness quarterly', text: 'Assess CIP programme effectiveness quarterly by: reviewing microbiological rinse water test results (coliforms should not be detected, and TVC should be within your HACCP plan\'s limit); inspecting equipment internal surfaces visually during scheduled maintenance; reviewing chemical consumption against production throughput (unexplained caustic or acid overconsumption suggests pump or pipeline issues); and reviewing any positive pathogen environmental monitoring results. Update CIP programme documentation in the HACCP management system after any significant changes to equipment, products, or chemical suppliers.' },
       ],
     },
   },
@@ -1252,11 +1299,11 @@ Oman's water sources present specific scaling challenges that make RO chemical m
 
 Antiscalants for Oman RO Systems
 
-Antiscalants (scale inhibitors) are the most important RO chemicals for day-to-day operation. They prevent scale crystal nucleation and growth, keeping scale-forming salts in suspension even above their normal saturation points, allowing higher recovery rates (70–85% for SWRO, up to 80% for BWRO) without scaling.
+Antiscalants (scale inhibitors) are the most important RO chemicals for day-to-day operation. They prevent scale crystal nucleation and growth, keeping scale-forming salts in suspension even above their normal saturation points, allowing higher recovery rates (typically 35–45% for SWRO and 70–85% for BWRO) without scaling.
 
-For Oman SWRO plants (seawater desalination): Phosphonate-based antiscalants effective against CaCO3, CaSO4, and BaSO4 scale. Standard dosing: 3–5 mg/L into the RO feed. These products are compatible with polyamide TFC membranes from all major manufacturers (Dow, Toray, Hydranautics).
+For Oman SWRO plants (seawater desalination): Phosphonate-based antiscalants effective against CaCO3, CaSO4, and BaSO4 scale. Standard dosing: 3–5 mg/L into the RO feed. These products are compatible with polyamide TFC membranes from all major manufacturers (DuPont FilmTec, Toray, Hydranautics).
 
-For Oman BWRO systems with high silica (common in interior groundwater): Silica-specific antiscalants containing sulphonated or polyacrylate copolymers. Essential for groundwater RO in Oman's interior regions where silica commonly reaches 30–60 mg/L. Standard dosing: 4–8 mg/L depending on silica concentration and system recovery rate. Silica scaling at high pH (above 7.5) is particularly aggressive — maintain feed water pH below 7.5 when silica is a concern.
+For Oman BWRO systems with high silica (common in interior groundwater): Silica-specific antiscalants containing sulphonated or polyacrylate copolymers. Essential for groundwater RO in Oman's interior regions where silica commonly reaches 30–60 mg/L. Standard dosing: 4–8 mg/L depending on silica concentration and system recovery rate. Silica solubility depends on temperature and pH, and magnesium silicate can form at high pH, so set feed pH and recovery from the antiscalant supplier's projection when silica is a concern.
 
 For industrial cooling tower RO or process water RO: All-phosphonate antiscalants with broad-spectrum scale prevention and biocide compatibility.
 
@@ -1266,13 +1313,13 @@ Even with effective antiscalant dosing, RO membranes require periodic clean-in-p
 
 Acid CIP (for mineral scale — calcium carbonate, iron oxide, metal deposits): Citric acid solution at 2–3% w/w, pH adjusted to 3.0–4.0. This is the safest and most compatible acid for all TFC membranes. It effectively removes CaCO3 and iron oxide scale. Alternative: 0.2% hydrochloric acid with 1% ammonium bifluoride for silica scale — use only with membrane manufacturer approval. CIP temperature: 30–35°C for best results. Soak time: 30–60 minutes. Maximum temperature: 45°C for standard polyamide TFC membranes.
 
-Alkaline CIP (for organic fouling, biofilm, colloidal fouling): Sodium hydroxide solution at 0.1% NaOH (pH 11.5–12.0) with 0.025% sodium dodecyl sulphate (SDS) surfactant. Limit pH to maximum 12.0 to avoid irreversible membrane hydrolysis. For Oman coastal plants where biofouling is a common challenge, this alkaline CIP should precede or alternate with acid CIP.
+Alkaline CIP (for organic fouling, biofilm, colloidal fouling): Sodium hydroxide solution at 0.1% NaOH (pH 11.5–12.0) with 0.025% sodium dodecyl sulphate (SDS) surfactant. Limit pH to maximum 12.0, and temperature to about 30–35°C at that pH (check the membrane maker's limits), to avoid irreversible membrane hydrolysis. For Oman coastal plants where biofouling is a common challenge, this alkaline CIP should precede or alternate with acid CIP.
 
 Sequential protocol for combined scale and biofouling (most Oman BWRO systems): Alkaline CIP first (removes organic/biofilm), water flush, then acid CIP (removes mineral scale), final water flush, and 60-minute soak with 50 mg/L sodium metabisulphite before return to service.
 
 Passivation Chemicals for New Oman RO Installations
 
-New TFC RO membranes are shipped with a glycerol or sodium bisulphite preservation solution. Before commissioning, membranes must be flushed and the new elements passivated with 1% sodium bisulphite (NaHSO3) solution to neutralise residual oxidants and stabilise the membrane surface. This step is critical: exposing a new TFC membrane to free chlorine above 0.1 mg/L even briefly can cause irreversible membrane oxidation and performance loss. Free chlorine in feed water must be removed by activated carbon filtration or sodium metabisulphite dosing (2–4 mg/L per 1 mg/L Cl2) before the RO train.
+New TFC RO membranes are shipped with a glycerol or sodium bisulphite preservation solution. Before commissioning, the preservative is flushed out to drain at low pressure following the membrane manufacturer's start-up procedure; 1% sodium bisulphite (NaHSO3) is the standard solution for preserving elements during shutdowns. This step is critical: exposing a new TFC membrane to free chlorine above 0.1 mg/L even briefly can cause irreversible membrane oxidation and performance loss. Free chlorine in feed water must be removed by activated carbon filtration or sodium metabisulphite dosing (2–4 mg/L per 1 mg/L Cl2) before the RO train.
 
 Descalers for Emergency Scale Removal
 
@@ -1285,19 +1332,27 @@ Global Chemicals LLC supplies a full range of RO membrane chemicals to municipal
     category: 'Water Treatment',
     tags: ['RO Chemicals', 'Antiscalant', 'Membrane Cleaner', 'Reverse Osmosis', 'Oman', 'Desalination', 'Water Treatment'],
     icon: Beaker,
+    relatedProducts: [
+      { url: '/products/ro-chemicals/antiscalant-ro', label: 'Antiscalant RO' },
+      { url: '/products/ro-chemicals/citric-acid-liquid-ro', label: 'Citric Acid Liquid (RO Membrane Cleaning Grade)' },
+      { url: '/products/ro-chemicals/sodium-hydroxide-alkaleen', label: 'Sodium Hydroxide Based Alkaleen Cleaner' },
+      { url: '/products/water-treatment/sodium-metabisulphite', label: 'Sodium Metabisulphite' },
+      { url: '/products/ro-chemicals/ro-passivation', label: 'RO Passivation' },
+      { url: '/products/water-treatment/hydrochloric-acid-industrial', label: 'Hydrochloric Acid (HCl 30-33%)' },
+    ],
     howTo: {
       name: 'How to Set Up an RO Membrane Chemical Treatment Programme in Oman',
       description: 'Step-by-step guide to selecting and dosing antiscalants, conducting membrane CIP cleaning, and passivating new membranes for reverse osmosis systems in Oman\'s seawater and brackish water conditions.',
       totalTime: 'PT2H',
       supply: ['Phosphonate or polyacrylate antiscalant', 'Citric acid (membrane acid CIP, 50% liquid or anhydrous)', 'Sodium hydroxide (membrane alkaline CIP, 32%)', 'Sodium metabisulphite (dechlorination and preservation)', 'Sodium bisulphite (new membrane passivation)', 'Dosing pump and injection quill', 'RO computer modelling software (ROSA, IMSDesign, or equivalent)'],
       steps: [
-        { name: 'Analyse feed water chemistry', text: 'Collect a representative feed water sample and test for: pH, TDS, calcium, magnesium, barium, strontium, sulphate, bicarbonate, silica, iron, and LSI (Langelier Saturation Index). For Oman SWRO systems, typical Arabian Gulf seawater has TDS 40,000–45,000 mg/L, calcium 420–480 mg/L, and magnesium 1,300–1,400 mg/L. For BWRO systems using Oman interior groundwater, silica above 30 mg/L and high calcium (200–400 mg/L) require silica-specific antiscalant. Update feed water analysis quarterly as seasonal variations are significant.' },
-        { name: 'Model scaling potential with RO design software', text: 'Input your feed water analysis into RO modelling software (Dow\'s ROSA, Hydranautics IMS Design, or Toray DS2) to calculate the scaling potential at your target system recovery rate. The software calculates saturation ratios for CaCO3, CaSO4, BaSO4, SrSO4, and silica at the concentrate side — these must remain below the antiscalant\'s maximum allowable saturation limits. If silica scaling risk is high (common in Oman\'s interior groundwater RO), reduce system recovery or add a silica-specific dispersant to your antiscalant programme.' },
-        { name: 'Select and dose antiscalant', text: 'For Oman SWRO plants: dose a phosphonate-based antiscalant at 3–5 mg/L into the RO high-pressure feed. For Oman BWRO systems with high silica: dose a sulphonated copolymer or polyacrylate antiscalant rated for silica inhibition at 4–8 mg/L. Use a calibrated metering pump with an injection quill positioned 3–5 pipe diameters upstream of the high-pressure pump. Verify actual antiscalant dose monthly by colorimetric residual testing on the RO feed. Never use an antiscalant not approved by your membrane manufacturer — some formulations can damage polyamide TFC membranes.' },
-        { name: 'Remove free chlorine before RO membranes', text: 'Polyamide TFC RO membranes are irreversibly damaged by free chlorine above 0.1 mg/L even for brief contact. For Oman municipal water supply (which typically contains 0.2–0.5 mg/L residual chlorine), dose sodium metabisulphite (SMBS) at 2–4 mg/L per 1 mg/L free chlorine — a 2:1 to 4:1 molar excess — immediately upstream of the activated carbon filter or antiscalant injection point. Test feed water free chlorine daily with a DPD test kit or online ORP monitor. ORP below 200 mV at the RO inlet confirms chlorine-free conditions.' },
-        { name: 'Conduct acid CIP when normalised flux declines', text: 'Initiate an acid CIP when normalised permeate flow drops more than 10% from baseline or when differential pressure rises more than 10%. Prepare 2–3% citric acid solution (adjust pH to 3.0–4.0 with citric or HCl), circulate at low pressure (less than 4 bar) through the RO train at 20–30 LPM per 8-inch module for 30–60 minutes, then soak for 30–60 minutes. Flush thoroughly with permeate water before returning to service. Maximum safe temperature for standard TFC membranes is 45°C — do not exceed this in Oman\'s summer when cleaning solution may heat rapidly.' },
-        { name: 'Conduct alkaline CIP for organic fouling and biofilm', text: 'For organic fouling, biofouling, or colloidal fouling (indicated by SDI increase or rapid pressure differential rise), prepare an alkaline CIP solution: 0.1% NaOH (pH 11.5–12.0) with 0.025% sodium dodecyl sulphate (SDS) surfactant. Circulate for 30–60 minutes and soak for 1–2 hours. Do not exceed pH 12.0 — higher pH irreversibly hydrolyses the polyamide membrane. For Oman coastal RO plants where biological fouling from seawater is common, perform alkaline CIP first, then acid CIP in sequence for comprehensive restoration of membrane performance.' },
-        { name: 'Passivate and preserve new membranes correctly', text: 'New TFC RO membrane elements are shipped with glycerol or 1% sodium bisulphite preservation solution. Before first-time commissioning, flush elements with 1% sodium bisulphite (NaHSO3) solution for 30 minutes to neutralise residual glycerol and any manufacturing residuals. After commissioning flush, run the system at low pressure (below 10 bar) for the first 30 minutes before ramping to design operating pressure. For membrane storage during extended shutdown (over 5 days) in Oman\'s hot climate, maintain a 1% sodium bisulphite preservation solution within the pressure vessels to prevent microbial growth and membrane oxidation.' },
+        { name: 'Analyse feed water chemistry', text: 'Collect a representative feed water sample and test for: pH, TDS, calcium, magnesium, barium, strontium, sulphate, bicarbonate, silica, iron, and LSI (Langelier Saturation Index). For Oman SWRO systems, seawater at intakes on the Gulf of Oman and Arabian Sea typically has TDS of about 37,000–40,000 mg/L (the Arabian Gulf is saltier), calcium about 420–480 mg/L, and magnesium about 1,300–1,450 mg/L. For BWRO systems using Oman interior groundwater, silica above 30 mg/L and high calcium (200–400 mg/L) require silica-specific antiscalant. Update feed water analysis quarterly as seasonal variations are significant.' },
+        { name: 'Model scaling potential with RO design software', text: 'Input your feed water analysis into RO modelling software (DuPont WAVE, formerly Dow ROSA; Hydranautics IMS Design; or Toray DS2) to calculate the scaling potential at your target system recovery rate. The software calculates saturation ratios for CaCO3, CaSO4, BaSO4, SrSO4, and silica at the concentrate side — these must remain below the antiscalant\'s maximum allowable saturation limits. If silica scaling risk is high (common in Oman\'s interior groundwater RO), reduce system recovery or add a silica-specific dispersant to your antiscalant programme.' },
+        { name: 'Select and dose antiscalant', text: 'For Oman SWRO plants: dose a phosphonate-based antiscalant at 3–5 mg/L into the RO high-pressure feed. For Oman BWRO systems with high silica: dose a sulphonated copolymer or polyacrylate antiscalant rated for silica inhibition at 4–8 mg/L. Use a calibrated metering pump with an injection quill positioned upstream of the cartridge filters, so the antiscalant is fully mixed before the high-pressure pump. Verify actual antiscalant dose monthly by colorimetric residual testing on the RO feed. Never use an antiscalant not approved by your membrane manufacturer — some formulations can damage polyamide TFC membranes.' },
+        { name: 'Remove free chlorine before RO membranes', text: 'Polyamide TFC RO membranes are irreversibly damaged by free chlorine above 0.1 mg/L even for brief contact. For Oman municipal water supply (which typically contains 0.2–0.5 mg/L residual chlorine), dose sodium metabisulphite (SMBS) at 2–4 mg/L per 1 mg/L free chlorine — about 1.5–3 times the theoretical 1.34 mg/mg — downstream of any activated carbon filter and ahead of the cartridge filters. Test feed water free chlorine daily with a DPD test kit or online ORP monitor. ORP below 200 mV at the RO inlet confirms chlorine-free conditions.' },
+        { name: 'Conduct acid CIP when normalised flux declines', text: 'Initiate an acid CIP when normalised permeate flow drops more than 10% from baseline or when differential pressure rises more than 10%. Prepare 2–3% citric acid solution (adjusted up to pH 3.0–4.0 with ammonia or caustic soda where the membrane maker\'s procedure calls for it), circulate at low pressure (less than 4 bar) through the RO train at the flow the membrane maker specifies (about 6–9 m³/h per 8-inch pressure vessel) for 30–60 minutes, then soak for 30–60 minutes. Flush thoroughly with permeate water before returning to service. Maximum safe temperature for standard TFC membranes is 45°C — do not exceed this in Oman\'s summer when cleaning solution may heat rapidly.' },
+        { name: 'Conduct alkaline CIP for organic fouling and biofilm', text: 'For organic fouling, biofouling, or colloidal fouling (indicated by SDI increase or rapid pressure differential rise), prepare an alkaline CIP solution: 0.1% NaOH (pH 11.5–12.0) with 0.025% sodium dodecyl sulphate (SDS) surfactant. Circulate for 30–60 minutes and soak for 1–2 hours, keeping the solution at or below about 30–35°C. Do not exceed pH 12.0 — higher pH irreversibly hydrolyses the polyamide membrane. For Oman coastal RO plants where biological fouling from seawater is common, perform alkaline CIP first, then acid CIP in sequence for comprehensive restoration of membrane performance.' },
+        { name: 'Passivate and preserve new membranes correctly', text: 'New TFC RO membrane elements are shipped with glycerol or 1% sodium bisulphite preservation solution. Before first-time commissioning, flush the preservative solution out to drain at low pressure (typically about 30 minutes) and discard the first permeate, following the manufacturer\'s start-up procedure. After commissioning flush, run the system at low pressure (below 10 bar) for the first 30 minutes before ramping to design operating pressure. For membrane storage during extended shutdown (over 5 days) in Oman\'s hot climate, maintain a 1% sodium bisulphite preservation solution within the pressure vessels to prevent microbial growth and membrane oxidation.' },
       ],
     },
   },
@@ -1313,39 +1368,39 @@ Oman's climate creates two critical lubricant challenges that rarely exist toget
 
 Shell Lubricants in Oman
 
-Shell is the most widely specified brand in Oman's oil and gas sector, primarily because PDO (Petroleum Development Oman) and OQ have historically preferred Shell products in their maintenance specifications.
+Shell products are widely specified in Oman's oil and gas sector; check the approved-product list in your operator's maintenance specification.
 
-Shell Rimula R4 X 15W-40: The most popular heavy-duty diesel engine oil in Oman. Suitable for most Euro 3 and older commercial diesel engines in trucks, buses, and construction equipment. Provides robust protection at the high sump temperatures typical of Oman's summer conditions.
+Shell Rimula R4 X 15W-40: A widely used heavy-duty diesel engine oil in Oman. Suitable for most Euro 3 and older commercial diesel engines in trucks, buses, and construction equipment. Provides robust protection at the high sump temperatures typical of Oman's summer conditions.
 
-Shell Rimula R6 M 10W-40: Fully synthetic diesel engine oil for modern engines requiring low-SAPS (sulphated ash, phosphorus, sulphur) specification, including Euro 5/6 engines with DPF systems.
+Shell Rimula R6 M 10W-40: Synthetic-technology diesel engine oil for modern heavy-duty engines. Euro 5/6 engines with DPF systems need a low-SAPS (sulphated ash, phosphorus, sulphur) grade such as Rimula R6 LM — check the OEM specification.
 
-Shell Tellus S2 M and S3 M (Hydraulic Oils): For construction equipment, cranes, excavators, and industrial hydraulic systems. Available in ISO VG 32, 46, and 68 viscosity grades. The S3 M series uses zinc-free anti-wear technology compatible with modern hydraulic pump seal materials.
+Shell Tellus S2 M and S3 M (Hydraulic Oils): For construction equipment, cranes, excavators, and industrial hydraulic systems. Available in ISO VG 32, 46, and 68 viscosity grades. Check the data sheet where your OEM requires a zinc-free (ashless) hydraulic oil.
 
 Shell Gadus S2 and S5 Greases: For heavy machinery bearings, vehicle wheel bearings, and high-temperature industrial applications. Gadus S5 T460 1.5 is specified for high-temperature industrial bearing applications common in Oman's manufacturing and petrochemical sectors.
 
-Shell Omala Gear Oils: For enclosed industrial gearboxes. Shell Omala S2 G (mineral base, ISO VG 150–680) and Omala S4 GX (fully synthetic) — the synthetic grade is strongly recommended for Oman gearboxes operating above 70°C ambient temperature.
+Shell Omala Gear Oils: For enclosed industrial gearboxes. Shell Omala S2 G (mineral base, ISO VG 150–680) and Omala S4 GX (fully synthetic) — the synthetic grade is strongly recommended for Oman gearboxes running above about 70°C oil temperature.
 
 Mobil Lubricants in Oman
 
-Mobil Delvac MX 15W-40: The most widely used heavy-duty diesel engine oil for trucks, buses, and construction machinery in Oman's transport sector. API CI-4/SL specification.
+Mobil Delvac MX 15W-40: A widely used heavy-duty diesel engine oil for trucks, buses, and construction machinery in Oman's transport sector. API CI-4/SL specification.
 
 Mobil DTE Series (Hydraulic Oils): DTE 25 (ISO VG 46), DTE 26 (ISO VG 68), DTE 27 (ISO VG 100) — the standard hydraulic oil grades for industrial applications in Oman.
 
-Mobil Grease XHP 222: The most popular NLGI Grade 2 EP (extreme pressure) grease for Oman's heavy transport and mining equipment. Lithium complex soap base with excellent heat resistance up to 180°C.
+Mobil Grease XHP 222: A widely used NLGI Grade 2 EP (extreme pressure) grease for Oman's heavy transport and mining equipment. Lithium complex soap base with good high-temperature performance (check the data sheet for the operating limit).
 
-Mobil SHC Synthetic Series: For critical high-temperature applications. SHC 624, 626, 630 gear oils and SHC 524, 526, 532 hydraulic fluids — recommended for Oman's most demanding industrial applications where conventional mineral lubricants have failed.
+Mobil SHC Synthetic Series: For critical high-temperature applications. SHC 624, 626, 630 gear oils and SHC 500 series hydraulic fluids — recommended for Oman's most demanding industrial applications where conventional mineral lubricants have failed.
 
 Castrol Lubricants in Oman
 
 Castrol RX Super 15W-40: High-performance mineral diesel engine oil for heavy commercial vehicles and off-highway machinery. Widely used in Oman's construction and transport sectors.
 
-Castrol Hyspin AWS Series (Hydraulic Oils): ISO VG 32, 46, and 68 mineral hydraulic oils for general industrial and mobile hydraulic systems. Castrol Hyspin is the most specified hydraulic oil in Oman's construction equipment rental fleet.
+Castrol Hyspin AWS Series (Hydraulic Oils): ISO VG 32, 46, and 68 mineral hydraulic oils for general industrial and mobile hydraulic systems.
 
 Castrol Optigear Series: Industrial gear oils for enclosed gearboxes in manufacturing and water treatment applications across Oman.
 
 How to Order Lubricants in Oman
 
-Global Chemicals LLC is an authorised distributor of Shell, Mobil, and Castrol lubricants in Oman. We maintain stock of all major grades at our Muscat warehouse with same-day delivery in Muscat and next-day delivery to Sohar, Rusayl, and other major industrial zones. We supply in packaging from 1-litre bottles and 4-litre packs to 20-litre pails, 208-litre drums, and 1,000-litre IBCs for bulk requirements. For OEM-specified products not listed above, contact our team — we confirm availability within 24 hours. Email info@gcoman.com or call +968 9277 2305.`,
+Global Chemicals LLC supplies genuine Shell, Mobil, and Castrol lubricants in Oman. We hold stock of common grades at our Muscat warehouse with same-day delivery in Muscat and next-day delivery to Sohar, Rusayl, and other major industrial zones. We supply in packaging from 1-litre bottles and 4-litre packs to 20-litre pails, 208-litre drums, and 1,000-litre IBCs for bulk requirements. For OEM-specified products not listed above, contact our team — we confirm availability within 24 hours. Email info@gcoman.com or call +968 9277 2305.`,
     author: 'Global Chemicals Technical Team',
     date: '2026-04-08',
     readTime: '10 min read',
@@ -1353,6 +1408,9 @@ Global Chemicals LLC is an authorised distributor of Shell, Mobil, and Castrol l
     tags: ['Shell Lubricants', 'Mobil Lubricants', 'Castrol', 'Industrial Lubricants', 'Oman', 'Engine Oil', 'Hydraulic Oil'],
     icon: Factory,
     relatedProducts: [
+      { url: '/products/lubricants/shell-lubricants', label: 'Shell Lubricants' },
+      { url: '/products/lubricants/mobil-lubricants', label: 'Mobil Lubricants' },
+      { url: '/products/lubricants/castrol-lubricants', label: 'Castrol Lubricants' },
       { url: '/products/lubricants/gp-lubricants', label: 'GP (IPOL) Lubricants' },
     ],
     howTo: {
@@ -1363,8 +1421,8 @@ Global Chemicals LLC is an authorised distributor of Shell, Mobil, and Castrol l
       steps: [
         { name: 'Identify OEM lubricant specification from equipment manual', text: 'Locate the lubrication section of the equipment manual and note the OEM-specified API performance level (e.g., CK-4 for heavy diesel engines, HM for hydraulic systems, ISO VG for industrial oils), viscosity grade (e.g., 15W-40, ISO VG 46), and any named brand approvals. For PDO or OQ equipment in Oman, an approved brand list may be specified in the asset\'s maintenance register. Never substitute a different API performance level without confirming compatibility — a CJ-4 oil in a CK-4 application may void the engine warranty.' },
         { name: 'Adjust viscosity grade for Oman\'s operating temperature', text: 'OEM viscosity grade recommendations are typically made for a \'normal\' ambient temperature of 15–25°C. For Oman\'s summer conditions (ambient 38–50°C, engine sump 90–120°C), choose the higher end of the recommended viscosity range or the next grade up. For example, if the OEM recommends 10W-40, use 15W-40 in Oman summer conditions. For hydraulic systems: use ISO VG 68 instead of VG 46 if bulk oil temperature regularly exceeds 60°C. For outdoor gearboxes exposed to direct Oman sun, specify synthetic ISO VG 220–320 grade oils for significantly better thermal stability.' },
-        { name: 'Choose base oil type: mineral vs. synthetic', text: 'Mineral lubricants are adequate for most standard applications and represent the lowest cost. Semi-synthetic and full synthetic lubricants cost 30–200% more but provide: higher viscosity index (maintains film at both extreme heat and cool morning start-up), better oxidation resistance (extends oil drain intervals by 50–100%), lower evaporation loss in high-temperature Oman conditions, and better low-temperature pumpability for early morning starts. For PDO, OQ, and tier-1 Oman industrial applications, full synthetic lubricants (Shell SHC, Mobil SHC, Castrol EDGE) are strongly recommended for critical equipment. For general fleet vehicles, good quality mineral or semi-synthetic grades are cost-effective.' },
-        { name: 'Verify product authenticity — avoid counterfeits', text: 'Counterfeit lubricants are a documented problem in the Oman and GCC market, particularly for Shell, Mobil, and Castrol premium brands. When purchasing, verify: (1) the seller is an authorised distributor with brand certification documents; (2) the container has consistent labelling, batch codes, and tamper-evident seals; (3) the batch number on the container matches the delivery documentation; (4) price is not suspiciously below market rate. Global Chemicals LLC is an authorised distributor of Shell, Mobil, and Castrol lubricants in Oman. Always request a Certificate of Authenticity for large volume purchases.' },
+        { name: 'Choose base oil type: mineral vs. synthetic', text: 'Mineral lubricants are adequate for most standard applications and represent the lowest cost. Semi-synthetic and full synthetic lubricants cost 30–200% more but provide: higher viscosity index (maintains film at both extreme heat and cool morning start-up), better oxidation resistance (extends oil drain intervals by 50–100%), lower evaporation loss in high-temperature Oman conditions, and better low-temperature pumpability for early morning starts. For PDO, OQ, and tier-1 Oman industrial applications, full synthetic lubricants (for example Mobil SHC, or Shell and Castrol synthetic industrial grades) are strongly recommended for critical equipment. For general fleet vehicles, good quality mineral or semi-synthetic grades are cost-effective.' },
+        { name: 'Verify product authenticity — avoid counterfeits', text: 'Counterfeit lubricants are a documented problem in the Oman and GCC market, particularly for Shell, Mobil, and Castrol premium brands. When purchasing, verify: (1) the seller is an authorised distributor with brand certification documents; (2) the container has consistent labelling, batch codes, and tamper-evident seals; (3) the batch number on the container matches the delivery documentation; (4) price is not suspiciously below market rate. Global Chemicals LLC supplies genuine Shell, Mobil, and Castrol products with the original documentation. Always request a Certificate of Authenticity for large volume purchases.' },
         { name: 'Halve OEM oil change intervals for heavy Oman conditions', text: 'OEM oil change intervals (e.g., 250 hours or 10,000 km) are typically set for \'normal\' operating conditions. Oman\'s high-temperature, dusty conditions constitute severe service: contaminant ingress accelerates, oxidation and viscosity breakdown occur faster, and soot loading in diesel engines increases with frequent stop-start in traffic. As a practical guideline, halve the OEM oil change interval as a starting point for heavy commercial vehicles and off-road equipment in Oman. Confirm correct interval by used oil analysis (viscosity, acid number, metals) from a laboratory. For synthetic lubricants, OEM drain intervals may still be achievable if oil analysis confirms it.' },
         { name: 'Store lubricants correctly to preserve quality in Oman\'s heat', text: 'Lubricant storage in Oman\'s climate accelerates oxidation and water contamination if not managed properly. Store drums and IBCs: indoors in a shaded warehouse below 35°C; horizontally for drums to prevent the bung seal area from drying and allowing water ingress; away from heat sources and direct sunlight; FIFO order (first-in first-out) to avoid using old stock beyond its recommended shelf life (typically 2–5 years depending on product). Before using stored lubricant, check for cloudiness (water contamination), abnormal viscosity, or unusual odour. Never top up used lubricant containers with new product — the residual used oil will degrade the fresh lubricant.' },
       ],
@@ -1384,33 +1442,33 @@ Calcium Hypochlorite: The Standard Pool Disinfectant in Oman
 
 Calcium hypochlorite (Ca(ClO)2, 65–70% available chlorine, commonly called Cal-Hypo or HTH) is the most widely used disinfectant for pools in Oman. Available as granules or powder, it dissolves readily and provides a strong dose of available chlorine. For regular daily maintenance dosing in Oman's climate, 20–30 grams per 10,000 litres per day is a starting point — actual dose rates must be confirmed by pool testing (target: 1–3 mg/L free available chlorine).
 
-Cal-Hypo is the best option for shock treatment: when a pool has turned green or after a heavy bather event, dose 80–100 grams per 10,000 litres, run the pump continuously, and retest after 4 hours. Important: calcium hypochlorite raises pool water calcium hardness over time. Monitor total calcium hardness (target: 200–400 mg/L CaCO3) and treat scaling with a pH reducer if calcium exceeds 500 mg/L.
+Cal-Hypo is the best option for shock treatment: when a pool has turned green or after a heavy bather event, dose 150–300 grams per 10,000 litres (raises free chlorine by about 10–20 mg/L), run the pump continuously, and retest after 4 hours. Important: calcium hypochlorite raises pool water calcium hardness over time. Monitor calcium hardness (target: 200–400 mg/L as CaCO3); if it passes about 500 mg/L, partially drain and refill with low-hardness water, and keep pH at the low end of the range to limit scaling.
 
 TCCA Chlorine Tablets: Stabilised Chlorine for Oman's High-UV Climate
 
 Trichloroisocyanuric acid (TCCA) tablets at 90% available chlorine are increasingly popular for Oman pools because they contain cyanuric acid (CYA) as a built-in UV stabiliser. CYA acts as a sunscreen for chlorine — it dramatically slows chlorine degradation from UV light, which is particularly intense in Oman's low-latitude, clear-sky conditions. TCCA tablets in floating dispensers or automatic erosion feeders are ideal for consistent background dosing between shock treatments.
 
-Cyanuric acid (CYA) must be monitored carefully: if CYA exceeds 80–100 mg/L (common in pools relying solely on TCCA for several seasons), chlorine effectiveness drops significantly even at adequate free chlorine readings — a condition known as chlorine lock. Target CYA at 30–50 mg/L. TCCA tablets are available in standard 200g tablets and jumbo 400g tablets for larger commercial pools and hotels.
+Cyanuric acid (CYA) must be monitored carefully: if CYA exceeds 80–100 mg/L (common in pools relying solely on TCCA for several seasons), chlorine effectiveness drops significantly even at adequate free chlorine readings — a condition known as chlorine lock. Target CYA at 30–50 mg/L. TCCA tablets are available as 20 g small tablets and 200 g (3-inch) large tablets for larger commercial pools and hotels.
 
 Sodium Hypochlorite: Liquid Chlorine for Automated Dosing Systems
 
 Sodium hypochlorite solution (NaOCl, 10–12% available chlorine) is the preferred disinfectant for pools with automated dosing pumps. It is immediately soluble, easy to handle through dosing systems, and does not raise calcium hardness. For large hotel pools and commercial facilities with automated controllers (ORP-based or amperometric), liquid sodium hypochlorite in bulk supply is the most cost-effective option.
 
-Important for Oman storage: sodium hypochlorite degrades faster than solid chlorine and accelerates in heat. Store in cool, shaded conditions and rotate stock within 30–45 days of delivery. Above 40°C, chlorine loss from sodium hypochlorite reaches 10–15% per month — order quantities your facility will consume within one month.
+Important for Oman storage: sodium hypochlorite degrades faster than solid chlorine and accelerates in heat. Store in cool, shaded conditions and rotate stock within 30–45 days of delivery. In Oman's summer heat a 10–12% solution can lose a noticeable part of its strength within weeks — order quantities your facility will consume within a few weeks.
 
 pH Management: The Most Critical Variable for Chlorine Performance
 
-Pool water pH must be maintained between 7.2 and 7.6 for chlorine to function effectively. At pH 8.0, only about 22% of available chlorine exists as hypochlorous acid (the active disinfecting form), compared to 66% at pH 7.4. Oman's municipal water supply in Muscat (pH typically 7.8–8.2) means that most pools require regular pH reduction.
+Pool water pH must be maintained between 7.2 and 7.6 for chlorine to function effectively. At pH 8.0, only about a quarter of the free chlorine exists as hypochlorous acid (the active disinfecting form), compared with about 55–60% at pH 7.4. Oman's municipal water supply in Muscat (pH typically 7.8–8.2) means that most pools require regular pH reduction.
 
-pH Reducer (pH-): Sodium bisulphate (dry acid, NaHSO4) — the safest form for manual addition. Typically 200–500g per 10,000 litres to reduce pH by 0.2 units. For automated systems, diluted sulphuric acid is used via dosing pumps.
+pH Reducer (pH-): Sodium bisulphate (dry acid, NaHSO4) — the safest form for manual addition. Typically about 50–150 g per 10,000 litres lowers pH by about 0.2 units at a total alkalinity of 80–120 mg/L; add part of the dose, circulate and retest. For automated systems, diluted sulphuric acid is used via dosing pumps.
 
-pH Increaser (pH+): Soda ash (sodium carbonate, Na2CO3) — for pools running below pH 7.2 (less common in Oman but occurs with heavy acid rain or heavy bather loads). Sodium bicarbonate simultaneously raises pH and total alkalinity.
+pH Increaser (pH+): Soda ash (sodium carbonate, Na2CO3) — for pools running below pH 7.2 (less common in Oman, but it happens in pools dosed mainly with acidic TCCA tablets). Sodium bicarbonate simultaneously raises pH and total alkalinity.
 
 Algaecide: Essential for Oman Pools in Summer
 
-Algae growth is a major challenge in Oman pools exposed to high temperatures and year-round intense sunlight. Even well-chlorinated pools can develop algae on shaded wall sections if algaecide is not applied as a preventive measure. A weekly preventive dose of copper-based or quat algaecide at 10–15 mL per 10,000 litres prevents algae from establishing. For green pool recovery (active algae bloom): shock dose with calcium hypochlorite (100g/10,000L), apply algaecide, brush pool walls and floor, and backwash filter after 24 hours.
+Algae growth is a major challenge in Oman pools exposed to high temperatures and year-round intense sunlight. Even well-chlorinated pools can develop algae on shaded wall sections if algaecide is not applied as a preventive measure. A weekly preventive dose of copper-based or quat algaecide (for a 10–15% quat, about 50 mL per 10,000 litres after an initial 100–200 mL; follow the label) prevents algae from establishing. For green pool recovery (active algae bloom): shock dose with calcium hypochlorite (about 300 g per 10,000 L, roughly 20 mg/L), apply algaecide, brush pool walls and floor, and backwash filter after 24 hours.
 
-Global Chemicals LLC supplies a complete range of swimming pool chemicals to hotels, resorts, villa complexes, schools, and commercial facilities across Muscat, Sohar, Salalah, Duqm, and the wider GCC. Our pool chemical range includes: calcium hypochlorite granules (65–70%), TCCA tablets (standard 200g and jumbo 400g), sodium hypochlorite solution (10–12%), liquid algaecide, pH reducer (sodium bisulphate), pH increaser (soda ash), pool flocculant, and chlorine test kits. We offer same-day delivery in Muscat and next-day delivery to Sohar and Rusayl. Contact us at info@gcoman.com or +968 9277 2305 for competitive pricing and technical advice.`,
+Global Chemicals LLC supplies a complete range of swimming pool chemicals to hotels, resorts, villa complexes, schools, and commercial facilities across Muscat, Sohar, Salalah, Duqm, and the wider GCC. Our pool chemical range includes: calcium hypochlorite granules (65–70%), TCCA tablets (20 g and 200 g), sodium hypochlorite solution (10–12%), liquid algaecide, pH reducer (sodium bisulphate), pH increaser (soda ash), pool flocculant, and chlorine test kits. We offer same-day delivery in Muscat and next-day delivery to Sohar and Rusayl. Contact us at info@gcoman.com or +968 9277 2305 for competitive pricing and technical advice.`,
     author: 'Global Chemicals Technical Team',
     date: '2026-04-10',
     readTime: '11 min read',
@@ -1418,6 +1476,10 @@ Global Chemicals LLC supplies a complete range of swimming pool chemicals to hot
     tags: ['Swimming Pool Chemicals', 'Calcium Hypochlorite', 'TCCA', 'Pool Maintenance', 'Oman', 'Muscat', 'Hotels'],
     icon: Droplets,
     relatedProducts: [
+      { url: '/products/swimming-pool/calcium-hypochlorite-granules', label: 'Calcium Hypochlorite Granules' },
+      { url: '/products/swimming-pool/tcca-tablet-pool', label: 'Trichloroisocyanuric Acid Tablet' },
+      { url: '/products/swimming-pool/chlorine-liquid-pool', label: 'Chlorine Liquid' },
+      { url: '/products/swimming-pool/algacide-liquid', label: 'Algacide Liquid' },
       { url: '/products/swimming-pool/sodium-bi-sulphite-liquid-pool', label: 'Sodium Bi Sulphite Liquid' },
       { url: '/products/swimming-pool/swimming-pool-chemical', label: 'Swimming Pool Chemical' },
     ],
@@ -1425,14 +1487,14 @@ Global Chemicals LLC supplies a complete range of swimming pool chemicals to hot
       name: 'How to Set Up a Swimming Pool Chemical Programme in Oman',
       description: 'Complete step-by-step guide to balancing pool water chemistry and establishing a chemical dosing routine for hotel, resort, villa, and commercial swimming pools in Oman\'s extreme summer heat.',
       totalTime: 'PT2H',
-      supply: ['Calcium hypochlorite 65–70% granules', 'TCCA 90% chlorine tablets (200g or 400g)', 'Sodium hypochlorite solution 10–12%', 'pH reducer (sodium bisulphate, dry acid)', 'pH increaser (soda ash, sodium carbonate)', 'Copper-based or quat algaecide', 'Pool test kit (DPD chlorine, pH, alkalinity, cyanuric acid)'],
+      supply: ['Calcium hypochlorite 65–70% granules', 'TCCA 90% chlorine tablets (20 g or 200 g)', 'Sodium hypochlorite solution 10–12%', 'pH reducer (sodium bisulphate, dry acid)', 'pH increaser (soda ash, sodium carbonate)', 'Copper-based or quat algaecide', 'Pool test kit (DPD chlorine, pH, alkalinity, cyanuric acid)'],
       steps: [
         { name: 'Test pool water baseline chemistry', text: 'Before adding any chemicals, test the pool water for: free available chlorine (target: 1–3 mg/L), combined chlorine (target: below 0.5 mg/L), pH (target: 7.2–7.6), total alkalinity (target: 80–120 mg/L), calcium hardness (target: 200–400 mg/L), and cyanuric acid/stabiliser (target: 30–50 mg/L if using TCCA tablets). Record all readings as your baseline. In Oman hotels and resorts, test every 4 hours during summer operation — not once daily as recommended for temperate climates, because Oman\'s 45°C heat and intense UV rapidly deplete chlorine between tests.' },
-        { name: 'Correct pH to the target range first', text: 'pH must be in the 7.2–7.6 range before chlorine will work effectively. At pH 8.0 only 22% of chlorine is in the active hypochlorous acid form; at pH 7.4 it is 66%. Most Oman tap water has pH 7.8–8.2, so most pools will need pH reduction. Add sodium bisulphate (dry acid) — 200–400 grams per 10,000 litres of pool water reduces pH by approximately 0.1–0.2 units. Add in small doses, circulate 30 minutes, and retest. Never add pH chemical and chlorine simultaneously — add separately at least 30 minutes apart.' },
+        { name: 'Correct pH to the target range first', text: 'pH must be in the 7.2–7.6 range before chlorine will work effectively. At pH 8.0 only about a quarter of the free chlorine is in the active hypochlorous acid form; at pH 7.4 it is about 55–60%. Most Oman tap water has pH 7.8–8.2, so most pools will need pH reduction. Add sodium bisulphate (dry acid) — about 50–150 grams per 10,000 litres of pool water lowers pH by roughly 0.2 units at normal alkalinity (80–120 mg/L). Add in small doses, circulate 30 minutes, and retest. Never add pH chemical and chlorine simultaneously — add separately at least 30 minutes apart.' },
         { name: 'Establish chlorine dosing routine', text: 'For Oman pools in summer, dose calcium hypochlorite (granules) or sodium hypochlorite (liquid) daily in the evening after the pool closes or in early morning. Daily maintenance dose: 15–30 grams of 65% calcium hypochlorite per 10,000 litres, or 150–300 mL of 10–12% sodium hypochlorite. Pre-dissolve granules in a bucket of pool water before adding. Do not add granules directly to the pool — undissolved granules bleach pool liners. Verify chlorine level 1 hour after dosing — target is 1.5–3.0 mg/L free chlorine at peak bather load times.' },
-        { name: 'Install TCCA tablet floating dispenser for continuous dosing', text: 'Place 2–4 standard 200g TCCA tablets (or 1–2 jumbo 400g tablets for pools above 100,000 litres) in a floating chlorine dispenser. TCCA slowly erodes in the water, releasing chlorine and cyanuric acid (CYA stabiliser) gradually. This provides a constant background chlorine residual between shock doses and significantly extends chlorine life in Oman\'s high-UV environment. Adjust the dispenser dial to control erosion rate — check chlorine level every 6–8 hours and adjust. Replace tablets when less than 50% remain. Monitor CYA monthly: once CYA exceeds 80 mg/L, partially drain and refill to dilute it back below 50 mg/L.' },
-        { name: 'Shock treat the pool weekly or after heavy use', text: 'Shock treatment restores water clarity, eliminates chloramines (combined chlorine that causes eye irritation and pool smell), and kills algae spores before they establish. Dose: 80–100 grams of 65% calcium hypochlorite per 10,000 litres, added in the evening. Run the pump continuously for 8 hours minimum. Do not allow bathers into the pool until free chlorine drops below 5 mg/L (test with a DPD kit). In Oman hotels, shock once per week for routine maintenance and immediately after a pool party, heavy bather event, or any visible cloudiness or algae tinge.' },
-        { name: 'Apply algaecide as weekly preventive treatment', text: 'Even with correct chlorination, Oman\'s intense sunlight and warm water temperatures create conditions for algae growth, particularly in shaded wall corners, steps, and behind fittings. Add a copper-based or quaternary ammonium algaecide weekly at the preventive dose (10–15 mL per 10,000 litres for most products). For severe algae outbreaks (green water): shock dose with double the normal calcium hypochlorite dose, apply algaecide at the shock dose rate, brush all pool surfaces vigorously, run the pump continuously, and backwash the filter after 24 hours. Vacuum dead algae off the floor after chlorine returns to normal levels.' },
+        { name: 'Install TCCA tablet floating dispenser for continuous dosing', text: 'Place 200 g TCCA tablets in a floating chlorine dispenser at about one tablet per 20,000 litres per week, adjusted to the free chlorine test. TCCA slowly erodes in the water, releasing chlorine and cyanuric acid (CYA stabiliser) gradually. This provides a constant background chlorine residual between shock doses and significantly extends chlorine life in Oman\'s high-UV environment. Adjust the dispenser dial to control erosion rate — check chlorine level every 6–8 hours and adjust. Replace tablets when less than 50% remain. Monitor CYA monthly: once CYA exceeds 80 mg/L, partially drain and refill to dilute it back below 50 mg/L.' },
+        { name: 'Shock treat the pool weekly or after heavy use', text: 'Shock treatment restores water clarity, eliminates chloramines (combined chlorine that causes eye irritation and pool smell), and kills algae spores before they establish. Dose: 150–300 grams of 65% calcium hypochlorite per 10,000 litres (about 10–20 mg/L), added in the evening. Run the pump continuously for 8 hours minimum. Do not allow bathers into the pool until free chlorine drops below 5 mg/L (test with a DPD kit). In Oman hotels, shock once per week for routine maintenance and immediately after a pool party, heavy bather event, or any visible cloudiness or algae tinge.' },
+        { name: 'Apply algaecide as weekly preventive treatment', text: 'Even with correct chlorination, Oman\'s intense sunlight and warm water temperatures create conditions for algae growth, particularly in shaded wall corners, steps, and behind fittings. Add a copper-based or quaternary ammonium algaecide weekly at the preventive dose (follow the label; for a 10–15% quat, about 50 mL per 10,000 litres). For severe algae outbreaks (green water): shock dose with double the normal calcium hypochlorite dose, apply algaecide at the shock dose rate, brush all pool surfaces vigorously, run the pump continuously, and backwash the filter after 24 hours. Vacuum dead algae off the floor after chlorine returns to normal levels.' },
         { name: 'Backwash filter and maintain equipment', text: 'Backwash sand filters when the pressure gauge reads 5–8 psi above the clean filter baseline — typically every 1–2 weeks for busy Oman hotel pools. Backwashing for Oman pools: run backwash for 2–3 minutes (water runs clear), then rinse for 1 minute before returning to filter mode. Inspect pump baskets and skimmers daily — Oman\'s sand and dust contamination can clog baskets within hours of a wind event. Check all chemical dosing equipment (pumps, injectors, dispensers) weekly for proper operation. Replace multi-port valve O-rings and pump seal annually — chlorine and Oman\'s summer heat accelerate seal degradation.' },
       ],
     },
@@ -1464,6 +1526,11 @@ Global Chemicals LLC supplies the core chemical categories used across GCC desal
     category: 'Water Treatment',
     tags: ['Desalination', 'Water Treatment', 'GCC', 'RO', 'MSF', 'MED', 'Antiscalant', 'Biocide', 'Saudi Arabia', 'Qatar', 'Kuwait', 'Bahrain'],
     icon: Droplets,
+    relatedProducts: [
+      { url: '/products/ro-chemicals/antiscalant-ro', label: 'Antiscalant RO' },
+      { url: '/products/water-treatment/pac-liquid', label: 'Poly Aluminium Chloride Liquid' },
+      { url: '/products/water-treatment/sodium-hypochlorite', label: 'Sodium Hypochlorite (Municipal Grade)' },
+    ],
     relatedLocations: [
       { slug: 'jubail', label: 'Jubail Industrial City' },
       { slug: 'sohar', label: 'Sohar' },
@@ -1498,11 +1565,11 @@ Global Chemicals LLC supplies the core chemical categories used across GCC desal
 
 What Is 1,3-Butylene Glycol?
 
-1,3-Butylene glycol is a four-carbon diol (C4H10O2, molecular weight 90.12) produced commercially by catalytic hydrogenation of acetaldol or by fermentation of sugars. It is fully miscible with water, ethanol, acetone, and most polar solvents. Its low toxicity profile (oral LD50 in rats ~18,600 mg/kg — significantly less toxic than ethylene glycol) has earned it FDA GRAS status for use as a food flavouring carrier and broad regulatory acceptance in cosmetic and pharmaceutical applications worldwide, including under GSO (GCC Standardization Organization) cosmetic regulations.
+1,3-Butylene glycol is a four-carbon diol (C4H10O2, molecular weight 90.12) produced commercially by catalytic hydrogenation of acetaldol or by fermentation of sugars. It is fully miscible with water, ethanol, acetone, and most polar solvents. Its low toxicity profile (oral LD50 in rats ~18,600 mg/kg — significantly less toxic than ethylene glycol) means it is permitted by the US FDA as a solvent for flavourings (21 CFR 173.220) and has broad regulatory acceptance in cosmetic and pharmaceutical applications worldwide, including under GSO (GCC Standardization Organization) cosmetic regulations.
 
 Key Applications in Cosmetics and Personal Care
 
-The dominant global use of 1,3-butylene glycol is in cosmetics and personal care — accounting for approximately 60–70% of consumption. In these applications, 1,3-BG functions as:
+The dominant global use of 1,3-butylene glycol is in cosmetics and personal care — the largest share of consumption. In these applications, 1,3-BG functions as:
 
 - **Humectant** — attracts and retains moisture in skincare formulations (creams, lotions, serums, sheet masks, toners). Typical use level 2–10% w/w. Delivers a lighter, less tacky skin feel than glycerin, making it the preferred humectant in Korean beauty (K-beauty) style formulations popular across the GCC.
 - **Solvent and extraction medium** — used to extract botanical actives (green tea, centella asiatica, licorice, aloe vera) for use in serums and essences. Butylene glycol extracts are common label ingredients in premium skincare sold across the UAE and Saudi Arabia.
@@ -1534,7 +1601,7 @@ Technical Specifications (Industrial Grade)
 - Refractive index (20°C): 1.4401
 - pH (10% aqueous solution): 6.0–8.0
 - Colour (APHA): ≤10
-- Available packaging: 200 kg drums, 1,000 kg IBCs, ISO tanks (bulk)
+- Available packaging: 200 kg drums and 1,000 kg IBCs; bulk: ask with your quote
 
 Cosmetic-grade 1,3-BG additionally meets USP/EP monograph requirements and is supplied with a Certificate of Analysis showing heavy metals, arsenic, and microbiological limits.
 
@@ -1556,20 +1623,24 @@ Procurement Advantages for GCC Buyers
 
 For personal care manufacturers and industrial formulators in Oman, UAE, Saudi Arabia, Qatar, Kuwait, and Bahrain, procuring 1,3-butylene glycol locally (rather than importing directly from Asia or Europe) delivers several advantages:
 
-- **Faster lead times**: Same-day or next-day delivery within Oman (Muscat, Sohar, Rusayl, Duqm, Salalah); 3–5 working days to UAE, Saudi Arabia, and other GCC destinations.
-- **Lower minimum order quantities**: Local stock allows 1-drum (200 kg) purchases rather than 20-tonne container minimums typical of direct import.
+- **Faster lead times**: Same-day delivery in Muscat, next day to Sohar and Rusayl, two to three days to Duqm and Salalah; 2–5 business days to UAE, Saudi Arabia, and other GCC destinations.
+- **Lower minimum order quantities**: Local supply allows 1-drum (200 kg) purchases rather than 20-tonne container minimums typical of direct import.
 - **GCC-compliant documentation**: SDS in English and Arabic, Certificate of Origin, GSO-conformant labelling, and customs paperwork for cross-border GCC shipments.
-- **Reduced currency risk**: Local supply in OMR/AED/SAR avoids USD/EUR exposure on smaller orders.
 - **Technical support**: Formulation guidance, compatibility testing, and dosing recommendations from a local technical team familiar with GCC regulatory requirements.
 - **Reduced working capital**: No need to tie up capital in 20-tonne container inventory awaiting slow-moving product turnover.
 
-Global Chemicals LLC supplies 1,3-butylene glycol (industrial and cosmetic grades) from stock in Muscat, with delivery across Oman and export to all GCC countries. Contact info@gcoman.com or call +968 9277 2305 for pricing, specifications, and Certificate of Analysis.`,
+Global Chemicals LLC supplies 1,3-butylene glycol (industrial and cosmetic grades) on request, with delivery across Oman and export to all GCC countries. Contact info@gcoman.com or call +968 9277 2305 for pricing, specifications, and Certificate of Analysis.`,
     author: 'Global Chemicals Technical Team',
     date: '2026-07-17',
     readTime: '9 min read',
     category: 'Industrial Chemicals',
     tags: ['Butylene Glycol', '1,3-BG', 'Cosmetics', 'Personal Care', 'Glycols', 'Oman', 'GCC', 'Technical Guide'],
     icon: Beaker,
+    relatedProducts: [
+      { url: '/products/glycols/propylene-glycol', label: 'Propylene Glycol (USP/Industrial)' },
+      { url: '/products/food-beverage/propylene-glycol-food', label: 'Propylene Glycol USP (Food Grade)' },
+      { url: '/products/soap-detergent/glycerine-soap', label: 'Glycerine (Soap & Personal Care Grade)' },
+    ],
     faqs: [
       {
         question: 'What is 1,3-butylene glycol used for in cosmetics?',
@@ -1577,7 +1648,7 @@ Global Chemicals LLC supplies 1,3-butylene glycol (industrial and cosmetic grade
       },
       {
         question: 'Is 1,3-butylene glycol safe? What does the SDS say?',
-        answer: '1,3-Butylene glycol has a favourable safety profile. Oral LD50 in rats is approximately 18,600 mg/kg — very low acute toxicity, significantly safer than ethylene glycol. It is not classified as hazardous under GHS for acute toxicity, is practically non-irritating to skin, and holds FDA GRAS status for food flavour carrier applications. It is a combustible liquid (flash point 121°C, above the GHS flammable threshold) so standard storage precautions apply but no flame-proofing is required. Store in tightly sealed containers away from strong oxidisers; it is hygroscopic and will absorb atmospheric moisture in Gulf humidity if left open. Always consult the batch-specific SDS.',
+        answer: '1,3-Butylene glycol has a favourable safety profile. Oral LD50 in rats is approximately 18,600 mg/kg — very low acute toxicity, significantly safer than ethylene glycol. It is not classified as hazardous under GHS for acute toxicity, is practically non-irritating to skin, and is permitted by the US FDA as a solvent for flavourings. It is a combustible liquid (flash point 121°C, above the GHS flammable threshold) so standard storage precautions apply but no flame-proofing is required. Store in tightly sealed containers away from strong oxidisers; it is hygroscopic and will absorb atmospheric moisture in Gulf humidity if left open. Always consult the batch-specific SDS.',
       },
       {
         question: 'What is the difference between 1,3-butylene glycol and propylene glycol?',
@@ -1585,7 +1656,7 @@ Global Chemicals LLC supplies 1,3-butylene glycol (industrial and cosmetic grade
       },
       {
         question: 'Where can I buy 1,3-butylene glycol in Oman and GCC?',
-        answer: 'Global Chemicals LLC supplies 1,3-butylene glycol (both industrial and cosmetic grades) from stock in Muscat, Oman. Same-day delivery in Muscat and next-day delivery to Sohar, Rusayl, Duqm, and Salalah industrial areas. Export supply to UAE (Dubai, Abu Dhabi, Sharjah), Saudi Arabia (Riyadh, Jeddah, Dammam), Qatar (Doha, Ras Laffan), Kuwait, and Bahrain typically ships within 3–5 working days. Available in 200 kg drums, 1,000 kg IBCs, and ISO tank bulk. Full documentation package includes SDS in English and Arabic, batch Certificate of Analysis, GSO-conformant labels, and Certificate of Origin for cross-border GCC shipments. Contact info@gcoman.com or +968 9277 2305 for pricing and availability.',
+        answer: 'Global Chemicals LLC supplies 1,3-butylene glycol (both industrial and cosmetic grades) in Oman. Same-day delivery in Muscat, next-day to Sohar and Rusayl, and two to three days to Duqm and Salalah. Export supply to UAE (Dubai, Abu Dhabi, Sharjah), Saudi Arabia (Riyadh, Jeddah, Dammam), Qatar (Doha, Ras Laffan), Kuwait, and Bahrain typically ships within 2–5 business days. Available in 200 kg drums and 1,000 kg IBCs; ask about bulk with your quote. Full documentation package includes SDS in English and Arabic, batch Certificate of Analysis, GSO-conformant labels, and Certificate of Origin for cross-border GCC shipments. Contact info@gcoman.com or +968 9277 2305 for pricing and availability.',
       },
     ],
   },
@@ -1625,7 +1696,7 @@ Technical Specifications (Industrial Grade)
 - Acidity (as butyric acid): ≤0.01%
 - Colour (APHA): ≤15
 - Solubility: Fully miscible with water and most organic solvents
-- Packaging: 250 kg drums, 1,000 kg IBCs, ISO tanks (bulk)
+- Packaging: 250 kg drums and 1,000 kg IBCs; bulk: ask with your quote
 
 Safety and SDS Highlights
 
@@ -1657,18 +1728,22 @@ Sales are made to verified industrial and institutional buyers only; consumer or
 
 Procurement Advantages for GCC Buyers
 
-- **Faster lead times**: Same-day or next-day delivery within Oman (Muscat, Sohar, Rusayl, Duqm, Salalah); typically 3–5 working days to UAE, Saudi Arabia, Qatar, Kuwait, and Bahrain.
-- **Lower minimum order quantities**: Local stock allows single-drum (250 kg) orders instead of full-container import minimums.
+- **Faster lead times**: Same-day delivery in Muscat, next day to Sohar and Rusayl, two to three days to Duqm and Salalah; typically 2–5 business days to UAE, Saudi Arabia, Qatar, Kuwait, and Bahrain.
+- **Lower minimum order quantities**: Local supply allows single-drum (250 kg) orders instead of full-container import minimums.
 - **Complete compliance pack**: Bilingual SDS, CoA, GSO labelling, end-use documentation support, and customs paperwork prepared for GCC cross-border movement.
 - **Technical support**: Compatibility guidance for stripping baths, cleaning lines, and materials of construction from a local technical team.
 
-Global Chemicals LLC supplies industrial-grade gamma-butyrolactone (GBL) from stock in Muscat to verified industrial buyers, with delivery across Oman and export to the GCC. Contact info@gcoman.com or call +968 9277 2305 for pricing, specifications, and Certificate of Analysis.`,
+Global Chemicals LLC supplies industrial-grade gamma-butyrolactone (GBL) to verified industrial buyers, with delivery across Oman and export to the GCC. Contact info@gcoman.com or call +968 9277 2305 for pricing, specifications, and Certificate of Analysis.`,
     author: 'Global Chemicals Technical Team',
     date: '2026-07-27',
     readTime: '10 min read',
     category: 'Industrial Chemicals',
     tags: ['Gamma-Butyrolactone', 'GBL', 'Solvents', 'Paint Stripper', 'Electronics Cleaning', 'Oman', 'GCC', 'Technical Guide'],
     icon: Beaker,
+    relatedProducts: [
+      { url: '/products/solvents/mek-solvent', label: 'MEK (Methyl Ethyl Ketone)' },
+      { url: '/products/chlorinated/methylene-chloride-industrial', label: 'Methylene Chloride (Industrial Grade)' },
+    ],
     faqs: [
       {
         question: 'What is gamma-butyrolactone (GBL) used for industrially?',
@@ -1676,7 +1751,7 @@ Global Chemicals LLC supplies industrial-grade gamma-butyrolactone (GBL) from st
       },
       {
         question: 'Is GBL a controlled substance in Oman and the GCC?',
-        answer: 'GBL is a precursor to GHB and is therefore restricted or monitored in most jurisdictions, including the GCC. Legitimate industrial supply requires a signed end-use declaration, a valid trade licence, KYC verification of the buying entity and delivery site, and — where applicable — import permits. Global Chemicals LLC supplies GBL only to verified industrial and institutional buyers with complete documentation; consumer sales are not supported.',
+        answer: 'GBL is a precursor to GHB and is therefore restricted or monitored in many jurisdictions; check its current status with your national authority. Legitimate industrial supply requires a signed end-use declaration, a valid trade licence, KYC verification of the buying entity and delivery site, and — where applicable — import permits. Global Chemicals LLC supplies GBL only to verified industrial and institutional buyers with complete documentation; consumer sales are not supported.',
       },
       {
         question: 'What are the key GBL specifications and safety precautions?',
@@ -1684,7 +1759,7 @@ Global Chemicals LLC supplies industrial-grade gamma-butyrolactone (GBL) from st
       },
       {
         question: 'Where can I buy gamma-butyrolactone (GBL) in Oman and GCC?',
-        answer: 'Global Chemicals LLC supplies industrial-grade GBL from stock in Muscat, Oman, in 250 kg drums, 1,000 kg IBCs, and ISO tank bulk. Same-day delivery in Muscat and next-day delivery to Sohar, Rusayl, Duqm, and Salalah, with export supply to UAE, Saudi Arabia, Qatar, Kuwait, and Bahrain typically shipping in 3–5 working days once documentation clears. Every shipment includes a batch Certificate of Analysis, SDS in English and Arabic, GSO-conformant labelling, and Certificate of Origin. Contact info@gcoman.com or +968 9277 2305.',
+        answer: 'Global Chemicals LLC supplies industrial-grade GBL in Oman in 250 kg drums and 1,000 kg IBCs (bulk on request). Same-day delivery in Muscat, next-day to Sohar and Rusayl and two to three days to Duqm and Salalah, with export supply to UAE, Saudi Arabia, Qatar, Kuwait, and Bahrain typically delivered within 2–5 business days once documentation clears. Every shipment includes a batch Certificate of Analysis, SDS in English and Arabic, GSO-conformant labelling, and Certificate of Origin. Contact info@gcoman.com or +968 9277 2305.',
       },
     ],
   },
@@ -1732,28 +1807,27 @@ Water quality has an outsized effect on poultry and livestock performance, parti
 
 - **Sodium hypochlorite** for continuous chlorination (target 3–5 mg/L free chlorine at the drinker).
 - **Citric acid or phosphoric acid** for water acidification (target pH 6.0–6.5) to improve chlorine efficacy, reduce scale in drinking lines, and support gut health in broilers.
-- **Hydrogen peroxide (35–50%)** for periodic drinking line shock sanitation (5–10% solution flushed through lines during downtime).
+- **Hydrogen peroxide (35–50%)** for periodic drinking line shock sanitation (a dilute solution, often around 3%, at the strength on the product label, flushed through lines during downtime).
 - **Antiscalants (phosphonate-based)** for reverse osmosis pretreatment where farm water is desalinated.
 
 GSO and Regulatory Compliance for GCC Buyers
 
 Feed additives, biocides, and veterinary chemicals sold in the GCC must meet GSO (GCC Standardization Organization) requirements. Key points for buyers:
 
-- **Feed additives** must comply with GSO 993 (Animal Feeds — Nomenclature and Definitions) and product-specific GSO standards. Feed-grade chemicals require Certificate of Analysis showing purity, heavy metals, and microbiological limits.
-- **Veterinary biocides** are regulated by each GCC country's veterinary authority — in Oman the Ministry of Agriculture, Fisheries and Water Resources; in Saudi Arabia the Saudi Food and Drug Authority (SFDA). Product registration is required for retail sale but industrial farm use of general-purpose disinfectants (glutaraldehyde blends, peracetic acid, sodium hypochlorite) is permitted under standard chemical import regulations.
+- **Feed additives** must comply with the applicable GSO feed standards and national feed rules. Feed-grade chemicals require Certificate of Analysis showing purity, heavy metals, and microbiological limits.
+- **Veterinary biocides** are regulated by each GCC country's veterinary authority — in Oman the Ministry of Agriculture, Fisheries Wealth and Water Resources; in Saudi Arabia the Saudi Food and Drug Authority (SFDA). Registration rules for disinfectants used on farms differ by country and product, so confirm with the national authority before use.
 - **Labelling** must be in English and Arabic, with hazard classification per GHS and safe-handling instructions.
-- **SDS documentation** must be current (revised within the past 3 years) and available in English and Arabic.
+- **SDS documentation** must be kept current and available in English and Arabic.
 
 Procurement Advantages for GCC Farms
 
 Poultry integrators, dairy operations, and feed mills in Oman, UAE, Saudi Arabia, Qatar, Kuwait, and Bahrain benefit from local supply rather than direct import for most animal health and nutrition chemicals:
 
-- **Faster response** — same-day delivery within Oman (Muscat, Sohar, Barka, Salalah, Duqm); 3–5 working days to GCC neighbours.
+- **Faster response** — same-day delivery in Muscat, next day to Sohar and Barka, two to three days to Salalah and Duqm; 2–5 business days to GCC neighbours.
 - **Lower minimum order quantities** — 25 kg bags, 200 kg drums, and 1,000 kg IBCs available from local stock, avoiding the 20-tonne container minimums typical of direct import.
 - **GCC-compliant documentation** — SDS in English and Arabic, GSO-conformant labels, Certificate of Analysis, and Certificate of Origin for cross-border GCC shipments.
-- **Cold-chain and temperature-controlled storage** — critical for vitamin premixes and heat-sensitive additives in Gulf summer conditions.
 - **Reduced working capital** — no need to tie up capital in bulk container inventory awaiting slow-moving product turnover.
-- **Local technical support** — dosing recommendations, farm audits, and regulatory guidance from a team familiar with GCC veterinary and feed regulations.
+- **Local technical support** — dosing recommendations and regulatory guidance from a team familiar with GCC veterinary and feed regulations.
 
 Global Chemicals LLC supplies disinfectants, feed preservatives, feed-grade minerals, and drinking water treatment chemicals to poultry integrators, dairy farms, and feed mills across Oman and the GCC. Contact info@gcoman.com or call +968 9277 2305 for product specifications, pricing, and Certificate of Analysis.`,
     author: 'Global Chemicals Technical Team',
@@ -1762,6 +1836,12 @@ Global Chemicals LLC supplies disinfectants, feed preservatives, feed-grade mine
     category: 'Industry Guide',
     tags: ['Animal Health', 'Poultry', 'Livestock', 'Feed Additives', 'Farm Biocides', 'Oman', 'GCC', 'Nutrition'],
     icon: Leaf,
+    relatedProducts: [
+      { url: '/products/water-treatment/sodium-hypochlorite', label: 'Sodium Hypochlorite (Municipal Grade)' },
+      { url: '/products/water-treatment/calcium-hypochlorite-water', label: 'Calcium Hypochlorite 65–75%' },
+      { url: '/products/soap-detergent/hydrogen-peroxide-50', label: 'Hydrogen Peroxide 50%' },
+      { url: '/products/water-treatment/citric-acid-monohydrate', label: 'Citric Acid Monohydrate' },
+    ],
     faqs: [
       {
         question: 'What disinfectants are used in GCC poultry farms?',
@@ -1773,11 +1853,11 @@ Global Chemicals LLC supplies disinfectants, feed preservatives, feed-grade mine
       },
       {
         question: 'Are animal-feed chemicals regulated under GSO standards in Oman and GCC?',
-        answer: 'Yes. Feed additives sold in the GCC must comply with GSO 993 (Animal Feeds — Nomenclature and Definitions) and product-specific GSO standards. Feed-grade chemicals require a Certificate of Analysis showing purity, heavy metals, and microbiological limits, and labelling in English and Arabic. Veterinary biocides for retail sale must be registered with each country\'s authority (Ministry of Agriculture in Oman; SFDA in Saudi Arabia). Industrial farm use of general-purpose disinfectants (glutaraldehyde blends, peracetic acid, sodium hypochlorite, calcium hypochlorite) is permitted under standard chemical import regulations without individual product registration.',
+        answer: 'Yes. Feed additives sold in the GCC must comply with the applicable GSO feed standards and national feed rules. Feed-grade chemicals require a Certificate of Analysis showing purity, heavy metals, and microbiological limits, and labelling in English and Arabic. Veterinary biocides must be registered with each country\'s authority (Ministry of Agriculture in Oman; SFDA in Saudi Arabia); registration rules for general-purpose farm disinfectants differ by country and product, so confirm with the authority before use.',
       },
       {
         question: 'Where can I buy animal health and feed chemicals in Oman and GCC?',
-        answer: 'Global Chemicals LLC supplies disinfectants, feed preservatives (propionic acid, calcium propionate, formic acid blends), feed-grade minerals (MCP, DCP, choline chloride, zinc oxide), and drinking water treatment chemicals from stock in Muscat. Same-day delivery within Oman (Muscat, Sohar, Barka, Salalah, Duqm) and 3–5 working days to UAE, Saudi Arabia, Qatar, Kuwait, and Bahrain. Available in 25 kg bags, 200 kg drums, and 1,000 kg IBCs. Documentation includes SDS in English and Arabic, batch Certificate of Analysis, GSO-conformant labels, and Certificate of Origin for cross-border shipments. Contact info@gcoman.com or +968 9277 2305.',
+        answer: 'Global Chemicals LLC supplies disinfectants, feed preservatives (propionic acid, calcium propionate, formic acid blends), feed-grade minerals (MCP, DCP, choline chloride, zinc oxide), and drinking water treatment chemicals from stock in Muscat. Same-day delivery in Muscat, next day to Sohar and Barka, two to three days to Salalah and Duqm, and 2–5 business days to UAE, Saudi Arabia, Qatar, Kuwait, and Bahrain. Available in 25 kg bags, 200 kg drums, and 1,000 kg IBCs. Documentation includes SDS in English and Arabic, batch Certificate of Analysis, GSO-conformant labels, and Certificate of Origin for cross-border shipments. Contact info@gcoman.com or +968 9277 2305.',
       },
     ],
   },
@@ -1876,25 +1956,25 @@ Specifications and Packaging Available in Oman
 - Colour (APHA): ≤10
 - Acidity (as acetic acid): ≤0.005%
 - Iron: ≤0.1 ppm
-- Packaging: 230 kg drums, 1,000 kg IBCs, ISO tank bulk
+- Packaging: 200 L drums, 1,000 L IBCs, ISO tanks and bulk
 
 **Diethylene glycol (DEG), industrial grade**
 - Purity (GC): ≥99.5%
 - Water content: ≤0.1% w/w
 - MEG content: ≤0.3%
-- Colour (APHA): ≤15
+- Colour (APHA): ≤10
 - Acidity (as acetic acid): ≤0.01%
-- Packaging: 230 kg drums, 1,000 kg IBCs, ISO tank bulk
+- Packaging: 235 kg drums, 1,000 L IBCs, bulk
 
 Both are supplied with a batch Certificate of Analysis, SDS in English and Arabic, GSO-conformant labelling, and Certificate of Origin for cross-border GCC shipments.
 
 Handling and Safety Notes
 
-MEG is harmful if swallowed and can cause fatal ethylene glycol poisoning (ethylene glycol poisoning) — segregate from any food-grade or potable-water handling area and label clearly in English and Arabic. DEG carries a similar oral toxicity warning. Both are combustible (flash points 111 °C and 143 °C respectively), hygroscopic, and should be stored in sealed carbon steel or stainless steel tanks with a dry nitrogen or desiccant-breather blanket. In coastal Oman and UAE humidity, an unblanketed glycol tank will absorb enough atmospheric water to move a lean glycol off specification within weeks. Use nitrile gloves and splash goggles for transfer operations; both glycols are readily absorbed and cause eye irritation.
+MEG is harmful if swallowed (H302), damages the kidneys on repeated exposure (H373), and swallowing it can cause fatal poisoning — segregate from any food-grade or potable-water handling area and label clearly in English and Arabic. DEG carries a similar oral toxicity warning. Both are combustible (flash points 111 °C and 143 °C respectively), hygroscopic, and should be stored in sealed carbon steel or stainless steel tanks with a dry nitrogen or desiccant-breather blanket. In coastal Oman and UAE humidity, an unblanketed glycol tank will absorb enough atmospheric water to move a lean glycol off specification within weeks. Use nitrile gloves and splash goggles for transfer operations; both glycols are readily absorbed and cause eye irritation.
 
 Procurement in Oman and the GCC
 
-Global Chemicals LLC supplies MEG and DEG from stock in Muscat to upstream operators, gas processing facilities, EPC contractors, and chemical management providers across Oman — Muscat, Sohar, Duqm, Salalah, and inland field locations — with 3–5 working day supply to the UAE, Saudi Arabia, Qatar, Kuwait, and Bahrain. Drum, IBC, and ISO tank quantities are available, avoiding the 20-tonne container minimums of direct import and the working capital tied up in slow-moving inventory. Contact info@gcoman.com or +968 9277 2305 for specifications, pricing, and availability.`,
+Global Chemicals LLC supplies MEG and DEG from stock in Muscat to upstream operators, gas processing facilities, EPC contractors, and chemical management providers across Oman — Muscat, Sohar, Duqm, Salalah, and inland field locations — with 2–5 business day supply to the UAE, Saudi Arabia, Qatar, Kuwait, and Bahrain. Drum, IBC, and ISO tank quantities are available, avoiding the 20-tonne container minimums of direct import and the working capital tied up in slow-moving inventory. Contact info@gcoman.com or +968 9277 2305 for specifications, pricing, and availability.`,
     author: 'Global Chemicals Technical Team',
     date: '2026-08-04',
     updated: '2026-11-17',
@@ -1903,7 +1983,9 @@ Global Chemicals LLC supplies MEG and DEG from stock in Muscat to upstream opera
     tags: ['MEG', 'DEG', 'Gas Dehydration', 'Hydrate Inhibition', 'Oilfield', 'Glycol', 'Oman', 'GCC'],
     icon: Factory,
     relatedProducts: [
-      { url: '/products/glycols/deg-diethylene-glycol', label: 'DEG (Diethylene Glycol) — Resin & Plasticiser Grade' },
+      { url: '/products/oilfield/meg', label: 'MEG (Monoethylene Glycol) — Hydrate Inhibitor Grade' },
+      { url: '/products/oilfield/deg', label: 'DEG (Diethylene Glycol) — Gas Dehydration Grade' },
+      { url: '/products/glycols/teg-triethylene-glycol', label: 'TEG (Triethylene Glycol)' },
     ],
     faqs: [
       {
@@ -1924,7 +2006,7 @@ Global Chemicals LLC supplies MEG and DEG from stock in Muscat to upstream opera
       },
       {
         question: 'Where can I buy MEG and DEG in Oman and the GCC?',
-        answer: 'Global Chemicals LLC supplies fibre-grade and industrial-grade monoethylene glycol (MEG, CAS 107-21-1, ≥99.8% purity) and industrial-grade diethylene glycol (DEG, CAS 111-46-6, ≥99.5% purity) from stock in Muscat. Available in 230 kg drums, 1,000 kg IBCs, and ISO tank bulk, with same-day delivery in Muscat and next-day supply to Sohar, Duqm, and Salalah; 3–5 working days to the UAE, Saudi Arabia, Qatar, Kuwait, and Bahrain. Every consignment ships with a batch Certificate of Analysis, SDS in English and Arabic, GSO-conformant labels, and Certificate of Origin. Contact info@gcoman.com or +968 9277 2305.',
+        answer: 'Global Chemicals LLC supplies fibre-grade and industrial-grade monoethylene glycol (MEG, CAS 107-21-1, ≥99.8% purity) and industrial-grade diethylene glycol (DEG, CAS 111-46-6, ≥99.5% purity) from stock in Muscat. Available in drums, IBCs and bulk (MEG also in ISO tanks), with same-day delivery in Muscat, next-day supply to Sohar and two to three days to Duqm and Salalah; 2–5 business days to the UAE, Saudi Arabia, Qatar, Kuwait, and Bahrain. Every consignment ships with a batch Certificate of Analysis, SDS in English and Arabic, GSO-conformant labels, and Certificate of Origin. Contact info@gcoman.com or +968 9277 2305.',
       },
     ],
   },

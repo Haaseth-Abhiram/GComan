@@ -1,8 +1,6 @@
 import { Suspense, useEffect, useState } from 'react';
 import { lazyRetry } from '@/lib/lazyRetry';
 
-// Lazy: keeps the tracker prototype out of the main admin bundle.
-const ProposalTrackerAdmin = lazyRetry(() => import('@/components/admin/ProposalTrackerAdmin'));
 const EmployeesAdmin = lazyRetry(() => import('@/components/admin/EmployeesAdmin'));
 const AttendanceAdmin = lazyRetry(() => import('@/components/admin/AttendanceAdmin'));
 const LeaveAdmin = lazyRetry(() => import('@/components/admin/LeaveAdmin'));
@@ -58,7 +56,10 @@ const LeadsOverview = ({ access }: { access: MyAccess | undefined }) => {
   }, [shown.length]);
   return (
     <div className="space-y-6">
-      <Hero eyebrow="Admin" title="Leads overview" subtitle="New enquiries and applications your role can open" />
+      <div>
+        <h1 className="text-2xl font-bold">Leads overview</h1>
+        <p className="text-sm text-muted-foreground mt-1">New enquiries and applications your role can open</p>
+      </div>
       {!shown.length ? <p className="text-sm text-muted-foreground">You can't open any lead pages yet.</p> : (
         <div className="grid gap-4 md:grid-cols-3">
           {shown.map((i) => (
@@ -78,15 +79,14 @@ const LeadsOverview = ({ access }: { access: MyAccess | undefined }) => {
     </div>
   );
 };
-import { useNavigate, Routes, Route, Link, Navigate } from 'react-router-dom';
+import { useNavigate, useLocation, Routes, Route, Link, Navigate } from 'react-router-dom';
+import '@/components/admin/admin-hr.css';
 import { useMyAccess } from '@/portal/lib/useMyAccess';
 import { can, type MyAccess } from '@/portal/lib/access';
-import { SidebarProvider } from '@/components/ui/sidebar';
+import { SidebarProvider, SidebarTrigger } from '@/components/ui/sidebar';
 import { AdminSidebar } from '@/components/admin/AdminSidebar';
-import { AdminTopbar } from '@/components/admin/AdminTopbar';
+import { AdminAccountControls } from '@/components/admin/AdminAccountControls';
 import { DatabaseNotice } from '@/portal/components/DatabaseNotice';
-import { Hero, LoadingScreen } from '@/portal/theme/ui';
-import { usePortalTheme } from '@/portal/theme/usePortalTheme';
 import { ContactSubmissionsTable } from '@/components/admin/ContactSubmissionsTable';
 import { DownloadLeadsTable } from '@/components/admin/DownloadLeadsTable';
 import { ResumesWorkspace } from '@/components/admin/ResumesWorkspace';
@@ -102,7 +102,7 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { 
   Loader2, FileText, Briefcase, Download, TrendingUp, Users, Eye, 
-  RefreshCw, Calendar, Clock,
+  RefreshCw, Calendar, Clock, Globe,
   BarChart3, Activity, MousePointerClick
 } from 'lucide-react';
 import { SEO } from '@/components/SEO';
@@ -270,16 +270,25 @@ const AdminOverview = () => {
   return (
     <div className="space-y-6">
       {/* Header with refresh */}
-      <Hero
-        eyebrow="Admin"
-        title="Dashboard Overview"
-        subtitle={<span className="inline-flex items-center gap-2"><Clock className="h-3 w-3" />Last updated: {format(lastUpdated, 'MMM d, yyyy h:mm a')}</span>}
-      >
-        <Button size="sm" onClick={fetchStats} disabled={isLoading} className="gap-2 bg-white text-secondary hover:bg-white/90">
+      <div className="flex items-center justify-between">
+        <div>
+          <h1 className="text-2xl font-bold">Dashboard Overview</h1>
+          <p className="text-sm text-muted-foreground flex items-center gap-2 mt-1">
+            <Clock className="h-3 w-3" />
+            Last updated: {format(lastUpdated, 'MMM d, yyyy h:mm a')}
+          </p>
+        </div>
+        <Button 
+          variant="outline" 
+          size="sm" 
+          onClick={fetchStats}
+          disabled={isLoading}
+          className="gap-2"
+        >
           <RefreshCw className={`h-4 w-4 ${isLoading ? 'animate-spin' : ''}`} />
           Refresh
         </Button>
-      </Hero>
+      </div>
 
       {/* Primary stats — Google Search Console (real) + real submission counts */}
       {gscError && (
@@ -621,14 +630,21 @@ const AdminOverview = () => {
   );
 };
 
+/** HR, Projects and Settings pages (styled by components/admin/admin-hr.css). */
+const HR_PAGES = /^\/admin\/(employee-portal|employees|attendance|alerts|leave|time-off|reports|projects|notifications|settings)(\/|$)/;
+
 const Admin = () => {
   const navigate = useNavigate();
+  const { pathname } = useLocation();
+  useEffect(() => {
+    document.body.classList.toggle('admin-hr', HR_PAGES.test(pathname));
+    return () => document.body.classList.remove('admin-hr');
+  }, [pathname]);
   // Super Admins (website admins) see everything; anyone else whose roles give an
   // admin-area permission sees only the pages those permissions allow.
   const { data: access, isLoading } = useMyAccess();
   const isAdmin = !!access?.admin_pages;
   const isSuper = !!access?.is_super_admin;
-  usePortalTheme();
 
   useEffect(() => {
     if (!isLoading && !isAdmin) {
@@ -636,7 +652,16 @@ const Admin = () => {
     }
   }, [isAdmin, isLoading, navigate]);
 
-  if (isLoading) return <LoadingScreen label="Loading admin panel…" />;
+  if (isLoading) {
+    return (
+      <div className="min-h-screen flex items-center justify-center bg-background">
+        <div className="text-center">
+          <Loader2 className="h-10 w-10 animate-spin text-primary mx-auto" />
+          <p className="mt-4 text-muted-foreground">Loading admin panel...</p>
+        </div>
+      </div>
+    );
+  }
 
   if (!isAdmin) {
     return null;
@@ -653,7 +678,17 @@ const Admin = () => {
         <div className="min-h-screen flex w-full bg-muted/30">
           <AdminSidebar />
           <div className="flex-1 flex flex-col min-w-0">
-            <AdminTopbar access={access} />
+            <header className="h-14 border-b bg-background flex items-center px-4 sticky top-0 z-10">
+              <SidebarTrigger />
+              <div className="ml-4 flex items-center gap-3">
+                <h2 className="text-base font-semibold">Admin Dashboard</h2>
+                <Badge variant="secondary" className="hidden sm:inline-flex">
+                  <Globe className="h-3 w-3 mr-1" />
+                  gcoman.com
+                </Badge>
+              </div>
+              <AdminAccountControls access={access} />
+            </header>
             <main id="main-content" className="flex-1 p-4 md:p-6 overflow-auto">
               <DatabaseNotice />
               <Routes>
@@ -667,7 +702,7 @@ const Admin = () => {
                 <Route path="/downloads" element={can(access, 'website.downloads.view') ? <DownloadLeadsTable /> : <NoAccess />} />
                 <Route path="/newsletter" element={can(access, 'website.newsletter.view') ? <NewsletterSubscribersTable /> : <NoAccess />} />
                 <Route path="/ar-indexing" element={can(access, 'website.indexing.view') ? <ArabicIndexingMonitor /> : <NoAccess />} />
-                {/* Search Console pages and the tracker admin run through Super-Admin-only edge functions / browser data. */}
+                {/* Search Console pages run through Super-Admin-only edge functions. */}
                 {isSuper && (<>
                 {/* Local demo only: set by scripts/zoho-report-demo.mjs. */}
                 {import.meta.env.DEV && import.meta.env.VITE_ZOHO_CRM_URL && (
@@ -675,14 +710,6 @@ const Admin = () => {
                 )}
                 <Route path="/search-console" element={<SearchConsoleDashboard />} />
                 <Route path="/seo-languages" element={<LanguageSeoComparison />} />
-                <Route
-                  path="/proposal-tracker/*"
-                  element={
-                    <Suspense fallback={<Loader2 className="h-6 w-6 animate-spin text-primary" />}>
-                      <ProposalTrackerAdmin />
-                    </Suspense>
-                  }
-                />
                 </>)}
                 <Route
                   path="/employee-portal"

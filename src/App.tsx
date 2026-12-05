@@ -94,7 +94,6 @@ const Career = lazyRetry(() => import("./pages/Career"));
 const Certifications = lazyRetry(() => import("./pages/Certifications"));
 const Login = lazyRetry(() => import("./pages/Login"));
 const Admin = lazyRetry(() => import("./pages/Admin"));
-const TrackerApp = lazyRetry(() => import("./proposal-tracker/TrackerApp"));
 const PortalApp = lazyRetry(() => import("./portal/PortalApp"));
 const ZohoCrmPage = lazyRetry(() => import("./portal/components/ZohoCrm"));
 const Blog = lazyRetry(() => import("./pages/Blog"));
@@ -256,7 +255,6 @@ const App = () => (
                     <Admin />
                   </AdminRoute>
                 } />
-                <Route path="/proposal-tracker/*" element={<TrackerApp />} />
                 {import.meta.env.DEV && import.meta.env.VITE_ZOHO_CRM_URL && <Route path="/portal/crm" element={<ZohoCrmPage />} />}
                 <Route path="/portal/*" element={<PortalApp />} />
                 <Route path="/blog" element={<Blog />} />

@@ -180,11 +180,6 @@ const UserDetail = () => {
               </div>
             ))}
             {autoRoles.length > 0 && <p className="text-xs text-muted-foreground">Also given automatically by the system: {autoRoles.map((r) => r.name).join(', ')}.</p>}
-            {u.employee_id && (
-              <p className="text-xs text-muted-foreground">
-                Proposal Tracker access: <strong>{u.proposal_code ? `on (${u.proposal_code})` : 'off'}</strong>. Change it on the Employees page.
-              </p>
-            )}
           </CardContent>
         </Card>
 

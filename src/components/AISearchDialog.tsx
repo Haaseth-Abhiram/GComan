@@ -15,42 +15,6 @@ interface AISearchDialogProps {
   onOpenChange: (open: boolean) => void;
 }
 
-const STOP = new Set(['what', 'do', 'you', 'have', 'for', 'the', 'and', 'are', 'can', 'how', 'your', 'with', 'supply', 'chemicals', 'chemical', 'a', 'an', 'of', 'in', 'to', 'is', 'we', 'i']);
-
-const AR_STOP = new Set(['ما', 'هي', 'هو', 'هل', 'لديكم', 'عن', 'في', 'من', 'على', 'مواد', 'كيميائية', 'كيميائيه', 'متوفرة', 'متوفره', 'كيف', 'اي', 'أي']);
-const hasArabic = (t: string) => /[؀-ۿ]/.test(t);
-/** Drop a leading definite article / one-letter prefix so "لمعالجة" still matches "معالجة". */
-const arStem = (w: string) => w.replace(/^(وال|بال|لل|ال|ل|ب|و)(?=.{3,})/, '');
-
-/** Plain keyword search of the catalogue, used when the AI function is unreachable. */
-const catalogueSearch = async (query: string) => {
-  const { loadAllProducts } = await import('@/data/productLoader');
-  const all = await loadAllProducts();
-  const arabic = hasArabic(query);
-  const raw = query.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter((w) => w.length > 1);
-  const words = arabic
-    ? raw.filter((w) => !AR_STOP.has(w)).map(arStem).filter((w) => w.length > 2 && !AR_STOP.has(w))
-    : raw.filter((w) => !STOP.has(w));
-  if (!words.length) return '';
-  const ar: Record<string, any> = arabic ? ((await import('@/i18n/locales/products-ar.json')) as any).default.products ?? {} : {};
-  const scored = all.map((p: any) => {
-    const t = arabic ? ar[p.id] : null;
-    const title = String(arabic ? t?.title ?? '' : p.title ?? '').toLowerCase();
-    const extra = (arabic
-      ? [t?.description, ...(t?.alternativeNames ?? []), ...(t?.seoKeywords ?? [])]
-      : [p.description, p.details?.casNumber, ...(p.details?.alternativeNames ?? []), ...(p.details?.seoKeywords ?? [])]
-    ).join(' ').toLowerCase();
-    const score = words.reduce((n, w) => n + (title.includes(w) ? 3 : 0) + (extra.includes(w) ? 1 : 0), 0);
-    return { p, score, label: arabic && t?.title ? t.title : p.title };
-  }).filter((x) => x.score > 0).sort((a, b) => b.score - a.score).slice(0, 6);
-  if (!scored.length) return '';
-  const base = arabic ? '/ar' : '';
-  const lines = scored.map(({ p, label }) => `- [${label}](${base}/products/${p.category}/${p.id})`);
-  return arabic
-    ? `إجابات الذكاء الاصطناعي غير متاحة مؤقتاً. هذه المنتجات المطابقة لبحثك:\n\n${lines.join('\n')}\n\nلأي استفسار آخر، [تواصل معنا](/ar/contact).`
-    : `AI answers are temporarily unavailable. These products match your search:\n\n${lines.join('\n')}\n\nFor anything else, [contact us](/contact).`;
-};
-
 export const AISearchDialog = ({ open, onOpenChange }: AISearchDialogProps) => {
   const [query, setQuery] = useState('');
   const [answer, setAnswer] = useState('');
@@ -92,10 +56,6 @@ export const AISearchDialog = ({ open, onOpenChange }: AISearchDialogProps) => {
 
       setAnswer(data.answer || 'No results found.');
     } catch (err: any) {
-      try {
-        const fallback = await catalogueSearch(trimmed);
-        if (fallback) { setAnswer(fallback); return; }
-      } catch { /* fall through to the error toast */ }
       const msg = err?.message || 'Search failed. Please try again.';
       toast({ title: 'Search Error', description: msg, variant: 'destructive' });
     } finally {
@@ -192,7 +152,7 @@ export const AISearchDialog = ({ open, onOpenChange }: AISearchDialogProps) => {
                 <img src={gcIcon} alt="GC" className="h-5 w-5 rounded" />
                 <span className="text-xs font-semibold text-primary/80 uppercase tracking-wide">AI Response</span>
               </div>
-              <div dir="auto" className="prose prose-sm max-w-none text-foreground leading-relaxed
+              <div className="prose prose-sm max-w-none text-foreground leading-relaxed
                 prose-headings:text-foreground prose-headings:font-bold
                 prose-strong:text-foreground prose-strong:font-semibold
                 prose-a:text-primary prose-a:no-underline hover:prose-a:underline

@@ -340,7 +340,7 @@ export const IntelligentJobApplicationsTable = () => {
                               className={`h-3.5 w-3.5 ${
                                 i < (prospectStars[prospect] || 0)
                                   ? 'fill-amber-400 text-amber-400'
-                                  : 'text-muted-foreground/70'
+                                  : 'text-muted-foreground/30'
                               }`}
                             />
                           ))}

@@ -79,18 +79,18 @@ const HistoryDialog = ({ person, startMonth, today, onClose }: { person: Person;
   return (
     <Dialog open onOpenChange={(o) => !o && onClose()}>
       <DialogContent className="flex h-[min(88vh,42rem)] w-[95vw] max-w-5xl flex-col gap-0 overflow-y-auto rounded-xl p-0 md:flex-row md:overflow-hidden">
-        <aside className="flex shrink-0 flex-col items-center gap-2 bg-gradient-to-b from-secondary to-[hsl(220_65%_18%)] p-6 text-center text-secondary-foreground md:w-72 md:overflow-y-auto">
+        <aside className="flex shrink-0 flex-col items-center gap-2 border-r bg-card p-6 text-center text-card-foreground md:w-72 md:overflow-y-auto">
           <DialogHeader className="space-y-1 text-center sm:text-center">
-            <DialogTitle className="text-white">Attendance history</DialogTitle>
-            <DialogDescription className="text-white/70">Present, absent, late and total hours, month by month.</DialogDescription>
+            <DialogTitle className="text-foreground">Attendance history</DialogTitle>
+            <DialogDescription className="text-muted-foreground">Present, absent, late and total hours, month by month.</DialogDescription>
           </DialogHeader>
-          <div className="mt-3 flex w-full flex-col items-center gap-2 border-t border-white/15 pt-5">
+          <div className="mt-3 flex w-full flex-col items-center gap-2 border-t border-border pt-5">
             <span aria-hidden="true" className="flex h-20 w-20 items-center justify-center rounded-2xl bg-primary text-2xl font-bold text-primary-foreground shadow-lg">{initialsOf(person.full_name)}</span>
             <p className="pt-1 text-lg font-semibold leading-tight">{person.full_name}</p>
-            <p className="text-sm text-white/80">{person.employee_code}</p>
-            {(person.designation || person.department) && <p className="text-xs text-white/70">{[person.designation, person.department].filter(Boolean).join(' · ')}</p>}
-            <span className={`rounded-full px-2.5 py-0.5 text-xs font-semibold ${person.active ? 'bg-emerald-500 text-white' : 'bg-white/25'}`}>{person.active ? 'Active' : 'Disabled'}</span>
-            <p className="text-xs text-white/70">Since {fmtDate(person.since)}</p>
+            <p className="text-sm text-muted-foreground">{person.employee_code}</p>
+            {(person.designation || person.department) && <p className="text-xs text-muted-foreground">{[person.designation, person.department].filter(Boolean).join(' · ')}</p>}
+            <span className={`rounded-full px-2.5 py-0.5 text-xs font-semibold ${person.active ? 'bg-emerald-600 text-white' : 'bg-muted text-muted-foreground'}`}>{person.active ? 'Active' : 'Disabled'}</span>
+            <p className="text-xs text-muted-foreground">Since {fmtDate(person.since)}</p>
           </div>
         </aside>
         <div className="min-w-0 flex-1 bg-muted/20 p-5 pt-12 md:overflow-y-auto">

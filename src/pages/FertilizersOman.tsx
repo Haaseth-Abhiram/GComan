@@ -47,7 +47,7 @@ const FERTIGATION = [
   { product: 'Calcium nitrate', tank: 'A tank only', rule: 'Never with phosphates or sulphates: forms calcium phosphate or gypsum that blocks emitters.' },
   { product: 'Water-soluble NPK, MAP, sulphate fertilizers', tank: 'B tank', rule: 'Keep away from calcium; meet the A tank only in the dilute irrigation line.' },
   { product: 'Urea', tank: 'A or B', rule: 'Fully soluble; cools the tank as it dissolves. Do not dry-blend with calcium nitrate.' },
-  { product: 'Potassium chloride (standard grade)', tank: 'A or B', rule: 'Fully soluble; adds chloride, so prefer SOP where irrigation water is saline.' },
+  { product: 'Potassium chloride (fine soluble grade)', tank: 'A or B', rule: 'Use only the fine soluble (white) grade, on request; standard red MOP leaves insolubles that block emitters. Adds chloride, so prefer SOP where irrigation water is saline.' },
   { product: 'Zinc sulphate', tank: 'Not with phosphate', rule: 'Precipitates as zinc phosphate; inject separately or use as a foliar spray.' },
   { product: 'Humic acid', tank: 'Separate, premixed', rule: 'Flocculates in acid or very hard water; dissolve first and jar-test.' },
   { product: 'DAP', tank: 'Not for drip', rule: 'Use as a banded base dressing; for fertigation use MAP or water-soluble NPK.' },
@@ -60,7 +60,7 @@ const faqs = [
   },
   {
     question: 'Which fertilizers can be mixed in the same fertigation tank?',
-    answer: 'Calcium nitrate must go in its own tank (the A tank), because with phosphates it forms calcium phosphate and with sulphates it forms gypsum, both of which block drip emitters. Phosphate- and sulphate-bearing products such as water-soluble NPK and MAP go in the B tank. Urea and standard-grade potassium chloride are compatible with either. Zinc sulphate should not be mixed with phosphate, and DAP is not suitable for drip lines.',
+    answer: 'Calcium nitrate must go in its own tank (the A tank), because with phosphates it forms calcium phosphate and with sulphates it forms gypsum, both of which block drip emitters. Phosphate- and sulphate-bearing products such as water-soluble NPK and MAP go in the B tank. Urea and fine soluble-grade potassium chloride are compatible with either (standard red MOP leaves insolubles that block emitters). Zinc sulphate should not be mixed with phosphate, and DAP is not suitable for drip lines.',
   },
   {
     question: 'Should I use potassium chloride (MOP) or sulphate of potash (SOP)?',
@@ -72,7 +72,7 @@ const faqs = [
   },
   {
     question: 'Do you deliver fertilizer outside Muscat and to the GCC?',
-    answer: 'Yes. Orders ship from Muscat the same day within Muscat, next day to Sohar and Al Batinah, and in two to three days to Salalah and Duqm. We also supply the UAE, Saudi Arabia, Qatar, Kuwait and Bahrain by road with a Certificate of Origin.',
+    answer: 'Yes. Orders ship from Muscat the same day within Muscat, next day to Sohar and Al Batinah, and in two to three days to Salalah and Duqm. We also deliver to the UAE, Saudi Arabia, Qatar, Kuwait and Bahrain within 2–5 business days through our own logistics network, with the origin documents for each product.',
   },
 ];
 
@@ -210,8 +210,8 @@ const FertilizersOman = () => {
             <div className="max-w-4xl mx-auto">
               <h2 className="text-2xl font-bold text-foreground mb-3">How fast are fertilizers delivered across Oman and the GCC?</h2>
               <p className="text-muted-foreground leading-relaxed">
-                Same day within Muscat, next day to Sohar and Al Batinah, two to three days to Salalah and Duqm, and by
-                road to the UAE, Saudi Arabia, Qatar, Kuwait and Bahrain with a Certificate of Origin. See the pages for{' '}
+                Same day within Muscat, next day to Sohar and Al Batinah, two to three days to Salalah and Duqm, and within 2–5 business days through our own logistics network to the
+                UAE, Saudi Arabia, Qatar, Kuwait and Bahrain with the origin documents for each product. See the pages for{' '}
                 <Link to="/chemicals/muscat" className="text-primary hover:underline">Muscat</Link>,{' '}
                 <Link to="/chemicals/sohar" className="text-primary hover:underline">Sohar</Link>,{' '}
                 <Link to="/chemicals/salalah" className="text-primary hover:underline">Salalah</Link> and{' '}

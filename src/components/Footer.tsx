@@ -1,5 +1,7 @@
 // Locale-aware Link: keeps /ar visitors on the Arabic tree for every footer link.
 import { LocalizedLink as Link } from '@/components/LocalizedLink';
+import { Link as RouterLink } from 'react-router-dom';
+import { AR_INDEXABLE_HUBS } from '@/lib/arHubs';
 import { Mail, Phone, MapPin, Facebook, Twitter, Linkedin, Instagram, Youtube, Send, Loader2, Star, ArrowRight } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { useState } from 'react';
@@ -10,11 +12,11 @@ import { trackContactClick } from '@/components/GoogleAnalytics';
 import { openCookieSettings } from '@/lib/consent';
 import { safeImport } from '@/lib/lazyRetry';
 import logo from '@/assets/global-chemicals-logo.svg';
-import PoweredByZylloTech from '@/components/PoweredByZylloTech';
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const isArabic = i18n.language === "ar";
   const [email, setEmail] = useState('');
   const [isSubmitting, setIsSubmitting] = useState(false);
 
@@ -328,13 +330,26 @@ const Footer = () => {
           <nav className="col-span-2 md:col-span-1" aria-label={t('footer.supplyGuides', 'Supply Guides')}>
             <h3 className={headingClass}>{t('footer.supplyGuides', 'Supply Guides')}</h3>
             <ul className="space-y-2">
-              {supplyGuides.map((item) => (
-                <li key={item.path}>
-                  <Link to={item.path} className={linkClass}>
-                    {item.label}
-                  </Link>
-                </li>
-              ))}
+              {supplyGuides.map((item) => {
+                // On /ar, link a hub's /ar twin only when it is indexable
+                // (src/lib/arHubs.ts); otherwise link the English page, never
+                // a noindex /ar render.
+                const slug = item.path.replace('/chemical-supplier/', '');
+                const englishOnly = isArabic && !AR_INDEXABLE_HUBS.has(slug);
+                return (
+                  <li key={item.path}>
+                    {englishOnly ? (
+                      <RouterLink to={item.path} className={linkClass} hrefLang="en">
+                        {item.label}
+                      </RouterLink>
+                    ) : (
+                      <Link to={item.path} className={linkClass}>
+                        {item.label}
+                      </Link>
+                    )}
+                  </li>
+                );
+              })}
             </ul>
           </nav>
 
@@ -428,7 +443,6 @@ const Footer = () => {
             <p>© {currentYear} {t('footer.companyName')}. {t('footer.copyright')}</p>
             <p className="text-white/50 text-xs mt-1">{t('footer.tagline')}</p>
           </div>
-          <div className="flex flex-col items-center md:items-end gap-3">
           <div className="flex flex-wrap justify-center gap-4 md:gap-6">
             <Link to="/terms" className="hover:text-primary transition-colors relative z-50">
               {t('footer.terms')}
@@ -446,8 +460,6 @@ const Footer = () => {
             >
               {t('footer.cookieSettings', 'Cookie Settings')}
             </button>
-          </div>
-          <PoweredByZylloTech />
           </div>
         </div>
       </div>

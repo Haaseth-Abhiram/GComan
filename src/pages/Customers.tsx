@@ -30,7 +30,7 @@ const customerFAQs = [
   },
   {
     question: "Is Global Chemicals LLC an approved supplier for PDO and OQ in Oman?",
-    answer: "Yes. Global Chemicals LLC holds JSRS (Joint Supplier Registration System) certification, which is the official qualification system for Oman's oil and gas sector covering PDO, OQ, and international operators. We supply corrosion inhibitors, scale inhibitors, biocides, oilfield chemicals, and related products to PDO and OQ contractors with full technical documentation."
+    answer: "Yes. Global Chemicals LLC holds JSRS (Joint Supplier Registration System) registration, which is the official qualification system for Oman's oil and gas sector covering PDO, OQ, and international operators. We supply corrosion inhibitors, scale inhibitors, biocides, oilfield chemicals, and related products to PDO and OQ contractors with full technical documentation."
   },
   {
     question: "What is Global Chemicals LLC's customer retention rate?",
@@ -38,11 +38,11 @@ const customerFAQs = [
   },
   {
     question: "Can Global Chemicals LLC supply chemicals to GCC companies outside Oman?",
-    answer: "Yes. We export chemicals to companies across the GCC including contractors for ADNOC in UAE (Dubai, Abu Dhabi, Sharjah), Saudi Aramco in Saudi Arabia (Riyadh, Jeddah, Dammam), QatarEnergy in Qatar (Doha, Ras Laffan), Kuwait Petroleum in Kuwait, and Bapco in Bahrain. We provide full export documentation including SDS, CoA, Certificate of Origin, and customs declarations."
+    answer: "Yes. We export chemicals to companies across the GCC including contractors for ADNOC in UAE (Dubai, Abu Dhabi, Sharjah), Saudi Aramco in Saudi Arabia (Riyadh, Jeddah, Dammam), QatarEnergy in Qatar (Doha, Ras Laffan), Kuwait Petroleum in Kuwait, and Bapco in Bahrain. We provide full export documentation including SDS, CoA, origin documents for the grade, and customs declarations."
   },
   {
     question: "How do I become a customer of Global Chemicals LLC?",
-    answer: "To become a customer, contact us at +968 9277 2305, email sales@gcoman.com, or fill the inquiry form on our website. Share your chemical requirements, quantities, and delivery location. Our team responds within 24 hours with pricing and availability. For registered suppliers in Oman's oil & gas sector, our JSRS certification streamlines the vendor qualification process."
+    answer: "To become a customer, contact us at +968 9277 2305, email sales@gcoman.com, or fill the inquiry form on our website. Share your chemical requirements, quantities, and delivery location. Our team responds within 24 hours with pricing and availability. For registered suppliers in Oman's oil & gas sector, our JSRS registration streamlines the vendor qualification process."
   }
 ];
 

@@ -7,7 +7,6 @@ import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Badge } from '@/components/ui/badge';
 import { Checkbox } from '@/components/ui/checkbox';
-import { Switch } from '@/components/ui/switch';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
 import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from '@/components/ui/dialog';
@@ -215,21 +214,6 @@ const EmployeeForm = ({ mode, form, setForm, list, editingId, assignable, canPer
             </span>
           </Label>
         ))}
-        <div className={`space-y-3 rounded-xl border p-3 transition-colors sm:col-span-2 ${form.proposal_access ? 'border-primary bg-primary/5' : ''}`}>
-          <div className="flex items-start justify-between gap-4">
-            <div>
-              <Label htmlFor="emp-proposal">Proposal Tracker access</Label>
-              <p className="text-xs text-muted-foreground">Lets this person work on proposals in the Proposal Tracker.</p>
-            </div>
-            <Switch id="emp-proposal" checked={form.proposal_access} onCheckedChange={(on) => setForm({ ...form, proposal_access: on })} />
-          </div>
-          {form.proposal_access && (
-            <div className="max-w-[220px] space-y-1">
-              <Label htmlFor="emp-pcode">Tracker code</Label>
-              <Input id="emp-pcode" className="bg-white" value={form.proposal_code} onChange={set('proposal_code')} placeholder="Next free code" />
-            </div>
-          )}
-        </div>
       </FormSection>
     </>
   );
@@ -373,7 +357,7 @@ const EmployeesAdmin = () => {
   return (
     <div className="space-y-6">
       <Hero eyebrow="HR Portal" title="Employee Master" subtitle="Everyone who signs in to the Employee Portal. Click a person to see their details.">
-        {can('portal.employees.create') && <Button className="gap-2 bg-white text-secondary hover:bg-white/90" onClick={() => setAdding(emptyForm(list))}><UserPlus className="h-4 w-4" />Add employee</Button>}
+        {can('portal.employees.create') && <Button className="gap-2" onClick={() => setAdding(emptyForm(list))}><UserPlus className="h-4 w-4" />Add employee</Button>}
       </Hero>
 
       <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">

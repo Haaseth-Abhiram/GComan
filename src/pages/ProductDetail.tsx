@@ -425,7 +425,7 @@ const ProductDetail = ({ category, rawCategoryProducts }: ProductDetailProps) =>
                   )}
                   <span className="inline-flex items-center gap-1.5 rounded-full bg-background border border-border px-3 py-1.5 text-xs font-semibold text-muted-foreground">
                     <Truck className="w-3.5 h-3.5 text-primary" />
-                    {t('products.deliveryBadge', 'Same-day Muscat · next-day Sohar, Salalah, Duqm')}
+                    {t('products.deliveryBadge', 'Same-day Muscat · next-day Sohar · 2–3 days Salalah, Duqm')}
                   </span>
                   <span className="inline-flex items-center gap-1.5 rounded-full bg-background border border-border px-3 py-1.5 text-xs font-semibold text-muted-foreground">
                     <Shield className="w-3.5 h-3.5 text-primary" />

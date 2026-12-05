@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { FileText, Briefcase, Download, LayoutDashboard, Home, BarChart3, Mail, FolderOpen, Globe, Search, Languages, Users, ClipboardList, UserPlus, NotebookPen, ShieldCheck, Send, KeyRound, UserCog, CalendarClock, CalendarDays, Settings, FolderKanban, Bell, CalendarCheck, ChevronDown } from 'lucide-react';
+import { FileText, Briefcase, Download, LayoutDashboard, Home, BarChart3, Mail, FolderOpen, Globe, Search, Languages, Users, NotebookPen, Send, UserCog, CalendarClock, CalendarDays, Settings, FolderKanban, Bell, CalendarCheck } from 'lucide-react';
 import { useLocation, Link } from 'react-router-dom';
 import {
   Sidebar,
@@ -12,9 +12,7 @@ import {
   SidebarMenuItem,
   SidebarFooter,
   SidebarSeparator,
-  useSidebar,
 } from '@/components/ui/sidebar';
-import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '@/components/ui/collapsible';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { supabase } from '@/integrations/supabase/client';
@@ -30,20 +28,6 @@ interface NewCounts {
   downloads: number;
   newsletter: number;
 }
-
-// Admin-side modules of the Proposal Engineer Tracker (see ProposalTrackerAdmin.tsx).
-const TRACKER = '/admin/proposal-tracker';
-const trackerItems = [
-  { title: 'Tracker Dashboard',   url: TRACKER,                       icon: LayoutDashboard },
-  { title: 'Engineers',           url: `${TRACKER}/engineers`,        icon: Users },
-  { title: 'RFQ Register',        url: `${TRACKER}/rfqs`,             icon: ClipboardList },
-  { title: 'Engineer Assignment', url: `${TRACKER}/assignment`,       icon: UserPlus },
-  { title: 'Daily Updates',       url: `${TRACKER}/daily-updates`,    icon: NotebookPen },
-  { title: 'Review & Approval',   url: `${TRACKER}/approvals`,        icon: ShieldCheck },
-  { title: 'Proposal Submission', url: `${TRACKER}/submissions`,      icon: Send },
-  { title: 'Tracker Reports',     url: `${TRACKER}/reports`,          icon: BarChart3 },
-  { title: 'Permissions',         url: `${TRACKER}/permissions`,      icon: KeyRound },
-];
 
 // HR Portal (Employee Portal administration, see src/components/admin/EmployeesAdmin.tsx).
 // Each item shows only for people whose roles give one of the listed permissions.
@@ -73,15 +57,9 @@ const quickLinks = [
 export function AdminSidebar() {
   const location = useLocation();
   const { data: access } = useMyAccess();
-  // Website, SEO and Proposal Tracker admin pages are for Super Admins (website admins) only.
+  // Website and SEO admin pages are for Super Admins (website admins) only.
   const isSuper = !!access?.is_super_admin;
   const visible = <T extends { perms: string[] }>(items: T[]) => items.filter((i) => i.perms.some((p) => can(access, p)));
-  // HR Portal is a dropdown: it opens by itself on its own pages, and stays open
-  // when the sidebar is shrunk to icons (there is no heading to click then).
-  const onHrPage = peopleItems.some((i) => location.pathname.startsWith(i.url));
-  const [hrOpen, setHrOpen] = useState(onHrPage);
-  const iconOnly = useSidebar().state === 'collapsed';
-  useEffect(() => { if (onHrPage) setHrOpen(true); }, [onHrPage]);
   // Menu alerts: leave waiting for the admin's decision, and notifications not looked at yet.
   const waitingLeave = usePendingLeave(can(access, 'portal.leave.view')).data?.filter((r) => r.status === 'admin_review').length ?? 0;
   const { alerts } = useHrItems(access);
@@ -191,15 +169,10 @@ export function AdminSidebar() {
         </>)}
 
         {visible(peopleItems).length > 0 && (<>
-        <Collapsible open={hrOpen || iconOnly} onOpenChange={setHrOpen} className="group/hr">
-        <SidebarGroup>
-          <SidebarGroupLabel asChild className="text-xs uppercase tracking-wider text-muted-foreground mb-2">
-            <CollapsibleTrigger className="w-full justify-between hover:bg-sidebar-accent hover:text-sidebar-accent-foreground">
-              <span className="flex items-center gap-2">HR Portal{alerts > 0 && !hrOpen && <Badge className="h-4 min-w-[18px] justify-center px-1.5 py-0 text-[10px]">{alerts}</Badge>}</span>
-              <ChevronDown className="h-4 w-4 transition-transform group-data-[state=open]/hr:rotate-180" />
-            </CollapsibleTrigger>
+                <SidebarGroup>
+          <SidebarGroupLabel className="text-xs uppercase tracking-wider text-muted-foreground mb-2">
+            HR Portal
           </SidebarGroupLabel>
-          <CollapsibleContent>
           <SidebarGroupContent>
             <SidebarMenu className="space-y-1">
               {visible(peopleItems).map((item) => (
@@ -222,9 +195,7 @@ export function AdminSidebar() {
               ))}
             </SidebarMenu>
           </SidebarGroupContent>
-          </CollapsibleContent>
         </SidebarGroup>
-        </Collapsible>
 
         <SidebarSeparator className="my-4" />
         </>)}
@@ -288,33 +259,6 @@ export function AdminSidebar() {
         </>)}
 
         {isSuper && (<>
-        <SidebarGroup>
-          <SidebarGroupLabel className="text-xs uppercase tracking-wider text-muted-foreground mb-2">
-            Proposal Tracker
-          </SidebarGroupLabel>
-          <SidebarGroupContent>
-            <SidebarMenu className="space-y-1">
-              {trackerItems.map((item) => (
-                <SidebarMenuItem key={item.title}>
-                  <SidebarMenuButton
-                    asChild
-                    isActive={item.url === TRACKER ? location.pathname === TRACKER : location.pathname.startsWith(item.url)}
-                    className="h-10 rounded-lg transition-all duration-200"
-                    tooltip={item.title}
-                  >
-                    <Link to={item.url} className="flex items-center gap-3">
-                      <item.icon className="h-4 w-4" />
-                      <span className="font-medium flex-1">{item.title}</span>
-                    </Link>
-                  </SidebarMenuButton>
-                </SidebarMenuItem>
-              ))}
-            </SidebarMenu>
-          </SidebarGroupContent>
-        </SidebarGroup>
-
-        <SidebarSeparator className="my-4" />
-
         <SidebarGroup>
           <SidebarGroupLabel className="text-xs uppercase tracking-wider text-muted-foreground mb-2">
             Analytics

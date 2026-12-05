@@ -175,7 +175,7 @@
         "technical methanol cleaner Sohar",
         "MeOH tank cleaner Oman"
       ],
-      "longDescription": "Methanol (methyl alcohol, CH3OH, CAS 67-56-1) is the simplest alcohol. This listing is the technical grade, 99% minimum: a clear, colourless liquid boiling at 64.7 °C with a flash point of 11 °C, supplied in drums, IBCs, ISO tanks and bulk for refineries, gas plants, terminals, pipeline and commissioning contractors and maintenance teams that use it to dry and solvent-flush tanks, vessels and lines.\n\nIts value in cleaning comes from mixing with water in all proportions and evaporating quickly without residue. After hydrotesting or water washing, a methanol rinse, or a methanol slug driven between pigs, takes up the remaining film of water so the line or vessel dries much faster than with air alone; in gas pipelines and plant this also removes free water that would otherwise form hydrates at start-up. It dissolves glycols and other polar residues, so it is used to flush them out before a product changeover, and as a final rinse to remove water before equipment goes into dry service. It is a poor solvent for oils, greases, waxes and heavy hydrocarbon deposits: those need an alkaline detergent, a hydrocarbon solvent or a dedicated tank cleaner, with methanol used, if at all, only for the final drying stage.\n\nThe site lists several grades of the same chemical: this technical grade for cleaning and drying, a technical grade for gas hydrate inhibition in the oilfield range, an industrial grade of 99.85% minimum with water below 0.1%, and a laboratory grade in 1 L to 4 L bottles. Where drying is the aim, methanol with less water leaves less water behind, so ask for the water content on the certificate. It is a far more dangerous solvent than its mild smell suggests, and its use in tanks and vessels belongs under a permit system with gas testing, not in open parts washing.\n\nHandling and storage: methanol is highly flammable and toxic (H225, H301, H311, H331, H370): toxic if swallowed, in contact with skin or if inhaled, and damaging to the optic nerve and central nervous system; small amounts swallowed can cause blindness or death, and it is absorbed through the skin. It travels as UN 1230, Class 3 with subsidiary hazard 6.1. The vapour is heavier than air and flammable between about 6% and 36% in air, and methanol burns with a nearly invisible flame in daylight. Never let anyone enter a tank where it has been used until the space has been ventilated, gas-tested and released under a confined-space permit; earth and bond containers and pumps, use spark-free tools and explosion-protected equipment, and collect washings as hazardous waste. Wear butyl-rubber gloves (nitrile protects only briefly), goggles and protective clothing, with respiratory protection where vapour is not controlled. Keep it away from oxidisers, strong acids, alkali metals, aluminium and magnesium, and store it closed in a cool, ventilated, bunded flammables area.\n\nIt is supplied in drums, IBCs, ISO tanks and bulk with a safety data sheet. Ask for the certificate of analysis, including water content, with your quote, stating pack type and volume.",
+      "longDescription": "Methanol (methyl alcohol, CH3OH, CAS 67-56-1) is the simplest alcohol. This listing is the technical grade, 99% minimum: a clear, colourless liquid boiling at 64.7 °C with a flash point of 11 °C, supplied in drums, IBCs, ISO tanks and bulk for refineries, gas plants, terminals, pipeline and commissioning contractors and maintenance teams that use it to dry and solvent-flush tanks, vessels and lines.\n\nIts value in cleaning comes from mixing with water in all proportions and evaporating quickly without residue. After hydrotesting or water washing, a methanol rinse, or a methanol slug driven between pigs, takes up the remaining film of water so the line or vessel dries much faster than with air alone; in gas pipelines and plant this also removes free water that would otherwise form hydrates at start-up. It dissolves glycols and other polar residues, so it is used to flush them out before a product changeover, and as a final rinse to remove water before equipment goes into dry service. It is a poor solvent for oils, greases, waxes and heavy hydrocarbon deposits: those need an alkaline detergent, a hydrocarbon solvent or a dedicated tank cleaner, with methanol used, if at all, only for the final drying stage.\n\nThe site lists several grades of the same chemical: this technical grade for cleaning and drying, a technical grade for gas hydrate inhibition in the oilfield range, an industrial grade of 99.85% minimum with water below 0.1%, and a laboratory grade in 1 L to 4 L bottles. Where drying is the aim, methanol with less water leaves less water behind, so ask for the water content on the certificate. It is a far more dangerous solvent than its mild smell suggests, and its use in tanks and vessels belongs under a permit system with gas testing, not in open parts washing.\n\nHandling and storage: methanol is highly flammable and toxic (H225, H301, H311, H331, H370): toxic if swallowed, in contact with skin or if inhaled, and damaging to the optic nerve and central nervous system; small amounts swallowed can cause blindness or death, and it is absorbed through the skin. It travels as UN 1230, Class 3 with subsidiary hazard 6.1, packing group II. The vapour is heavier than air and flammable between about 6% and 36% in air, and methanol burns with a nearly invisible flame in daylight. Never let anyone enter a tank where it has been used until the space has been ventilated, gas-tested and released under a confined-space permit; earth and bond containers and pumps, use spark-free tools and explosion-protected equipment, and collect washings as hazardous waste. Wear butyl-rubber gloves (nitrile protects only briefly), goggles and protective clothing, with respiratory protection where vapour is not controlled. Keep it away from oxidisers, strong acids, alkali metals, aluminium and magnesium, and store it closed in a cool, ventilated, bunded flammables area.\n\nIt is supplied in drums, IBCs, ISO tanks and bulk with a safety data sheet. Ask for the certificate of analysis, including water content, with your quote, stating pack type and volume.",
       "applications": [
         "Tank cleaning and residue removal",
         "Vessel and pipeline drying after hydrotest",
@@ -193,17 +193,31 @@
         "Flash point: 11°C (highly flammable)",
         "Rapid evaporation rate",
         "Complete water miscibility",
-        "Hazard: highly flammable and toxic — UN 1230, Class 3 (6.1)",
+        "Density: about 0.79 kg/L at 20 °C (typical)",
+        "Flammable range in air: about 6–36%",
+        "Hazard: H225, H301, H311, H331, H370 — UN 1230, Class 3 (6.1), PG II",
         "Available in drums, IBCs, ISO tanks, bulk"
       ],
       "faqs": [
         {
-          "question": "What grade and pack sizes of Methanol Tech Grade are available in Oman?",
-          "answer": "Global Chemicals LLC supplies Methanol Tech Grade in Oman — Purity: 99%+ technical grade — available in drums, IBCs, ISO tanks, bulk, with same-day delivery in Muscat, next-day dispatch to Sohar, two to three days to Salalah, and export across the GCC. Contact us for current pricing and a Certificate of Analysis."
+          "question": "What grade and pack sizes of methanol for tank cleaning do you supply?",
+          "answer": "This listing is technical-grade methanol (CH3OH, CAS 67-56-1) at 99% minimum purity, in drums, IBCs, ISO tanks and bulk. Every lot carries a certificate of analysis and a GHS safety data sheet; when you are drying equipment, ask for the water content on the certificate, or consider the 99.85% industrial grade with water below 0.1%. Delivery is same day in Muscat, next day to Sohar and 2–3 days to Salalah, and across the GCC within 2–5 business days through our own logistics network."
         },
         {
-          "question": "What is Methanol Tech Grade used for?",
-          "answer": "Methanol Tech Grade is commonly used for Tank cleaning and residue removal, vessel and pipeline drying after hydrotest, and solvent flushing operations. Global Chemicals LLC supplies Methanol Tech Grade across Oman and the wider GCC with full SDS documentation to support these applications."
+          "question": "How does methanol dry a pipeline or vessel after hydrotest?",
+          "answer": "Methanol mixes with water in all proportions and evaporates quickly without residue. After draining and pigging, a methanol rinse, or a methanol slug run between pigs, takes up the film of water left on the walls, so the line dries far faster than with air alone; in gas systems this also removes free water that would otherwise form hydrates at start-up. Size the slug from the line volume and the water expected, and confirm the dryness your specification requires, such as a dew point, before start-up."
+        },
+        {
+          "question": "Will methanol remove oil, sludge or wax from a tank?",
+          "answer": "Not well. Methanol is a polar solvent: it dissolves water, glycols and other polar residues, which is why it is used to flush them out before a product changeover, but it is a poor solvent for oils, greases, waxes and heavy hydrocarbon sludge. Remove those first with an alkaline detergent, a hydrocarbon solvent or a dedicated tank cleaner, then use methanol, if at all, only as the final water-removing rinse before the equipment goes into dry service."
+        },
+        {
+          "question": "What precautions apply to using methanol inside tanks and vessels?",
+          "answer": "Methanol has a flash point of 11 °C, so it gives off flammable vapour at any normal Omani temperature; the vapour is heavier than air, flammable between about 6% and 36% in air, and burns with a nearly invisible flame in daylight. Work under a permit system: earth and bond containers and pumps, use spark-free tools and explosion-protected equipment, and let no one enter until the space has been ventilated, gas-tested and released under a confined-space permit. Collect the washings as hazardous waste."
+        },
+        {
+          "question": "Is methanol toxic, and how is it shipped?",
+          "answer": "Yes. It is highly flammable, toxic if swallowed, inhaled or absorbed through the skin, and damages the optic nerve and central nervous system (H225, H301, H311, H331, H370); small amounts swallowed can cause blindness or death. It ships as UN 1230, Class 3 with subsidiary risk 6.1, packing group II. Wear butyl-rubber gloves (nitrile only for brief splash contact), goggles and protective clothing, with respiratory protection where vapour is not controlled, and store it closed in a cool, bunded flammables area."
         }
       ],
       "wikiUrl": "https://en.wikipedia.org/wiki/Methanol"
@@ -701,7 +715,7 @@
         "SS passivation Sohar",
         "metal passivation Oman"
       ],
-      "longDescription": "Passivation Liquid supplier in Oman - Global Chemicals LLC provides nitric acid-based passivation solutions for stainless steel tank treatment in Muscat, Sohar, Duqm, Salalah. Our passivation liquid removes free iron contamination from stainless steel surfaces and restores the protective chromium oxide passive layer. Essential for new tank commissioning, post-fabrication treatment, and restoring corrosion resistance after cleaning or repairs. The passivation process prevents flash rusting, improves corrosion resistance, and ensures optimal performance of stainless steel tanks. Critical for pharmaceutical, food processing, and high-purity applications requiring maximum corrosion protection. The treatment prepares cleaned tanks for product contact. Widely used in pharmaceutical, food & beverage, and high-purity chemical facilities across Oman.",
+      "longDescription": "Passivation liquid is a nitric acid (HNO3, CAS 7697-37-2) solution for passivating stainless steel tanks, vessels, pipework and fabricated parts. It is listed at 20–25% nitric acid, typical, with the exact strength of each lot on its certificate of analysis, in 20 L and 200 L drums, for fabricators, commissioning contractors and pharmaceutical, food and beverage and high-purity chemical plants in Oman.\n\nWhat passivation does. Stainless steel resists corrosion because of a thin, chromium-rich oxide film on its surface. Cutting, grinding, machining, carbon-steel tools, wire brushes and shop dust leave free iron embedded in that surface, and it rusts and can start pitting once the equipment is wetted. Nitric acid dissolves the free iron and other surface contamination without attacking the stainless steel, and lets the chromium oxide film re-form evenly. It is the usual final step for new tanks and pipework, after repairs and welding, and before product contact in hygienic service.\n\nWhat it does not do. Passivation is neither a degreaser nor a pickle. Oil, grease and shop soil must be removed first with an alkaline cleaner, or the acid cannot reach the metal. Weld heat tint and oxide scale are not removed by nitric acid alone; they need pickling, typically with a nitric–hydrofluoric acid pickle, or mechanical finishing before passivation.\n\nHow it is used. ASTM A967 and ASTM A380 set out the nitric acid treatments, and your specification often names the one required. Typical ASTM A967 options include 20–45% v/v nitric acid for at least 30 minutes at 21–32 °C, or 20–25% v/v for at least 20 minutes at 49–60 °C; check the current edition, and note that its percentages are by volume of concentrated nitric acid. The sequence is degrease, rinse, passivate by immersion or circulation, then rinse with low-chloride or deionised water until the rinse is neutral, and dry. Austenitic 300-series grades passivate readily; martensitic and free-machining grades can be attacked and need modified treatments, so test a sample first. Citric acid treatments are the alternative that ASTM A967 also recognises. Verify the result with a test your specification names, such as water immersion, high humidity or copper sulphate.\n\nHandling and storage: at 20% and above, nitric acid causes severe skin burns and eye damage and is corrosive to metals (H314, H290); the full classification of the supplied lot, including any inhalation hazard, is on its safety data sheet. It ships as UN 2031, Class 8, packing group II. It attacks carbon steel, galvanised steel, copper and brass, giving off brown nitrogen dioxide fumes, so keep it off non-stainless parts and ventilate the work area. Never mix it with organic solvents, alkalis or chloride-containing cleaners. Store drums closed, upright and shaded in a bunded area; wear a face shield, acid-resistant gloves and an apron; and neutralise spent solution before discharge as local rules require. Every lot carries a certificate of analysis and a GHS safety data sheet.\n\nState the steel grade, the surface area or system volume, the specification you work to and the quantity with your quote.",
       "applications": [
         "New stainless steel tank passivation",
         "Post-fabrication surface treatment",
@@ -713,23 +727,35 @@
         "Corrosion resistance enhancement"
       ],
       "technicalSpecs": [
-        "Base: Nitric acid (HNO3) 20-25% typical",
-        "Treatment time: 30 minutes to 2 hours",
-        "Temperature: Ambient to 50°C",
-        "Removes free iron contamination",
-        "Restores chromium oxide passive layer",
-        "For ASTM A380/A967 nitric passivation procedures",
-        "pH test kit verification available",
-        "Available in 20L, 200L drums"
+        "Base: nitric acid (HNO3, CAS 7697-37-2), 20–25% typical; exact strength on the certificate of analysis",
+        "Typical ASTM A967 nitric treatments: 20–45% v/v for ≥30 min at 21–32 °C, or 20–25% v/v for ≥20 min at 49–60 °C (check the current edition)",
+        "Removes free iron and surface contamination; lets the chromium oxide passive film re-form",
+        "Does not remove oil, weld heat tint or scale: degrease first, pickle heat tint",
+        "Final rinse: low-chloride or deionised water until neutral",
+        "Verification: a test your specification names (e.g. water immersion, high humidity, copper sulphate)",
+        "Hazard: H314, H290 (≥20% nitric); full classification on the lot SDS — UN 2031, Class 8, PG II",
+        "Available in 20 L and 200 L drums"
       ],
       "faqs": [
         {
-          "question": "What grade and pack sizes of Passivation Liquid are available in Oman?",
-          "answer": "Global Chemicals LLC supplies Passivation Liquid in Oman — Base: Nitric acid (HNO3) 20-25% typical — available in 20L, 200L drums, with same-day delivery in Muscat, next-day dispatch to Sohar, 2–3 days to Salalah, and export across the GCC. Contact us for current pricing and a Certificate of Analysis."
+          "question": "What strength and pack sizes of passivation liquid do you supply?",
+          "answer": "Our passivation liquid is a nitric acid (CAS 7697-37-2) solution, listed at 20–25% nitric acid, typical, in 20 L and 200 L drums; each lot carries a certificate of analysis giving its exact strength, and a GHS safety data sheet. Delivery is same day in Muscat, next day to Sohar and 2–3 days to Salalah, and across the GCC within 2–5 business days through our own logistics network. State the steel grade, the surface area or system volume and the specification you work to with your quote."
         },
         {
-          "question": "What is Passivation Liquid used for?",
-          "answer": "Passivation Liquid is commonly used for New stainless steel tank passivation, Post-fabrication surface treatment, and Restoration after cleaning or repairs. Global Chemicals LLC supplies Passivation Liquid across Oman and the wider GCC with full SDS documentation to support these applications."
+          "question": "What does passivation do to stainless steel?",
+          "answer": "Stainless steel resists corrosion because of a thin, chromium-rich oxide film. Cutting, grinding, machining and contact with carbon-steel tools leave free iron embedded in the surface, which rusts and can start pitting once the equipment is wetted. Nitric acid dissolves that free iron and other surface contamination without attacking the stainless steel, and lets the chromium oxide film re-form evenly. It is the usual final step for new tanks and pipework, after repairs or welding, and before product contact in hygienic service."
+        },
+        {
+          "question": "Which ASTM A967 nitric acid treatment should I use?",
+          "answer": "Use the treatment your specification names. Typical ASTM A967 options include 20–45% v/v nitric acid for at least 30 minutes at 21–32 °C, or 20–25% v/v for at least 20 minutes at 49–60 °C; check the current edition. A967 percentages are by volume of concentrated nitric acid, so compare them with the strength on our certificate. Austenitic 300-series grades passivate readily; martensitic and free-machining grades can be attacked and need modified treatments, so test a sample first. Citric acid treatments are the recognised alternative."
+        },
+        {
+          "question": "Does passivation remove weld discolouration, oil or rust?",
+          "answer": "No. Passivation removes free iron and light surface contamination only. Oil, grease and shop soil must come off first with an alkaline cleaner, or the acid cannot reach the metal. Weld heat tint and oxide scale need pickling, typically with a nitric–hydrofluoric acid pickle, or mechanical finishing. A full sequence is degrease, rinse, pickle where needed, passivate, then rinse with low-chloride or deionised water until neutral, and dry. Verify with a test your specification names, such as water immersion, high humidity or copper sulphate."
+        },
+        {
+          "question": "What are the hazards of passivation liquid, and how is it shipped?",
+          "answer": "At 20% and above, nitric acid causes severe skin burns and eye damage and is corrosive to metals (H314, H290); the full classification of the supplied lot, including any inhalation hazard, is on its safety data sheet. It ships as UN 2031, Class 8, packing group II. It attacks carbon steel, galvanised steel, copper and brass, giving off brown nitrogen dioxide fumes, so ventilate the work area. Never mix it with organic solvents, alkalis or chloride cleaners, and wear a face shield, acid-resistant gloves and an apron."
         }
       ],
       "wikiUrl": "https://en.wikipedia.org/wiki/Passivation_(chemistry)"
@@ -920,7 +946,7 @@
   {
     "id": "p-xylene-pure",
     "title": "P-Xylene (Tank Cleaning Solvent Grade)",
-    "description": "Pure p-xylene solvent for industrial cleaning applications.",
+    "description": "P-xylene 99% aromatic solvent for dissolving tar, asphaltene, bitumen and resin residues in tank and equipment cleaning.",
     "category": "tank-cleaners",
     "image": "https://gcoman.com/images/products/chemical-drums.webp",
     "iconName": "SprayCan",
@@ -941,27 +967,51 @@
         "PX solvent Sohar",
         "xylene tank cleaner Oman"
       ],
-      "longDescription": "P-xylene (1,4-dimethylbenzene, C8H10, CAS 106-42-3) is the para isomer of xylene, supplied by Global Chemicals LLC at 99% minimum purity for tank cleaning, degreasing and residue removal in refineries, petrochemical plants and storage terminals across Oman. Unlike mixed xylenes, the single isomer has a fixed boiling point of 138°C and consistent solvency from drum to drum, which matters when a cleaning procedure has been validated once and must be repeated.\n\nWhy it works on heavy residues. Aromatic solvents dissolve asphaltenes, tars, bitumen, waxes and polymer residues that aliphatic solvents and water-based cleaners leave behind. P-xylene evaporates more slowly than toluene, so it stays on the surface long enough to soften thick deposits, and it can be recovered by distillation and reused in closed-loop circulation cleaning.\n\nTypical jobs. Crude and fuel-oil tank bottoms before inspection; heat-exchanger and pipework degreasing; dissolving resin and paint residues from reactors and mixers; and thinning bitumen or heavy oil for pumping.\n\nProperties. Clear, colourless liquid, molecular weight 106.17 g/mol, boiling point 138°C, flash point 27°C. Immiscible with water, miscible with hydrocarbons and most organic solvents.\n\nHandling. P-xylene is flammable and its vapour is heavier than air, so it is used only with earthed equipment, no ignition sources, forced ventilation and gas monitoring in confined spaces. Vapour is harmful on inhalation and the liquid defats skin: use solvent-resistant gloves, eye protection and respiratory protection as the SDS specifies. Spent solvent is a hazardous waste and goes to a licensed recovery or disposal route.\n\nWhat to specify when you order. Purity (99% p-xylene), pack (200 L drums or 1,000 L IBCs), and whether you need the SDS and certificate of analysis in Arabic for site permits. Muscat stock ships the same day in the capital area and next day to Sohar.",
-      "seoDescription": "P-xylene 99% (CAS 106-42-3) ex-stock Muscat, Oman. Aromatic solvent for tar, bitumen and heavy-residue tank cleaning. Drums, IBCs — request a quote.",
+      "longDescription": "P-xylene (para-xylene, 1,4-dimethylbenzene, C8H10, CAS 106-42-3) is the para isomer of xylene. Global Chemicals LLC supplies it at 99% minimum purity as an aromatic solvent for tank cleaning, degreasing and heavy-residue removal in refineries, petrochemical plants, storage terminals and workshops. As a single isomer it has a fixed boiling point of 138 °C and the same solvency from drum to drum, which helps when a cleaning procedure has been validated once and must be repeated.\n\nWhy an aromatic solvent. Asphaltenes, tars, bitumen and many resin and polymer residues dissolve in aromatic solvents but not in aliphatic ones such as naphtha or kerosene, which can even throw asphaltenes out of crude-oil sludge. P-xylene evaporates more slowly than toluene (boiling point 111 °C), so it stays on the surface long enough to soften thick deposits, and spent solvent can be recovered by distillation and reused in closed-loop circulation cleaning.\n\nTypical jobs. Dissolving crude and fuel-oil tank sludge before inspection; cleaning heat exchangers, filters and pipework fouled with asphaltene and tar; removing resin and paint residues from reactors and mixers; and washing equipment between batches in coatings and adhesives plants. In oilfield practice xylene is the classic solvent for asphaltene and paraffin deposits in wells and flowlines, where mixed xylenes are more often used.\n\nThe 13 °C freezing point. Pure p-xylene freezes at about 13 °C, while mixed xylenes stay liquid far below 0 °C. For most of the year in the GCC this does not matter, but on winter nights at inland sites, or in cold air-conditioned stores, drums can solidify. Thaw them slowly in a warm area, never with an open flame, and mix before use. If a site cannot keep the solvent above about 15 °C, ask whether mixed xylene suits the job better.\n\nHazards. P-xylene is a flammable liquid (Flam. Liq. 3, H226), harmful in contact with skin and if inhaled (Acute Tox. 4, H312, H332), irritating to skin (Skin Irrit. 2, H315) and may be fatal if swallowed and it enters the airways (Asp. Tox. 1, H304); supplier SDSs commonly add eye and respiratory irritation (H319, H335). Its flash point is below summer ambient temperatures in the GCC, so in hot weather treat open tanks and drums as giving off a flammable atmosphere: earth all equipment, exclude ignition sources, ventilate, and monitor gas and oxygen in confined spaces. Use solvent-resistant gloves (fluoroelastomer or PVA rather than nitrile for prolonged contact), goggles and the respiratory protection the SDS specifies. Spent solvent is hazardous waste for licensed recovery or disposal. It ships as UN 1307 (xylenes), Class 3, packing group III. Every lot comes with a certificate of analysis and a safety data sheet. We deliver across the GCC in 2–5 business days through our own logistics network.",
+      "seoDescription": "P-xylene 99% (CAS 106-42-3) aromatic solvent for tar, asphaltene and bitumen tank cleaning. 200 L drums and IBCs, SDS and CoA. Request a quote.",
       "applications": [
-        "Heavy residue tank cleaning",
-        "Tar and bitumen dissolution",
-        "Aromatic solvent degreasing",
-        "Petrochemical tank cleaning",
-        "Resin and polymer removal",
-        "Industrial equipment degreasing",
-        "Paint and coating removal",
-        "Heavy oil residue dissolution"
+        "Dissolving crude and fuel-oil tank sludge before inspection",
+        "Asphaltene and tar removal from heat exchangers, filters and pipework",
+        "Bitumen and heavy-oil residue cleaning",
+        "Resin, paint and polymer residue removal from reactors and mixers",
+        "Closed-loop circulation cleaning with solvent recovery",
+        "Equipment washing between batches in coatings and adhesives plants",
+        "Asphaltene and paraffin deposit removal in oilfield equipment",
+        "Aromatic solvent degreasing of industrial equipment"
       ],
       "technicalSpecs": [
         "Purity: 99% minimum p-xylene",
         "Molecular weight: 106.17 g/mol",
-        "Boiling point: 138°C",
-        "Flash point: 27°C (flammable)",
-        "Appearance: Clear colorless liquid",
-        "Excellent aromatic solvency",
-        "Single isomer, consistent solvency",
-        "Available in drums, IBCs"
+        "Boiling point: 138 °C (typical)",
+        "Freezing point: about 13 °C (typical); store above about 15 °C",
+        "Flash point: about 27 °C, closed cup (typical)",
+        "Density: about 0.86 g/mL at 20 °C (typical)",
+        "Appearance: clear, colourless liquid",
+        "Packaging: 200 L drums, 1,000 L IBCs",
+        "Hazard: Flam. Liq. 3 H226; Asp. Tox. 1 H304; Acute Tox. 4 H312, H332; Skin Irrit. 2 H315",
+        "Transport: UN 1307 (xylenes), Class 3, packing group III"
+      ],
+      "faqs": [
+        {
+          "question": "Why choose p-xylene over mixed xylene or toluene?",
+          "answer": "P-xylene is a single compound, so its boiling point (138 °C) and solvency do not vary between lots, which suits validated cleaning procedures and solvent recovery by distillation. Toluene (boiling point 111 °C, flash point about 4 °C) dissolves similar residues but evaporates faster and is more flammable. Mixed xylenes clean almost as well and stay liquid in cold weather, whereas p-xylene freezes at about 13 °C. Choose by the residue, the temperatures on site and whether you will recover the solvent."
+        },
+        {
+          "question": "My p-xylene drums have frozen. What should I do?",
+          "answer": "Nothing is wrong with the solvent: p-xylene freezes at about 13 °C and melts again unchanged. Move the drums to a warm, ventilated area and let them thaw, or use a drum heater designed for flammable liquids; never use an open flame or direct steam on the drum. Roll or mix the drum once fully liquid. Keep drums above about 15 °C on sites with cold winter nights or in air-conditioned stores."
+        },
+        {
+          "question": "What gas-test numbers apply when cleaning with p-xylene?",
+          "answer": "The lower explosive limit of xylene is about 1.1% by volume, which is 11,000 ppm; a 10% LEL alarm therefore corresponds to about 1,100 ppm. That concentration is far above occupational exposure limits for xylene, so an LEL meter alone does not protect workers: measure vapour concentration with a PID or detector tubes and control exposure to your local limit with ventilation and respiratory protection. Because the flash point (about 27 °C) is below summer ambient temperatures, expect flammable vapour above any open surface in hot weather."
+        },
+        {
+          "question": "What packs do you supply, and how much does a drum weigh?",
+          "answer": "P-xylene is supplied in 200 L drums and 1,000 L IBCs; other packs – ask with your quote. At a density of about 0.86 kg/L, 200 L of p-xylene weighs about 200 × 0.86 = 172 kg and 1,000 L about 860 kg, before the weight of the container. Drums are often filled by mass, so check the net weight on the label and invoice when planning a job."
+        },
+        {
+          "question": "How hazardous is p-xylene, and how do I dispose of the spent solvent?",
+          "answer": "It is a flammable liquid (H226), harmful in contact with skin and if inhaled (H312, H332), a skin irritant (H315) and an aspiration hazard (H304); it ships as UN 1307, Class 3, packing group III. Wear fluoroelastomer or PVA gloves for prolonged contact, goggles and respiratory protection as the SDS specifies. Spent solvent loaded with sludge is hazardous waste: keep it in closed, labelled drums and send it to a licensed recovery or disposal contractor, never to drains or open ground."
+        }
       ],
       "wikiUrl": "https://en.wikipedia.org/wiki/P-Xylene"
     }

@@ -128,8 +128,8 @@ const dateTime = (iso: string, tz: string) =>
   `${new Date(iso).toLocaleDateString('en-GB', { timeZone: tz, day: '2-digit', month: 'short', year: 'numeric' })}, ${fmtTime(iso, tz)}`;
 
 /** The full screen asking to punch in, with the last punch out. */
-const PunchInScreen = ({ name, me, onSignOut, adminPages }: {
-  name: string; me: AttendanceMe; onSignOut: () => void; adminPages: boolean;
+const PunchInScreen = ({ name, me, onSignOut, adminPages, switcher }: {
+  name: string; me: AttendanceMe; onSignOut: () => void; adminPages: boolean; switcher?: React.ReactNode;
 }) => {
   const punch = usePunch();
   // Also sends the reminders that are due, so they arrive before the first punch.
@@ -154,6 +154,7 @@ const PunchInScreen = ({ name, me, onSignOut, adminPages }: {
             {fmtDate(me.today, { weekday: 'long' })}, {fmtDate(me.today, { day: '2-digit', month: 'short', year: 'numeric' })}
           </p>
           <p className="text-sm font-semibold">Employee Portal</p>
+          {switcher}
         </div>
         <div className="space-y-4 px-6 pb-6 pt-4">
           <div>
@@ -190,7 +191,10 @@ const PunchInScreen = ({ name, me, onSignOut, adminPages }: {
           <Button size="lg" className="w-full" autoFocus disabled={punch.isPending} onClick={() => punch.mutate('in')}>
             {punch.isPending ? <Loader2 className="h-5 w-5 mr-2 animate-spin" /> : <LogIn className="h-5 w-5 mr-2" />}Punch in
           </Button>
-          <Button variant="outline" className="w-full" disabled={punch.isPending} onClick={onSignOut}>Sign out</Button>
+          <Button variant="outline" className="w-full" disabled={punch.isPending} onClick={onSignOut}>
+            <LogOut className="h-4 w-4 mr-2" aria-hidden="true" />Logout
+          </Button>
+          <Button asChild variant="link" className="w-full"><Link to="/">View website</Link></Button>
           {adminPages && (
             <Button asChild variant="link" className="w-full"><Link to="/admin">Open the admin panel without punching in</Link></Button>
           )}
@@ -205,8 +209,8 @@ const PunchInScreen = ({ name, me, onSignOut, adminPages }: {
  * without an open session (a new day, or after punching out) shows the punch-in
  * screen, and so does punching out.
  */
-export const PunchInGate = ({ name, onSignOut, adminPages, children }: {
-  name: string; onSignOut: () => void; adminPages: boolean; children: React.ReactNode;
+export const PunchInGate = ({ name, onSignOut, adminPages, switcher, children }: {
+  name: string; onSignOut: () => void; adminPages: boolean; switcher?: React.ReactNode; children: React.ReactNode;
 }) => {
   const { data: me, isFetchedAfterMount, refetch, isFetching } = useAttendanceMe();
   // A tab left open past the automatic punch-out: check again right after it.
@@ -230,7 +234,7 @@ export const PunchInGate = ({ name, onSignOut, adminPages, children }: {
     );
   }
   if (me.open_session) return <>{children}</>;
-  return <PunchInScreen name={name} me={me} onSignOut={onSignOut} adminPages={adminPages} />;
+  return <PunchInScreen name={name} me={me} onSignOut={onSignOut} adminPages={adminPages} switcher={switcher} />;
 };
 
 // ---- My attendance page --------------------------------------------------------------

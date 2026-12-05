@@ -1,6 +1,6 @@
 /** Shared pieces of the signed-in area's design: full screens, banner, number cards, role chips. */
 import type { ReactNode } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { Loader2, type LucideIcon } from 'lucide-react';
 import { usePortalTheme } from './usePortalTheme';
 
@@ -26,7 +26,16 @@ export const LoadingScreen = ({ label = 'Loading…' }: { label?: string }) => (
 /** Blue panel with the heading at the top of a dashboard. */
 export const Hero = ({ eyebrow, title, subtitle, children }: {
   eyebrow?: ReactNode; title: ReactNode; subtitle?: ReactNode; children?: ReactNode;
-}) => (
+}) => useLocation().pathname.startsWith('/admin') ? (
+  // Admin panel: a plain heading, like the Lead Management pages.
+  <div className="flex flex-wrap items-center justify-between gap-4">
+    <div className="min-w-0">
+      <h1 className="text-2xl font-bold">{title}</h1>
+      {subtitle && <p className="mt-1 text-sm text-muted-foreground">{subtitle}</p>}
+    </div>
+    {children}
+  </div>
+) : (
   <div className="flex flex-wrap items-end justify-between gap-4 rounded-xl bg-gradient-to-br from-secondary to-[hsl(220_65%_46%)] p-5 text-secondary-foreground shadow-md sm:p-6">
     <div className="min-w-0">
       {eyebrow && <p className="text-xs font-semibold uppercase tracking-wider text-white/80">{eyebrow}</p>}

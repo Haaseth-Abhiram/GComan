@@ -40,7 +40,6 @@ const sectionsFor = (access: MyAccess, view: PortalView | null): { label: string
       { to: '/portal/reports', label: 'Daily report', icon: NotebookPen, show: can(access, 'emp.reports.create') || can(access, 'team.reports.view') },
       { to: '/portal/leave', label: 'Leave', icon: CalendarDays, show: can(access, 'emp.leave.create') || can(access, 'team.leave.view') },
       { to: '/portal/notifications', label: 'Notifications', icon: Bell, show: true },
-      { to: '/proposal-tracker', label: 'Proposal Tracker', icon: ClipboardList, show: can(access, 'proposal.tracker.view') },
     ],
   },
   {
@@ -187,6 +186,10 @@ export const PortalShell = ({ access, employee, signOut, view, onSwitchRole, chi
             {/* Two or more roles: a switcher. One role: its chip. */}
             {view ? <RoleSwitcher roles={access.roles} current={view} onPick={onSwitchRole} />
               : access.roles[0] && <span className="hidden md:inline-flex"><RoleChip role={access.roles[0]} /></span>}
+            <Button variant="outline" size="sm" className="shrink-0 gap-2" onClick={() => void signOut()} aria-label="Logout">
+              <LogOut className="h-4 w-4" aria-hidden="true" />
+              <span className="hidden sm:inline">Logout</span>
+            </Button>
           </div>
         </header>
         <main id="main-content" className="min-w-0 flex-1 p-3 md:p-4">

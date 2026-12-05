@@ -250,7 +250,6 @@ const UsersTab = ({ ov }: { ov: RbacOverview }) => {
                       <div className="mt-1.5 flex flex-wrap gap-1.5">
                         {!roleKeys(u).length && <span className="text-xs text-muted-foreground">No role</span>}
                         {ov.roles.filter((r) => roleKeys(u).includes(r.key)).map((r) => <RoleChip key={r.key} role={r} />)}
-                        {u.proposal_code && <Badge variant="outline" title="Proposal Tracker access">Tracker {u.proposal_code}</Badge>}
                         {u.overrides > 0 && <Badge variant="outline" className="border-sky-300 text-sky-700">{u.overrides} personal exception{u.overrides === 1 ? '' : 's'}</Badge>}
                       </div>
                     </div>

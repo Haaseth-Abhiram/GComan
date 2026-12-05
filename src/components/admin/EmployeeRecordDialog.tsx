@@ -116,7 +116,7 @@ const Fact = ({ name, value }: { name: string; value: string | null | undefined 
 
 const Line = ({ icon: Icon, children }: { icon: typeof Phone; children: ReactNode }) => (
   <li className="flex items-center gap-3">
-    <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-white/10"><Icon className="h-4 w-4" aria-hidden="true" /></span>
+    <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary"><Icon className="h-4 w-4" aria-hidden="true" /></span>
     <span className="min-w-0 break-all">{children}</span>
   </li>
 );
@@ -136,25 +136,25 @@ export const EmployeeRecordDialog = ({ employee: e, roles, actions, onClose }: {
     <Dialog open={!!e} onOpenChange={(o) => !o && onClose()}>
       <DialogContent className="flex h-[min(88vh,42rem)] w-[95vw] max-w-5xl flex-col gap-0 overflow-y-auto rounded-xl p-0 md:flex-row md:overflow-hidden">
         {e && (<>
-          <aside className="flex shrink-0 flex-col bg-gradient-to-b from-secondary to-[hsl(220_65%_18%)] text-secondary-foreground md:w-72">
+          <aside className="flex shrink-0 flex-col border-r bg-card text-card-foreground md:w-72">
             <div className="flex-1 space-y-4 p-5 md:overflow-y-auto">
               <div className="flex flex-col items-center gap-2 text-center">
                 <span aria-hidden="true" className="flex h-20 w-20 items-center justify-center rounded-2xl bg-primary text-2xl font-bold text-primary-foreground shadow-lg">{initials(e.full_name)}</span>
-                <DialogTitle className="pt-1 text-lg leading-tight text-white">{e.full_name}</DialogTitle>
-                <DialogDescription className="text-white/70">{e.designation || 'Designation not set'}</DialogDescription>
+                <DialogTitle className="pt-1 text-lg leading-tight text-foreground">{e.full_name}</DialogTitle>
+                <DialogDescription className="text-muted-foreground">{e.designation || 'Designation not set'}</DialogDescription>
                 <div className="flex flex-wrap justify-center gap-1.5">
-                  {e.department && <span className="rounded-full bg-white/15 px-2.5 py-0.5 text-xs font-semibold">{e.department}</span>}
-                  <span className={`rounded-full px-2.5 py-0.5 text-xs font-semibold ${e.active ? 'bg-emerald-500 text-white' : 'bg-white/25'}`}>{e.active ? 'Active' : 'Disabled'}</span>
+                  {e.department && <span className="rounded-full bg-muted px-2.5 py-0.5 text-xs font-semibold">{e.department}</span>}
+                  <span className={`rounded-full px-2.5 py-0.5 text-xs font-semibold ${e.active ? 'bg-emerald-600 text-white' : 'bg-muted text-muted-foreground'}`}>{e.active ? 'Active' : 'Disabled'}</span>
                 </div>
               </div>
-              <ul className="space-y-2 border-t border-white/15 pt-4 text-sm">
+              <ul className="space-y-2 border-t border-border pt-4 text-sm">
                 <Line icon={Phone}>{p?.phone || e.phone || '—'}</Line>
                 <Line icon={Mail}>{e.email}</Line>
                 <Line icon={MapPin}>{location || '—'}</Line>
                 <Line icon={Users}>{e.manager_name ? `Reports to ${e.manager_name}` : 'No manager'}</Line>
               </ul>
             </div>
-            {actions && <div className="grid shrink-0 grid-cols-2 gap-2 border-t border-white/15 p-4 text-foreground [&>button]:min-w-0 [&>button]:px-2">{actions}</div>}
+            {actions && <div className="grid shrink-0 grid-cols-2 gap-2 border-t border-border p-4 text-foreground [&>button]:min-w-0 [&>button]:px-2">{actions}</div>}
           </aside>
           <div className="min-w-0 flex-1 space-y-4 bg-muted/20 p-5 md:overflow-y-auto">
             <div className="flex flex-wrap items-center gap-3 pr-10">
@@ -178,7 +178,6 @@ export const EmployeeRecordDialog = ({ employee: e, roles, actions, onClose }: {
                 <div className="flex flex-wrap items-center gap-1.5 rounded-lg border bg-card p-3">
                   <span className="mr-1 text-[11px] font-semibold uppercase tracking-wide text-muted-foreground">Role</span>
                   {roles.map((r) => <RoleChip key={r.key} role={r} />)}
-                  {e.proposal_code && <Badge variant="outline">Tracker {e.proposal_code}</Badge>}
                 </div>
               </TabsContent>
               <TabsContent value="personal" className="space-y-4">

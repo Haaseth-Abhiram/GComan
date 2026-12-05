@@ -1,4 +1,6 @@
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
+import NitricAcidCountryAr from '@/pages/NitricAcidCountryAr';
+import hubAr from '@/i18n/locales/hub-pages-ar.json';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
 import { SEO } from '@/components/SEO';
@@ -22,13 +24,12 @@ import { Phone, ArrowRight, Truck, FileCheck2, Factory, MessageCircle } from 'lu
  *
  * Scope is deliberately closed: one product, the five GCC export markets. This
  * is NOT the start of a product × city machine (HANDOFF / number-one-plan hard
- * limits). Each page must stay materially different — its own route, lead
- * times, delivery points, industries and FAQs — or it becomes a doorway page.
+ * limits). Each page must stay materially different — its own delivery
+ * points, zones, industries and FAQs — or it becomes a doorway page.
  *
- * Every lead time, crossing and document restates what the site already
- * publishes (the NitricAcidOman gccDelivery table and the /chemicals/uae and
- * /chemicals/saudi-arabia pages). Road routes for Qatar, Kuwait and Bahrain are
- * the only overland lanes (through Saudi Arabia); industries are named as
+ * Lead times follow the owner's instruction of 2026-11-27: every GCC
+ * destination is 2–5 business days through the company's own logistics
+ * network, and route/crossing details are not published. Industries are named as
  * markets, never as customers. The dangerous-goods line is the UN Model
  * Regulations entry for 65–70% nitric acid.
  */
@@ -42,7 +43,6 @@ type CountryData = {
   description: string;
   intro: string;
   leadTime: string;
-  route: string;
   points: { place: string; time: string }[];
   zones: string[];
   industries: string[];
@@ -57,16 +57,15 @@ const COUNTRIES: Record<NitricCountryKey, CountryData> = {
     inName: 'the UAE',
     title: 'Nitric Acid Supplier UAE | 68% HNO3 Delivered from Oman',
     description:
-      'Nitric acid 68% for Dubai, Abu Dhabi, Sharjah & Fujairah from Muscat stock: Fujairah next day, Dubai in 3–5 days. Carboys, drums, IBCs. CoA, SDS, GCC CoO.',
+      'Nitric acid 68% for Dubai, Abu Dhabi, Sharjah & Fujairah from Muscat stock, delivered in 2–5 business days. Carboys, drums, IBCs. CoA, SDS, GCC CoO.',
     intro:
-      'Global Chemicals LLC supplies 68% nitric acid (HNO3) to buyers across the United Arab Emirates from stock in Muscat. The UAE is our shortest export lane: the east coast is the same or next day by road, and Dubai, Sharjah and Abu Dhabi are three to five business days, so UAE plants get a second source that does not depend on Jebel Ali lead times.',
-    leadTime: 'Fujairah same or next day · Dubai, Sharjah, Abu Dhabi 3–5 business days',
-    route: 'By road from Muscat, mainly through the Al Wajajah–Hatta crossing, and cleared at the UAE border under GCC customs procedures.',
+      'Global Chemicals LLC supplies 68% nitric acid (HNO3) to buyers across the United Arab Emirates from stock in Muscat. Our own logistics network delivers to every emirate within 2–5 business days, so UAE plants get a second source of supply.',
+    leadTime: 'All emirates 2–5 business days',
     points: [
-      { place: 'Fujairah & east coast', time: 'same or next day by road' },
-      { place: 'Dubai & Sharjah', time: '3–5 business days' },
-      { place: 'Abu Dhabi & ICAD', time: '3–5 business days' },
-      { place: 'Ras Al Khaimah & northern emirates', time: '3–5 business days' },
+      { place: 'Fujairah & east coast', time: '2–5 business days' },
+      { place: 'Dubai & Sharjah', time: '2–5 business days' },
+      { place: 'Abu Dhabi & ICAD', time: '2–5 business days' },
+      { place: 'Ras Al Khaimah & northern emirates', time: '2–5 business days' },
     ],
     zones: ['JAFZA', 'Dubai Industrial City', 'ICAD Abu Dhabi', 'Sharjah SAIF Zone', 'Fujairah Free Zone', 'RAKEZ'],
     industries: [
@@ -77,22 +76,22 @@ const COUNTRIES: Record<NitricCountryKey, CountryData> = {
       'QC and testing laboratories — ICP and AAS sample digestion',
     ],
     documents:
-      'Each load travels with a Certificate of Analysis, a GHS Safety Data Sheet in English and Arabic, an HS-coded commercial invoice and a GCC Certificate of Origin. For free-zone delivery, send the zone and company licence details and the gate paperwork is prepared before dispatch.',
+      'Each load travels with a Certificate of Analysis, a GHS Safety Data Sheet in English and Arabic, an HS-coded commercial invoice and the origin documents for the grade. For free-zone delivery, send the zone and company licence details and the gate paperwork is prepared before dispatch.',
     faqs: [
       {
         question: 'How fast can you deliver nitric acid to Dubai?',
         answer:
-          'Dubai, Sharjah and Abu Dhabi are three to five business days from Muscat on scheduled departures, with a dedicated truck quoted for urgent loads. Fujairah and the east coast are the same or next day by road.',
+          'Within 2–5 business days from Muscat to Dubai, Sharjah, Abu Dhabi, Fujairah and the northern emirates, delivered through our own logistics network.',
       },
       {
         question: 'Do you deliver nitric acid into UAE free zones?',
         answer:
-          'Yes: JAFZA, Dubai Industrial City, ICAD Abu Dhabi, SAIF Zone, RAKEZ and Fujairah Free Zone. Give us the zone and your company licence details with the enquiry and the free-zone gate documentation is prepared before the truck leaves Muscat.',
+          'Yes: JAFZA, Dubai Industrial City, ICAD Abu Dhabi, SAIF Zone, RAKEZ and Fujairah Free Zone. Give us the zone and your company licence details with the enquiry and the free-zone gate documentation is prepared before dispatch.',
       },
       {
         question: 'Is there customs duty on nitric acid shipped from Oman to the UAE?',
         answer:
-          'Oman and the UAE are both in the GCC customs union, so goods of GCC origin accompanied by a GCC Certificate of Origin are cleared free of customs duty; import VAT is still accounted for by the importer. We arrange the GCC Certificate of Origin with every consignment.',
+          'Oman and the UAE are both in the GCC customs union. Product on which duty was paid at first entry into the GCC travels with the duty-paid entry documents and the origin documents for the grade; import VAT is still accounted for by the importer. Ask with your quote for the document set your customs broker needs.',
       },
       {
         question: 'Which nitric acid grade do UAE stainless steel fabricators use?',
@@ -107,15 +106,14 @@ const COUNTRIES: Record<NitricCountryKey, CountryData> = {
     inName: 'Saudi Arabia',
     title: 'Nitric Acid Supplier Saudi Arabia | 68% HNO3 from Oman',
     description:
-      'Nitric acid 68% for Dammam, Jubail, Riyadh & Jeddah: Eastern Province in 4–6 days by road, Jeddah & Yanbu by sea via Sohar. CoA, SDS, GCC CoO, SASO support.',
+      'Nitric acid 68% for Dammam, Jubail, Riyadh & Jeddah from Muscat stock, delivered in 2–5 business days. CoA, SDS, GCC CoO, SASO support.',
     intro:
-      'Global Chemicals LLC exports 68% nitric acid (HNO3) to Saudi Arabia from stock in Muscat. The Eastern Province is four to six business days by road and Riyadh five to seven; Red Sea buyers in Jeddah and Yanbu are served by sea through Sohar Port. Most industrial imports need no Saudi agent under the GCC customs union.',
-    leadTime: 'Dammam & Jubail 4–6 business days · Riyadh 5–7 · Jeddah & Yanbu by sea',
-    route: 'By road from Muscat for the Eastern Province and Riyadh; by sea from Sohar Port for Jeddah and Yanbu.',
+      'Global Chemicals LLC exports 68% nitric acid (HNO3) to Saudi Arabia from stock in Muscat. Our own logistics network delivers to the Eastern Province, Riyadh, Jeddah and Yanbu within 2–5 business days. Most industrial imports need no Saudi agent under the GCC customs union.',
+    leadTime: 'Dammam, Jubail, Riyadh & Jeddah 2–5 business days',
     points: [
-      { place: 'Dammam, Khobar & Jubail', time: '4–6 business days by road' },
-      { place: 'Riyadh', time: '5–7 business days by road' },
-      { place: 'Jeddah & Yanbu', time: 'by sea via Sohar Port, quoted per sailing' },
+      { place: 'Dammam, Khobar & Jubail', time: '2–5 business days' },
+      { place: 'Riyadh', time: '2–5 business days' },
+      { place: 'Jeddah & Yanbu', time: '2–5 business days' },
     ],
     zones: ['Jubail Industrial City', 'Yanbu Industrial City', 'Dammam 2nd & 3rd Industrial Cities', 'Riyadh 2nd Industrial City', 'Jeddah Industrial City'],
     industries: [
@@ -126,17 +124,17 @@ const COUNTRIES: Record<NitricCountryKey, CountryData> = {
       'Industrial and university laboratories — sample digestion',
     ],
     documents:
-      'Each consignment carries a Certificate of Analysis, a GHS Safety Data Sheet in English and Arabic, an HS-coded commercial invoice and a GCC Certificate of Origin, and we support the SASO documentation your importer files. Tell us the end use and the consignee details when you enquire.',
+      'Each consignment carries a Certificate of Analysis, a GHS Safety Data Sheet in English and Arabic, an HS-coded commercial invoice and the origin documents for the grade, and we support the SASO documentation your importer files. Tell us the end use and the consignee details when you enquire.',
     faqs: [
       {
         question: 'How long does nitric acid take from Oman to Dammam or Riyadh?',
         answer:
-          'Dammam, Khobar and Jubail are four to six business days by road from Muscat, and Riyadh five to seven. Jeddah and Yanbu are served by sea from Sohar Port, with the transit time quoted for each sailing.',
+          'Within 2–5 business days from Muscat to Dammam, Khobar, Jubail, Riyadh, Jeddah and Yanbu, delivered through our own logistics network.',
       },
       {
         question: 'Do I need a Saudi agent to import nitric acid from Oman?',
         answer:
-          'For most industrial chemicals moving between GCC states, no: goods of GCC origin with a GCC Certificate of Origin enter under the customs union. Your company is the importer of record; we prepare the commercial documents and support the SASO paperwork.',
+          'For most industrial chemicals moving between GCC states, no: goods move between GCC states under the customs union. Your company is the importer of record; we prepare the commercial documents and support the SASO paperwork.',
       },
       {
         question: 'Can you supply nitric acid in IBCs or bulk to Jubail?',
@@ -146,12 +144,12 @@ const COUNTRIES: Record<NitricCountryKey, CountryData> = {
       {
         question: 'Do you supply nitric acid to food and feed manufacturers in Saudi Arabia?',
         answer:
-          'Yes. Food and feed plants use the food-contact 68% grade for the acid stage of clean-in-place, with a Certificate of Analysis for every batch. Full-truck orders can ship in 300 kg (220 L) HDPE drums, as well as 35 kg carboys, 60 kg drums and 1,000 L IBCs; tell us your monthly volume and we plan the loads.',
+          'Yes. Food and feed plants use the food-contact 68% grade for the acid stage of clean-in-place, with a Certificate of Analysis for every batch. Full-truck orders can ship in 200 L drums, as well as 35 kg carboys, 60 kg drums and 1,000 L IBCs; tell us your monthly volume and we plan the loads.',
       },
       {
         question: 'What documents do Saudi procurement teams get for vendor registration and SABER?',
         answer:
-          'Our ISO 9001:2015 certificate, JSRS registration, commercial registration, sample Certificates of Analysis and the GHS Safety Data Sheet in English and Arabic are available for vendor qualification. Where a consignment needs a SABER conformity certificate, your importer applies on the SASO SABER platform and we supply the test reports and product data it asks for.',
+          'Our ISO 9001:2015 certificate, JSRS registration, commercial registration, sample Certificates of Analysis and the GHS Safety Data Sheet in English and Arabic are available for vendor qualification. Where a consignment needs a SABER conformity certificate, your importer applies on the SASO SABER platform and we supply the batch Certificates of Analysis and product data; ask with your quote for anything further it requires.',
       },
     ],
     locationPage: '/chemicals/saudi-arabia',
@@ -159,17 +157,16 @@ const COUNTRIES: Record<NitricCountryKey, CountryData> = {
   qatar: {
     name: 'Qatar',
     inName: 'Qatar',
-    title: 'Nitric Acid Supplier Qatar | 68% HNO3, Doha in 3–5 Days',
+    title: 'Nitric Acid Supplier Qatar | 68% HNO3, Doha in 2–5 Days',
     description:
-      'Nitric acid 68% for Doha, Mesaieed & Ras Laffan from Muscat stock, 3–5 business days by road. Industrial, food-contact & lab grades. CoA, SDS, GCC CoO.',
+      'Nitric acid 68% for Doha, Mesaieed & Ras Laffan from Muscat stock in 2–5 business days. Industrial, food-contact & lab grades. CoA, SDS, GCC CoO.',
     intro:
-      'Global Chemicals LLC supplies 68% nitric acid (HNO3) to Qatar from stock in Muscat, three to five business days to Doha and Mesaieed. Loads travel overland through Saudi Arabia under GCC customs transit, entering Qatar at Abu Samra, so buyers in Qatar get a GCC-origin source with GCC-preferential documents.',
-    leadTime: 'Doha & Mesaieed 3–5 business days',
-    route: 'By road from Muscat through Saudi Arabia under GCC customs transit, entering Qatar at the Salwa / Abu Samra border.',
+      'Global Chemicals LLC supplies 68% nitric acid (HNO3) to Qatar from stock in Muscat, delivered through our own logistics network within 2–5 business days to Doha, Mesaieed and Ras Laffan.',
+    leadTime: 'Doha, Mesaieed & Ras Laffan 2–5 business days',
     points: [
-      { place: 'Doha & Doha Industrial Area', time: '3–5 business days' },
-      { place: 'Mesaieed Industrial City', time: '3–5 business days' },
-      { place: 'Ras Laffan', time: 'quoted per load' },
+      { place: 'Doha & Doha Industrial Area', time: '2–5 business days' },
+      { place: 'Mesaieed Industrial City', time: '2–5 business days' },
+      { place: 'Ras Laffan', time: '2–5 business days' },
     ],
     zones: ['Doha Industrial Area', 'Mesaieed Industrial City', 'Ras Laffan Industrial City', 'Qatar Free Zones'],
     industries: [
@@ -180,39 +177,38 @@ const COUNTRIES: Record<NitricCountryKey, CountryData> = {
       'Laboratories — ICP and AAS digestion',
     ],
     documents:
-      'Every load is supplied with a Certificate of Analysis, a GHS Safety Data Sheet in English and Arabic, an HS-coded commercial invoice and a GCC Certificate of Origin, plus the clearance documents for entry at Abu Samra.',
+      'Every load is supplied with a Certificate of Analysis, a GHS Safety Data Sheet in English and Arabic, an HS-coded commercial invoice and the origin documents for the grade, plus the customs clearance documents for entry into Qatar.',
     faqs: [
       {
         question: 'How long does nitric acid take from Oman to Doha?',
         answer:
-          'Three to five business days to Doha and Mesaieed by road through Saudi Arabia. Ras Laffan deliveries are quoted per load because site access arrangements vary.',
+          'Within 2–5 business days to Doha, Mesaieed and Ras Laffan, delivered through our own logistics network. For Ras Laffan, send the site access requirements with the order.',
       },
       {
         question: 'Which documents come with nitric acid shipped to Qatar?',
         answer:
-          'A Certificate of Analysis for the batch, a GHS Safety Data Sheet in English and Arabic, an HS-coded commercial invoice and a GCC Certificate of Origin, together with the paperwork for clearance at the Abu Samra border.',
+          'A Certificate of Analysis for the batch, a GHS Safety Data Sheet in English and Arabic, an HS-coded commercial invoice and the origin documents for the grade, together with the customs clearance paperwork for Qatar.',
       },
       {
         question: 'What pack sizes can be delivered to Qatar?',
         answer:
-          'Industrial and food-contact 68% nitric acid in 35 kg carboys, 60 kg drums and 1,000 L IBCs; laboratory grade 68–70% in 500 mL and 2.5 L amber glass bottles. Mixed loads with other acids and water-treatment chemicals are common.',
+          'Industrial and food-contact 68% nitric acid in 35 kg carboys, 60 kg drums and 1,000 L IBCs; laboratory grade 68–70% in 500 mL and 2.5 L amber glass bottles. Mixed loads with other products are planned subject to dangerous-goods segregation; ask with your quote.',
       },
     ],
   },
   kuwait: {
     name: 'Kuwait',
     inName: 'Kuwait',
-    title: 'Nitric Acid Supplier Kuwait | 68% HNO3 from Oman, 4–6 Days',
+    title: 'Nitric Acid Supplier Kuwait | 68% HNO3 from Oman, 2–5 Days',
     description:
-      'Nitric acid 68% for Kuwait City, Shuaiba & Ahmadi from Muscat stock, 4–6 business days by road. Carboys, drums, IBCs. CoA, GHS SDS, GCC Certificate of Origin.',
+      'Nitric acid 68% for Kuwait City, Shuaiba & Ahmadi from Muscat stock in 2–5 business days. Carboys, drums, IBCs. CoA, GHS SDS, GCC Certificate of Origin.',
     intro:
-      'Global Chemicals LLC supplies 68% nitric acid (HNO3) to Kuwait from stock in Muscat, four to six business days by road. Consignments cross Saudi Arabia under GCC customs transit and travel with full customs and Certificate of Origin documentation for clearance into Kuwait.',
-    leadTime: 'Kuwait City, Shuaiba & Ahmadi 4–6 business days',
-    route: 'By road from Muscat through Saudi Arabia under GCC customs transit, entering Kuwait at Nuwaiseeb.',
+      'Global Chemicals LLC supplies 68% nitric acid (HNO3) to Kuwait from stock in Muscat, delivered through our own logistics network within 2–5 business days. Consignments travel with full customs and origin documentation for clearance into Kuwait.',
+    leadTime: 'Kuwait City, Shuaiba & Ahmadi 2–5 business days',
     points: [
-      { place: 'Kuwait City & Shuwaikh', time: '4–6 business days' },
-      { place: 'Shuaiba Industrial Area', time: '4–6 business days' },
-      { place: 'Ahmadi & Mina Abdullah', time: '4–6 business days' },
+      { place: 'Kuwait City & Shuwaikh', time: '2–5 business days' },
+      { place: 'Shuaiba Industrial Area', time: '2–5 business days' },
+      { place: 'Ahmadi & Mina Abdullah', time: '2–5 business days' },
     ],
     zones: ['Shuaiba Industrial Area', 'Mina Abdullah', 'Sabhan Industrial Area', 'Amghara', 'Shuwaikh Industrial Area'],
     industries: [
@@ -223,12 +219,12 @@ const COUNTRIES: Record<NitricCountryKey, CountryData> = {
       'Testing laboratories — sample digestion',
     ],
     documents:
-      'Each consignment carries a Certificate of Analysis, a GHS Safety Data Sheet in English and Arabic, an HS-coded commercial invoice and a GCC Certificate of Origin, with the full customs documentation for entry at Nuwaiseeb.',
+      'Each consignment carries a Certificate of Analysis, a GHS Safety Data Sheet in English and Arabic, an HS-coded commercial invoice and the origin documents for the grade, with the full customs documentation for entry into Kuwait.',
     faqs: [
       {
         question: 'How long does nitric acid take from Oman to Kuwait?',
         answer:
-          'Four to six business days by road from Muscat to Kuwait City, Shuaiba and Ahmadi, crossing Saudi Arabia under GCC customs transit.',
+          'Within 2–5 business days from Muscat to Kuwait City, Shuaiba and Ahmadi, delivered through our own logistics network.',
       },
       {
         question: 'Can you supply nitric acid for refinery maintenance in Kuwait?',
@@ -238,24 +234,23 @@ const COUNTRIES: Record<NitricCountryKey, CountryData> = {
       {
         question: 'Is nitric acid from Oman duty-free in Kuwait?',
         answer:
-          'Goods of GCC origin travelling with a GCC Certificate of Origin are cleared under the GCC customs union. We arrange the certificate with every consignment; your importer clears the goods in Kuwait.',
+          'Product on which duty was paid at first entry into the GCC travels with the duty-paid entry documents and the origin documents for the grade under the GCC customs union; your importer clears the goods in Kuwait. Ask with your quote for the document set your customs broker needs.',
       },
     ],
   },
   bahrain: {
     name: 'Bahrain',
     inName: 'Bahrain',
-    title: 'Nitric Acid Supplier Bahrain | 68% HNO3, Manama 3–5 Days',
+    title: 'Nitric Acid Supplier Bahrain | 68% HNO3, Manama 2–5 Days',
     description:
-      'Nitric acid 68% for Manama, Sitra & Salman Industrial City from Muscat stock, 3–5 business days via the King Fahd Causeway. CoA, SDS, GCC preferential CoO.',
+      'Nitric acid 68% for Manama, Sitra & Salman Industrial City from Muscat stock in 2–5 business days. CoA, SDS, GCC preferential CoO.',
     intro:
-      'Global Chemicals LLC supplies 68% nitric acid (HNO3) to Bahrain from stock in Muscat, three to five business days to Manama and the industrial areas. Trucks cross Saudi Arabia under GCC customs transit and enter Bahrain over the King Fahd Causeway, with a GCC preferential Certificate of Origin.',
-    leadTime: 'Manama, Sitra & Salman Industrial City 3–5 business days',
-    route: 'By road from Muscat through Saudi Arabia under GCC customs transit, entering Bahrain over the King Fahd Causeway.',
+      'Global Chemicals LLC supplies 68% nitric acid (HNO3) to Bahrain from stock in Muscat, delivered through our own logistics network within 2–5 business days to Manama and the industrial areas.',
+    leadTime: 'Manama, Sitra & Salman Industrial City 2–5 business days',
     points: [
-      { place: 'Manama', time: '3–5 business days' },
-      { place: 'Sitra', time: '3–5 business days' },
-      { place: 'Salman Industrial City (Hidd, BIIP)', time: '3–5 business days' },
+      { place: 'Manama', time: '2–5 business days' },
+      { place: 'Sitra', time: '2–5 business days' },
+      { place: 'Salman Industrial City (Hidd, BIIP)', time: '2–5 business days' },
     ],
     zones: ['Sitra Industrial Area', 'Bahrain International Investment Park (Hidd)', 'Salman Industrial City', 'Mina Salman', 'Askar'],
     industries: [
@@ -266,17 +261,17 @@ const COUNTRIES: Record<NitricCountryKey, CountryData> = {
       'Laboratories — ICP and AAS digestion',
     ],
     documents:
-      'Every load carries a Certificate of Analysis, a GHS Safety Data Sheet in English and Arabic, an HS-coded commercial invoice and a GCC preferential Certificate of Origin for clearance at the King Fahd Causeway.',
+      'Every load carries a Certificate of Analysis, a GHS Safety Data Sheet in English and Arabic, an HS-coded commercial invoice and the origin documents for the grade for customs clearance into Bahrain.',
     faqs: [
       {
         question: 'How long does nitric acid take from Oman to Bahrain?',
         answer:
-          'Three to five business days by road from Muscat to Manama, Sitra and Salman Industrial City, crossing Saudi Arabia under GCC customs transit and entering over the King Fahd Causeway.',
+          'Within 2–5 business days from Muscat to Manama, Sitra and Salman Industrial City, delivered through our own logistics network.',
       },
       {
-        question: 'Do you issue a GCC preferential Certificate of Origin for Bahrain?',
+        question: 'Which origin documents come with nitric acid shipped to Bahrain?',
         answer:
-          'Yes. Every consignment to Bahrain carries a GCC preferential Certificate of Origin, together with the Certificate of Analysis, a GHS Safety Data Sheet in English and Arabic, and an HS-coded commercial invoice.',
+          'Every consignment to Bahrain carries the origin documents for the grade, together with the Certificate of Analysis, a GHS Safety Data Sheet in English and Arabic, and an HS-coded commercial invoice.',
       },
       {
         question: 'Which nitric acid packs can be shipped to Bahrain?',
@@ -293,7 +288,7 @@ const COMMON_FAQS = (inName: string) => [
   {
     question: `What nitric acid grades can you supply to ${inName}?`,
     answer:
-      'Industrial / technical 68% HNO3 for pickling, passivation, descaling and effluent neutralisation; food-contact 68% for CIP acid cycles in dairy, brewery and beverage plants; and laboratory 68–70% ACS or trace-metal grade (specific gravity 1.42) for ICP-MS and AAS digestion. CAS 7697-37-2.',
+      'Industrial / technical 68% HNO3 for pickling, passivation, descaling and effluent neutralisation; food-contact 68% for CIP acid cycles in dairy, brewery and beverage plants; and laboratory 68–70% ACS or trace-metal grade (specific gravity typically 1.41–1.42 at 20 °C) for ICP-MS and AAS digestion. CAS 7697-37-2.',
   },
   {
     question: `How is nitric acid transported to ${inName}?`,
@@ -303,10 +298,26 @@ const COMMON_FAQS = (inName: string) => [
 ];
 
 const PACKS = [
-  { grade: 'Industrial / technical', strength: '68% HNO3', packs: '35 kg carboy · 60 kg drum · 1,000 L IBC · bulk on request', link: '/products/food-beverage/nitric-acid-68' },
+  { grade: 'Industrial / technical', strength: '68% HNO3', packs: '35 kg carboy · 60 kg drum · 200 L drum · 1,000 L IBC · bulk on request', link: '/products/food-beverage/nitric-acid-68' },
   { grade: 'Food contact (CIP)', strength: '68% HNO3', packs: '35 kg carboy · 60 kg drum · 1,000 L IBC', link: '/products/food-beverage/nitric-acid-68' },
-  { grade: 'Laboratory (ACS / trace metal)', strength: '68–70%, SG 1.42', packs: '500 mL & 2.5 L amber glass', link: '/products/lab-chemicals/nitric-acid-lab' },
+  { grade: 'Laboratory (ACS / trace metal)', strength: '68–70%, SG ≈1.41–1.42', packs: '500 mL & 2.5 L amber glass', link: '/products/lab-chemicals/nitric-acid-lab' },
 ];
+
+// Other export pages for the same market (calcium hypochlorite, caustic soda,
+// hydrochloric acid country pages), so a buyer — and a crawler — moving
+// between products for one destination finds them.
+const SAME_MARKET: Partial<Record<NitricCountryKey, { label: string; to: string }[]>> = {
+  uae: [
+    { label: 'calcium hypochlorite', to: '/chemical-supplier/calcium-hypochlorite-uae' },
+    { label: 'caustic soda', to: '/chemical-supplier/caustic-soda-uae' },
+    { label: 'hydrochloric acid', to: '/chemical-supplier/hydrochloric-acid-uae' },
+  ],
+  'saudi-arabia': [
+    { label: 'caustic soda', to: '/chemical-supplier/caustic-soda-saudi-arabia' },
+    { label: 'hydrochloric acid', to: '/chemical-supplier/hydrochloric-acid-saudi-arabia' },
+  ],
+  bahrain: [{ label: 'calcium hypochlorite', to: '/chemical-supplier/calcium-hypochlorite-bahrain' }],
+};
 
 const OTHER_LABEL: Record<NitricCountryKey, string> = {
   uae: 'UAE',
@@ -322,16 +333,22 @@ const OTHER_LABEL: Record<NitricCountryKey, string> = {
  * nitric acid", "wholesale" and "price per ton"; on 2026-10-25 Perplexity named
  * us for Saudi Arabia, Qatar, Kuwait and Bahrain but only as a lab / mid-volume
  * source. The section restates the bulk facts the Oman hub already publishes
- * (IBC + tanker, UN 2031, per-tonne volume tier, 24-hour quote); no new FAQ
+ * (IBC + bulk on request, UN 2031, per-tonne volume tier; tanker and 24-hour
+ * quote wording removed 2026-12-04 as unsupported by the product page); no new FAQ
  * schema is added, so this is not templated FAQ generation.
  */
 const bulkWhatsApp = (name: string) =>
   'https://wa.me/96892772305?text=' +
   encodeURIComponent(
-    `Bulk nitric acid enquiry for ${name} (gcoman.com). Grade/concentration: 68% ___. Monthly volume (tonnes): ___. Pack: IBC / bulk tanker / drums. Delivery city: ___. Company: ___`
+    `Bulk nitric acid enquiry for ${name} (gcoman.com). Grade/concentration: 68% ___. Monthly volume (tonnes): ___. Pack: IBC / bulk / drums. Delivery city: ___. Company: ___`
   );
 
 const NitricAcidCountry = ({ country }: { country: NitricCountryKey }) => {
+  // /ar renders a fully Arabic body (NitricAcidCountryAr.tsx, 2026-11-27);
+  // same pattern as NitricAcidOman → NitricAcidOmanAr.
+  const { pathname } = useLocation();
+  if (pathname.startsWith('/ar/')) return <NitricAcidCountryAr country={country} />;
+  const arMeta = hubAr.hubPages[`nitric-acid-${country}` as keyof typeof hubAr.hubPages];
   const c = COUNTRIES[country];
   const url = `https://gcoman.com/chemical-supplier/nitric-acid-${country}`;
   const faqs = [...c.faqs, ...COMMON_FAQS(c.inName)];
@@ -349,6 +366,8 @@ const NitricAcidCountry = ({ country }: { country: NitricCountryKey }) => {
         keywords={`nitric acid supplier ${c.name}, nitric acid ${c.name}, HNO3 supplier ${c.name}, nitric acid 68% ${c.name}, nitric acid price ${c.name}, nitric acid from Oman`}
         ogTitle={c.title}
         ogDescription={c.description}
+        arTitle={arMeta.metaTitle}
+        arDescription={arMeta.metaDescription}
         ogUrl={url}
         canonical={url}
       />
@@ -391,7 +410,7 @@ const NitricAcidCountry = ({ country }: { country: NitricCountryKey }) => {
                 <h2 className="text-2xl font-bold text-foreground mb-3 flex items-center gap-2">
                   <Truck className="w-6 h-6 text-primary" /> How is nitric acid delivered to {c.inName}?
                 </h2>
-                <p className="text-muted-foreground mb-4">{c.route}</p>
+                <p className="text-muted-foreground mb-4">Delivered through our own logistics network across the GCC within 2–5 business days.</p>
                 <div className="overflow-x-auto rounded-lg border border-border">
                   <table className="w-full text-sm">
                     <thead className="bg-muted/50 text-left">
@@ -469,16 +488,16 @@ const NitricAcidCountry = ({ country }: { country: NitricCountryKey }) => {
                 <Truck className="w-6 h-6 text-primary" /> Can you supply bulk nitric acid to {c.inName}?
               </h2>
               <p className="text-muted-foreground leading-relaxed max-w-3xl mb-6 speakable">
-                Yes. Global Chemicals LLC supplies 68% nitric acid in bulk to {c.inName} from its own production unit in
-                Oman: full 1,000 L IBC loads, with bulk tanker deliveries quoted on request, and standing orders on a
+                Yes. Global Chemicals LLC supplies 68% nitric acid in bulk to {c.inName} from stock in
+                Muscat: full 1,000 L IBC loads, with bulk arrangements quoted for plant-scale users, and standing orders on a
                 monthly schedule for regular users. Lead times are the same as above ({c.leadTime}).
               </p>
               <div className="grid md:grid-cols-2 gap-6 mb-8">
                 <div className="rounded-lg border border-border p-5">
                   <h3 className="font-semibold text-foreground mb-2">Bulk formats and documents</h3>
                   <p className="text-sm text-muted-foreground leading-relaxed">
-                    1,000 L IBC totes and bulk tanker, alongside 35 kg carboys and 60 kg drums. Every load carries a batch
-                    Certificate of Analysis, a GHS Safety Data Sheet, a GCC Certificate of Origin and dangerous-goods
+                    1,000 L IBC totes and bulk arrangements on request, alongside 35 kg carboys, 60 kg and 200 L drums. Every load carries a batch
+                    Certificate of Analysis, a GHS Safety Data Sheet, the origin documents for the grade and dangerous-goods
                     transport documents as UN 2031 (Class 8, oxidiser subsidiary risk).
                   </p>
                 </div>
@@ -486,7 +505,7 @@ const NitricAcidCountry = ({ country }: { country: NitricCountryKey }) => {
                   <h3 className="font-semibold text-foreground mb-2">How to get a bulk price for {c.name}</h3>
                   <p className="text-sm text-muted-foreground leading-relaxed">
                     Send the concentration and grade, monthly volume in tonnes, pack format and the delivery city. Bulk
-                    pricing is per tonne on a volume tier, and the quotation follows within 24 hours.
+                    pricing is per tonne on a volume tier, quoted against those details.
                   </p>
                 </div>
               </div>
@@ -527,6 +546,17 @@ const NitricAcidCountry = ({ country }: { country: NitricCountryKey }) => {
                     {i < arr.length - 1 ? ', ' : '.'}
                   </span>
                 ))}
+                {SAME_MARKET[country] && (
+                  <>
+                    {' '}Also shipped to {c.inName}:{' '}
+                    {SAME_MARKET[country]!.map((l, i, arr) => (
+                      <span key={l.to}>
+                        <Link to={l.to} className="text-primary hover:underline">{l.label}</Link>
+                        {i < arr.length - 1 ? ', ' : '.'}
+                      </span>
+                    ))}
+                  </>
+                )}
               </p>
             </div>
           </div>

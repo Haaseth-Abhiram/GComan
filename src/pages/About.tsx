@@ -25,7 +25,7 @@ const aboutFAQs = [
   },
   {
     question: "Is Global Chemicals LLC ISO 9001:2015 certified?",
-    answer: "Yes, Global Chemicals LLC holds ISO 9001:2015 certification for quality management, JSRS (Joint Supplier Registration System) registration qualifying us to supply PDO, OQ, and major Oman oil & gas operators, and ICV (In-Country Value) compliance. We provide full documentation including Safety Data Sheets (SDS), Certificates of Analysis (CoA), and Certificates of Origin."
+    answer: "Yes, Global Chemicals LLC holds ISO 9001:2015 certification for quality management, JSRS (Joint Supplier Registration System) registration qualifying us to supply PDO, OQ, and major Oman oil & gas operators, and ICV (In-Country Value) compliance. We provide full documentation including Safety Data Sheets (SDS), Certificates of Analysis (CoA), and origin documents for the grade."
   },
   {
     question: "What industries does Global Chemicals LLC serve in Oman and the Middle East?",
@@ -33,7 +33,7 @@ const aboutFAQs = [
   },
   {
     question: "Does Global Chemicals LLC export chemicals to UAE, Saudi Arabia, Qatar and Kuwait?",
-    answer: "Yes. Global Chemicals LLC exports chemicals to all GCC countries: UAE (Dubai, Abu Dhabi, Sharjah, RAK, Fujairah), Saudi Arabia (Riyadh, Jeddah, Dammam), Qatar (Doha), Kuwait (Kuwait City), and Bahrain (Manama). Standard GCC delivery lead times are 3-7 business days. Contact sales@gcoman.com for export pricing and documentation."
+    answer: "Yes. Global Chemicals LLC exports chemicals to all GCC countries: UAE (Dubai, Abu Dhabi, Sharjah, RAK, Fujairah), Saudi Arabia (Riyadh, Jeddah, Dammam), Qatar (Doha), Kuwait (Kuwait City), and Bahrain (Manama). GCC deliveries arrive within 2–5 business days through our own logistics network. Contact sales@gcoman.com for export pricing and documentation."
   },
   {
     question: "How many products does Global Chemicals LLC offer?",

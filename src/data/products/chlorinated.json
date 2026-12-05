@@ -2,7 +2,7 @@
   {
     "id": "trichloroethylene",
     "title": "Trichloroethylene (TCE)",
-    "description": "High-purity trichloroethylene for metal degreasing and industrial cleaning.",
+    "description": "Stabilised trichloroethylene 99.5% for enclosed vapour degreasing, with its Carc. 1B classification and EU and US restrictions explained.",
     "category": "chlorinated",
     "image": "https://gcoman.com/images/products/chemical-drums.webp",
     "iconName": "Flame",
@@ -22,41 +22,61 @@
         "TCE industrial Sohar",
         "trichloroethylene supplier Muscat"
       ],
-      "longDescription": "Trichloroethylene (TCE, trichloroethene, C2HCl3, CAS 79-01-6) is a non-flammable chlorinated solvent supplied by Global Chemicals LLC at 99.5% minimum purity, stabilised, with a boiling point of 87 °C and specific gravity 1.46, in 200 L drums and 1,000 L IBCs from stock in Muscat, to registered industrial accounts with the occupational-health controls described below.\n\nTCE is the classic vapour-degreasing solvent. In a vapour degreaser the solvent boils at 87 °C, the parts hang in the vapour zone, the pure solvent condenses on the cold metal and runs off carrying mineral oil, cutting fluid, drawing lubricant and machining residue with it, and the parts leave dry and clean enough for plating, bonding, painting or inspection. Its high density and low surface tension reach blind holes and tube bundles, which is why precision engineering, aerospace maintenance, electronics and heat-exchanger shops in Oman specify it; it also serves for cold cleaning of heavy grease and tar. The stabiliser package matters: it neutralises the acid that forms when hot TCE meets aluminium, light and moisture, so the solvent stays usable and the machine stays free of corrosion. Test acid acceptance regularly and never let water into the sump.\n\nHealth and regulation: TCE is classified by IARC as carcinogenic to humans (Group 1) and carries strict occupational exposure limits. Modern practice confines it to closed or enclosed degreasing machines with refrigerated freeboards and solvent recovery, local exhaust ventilation, and monitoring of operator exposure; open tanks and brush cleaning are not acceptable uses. Users in Oman must comply with the Environment Authority's requirements for storage, emissions and waste solvent, which goes to a licensed recycler, never to drain. We supply the safety data sheet, a COSHH-style assessment and handling guidance with every order, and we will discuss perchloroethylene or modified-alcohol alternatives where the process allows.\n\nStorage: keep drums sealed, cool, dry and out of sunlight, away from strong alkalis and reactive metals; use steel or stainless equipment, never aluminium for storage, and wear laminate or PVA gloves, goggles and respiratory protection for open handling. Every lot carries a certificate of analysis giving purity, stabiliser content, acidity and water.\n\nDelivery is same day within Muscat, next day to Sohar, two to three days to Salalah and Duqm, and by road across the GCC. Request a quote with the quantity, pack type and the degreasing equipment it will feed.",
+      "longDescription": "Trichloroethylene (TCE, trichloroethene, C2HCl3, CAS 79-01-6, molar mass 131.39 g/mol) is a chlorinated solvent supplied at 99.5% minimum purity with a stabiliser package, boiling point 87 °C and specific gravity 1.46, in 200 L drums and 1,000 L IBCs. It is a powerful degreaser and a Category 1B carcinogen.\n\nHow it is used. TCE is the classic vapour-degreasing solvent. In a degreaser the solvent boils at 87 °C, parts hang in the vapour zone, pure solvent condenses on the cooler metal and runs off carrying mineral oil, cutting fluid, drawing lubricant and machining residue, leaving the parts dry and ready for plating, painting or inspection. Its low surface tension reaches blind holes and tube bundles. Stabilisers neutralise the hydrochloric acid that forms when hot TCE meets aluminium, light, heat and moisture; test acid acceptance regularly and keep water out of the sump.\n\nHealth classification. TCE is classified Carc. 1B H350 (may cause cancer), Muta. 2 H341, Skin Irrit. 2 H315, Eye Irrit. 2 H319, STOT SE 3 H336 and Aquatic Chronic 3 H412. IARC classes it as carcinogenic to humans (Group 1), mainly for kidney cancer. The EU binding occupational exposure limit is 10 ppm (54.7 mg/m³) over 8 hours and 30 ppm short-term. Use it only in closed or enclosed machines with refrigerated freeboards, solvent recovery and local exhaust ventilation, with exposure monitoring; open tanks, wiping and brush cleaning are not acceptable.\n\nRegulatory status. In the EU, TCE is listed in REACH Annex XIV, and since April 2016 it may be used only under an authorisation. In the US, the EPA issued a final rule under TSCA in December 2024 to ban the manufacture, processing and use of TCE, ending most uses within about a year as issued, with longer, time-limited phase-outs under strict workplace controls for some uses; parts of it have since been postponed, it is under legal challenge and the EPA has said it intends to reconsider it, so check the current position. Many buyers therefore move to alternatives: modified-alcohol or hydrocarbon solvents in closed vacuum machines, aqueous cleaning, or perchloroethylene, which carries its own carcinogen classification (Carc. 2) and its own EU and US restrictions. In the GCC, follow your national environment and occupational-health authorities' rules on storage, emissions and waste solvent, which goes to a licensed recycler, never to drain.\n\nStorage and transport. Keep drums sealed, cool, dry and shaded, away from strong alkalis (which can form spontaneously flammable dichloroacetylene) and reactive metals such as aluminium powder and magnesium. It has no flash point by standard methods, but in flames or on hot surfaces it decomposes to hydrogen chloride and phosgene, so no welding near open solvent. It ships as UN 1710, Class 6.1, packing group III. Every lot comes with a certificate of analysis and a safety data sheet. We deliver across the GCC in 2–5 business days through our own logistics network.",
       "applications": [
-        "Vapor degreasing of metal parts",
-        "Precision cleaning of machinery",
-        "Electronics and aerospace component cleaning",
-        "Metal fabrication degreasing",
-        "Automotive parts cleaning",
-        "Removal of cutting oils and greases",
-        "Heat exchanger tube cleaning",
-        "Specialized industrial cleaning"
+        "Vapour degreasing of metal parts in enclosed machines",
+        "Removing cutting oils, drawing lubricants and machining residue",
+        "Precision cleaning before plating, bonding, painting or inspection",
+        "Degreasing aerospace and electronics components where permitted",
+        "Cleaning heat-exchanger tube bundles in closed systems",
+        "Cold cleaning of heavy grease and tar in enclosed equipment with local exhaust ventilation",
+        "Top-up solvent for existing TCE degreasers during transition to alternatives",
+        "Industrial solvent uses under authorisation or local approval"
       ],
       "technicalSpecs": [
-        "Purity: 99.5% minimum (stabilized)",
-        "Appearance: Clear, colorless liquid",
-        "Boiling point: 87°C",
-        "Specific gravity: 1.46",
-        "Non-flammable",
-        "Contains stabilizers to prevent decomposition",
-        "Excellent solvency for oils and greases",
-        "Available in 200L drums, IBCs"
+        "Purity: 99.5% minimum, stabilised",
+        "Formula: C2HCl3; molar mass 131.39 g/mol",
+        "Appearance: clear, colourless liquid with a sweet, chloroform-like odour",
+        "Boiling point: 87 °C (typical)",
+        "Specific gravity: 1.46 at 20 °C (typical)",
+        "Vapour density: about 4.5 (air = 1) (typical)",
+        "Flash point: none by standard methods; decomposes in flames to HCl and phosgene",
+        "Stabiliser: present; content, acidity and water on the certificate of analysis",
+        "Packaging: 200 L drums, 1,000 L IBCs",
+        "Hazard: Carc. 1B H350; Muta. 2 H341; Skin Irrit. 2 H315; Eye Irrit. 2 H319; STOT SE 3 H336; Aquatic Chronic 3 H412",
+        "Regulatory: REACH Annex XIV (EU authorisation required since 2016); US EPA TSCA rule of December 2024 to ban most uses, partly postponed and under challenge and reconsideration",
+        "Transport: UN 1710, Class 6.1, PG III"
       ],
       "faqs": [
         {
-          "question": "What is trichloroethylene used for in Oman's industrial sector?",
-          "answer": "Trichloroethylene (TCE, trichloroethene, CAS 79-01-6) is a chlorinated solvent primarily used as a metal degreasing agent in Oman's engineering, aerospace, and manufacturing sector. Its high solvency for oils, greases, and waxes, combined with its low boiling point (87°C) and non-flammability, made it the standard vapour degreasing solvent for precision metal parts cleaning in defence, aerospace, and electronic manufacturing. In vapour degreasing equipment (open-top and closed-top degreasing tanks), TCE is heated to boiling, and the rising solvent vapour condenses on cool metal parts, dissolving contamination and draining back as clean solvent. However, TCE is now subject to significant regulatory restriction: the European Union has phased it out under REACH (Annex XIV authorisation required), and the US EPA classifies it as carcinogenic to humans by all routes of exposure and has moved to ban most uses under TSCA. In Oman, TCE use should comply with GHS hazard communication, exposure limits (EU binding OEL 10 ppm 8-hour TWA, 30 ppm STEL), and biological monitoring protocols. Alternatives, depending on the process, include modified alcohols, hydrofluoroether or HFO-based solvents and, under its own controls, perchloroethylene. Global Chemicals LLC supplies TCE with full regulatory documentation."
+          "question": "Is trichloroethylene banned?",
+          "answer": "Not everywhere, but it is heavily restricted. In the EU it is on REACH Annex XIV: since 21 April 2016 it may be placed on the market and used only under an authorisation for a specific use. In the US, the EPA issued a final rule under TSCA in December 2024 to ban its manufacture, processing and use, ending most uses within about a year as issued, with longer, time-limited phase-outs with workplace controls for some uses; parts of the rule have since been postponed, it is under legal challenge and the EPA has said it intends to reconsider it, so check the current status. In the GCC, check the requirements of your national environment and occupational-health authorities, and whether your customers or parent company prohibit it."
+        },
+        {
+          "question": "What is the exposure limit in mg/m³?",
+          "answer": "The EU binding limit is 10 ppm over 8 hours and 30 ppm short-term. To convert, mg/m³ = ppm × molar mass ÷ molar volume. At 20 °C and 101.3 kPa the molar volume is 24.04 L, so 10 ppm × 131.39 ÷ 24.04 = 54.7 mg/m³ and 30 ppm = 164 mg/m³. At 25 °C (24.45 L) the 8-hour figure is 53.7 mg/m³. National limits differ, so use the one that applies at your site."
+        },
+        {
+          "question": "How much does a drum or IBC of TCE weigh?",
+          "answer": "At a specific gravity of 1.46, 200 L weighs 200 × 1.46 = 292 kg and a 1,000 L IBC about 1,460 kg, nearly half as heavy again as the same volume of water. Check that drum handling equipment, racking and the IBC rating are suitable for that density, and confirm the net fill weight on the delivery documents."
+        },
+        {
+          "question": "Why must TCE be stabilised, and how is the stabiliser checked?",
+          "answer": "Hot TCE in contact with aluminium, light, heat, moisture or oxygen slowly breaks down to hydrochloric acid, which corrodes the degreaser and parts and accelerates further breakdown. Stabilisers neutralise that acid and inhibit the reaction with metals. As the solvent is used, recycled and contaminated, the stabiliser is consumed, so test acid acceptance regularly by titration (for example to ASTM D2942) and top up or replace the solvent as the result falls; keep water out of the sump."
+        },
+        {
+          "question": "What alternatives to trichloroethylene should we consider?",
+          "answer": "It depends on the soil, the parts and the machine. Modified-alcohol and hydrocarbon solvents in closed vacuum degreasers clean most oils without a carcinogen classification but need a different machine. Aqueous alkaline cleaning suits many steel parts with good drying. Perchloroethylene can run in some existing vapour degreasers but carries its own Carc. 2 classification and EU and US restrictions, so it is not a long-term escape route. Send us the soil, parts and current equipment and we will quote suitable options alongside TCE."
         }
       ],
       "wikiUrl": "https://en.wikipedia.org/wiki/Trichloroethylene",
-      "seoDescription": "Trichloroethylene 99.5% stabilised (CAS 79-01-6) ex-stock Muscat, Oman. Vapour degreasing & precision metal cleaning. Drums — request a quote."
+      "seoDescription": "Stabilised trichloroethylene 99.5% (CAS 79-01-6) for enclosed vapour degreasing in Oman and the GCC. Carc. 1B; EU and US limits explained."
     }
   },
   {
     "id": "perchloroethylene",
     "title": "Perchloroethylene (PCE)",
-    "description": "Industrial perchloroethylene for dry cleaning and metal degreasing.",
+    "description": "Stabilised perchloroethylene (PCE, perc), 99.9% minimum, for closed-circuit dry cleaning and vapour degreasing. Carc. 2 H351; UN 1897, Class 6.1, PG III.",
     "category": "chlorinated",
     "image": "https://gcoman.com/images/products/chemical-drums.webp",
     "iconName": "Flame",
@@ -76,44 +96,59 @@
         "tetrachloroethylene Sohar",
         "perc Muscat"
       ],
-      "longDescription": "Perchloroethylene (tetrachloroethylene, PCE, perc, C2Cl4, CAS 127-18-4) is a clear, colourless, non-flammable chlorinated solvent supplied by Global Chemicals LLC at 99.9% minimum purity, stabilised against attack on aluminium and iron, with a boiling point of 121 °C and specific gravity 1.62, in 200 L drums and 1,000 L IBCs from stock in Muscat and Rusayl Industrial Area, to dry-cleaning and industrial accounts with the controls described below.\n\nDry cleaning. Perc is the standard dry-cleaning solvent because it dissolves oils, grease and most stains without water, so fabrics do not shrink, felt or lose colour, and it is non-flammable, which older petroleum solvents are not. Modern closed-circuit machines wash, extract, dry and recover the solvent by condensation and distillation, so a well-run plant loses little perc per load and the still residue is the only waste. Spot removal and pre-spotting use it neat. In metal finishing, perc is the vapour-degreasing solvent for heavy waxes, buffing compounds and oils that trichloroethylene's lower boiling point will not shift, and for cold cleaning of automotive and engineering parts; it is also an intermediate for fluorocarbon refrigerants.\n\nHealth and regulation: perchloroethylene is classified by IARC as probably carcinogenic (Group 2A) and carries occupational exposure limits. It belongs in closed machines and enclosed degreasers with solvent recovery and local exhaust ventilation, never in open tanks or for hand wiping; operators should be monitored, and spent solvent, still residue and filters go to a licensed waste contractor in line with the Environment Authority's requirements. We supply the safety data sheet, a COSHH-style assessment and handling guidance with every order, and we can discuss hydrocarbon or modified-alcohol alternatives for new installations.\n\nStorage and handling: keep drums sealed, cool and shaded, away from strong alkalis, reactive metals and open flames or hot surfaces, which decompose it to acid gases; use steel or stainless equipment and PVA or laminate gloves, goggles and respiratory protection for open handling; test acid acceptance in machines regularly so the stabiliser package is not exhausted. Every lot carries a certificate of analysis giving purity, acidity, water and stabiliser content.\n\nDelivery is same day within Muscat, next day to Sohar, two to three days to Salalah and Duqm, and by road across the GCC with a certificate of origin. Request a quote with the quantity, pack type and the machine it will feed.",
+      "longDescription": "Perchloroethylene (tetrachloroethylene, PCE, perc, C2Cl4, CAS 127-18-4, molar mass 165.83 g/mol) is a clear, colourless, non-flammable chlorinated solvent with an ether-like odour, supplied by Global Chemicals LLC at 99.9% minimum purity, stabilised against attack on aluminium and iron, in 200 L drums and IBCs, to dry-cleaning and industrial accounts.\n\nProperties. PCE boils at 121 °C, freezes at about −22 °C, has a density of about 1.62 g/mL at 20 °C (typical) and no flash point by standard methods. Its vapour is about 5.7 times heavier than air and collects in pits, sumps and low areas. It dissolves oils, greases, waxes and many resins but hardly mixes with water (about 0.15 g/L), so it forms the lower layer in a water separator.\n\nDry cleaning. Perc is the standard dry-cleaning solvent because it removes oils, grease and most stains without water, so wool and delicate fabrics do not shrink, felt or bleed, and it does not burn. Closed-circuit machines wash, extract, dry and recover the solvent by refrigerated condensation, carbon adsorption and distillation; still residue, cartridge filters and separator water are the waste streams. Prespotting and spot removal also use it.\n\nMetal cleaning and other uses. In vapour degreasers, PCE's higher boiling point removes heavy waxes, buffing compounds and high-melting greases that lower-boiling solvents leave behind. It is also used for cold cleaning of parts in enclosed equipment, for scouring oils from textiles, as a chloriding agent in some catalytic-reformer catalyst regeneration procedures, and as a feedstock for fluorochemicals.\n\nHealth and regulation. Under EU CLP the harmonised classification is Carc. 2 H351 (suspected of causing cancer) and Aquatic Chronic 2 H411; supplier safety data sheets commonly add Skin Irrit. 2 H315, Eye Irrit. 2 H319, Skin Sens. 1 H317 and STOT SE 3 H336. IARC classes it as probably carcinogenic to humans (Group 2A). The EU indicative exposure limit is 20 ppm over 8 hours and 40 ppm short-term. Use it only in closed machines and enclosed degreasers with solvent recovery and local exhaust ventilation, never in open buckets or for hand wiping. In the US, the EPA issued a final rule under TSCA in December 2024 that bans consumer uses and phases out many industrial and commercial uses, including dry cleaning over about ten years as issued, with strict workplace controls for the rest; the EPA has since extended some compliance dates and is reconsidering the rule, so check the current position. In the GCC, follow your national environment and occupational-health authorities' rules; spent solvent, still residue and filters go to a licensed waste contractor, never to drain.\n\nStorage and transport. Keep drums sealed, cool, dry and shaded, away from strong alkalis, reactive metals such as aluminium powder, and flames or hot surfaces, which decompose it to hydrogen chloride and phosgene. Test acid acceptance in machines and degreasers regularly. It ships as UN 1897, Tetrachloroethylene, Class 6.1, PG III. A certificate of analysis and a safety data sheet come with every lot. GCC delivery in 2–5 business days through our own logistics network. Request a quote with the quantity, pack type and the machine it will feed.",
       "applications": [
-        "Professional dry cleaning operations",
-        "Textile and garment cleaning",
-        "Metal degreasing and cleaning",
-        "Automotive parts cleaning",
-        "Spot removal and stain treatment",
-        "Vapor degreasing systems",
-        "Chemical intermediate production",
-        "Industrial cleaning applications"
+        "Closed-circuit dry cleaning machines",
+        "Prespotting and spot removal",
+        "Vapour degreasing of heavy waxes, buffing compounds and greases",
+        "Cold cleaning of engineering parts in enclosed equipment",
+        "Textile scouring (removal of spinning and knitting oils)",
+        "Chloriding agent in reformer catalyst regeneration (licensor specification: ask with your quote)",
+        "Feedstock for fluorochemical manufacture",
+        "Industrial solvent for oils, waxes and resins"
       ],
       "technicalSpecs": [
-        "Purity: 99.9% minimum (stabilized)",
-        "Appearance: Clear, colorless liquid",
-        "Boiling point: 121°C",
-        "Specific gravity: 1.62",
-        "Non-flammable",
-        "Excellent degreasing properties",
-        "Contains stabilizers for aluminum, iron",
-        "Available in 200L drums, IBCs"
+        "Purity: 99.9% minimum (stabilised for aluminium and iron)",
+        "CAS number: 127-18-4; molar mass 165.83 g/mol",
+        "Appearance: clear, colourless liquid with an ether-like odour",
+        "Boiling point: 121 °C; freezing point about −22 °C",
+        "Density: about 1.62 g/mL at 20 °C (typical)",
+        "Flash point: none by standard methods (non-flammable)",
+        "Hazard: Carc. 2 H351; Aquatic Chronic 2 H411 (harmonised); SDSs commonly add Skin Irrit. 2 H315, Eye Irrit. 2 H319, Skin Sens. 1 H317, STOT SE 3 H336",
+        "Transport: UN 1897, Class 6.1, PG III",
+        "Regulatory: IARC Group 2A; US EPA TSCA rule of December 2024 phasing out many uses, some dates since extended and the rule under reconsideration",
+        "Packaging: 200 L drums and IBCs"
       ],
       "faqs": [
         {
-          "question": "What is perchloroethylene and what are its applications in Oman?",
-          "answer": "Perchloroethylene (PCE, tetrachloroethylene, PERC, CAS 127-18-4) is a chlorinated solvent with excellent stability, non-flammability, and outstanding degreasing power. In Oman, PCE has two primary applications: dry cleaning solvent — PCE is the dominant solvent in commercial dry-cleaning machines (Oman's dry cleaners, hotel laundries, and garment care operations), where it cleans fabrics without water, removing oils, greases, and stains that water-based cleaning cannot address; and metal degreasing and vapour degreasing for precision parts in engineering and electronics manufacturing. PCE has a boiling point of 121°C, is denser than water (1.62 g/mL), and does not absorb water from the air, making it ideal for closed-circuit degreasing systems. PCE is classified as a probable human carcinogen (IARC Group 2A) and is subject to stringent exposure limits (e.g. ACGIH TLV 25 ppm TWA, 100 ppm STEL; EU limit 20 ppm TWA) and emission controls. Oman dry cleaning operations should use closed-loop machines to prevent PCE evaporative emissions and must comply with waste solvent disposal requirements. Global Chemicals LLC supplies perchloroethylene with SDS and regulatory compliance documentation."
+          "question": "How much does a 200 L drum of perchloroethylene weigh?",
+          "answer": "Perc is dense: about 1.62 g/mL at 20 °C, so 200 L of liquid weighs about 324 kg. Net drum fills vary by filler, typically about 300–330 kg, and the net weight is stated on the quote and delivery note. A 1,000 L IBC filled to 1,000 L would hold about 1,620 kg, so check the rated load of your forklift, racking and floor before ordering IBCs. Because it is 1.6 times as heavy as water, size pumps and transfer lines for that density."
         },
         {
-          "question": "What grade and pack sizes of Perchloroethylene (PCE) are available in Oman?",
-          "answer": "Global Chemicals LLC supplies Perchloroethylene (PCE) in Oman — Purity: 99.9% minimum (stabilized) — available in 200L drums, IBCs, with same-day delivery in Muscat, next-day dispatch to Sohar, two to three days to Salalah, and export across the GCC. Contact us for current pricing and a Certificate of Analysis."
+          "question": "What are the boiling and flash points of perchloroethylene, and is it flammable?",
+          "answer": "It boils at 121 °C, freezes at about −22 °C and has no flash point by standard methods, so it is classed as non-flammable. That does not make it safe near heat: on flames, welding arcs or hot surfaces it decomposes to hydrogen chloride and phosgene, so no hot work near open solvent or its vapour. The vapour is about 5.7 times heavier than air and collects in pits, sumps and basements, where it can build up to harmful levels."
+        },
+        {
+          "question": "Is perchloroethylene banned?",
+          "answer": "Not in the EU, but it is controlled: the harmonised classification is Carc. 2 H351 and Aquatic Chronic 2 H411, the indicative exposure limit is 20 ppm (8 h) and 40 ppm (short-term), and solvent-emission rules cover dry-cleaning installations. In the US, the EPA issued a final rule under TSCA in December 2024 that bans consumer uses and phases out many industrial and commercial uses, including dry cleaning over about ten years as issued; the EPA has since extended some compliance dates and is reconsidering the rule, so check the current position. In the GCC, check your national environment and occupational-health authorities' requirements."
+        },
+        {
+          "question": "How do I keep perc stable in a dry-cleaning machine or degreaser?",
+          "answer": "Supplied perc carries a stabiliser package that neutralises the traces of acid formed by heat, light, water and metal fines. Test acid acceptance regularly with the method your machine or solvent supplier specifies; if it falls below their minimum, stop and restore it as they direct before the acid corrodes the machine and damages garments or parts. Keep water out of the solvent, empty the water separator, clear aluminium chips and fines from degreaser sumps, and distil the solvent as the machine maker recommends."
+        },
+        {
+          "question": "What exposure limits and PPE apply to perchloroethylene?",
+          "answer": "The EU indicative limit is 20 ppm over 8 hours and 40 ppm short-term; ACGIH lists 25 ppm (8 h) and 100 ppm short-term. Control exposure first with closed machines, solvent recovery and local exhaust ventilation. For handling, wear chemical goggles and gloves of fluoroelastomer (Viton) or multilayer laminate, as natural rubber gives little protection and thin disposable nitrile only brief splash protection; use an organic-vapour (type A) respirator only for short tasks, and supplied-air breathing apparatus in tanks, pits or any confined space."
         }
       ],
-      "wikiUrl": "https://en.wikipedia.org/wiki/Tetrachloroethylene"
+      "wikiUrl": "https://en.wikipedia.org/wiki/Tetrachloroethylene",
+      "seoDescription": "Stabilised perchloroethylene (perc) 99.9% for dry cleaning and vapour degreasing in Oman and the GCC. UN 1897, 200 L drums and IBCs, CoA and SDS."
     }
   },
   {
     "id": "methylene-chloride-industrial",
     "title": "Methylene Chloride (Industrial Grade)",
-    "description": "Industrial methylene chloride for paint stripping and industrial cleaning.",
+    "description": "Industrial methylene chloride (DCM), 99% minimum, for paint stripping, adhesives, PU foam and process solvent use by trained industrial users. Carc. 2; UN 1593.",
     "category": "chlorinated",
     "image": "https://gcoman.com/images/products/chemical-drums.webp",
     "iconName": "Flame",
@@ -132,39 +167,53 @@
         "methylene chloride Sohar",
         "DCM degreaser Muscat"
       ],
-      "longDescription": "Methylene chloride (dichloromethane, DCM, CH2Cl2, CAS 75-09-2) is a clear, colourless chlorinated solvent supplied by Global Chemicals LLC at 99% minimum purity in industrial grade, with a boiling point of 40 °C, specific gravity 1.33 and no flash point by standard test, in 200 L drums and 1,000 L IBCs from stock in Muscat, to registered industrial accounts; a higher-purity grade for laboratory and extraction use is listed separately.\n\nIt is a fast, powerful paint and coating stripper. DCM penetrates and swells polyurethane, epoxy, powder and multi-layer coatings so they lift from metal, wood and concrete in minutes without attacking the substrate, which is why maintenance painters, shipyards and aircraft maintenance shops across Oman use DCM-based strippers, usually thickened to a gel with a wax or evaporation retarder so the solvent stays on vertical surfaces long enough to work. It removes adhesives, graffiti and cured sealants, degreases and prepares metal before coating, is the solvent in contact adhesives for PVC and rubber, and serves as a process and cleaning solvent in manufacturing. The neat solvent evaporates very fast and leaves no residue, but wax-thickened strippers leave a film that must be washed off before recoating.\n\nHealth and regulation: DCM is classified by IARC as probably carcinogenic (Group 2A), it is metabolised to carbon monoxide in the body, and its heavy vapour collects in pits, tanks and enclosed rooms, where it has caused fatalities during stripping work. Many jurisdictions restrict DCM strippers to trained professional and industrial users, and that is how we supply it: with the safety data sheet, a COSHH-style assessment and exposure guidance, for use with forced ventilation or in enclosed equipment, never in confined spaces without air monitoring and supplied-air protection. Although it has no flash point, its vapour can burn in air at high concentration, so keep it away from open flames and hot surfaces, which also decompose it to acid gases.\n\nStorage and handling: keep drums sealed, cool and shaded, because the 40 °C boiling point means pressure builds in a hot container; use steel equipment, never aluminium or light-alloy containers, pumps or spray parts, which DCM can attack, and PVA or laminate gloves, which DCM does not penetrate as it does nitrile; collect spent stripper and sludge as hazardous waste for a licensed contractor. Every lot ships with a certificate of analysis giving purity, acidity, water and stabiliser content.\n\nDelivery is same day within Muscat, next day to Sohar, two to three days to Salalah and Duqm, and by road across the GCC with a certificate of origin. Request a quote with the quantity, pack type and intended use.",
+      "longDescription": "Methylene chloride (dichloromethane, DCM, CH2Cl2, CAS 75-09-2, molar mass 84.93 g/mol) is a clear, colourless, volatile chlorinated solvent supplied by Global Chemicals LLC in industrial grade at 99% minimum purity, in 200 L drums and IBCs, to registered industrial accounts. A higher-purity grade for laboratory work is listed separately.\n\nProperties. DCM boils at about 40 °C and has a density of about 1.33 g/mL at 20 °C (typical). It has no flash point by standard tests, but its vapour can burn in air at about 13–22% by volume, or in oxygen-enriched air. Its vapour pressure is high, about 47 kPa at 20 °C, so it evaporates very fast, and the vapour is about three times heavier than air. It dissolves in water to about 1.3% and mixes with most organic solvents.\n\nUses. DCM penetrates and swells cured paints, epoxies, polyurethanes and adhesives, so strippers lift them from metal, wood and concrete without attacking the substrate; strippers are usually thickened with wax or cellulose to stay on vertical surfaces, and the wax film must be washed off before recoating. It is also a solvent in contact adhesives and solvent cements for PVC, rubber and acrylic, an auxiliary blowing agent in flexible polyurethane foam, a flushing solvent for polyurethane dispensing equipment, a cleaning and degreasing solvent in enclosed equipment, and a process and extraction solvent in chemical manufacturing.\n\nHealth and regulation. Under EU CLP the harmonised classification is Carc. 2 H351 (suspected of causing cancer); supplier safety data sheets commonly add Skin Irrit. 2 H315, Eye Irrit. 2 H319 and STOT SE 3 H336, and some add STOT RE 2 H373. IARC classes it as probably carcinogenic to humans (Group 2A). The body converts it to carbon monoxide, and its heavy vapour has killed workers stripping paint in pits, tanks, bathrooms and other enclosed spaces. The EU binding exposure limit is 100 ppm over 8 hours and 200 ppm short-term. In the EU, REACH Annex XVII entry 59 bans the supply of paint strippers containing 0.1% or more DCM to the general public, allows professional use only where a member state permits it for specifically trained workers, and sets ventilation and protection conditions for industrial installations. In the US, the EPA issued a final rule under TSCA in 2024 that bans consumer uses and most industrial and commercial uses, keeping the remaining uses under a strict workplace chemical protection programme; some compliance dates, including those for laboratories, have since been extended, so check the current position. In the GCC, follow your national environment and occupational-health authorities' rules. Use DCM only with forced ventilation or in enclosed equipment, never in a confined space without air monitoring and supplied-air breathing apparatus.\n\nStorage and transport. Keep drums sealed, cool and shaded: with a 40 °C boiling point, a drum in the sun builds pressure. Avoid aluminium and light-alloy containers, pumps and spray parts, and keep it away from flames and hot surfaces, which decompose it to hydrogen chloride and phosgene. It ships as UN 1593, Dichloromethane, Class 6.1, PG III. Collect spent stripper and sludge as hazardous waste. A certificate of analysis and a safety data sheet come with every lot. GCC delivery in 2–5 business days through our own logistics network. Request a quote with the quantity, pack type and intended use.",
       "applications": [
-        "Paint and coating stripping",
-        "Epoxy and polyurethane removal",
-        "Adhesive removal from surfaces",
-        "Metal surface preparation",
-        "Contact adhesive solvent (PVC and rubber)",
-        "Graffiti removal",
-        "Industrial equipment cleaning",
-        "Degreasing operations"
+        "Industrial paint and coating stripping (enclosed or force-ventilated)",
+        "Epoxy, polyurethane and cured adhesive removal",
+        "Contact adhesives and solvent cements (PVC, rubber, acrylic)",
+        "Auxiliary blowing agent for flexible polyurethane foam",
+        "Flushing polyurethane dispensing and spray equipment",
+        "Metal cleaning and degreasing in enclosed equipment",
+        "Process and extraction solvent in chemical manufacturing",
+        "Graffiti and sealant removal by trained operators"
       ],
       "technicalSpecs": [
-        "Purity: 99% (industrial grade)",
-        "Appearance: Clear, colorless liquid",
-        "Boiling point: 40°C (low)",
-        "Flash point: None by standard test (vapour can burn at high concentration)",
-        "Specific gravity: 1.33",
-        "Fast evaporation rate",
-        "Strong solvency for coatings",
-        "Available in 200L drums, IBCs",
-        "Hazard: Toxic — UN 1593, Class 6.1; IARC Group 2A"
+        "Purity: 99% minimum (industrial grade)",
+        "CAS number: 75-09-2; molar mass 84.93 g/mol",
+        "Appearance: clear, colourless, volatile liquid",
+        "Boiling point: about 40 °C",
+        "Density: about 1.33 g/mL at 20 °C (typical)",
+        "Flash point: none by standard test; vapour flammable at about 13–22% v/v in air",
+        "Hazard: Carc. 2 H351 (harmonised); SDSs commonly add Skin Irrit. 2 H315, Eye Irrit. 2 H319, STOT SE 3 H336",
+        "Transport: UN 1593, Class 6.1, PG III",
+        "Regulatory: IARC Group 2A; EU REACH Annex XVII entry 59 (paint strippers); US EPA TSCA rule of 2024 ending most uses, some dates since extended",
+        "Packaging: 200 L drums and IBCs"
       ],
       "faqs": [
         {
-          "question": "What grade and pack sizes of Methylene Chloride (Industrial Grade) are available in Oman?",
-          "answer": "Global Chemicals LLC supplies Methylene Chloride (Industrial Grade) in Oman — Purity: 99% (industrial grade) — available in 200L drums, IBCs, with same-day delivery in Muscat, next-day dispatch to Sohar, two to three days to Salalah, and export across the GCC. Contact us for current pricing and a Certificate of Analysis."
+          "question": "How much does a drum of methylene chloride weigh?",
+          "answer": "At about 1.33 g/mL at 20 °C, 200 L of methylene chloride weighs about 266 kg. Net drum fills vary by filler, typically about 250–270 kg, and the net weight is stated on the quote and delivery note. A 1,000 L IBC filled to 1,000 L would hold about 1,330 kg. Because it boils at about 40 °C, a drum left in the sun builds internal pressure: store drums shaded and open bungs slowly, pointing away from the face."
         },
         {
-          "question": "What is Methylene Chloride (Industrial Grade) used for?",
-          "answer": "Methylene Chloride (Industrial Grade) is commonly used for Paint and coating stripping, Epoxy and polyurethane removal, and Adhesive removal from surfaces. Global Chemicals LLC supplies Methylene Chloride (Industrial Grade) across Oman and the wider GCC with full SDS documentation to support these applications."
+          "question": "What are the boiling and flash points of methylene chloride, and is it flammable?",
+          "answer": "It boils at about 40 °C and has no flash point by standard tests, so it is not classed as a flammable liquid. Its vapour can still burn in air at about 13–22% by volume, or more easily in oxygen-enriched air, and on flames or hot surfaces it decomposes to hydrogen chloride and phosgene. The vapour is about three times heavier than air, so keep ignition sources and hot work away from open containers and low areas."
+        },
+        {
+          "question": "Can methylene chloride paint strippers still be used?",
+          "answer": "It depends on the market. In the EU, REACH Annex XVII entry 59 bans the supply of strippers containing 0.1% or more DCM to the general public, allows professional use only where a member state permits it for specifically trained workers, and allows industrial use under ventilation and protection conditions. In the US, the EPA's 2024 TSCA rule bans consumer uses and most industrial and commercial uses, with the rest under a strict workplace programme; some compliance dates have since been extended, so check the current position. In the GCC, follow your national authorities' rules, and supply DCM strippers only to trained industrial users."
+        },
+        {
+          "question": "Why is methylene chloride so dangerous in enclosed spaces?",
+          "answer": "It evaporates very fast and its vapour is about three times heavier than air. One litre of liquid (about 1.33 kg, 15.7 mol) gives about 377 L of vapour at 20 °C; spread through a closed 10 m³ room, that is about 3.8% by volume, or roughly 38,000 ppm, against an EU 8-hour limit of 100 ppm and a US NIOSH immediately-dangerous level of 2,300 ppm. The vapour causes drowsiness and loss of consciousness, and the body converts DCM to carbon monoxide, which strains the heart. Never strip with DCM in a pit, tank, bathroom or other enclosed space without forced ventilation, air monitoring and supplied-air breathing apparatus."
+        },
+        {
+          "question": "What gloves and respiratory protection work with methylene chloride?",
+          "answer": "Nitrile, latex and neoprene gloves give little protection, because DCM passes through them in minutes; use polyvinyl alcohol (PVA) or multilayer laminate gloves, and remember PVA is degraded by water. Wear chemical goggles and a face shield when pouring. Organic-vapour filter cartridges are used up quickly by DCM and give no warning, so for anything beyond brief, well-ventilated tasks use supplied-air breathing apparatus, and always in confined spaces. Control exposure first with enclosed equipment and forced ventilation."
         }
       ],
-      "wikiUrl": "https://en.wikipedia.org/wiki/Dichloromethane"
+      "wikiUrl": "https://en.wikipedia.org/wiki/Dichloromethane",
+      "seoDescription": "Industrial methylene chloride (DCM) 99% for paint stripping, adhesives and PU foam in Oman and the GCC. UN 1593, 200 L drums and IBCs, CoA and SDS."
     }
   }
 ]

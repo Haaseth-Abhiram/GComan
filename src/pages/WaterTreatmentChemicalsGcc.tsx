@@ -1,4 +1,6 @@
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
+import hubAr from '@/i18n/locales/hub-pages-ar.json';
+import WaterTreatmentChemicalsGccAr from './WaterTreatmentChemicalsGccAr';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
 import { SEO } from '@/components/SEO';
@@ -29,9 +31,8 @@ import { Phone, ArrowRight, Truck, FileCheck2, Droplets, MessageCircle, Factory 
  * Scope is closed: ONE page for the six GCC markets. No per-country copies
  * until the nitric country pages (P8.F) show Google impressions; no product x
  * city pages (HANDOFF). Every spec restates the product page it links to
- * (src/data/products/water-treatment.json, ro-chemicals.json); every lead
- * time and crossing restates the /chemicals/<market> pages and
- * NitricAcidCountry.tsx; the Gulf feedwater figures restate the GCC
+ * (src/data/products/water-treatment.json, ro-chemicals.json); every GCC lead
+ * time is the owner's 2–5 business days (2026-11-27), routes are not published; the Gulf feedwater figures restate the GCC
  * desalination post. No price is stated (P8.C2 is the user's decision).
  */
 
@@ -43,17 +44,17 @@ type ProductRow = { name: string; spec: string; packs: string; link: string };
 // chlorine-tablets and sodium-hypochlorite-2 carry a canonicalOverride and must
 // never be linked from a hub (caustic-soda-hub.spec.ts explains why).
 const PRODUCTS: ProductRow[] = [
-  { name: 'Poly aluminium chloride (PAC) liquid', spec: '10–11% Al2O3, basicity 40–90%, effective pH 5–9', packs: '1,000 L IBC · bulk', link: '/products/water-treatment/pac-liquid' },
-  { name: 'Poly aluminium chloride (PAC) powder', spec: '28–30% Al2O3', packs: '25 kg bags', link: '/products/water-treatment/pac-powder' },
+  { name: 'Poly aluminium chloride (PAC) liquid', spec: '10–11% Al2O3, basicity 40–90%, effective pH 5–9', packs: '1,000 L IBC (bulk: ask with your quote)', link: '/products/water-treatment/pac-liquid' },
+  { name: 'Poly aluminium chloride (PAC) powder', spec: '28–30% Al2O3, basicity 40–90%', packs: '25 kg bags', link: '/products/water-treatment/pac-powder' },
   { name: 'Aluminium sulphate (alum)', spec: 'Liquid 8–9% Al2O3; powder 17–18% Al2O3', packs: 'IBC · bulk; 25 kg and 50 kg bags', link: '/products/water-treatment/aluminium-sulphate-liquid' },
   { name: 'Ferric chloride 40%', spec: '38–42% FeCl3, effective pH 4–11', packs: 'IBC · bulk', link: '/products/water-treatment/ferric-chloride-liquid' },
   { name: 'Polyelectrolyte (flocculant)', spec: 'Anionic, cationic and non-ionic; 0.1–10 ppm', packs: '25 kg bags · emulsion', link: '/products/water-treatment/polyelectrolyte' },
   { name: 'Sodium hypochlorite', spec: '12–15% available chlorine', packs: 'Drums · 1,000 L IBC · bulk', link: '/products/water-treatment/sodium-hypochlorite' },
   { name: 'Calcium hypochlorite', spec: '65–75% available chlorine, granular', packs: '25 kg and 45 kg drums', link: '/products/water-treatment/calcium-hypochlorite-water' },
   { name: 'RO antiscalant', spec: '2–5 ppm in RO feed; membrane grade 3–8 ppm, LSI to +3.0', packs: '25 kg · 200 kg drums · IBC', link: '/products/ro-chemicals/antiscalant-ro' },
-  { name: 'RO membrane cleaners', spec: 'Citric (acid), alkaline and general-fouling cleaners, 1–3% solutions', packs: '25 kg · 200 kg drums · IBC', link: '/products/ro-chemicals/membrane-cleaner-ro' },
+  { name: 'RO membrane cleaners', spec: 'Citric acid cleaner (ready-to-use 2–3% solution, pH 3–4); alkaline cleaner (0.5–2% solution, pH 11–12); general-fouling cleaner (1–3% solution)', packs: '25 kg · 200 kg drums · IBC', link: '/products/ro-chemicals/membrane-cleaner-ro' },
   { name: 'Sodium metabisulphite (dechlorination)', spec: '96% min Na2S2O5', packs: '25 kg bags', link: '/products/water-treatment/sodium-metabisulphite' },
-  { name: 'Caustic soda (lye and flakes)', spec: 'Liquid 32%, 48% or 50% NaOH; flakes 98–99%', packs: 'IBC · bulk; 25 kg bags', link: '/products/water-treatment/caustic-soda-liquid' },
+  { name: 'Caustic soda (lye and flakes)', spec: 'Liquid 32%, 48% or 50% NaOH; flakes 98–99%', packs: 'Liquid: 25 L jerrican · 200 L drum · 1,000 L IBC (bulk on request); flakes: 25 kg bags', link: '/products/water-treatment/caustic-soda-liquid' },
   { name: 'Hydrated lime', spec: '90–96% Ca(OH)2', packs: '25 kg and 50 kg bags · bulk', link: '/products/water-treatment/hydrated-lime' },
   { name: 'Soda ash', spec: '99.2% min Na2CO3, dense and light', packs: '25 kg and 50 kg bags', link: '/products/water-treatment/soda-ash-water' },
   { name: 'Corrosion inhibitor (boiler and cooling)', spec: 'Phosphate, molybdate and organic programmes; 10–50 ppm', packs: 'Drums · IBC', link: '/products/water-treatment/corrosion-inhibitor-water' },
@@ -140,15 +141,15 @@ const RANGE: RangeGroup[] = [
   }
 ];
 
-type Market = { market: string; points: string; leadTime: string; route: string; link: string };
+type Market = { market: string; points: string; leadTime: string; link: string };
 
 const MARKETS: Market[] = [
-  { market: 'UAE', points: 'Dubai, Sharjah, Abu Dhabi, Ras Al Khaimah', leadTime: '3–5 business days; Fujairah and the east coast 2–4 hours', route: 'Road from Muscat via the Hatta and Al Ain lanes under GCC customs transit', link: '/chemicals/uae' },
-  { market: 'Saudi Arabia', points: 'Dammam, Khobar, Jubail; Riyadh; Jeddah, Yanbu', leadTime: 'Eastern Province 4–6 business days; Riyadh 5–7; Jeddah and Yanbu by sea, quoted per sailing', route: 'Road via the Batha crossing; sea from Sohar Port for the Red Sea coast', link: '/chemicals/saudi-arabia' },
-  { market: 'Qatar', points: 'Doha, Mesaieed, Ras Laffan', leadTime: '3–5 business days; Ras Laffan quoted per load', route: 'Road through Saudi Arabia, entering at Abu Samra', link: '/chemicals/doha' },
-  { market: 'Kuwait', points: 'Kuwait City, Shuaiba, Ahmadi', leadTime: '4–6 business days', route: 'Road through Saudi Arabia, entering at Nuwaiseeb', link: '/chemicals/kuwait-city' },
-  { market: 'Bahrain', points: 'Manama, Sitra, Salman Industrial City', leadTime: '3–5 business days', route: 'Road through Saudi Arabia over the King Fahd Causeway', link: '/chemicals/bahrain' },
-  { market: 'Oman', points: 'Muscat, Sohar, Salalah, Duqm', leadTime: 'Muscat same day; Sohar next day; Salalah and Duqm 2–3 days', route: 'Own fleet from the Muscat warehouse', link: '/chemicals/muscat' },
+  { market: 'UAE', points: 'Dubai, Sharjah, Abu Dhabi, Ras Al Khaimah', leadTime: '2–5 business days', link: '/chemicals/uae' },
+  { market: 'Saudi Arabia', points: 'Dammam, Khobar, Jubail; Riyadh; Jeddah, Yanbu', leadTime: '2–5 business days', link: '/chemicals/saudi-arabia' },
+  { market: 'Qatar', points: 'Doha, Mesaieed, Ras Laffan', leadTime: '2–5 business days', link: '/chemicals/doha' },
+  { market: 'Kuwait', points: 'Kuwait City, Shuaiba, Ahmadi', leadTime: '2–5 business days', link: '/chemicals/kuwait-city' },
+  { market: 'Bahrain', points: 'Manama, Sitra, Salman Industrial City', leadTime: '2–5 business days', link: '/chemicals/bahrain' },
+  { market: 'Oman', points: 'Muscat, Sohar, Salalah, Duqm', leadTime: 'Muscat same day; Sohar next day; Salalah and Duqm 2–3 days', link: '/chemicals/muscat' },
 ];
 
 type Stage = { stage: string; purpose: string; chemicals: string };
@@ -160,14 +161,14 @@ const TRAIN: Stage[] = [
   { stage: 'RO feed', purpose: 'Hold calcium, magnesium, sulphate and carbonate scale in solution', chemicals: 'Antiscalant at 2–5 ppm (membrane grade 3–8 ppm)' },
   { stage: 'Membrane cleaning (CIP)', purpose: 'Remove scale, biofilm and organics on the maintenance cycle', chemicals: 'Citric acid cleaner, alkaline cleaner, general membrane cleaner, RO descaler' },
   { stage: 'Post-treatment and pH', purpose: 'Correct pH and alkalinity before distribution', chemicals: 'Caustic soda, hydrated lime, soda ash, sodium bicarbonate' },
-  { stage: 'Cooling towers and boilers', purpose: 'Protect metal and control growth where product water is reused', chemicals: 'Corrosion inhibitor, biocide, antifoam, sodium hexametaphosphate' },
+  { stage: 'Cooling towers and boilers', purpose: 'Protect metal and control growth where product water is reused', chemicals: 'Corrosion inhibitor, biocide, antifoam, sodium hexametaphosphate (cooling water only; it reverts in boilers), sodium sulphite (boiler oxygen scavenger)' },
 ];
 
 const FAQS = [
   {
     question: 'Do you supply water treatment chemicals to the UAE?',
     answer:
-      'Yes. Dubai, Sharjah, Abu Dhabi and Ras Al Khaimah are three to five business days by road from Muscat through the Hatta and Al Ain lanes under GCC customs transit, and Fujairah and the east coast are two to four hours. For free-zone sites (JAFZA, Dubai Industrial City, ICAD, SAIF Zone, RAKEZ) send the zone and company licence details with the order and the gate paperwork is prepared before dispatch.',
+      'Yes. Dubai, Sharjah, Abu Dhabi, Ras Al Khaimah, Fujairah and the east coast are within 2–5 business days from Muscat through our own logistics network. For free-zone sites (JAFZA, Dubai Industrial City, ICAD, SAIF Zone, RAKEZ) send the zone and company licence details with the order and the gate paperwork is prepared before dispatch.',
   },
   {
     question: 'Which coagulant do GCC desalination and municipal plants use, PAC or alum?',
@@ -177,17 +178,17 @@ const FAQS = [
   {
     question: 'Can sodium hypochlorite be delivered from Oman to Saudi Arabia?',
     answer:
-      'Yes. Sodium hypochlorite 12–15% ships in drums and 1,000 L IBCs: Dammam, Khobar and Jubail are four to six business days by road and Riyadh five to seven. Hypochlorite loses strength in heat, so loads are dispatched from fresh stock and the available chlorine is dated on the Certificate of Analysis. Sites that hold chlorine for months usually take calcium hypochlorite 65–75% granules instead.',
+      'Yes. Sodium hypochlorite 12–15% ships in drums and 1,000 L IBCs: Dammam, Khobar, Jubail and Riyadh are within 2–5 business days through our own logistics network. Hypochlorite loses strength in heat, so loads are dispatched from fresh stock and the available chlorine is dated on the Certificate of Analysis. Sites that hold chlorine for months usually take calcium hypochlorite 65–75% granules instead.',
   },
   {
     question: 'Is there import duty on water treatment chemicals shipped from Oman within the GCC?',
     answer:
-      'Goods of GCC origin travelling with a GCC Certificate of Origin cross under the customs union without import duty; goods we stock from outside the GCC are declared by their origin and duty follows the HS code. Every consignment carries a Certificate of Origin attested by the Oman Chamber of Commerce and an HS-coded commercial invoice, and your company is the importer of record.',
+      'Goods of GCC origin travelling with a GCC Certificate of Origin cross under the customs union without import duty; goods we stock from outside the GCC, on which duty was paid at first entry into the GCC, travel with the duty-paid entry documents. Every consignment carries the origin documents for the grade (a GCC Certificate of Origin for GCC-made product) and an HS-coded commercial invoice, and your company is the importer of record.',
   },
   {
     question: 'Do you have a water treatment chemicals price list?',
     answer:
-      'There is no fixed public price list, because coagulant, hypochlorite and caustic prices move with raw-material markets and depend on pack and volume. Send the product and specification, monthly volume, pack format and delivery city, and a quotation per tonne or per pack follows within 24 hours. Add a water analysis if you want a dose recommendation with it.',
+      'There is no fixed public price list, because coagulant, hypochlorite and caustic prices move with raw-material markets and depend on pack and volume. Send the product and specification, monthly volume, pack format and delivery city, and a quotation per tonne or per pack follows. Add a water analysis if you want a dose recommendation with it.',
   },
   {
     question: 'Are your RO antiscalants certified for drinking water?',
@@ -203,6 +204,10 @@ const bulkWhatsApp =
   );
 
 const WaterTreatmentChemicalsGcc = () => {
+  // /ar renders a fully Arabic body (WaterTreatmentChemicalsGccAr.tsx); see its header.
+  const { pathname } = useLocation();
+  if (pathname.startsWith('/ar/')) return <WaterTreatmentChemicalsGccAr />;
+  const arMeta = hubAr.hubPages['water-treatment-chemicals-gcc'];
   const breadcrumbItems = [
     { name: 'Home', url: 'https://gcoman.com/' },
     { name: 'Chemical Suppliers Middle East', url: 'https://gcoman.com/chemical-suppliers-middle-east' },
@@ -210,13 +215,15 @@ const WaterTreatmentChemicalsGcc = () => {
   ];
   const title = 'Water Treatment Chemicals Supplier UAE, Saudi Arabia & GCC';
   const description =
-    'PAC, ferric chloride, sodium & calcium hypochlorite, RO antiscalants, membrane cleaners and caustic soda from Muscat stock: Dubai 3–5 days, Dammam 4–6, Doha 3–5. CoA, SDS, GCC CoO.';
+    'PAC, ferric chloride, sodium & calcium hypochlorite, RO antiscalants, membrane cleaners and caustic soda from Muscat stock, delivered across the GCC in 2–5 business days. CoA, SDS, GCC CoO.';
 
   return (
     <div className="min-h-screen bg-background">
       <SEO
         title={title}
         description={description}
+        arTitle={arMeta.metaTitle}
+        arDescription={arMeta.metaDescription}
         keywords="water treatment chemicals suppliers in UAE, water treatment chemicals supplier Saudi Arabia, water treatment chemicals GCC, desalination chemicals supplier, RO antiscalant supplier UAE, PAC coagulant supplier GCC, sodium hypochlorite supplier UAE, water treatment chemicals price list, water treatment chemicals supplier Oman"
         ogTitle={title}
         ogDescription={description}
@@ -241,9 +248,9 @@ const WaterTreatmentChemicalsGcc = () => {
                 utilities, district cooling operators, hotels and industrial sites across the UAE, Saudi Arabia, Qatar,
                 Kuwait, Bahrain and Oman: PAC and ferric chloride coagulants, polyelectrolyte flocculants, sodium and
                 calcium hypochlorite, RO antiscalants and membrane cleaners, sodium metabisulphite, caustic soda, lime and
-                corrosion inhibitors. Dubai is three to five business days by road and the Eastern Province of Saudi Arabia
-                four to six, and every load carries a Certificate of Analysis, a GHS Safety Data Sheet in English and
-                Arabic and a GCC Certificate of Origin.
+                corrosion inhibitors. Our own logistics network delivers across the GCC within 2–5
+                business days, and every load carries a Certificate of Analysis, a GHS Safety Data Sheet (Arabic on
+                request) and the origin documents for each product.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button asChild size="lg" className="gap-2 text-lg px-8" onClick={() => trackSelectContent('cta_button', 'wt_gcc_quote')}>
@@ -335,8 +342,8 @@ const WaterTreatmentChemicalsGcc = () => {
                 <Truck className="w-6 h-6 text-primary" /> Where do you deliver water treatment chemicals in the GCC?
               </h2>
               <p className="text-muted-foreground leading-relaxed max-w-3xl mb-6 speakable">
-                Every market is served from the Muscat warehouse on scheduled weekly departures, with drum, IBC and
-                full-container loads consolidated per destination and a dedicated truck quoted for urgent plant loads.
+                Every market is served from the Muscat warehouse through our own logistics network within 2–5 business
+                days across the GCC, with drum, IBC and full-container loads consolidated per destination.
               </p>
               <div className="overflow-x-auto rounded-lg border border-border bg-background">
                 <table className="w-full text-sm">
@@ -345,7 +352,6 @@ const WaterTreatmentChemicalsGcc = () => {
                       <th className="px-4 py-2 font-semibold">Market</th>
                       <th className="px-4 py-2 font-semibold">Delivery points</th>
                       <th className="px-4 py-2 font-semibold">Lead time from Muscat</th>
-                      <th className="px-4 py-2 font-semibold">Route</th>
                     </tr>
                   </thead>
                   <tbody>
@@ -356,7 +362,6 @@ const WaterTreatmentChemicalsGcc = () => {
                         </td>
                         <td className="px-4 py-2 text-muted-foreground">{m.points}</td>
                         <td className="px-4 py-2 text-muted-foreground">{m.leadTime}</td>
-                        <td className="px-4 py-2 text-muted-foreground">{m.route}</td>
                       </tr>
                     ))}
                   </tbody>
@@ -373,12 +378,12 @@ const WaterTreatmentChemicalsGcc = () => {
                 <Factory className="w-6 h-6 text-primary" /> Which chemical goes where in a GCC desalination train?
               </h2>
               <p className="text-muted-foreground leading-relaxed max-w-3xl mb-6">
-                Arabian Gulf feedwater runs at 45,000–50,000 ppm total dissolved solids, above the global seawater
+                Arabian Gulf feedwater typically runs at 45,000–50,000 ppm total dissolved solids, above the global seawater
                 average, and summer feed temperatures regularly exceed 35°C, so scaling and biological growth are faster
                 than the design assumptions of programmes written for Atlantic or Mediterranean plants. Antiscalant and
                 biocide dosing is sized accordingly. The stages below apply to reverse osmosis plants; multi-stage flash
-                and multi-effect distillation plants use the same intake, coagulation and antiscalant chemistry at
-                higher temperatures.
+                and multi-effect distillation plants use the same intake chlorination and antiscalant chemistry at
+                higher temperatures, with little or no coagulation.
               </p>
               <div className="overflow-x-auto rounded-lg border border-border bg-background">
                 <table className="w-full text-sm">
@@ -418,11 +423,11 @@ const WaterTreatmentChemicalsGcc = () => {
                   <FileCheck2 className="w-6 h-6 text-primary" /> What documents come with each consignment?
                 </h2>
                 <p className="text-muted-foreground leading-relaxed">
-                  A batch Certificate of Analysis, a GHS Safety Data Sheet in English and Arabic, a Technical Data Sheet,
-                  a Certificate of Origin attested by the Oman Chamber of Commerce and an HS-coded commercial invoice.
-                  For potable-water plants, ask us to confirm with the quotation whether the antiscalant grade offered holds NSF/ANSI 60 certification. For Saudi Arabia we support the
-                  SASO conformity paperwork your importer files, and for every regulated product (hypochlorite, caustic
-                  soda, ferric chloride) permit guidance is given per destination before shipment. ISO 9001:2015 and JSRS
+                  A batch Certificate of Analysis, a GHS Safety Data Sheet (Arabic on request), a Technical Data Sheet,
+                  the origin documents for the grade (a GCC Certificate of Origin for GCC-made product) and an HS-coded commercial invoice.
+                  For potable-water plants, ask us to confirm with the quotation whether the antiscalant grade offered holds NSF/ANSI 60 certification. For Saudi Arabia, ask with your quote about the
+                  SASO conformity paperwork your importer files, and for dangerous-goods products (such as hypochlorite,
+                  caustic soda and ferric chloride) about the permits each destination requires. ISO 9001:2015 and JSRS
                   registration documents are available for vendor qualification.
                 </p>
               </div>
@@ -447,15 +452,16 @@ const WaterTreatmentChemicalsGcc = () => {
               <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-3">Do you publish a water treatment chemicals price list?</h2>
               <p className="text-muted-foreground leading-relaxed max-w-3xl mb-6 speakable">
                 No fixed list: coagulant, hypochlorite and caustic prices move with raw-material markets and depend on the
-                pack and the monthly volume. A quotation per tonne or per pack follows within 24 hours of an enquiry that
-                names the product and specification, the monthly volume, the pack format and the delivery city. Standing
-                monthly orders for plant programmes are priced on a volume tier.
+                pack and the monthly volume. A quotation per tonne or per pack follows an enquiry that names the product
+                and specification, the monthly volume, the pack format and the delivery city. For standing monthly orders
+                for plant programmes, ask with your quote about volume pricing.
               </p>
               <div className="grid md:grid-cols-2 gap-6 mb-8">
                 <div className="rounded-lg border border-border p-5">
                   <h3 className="font-semibold text-foreground mb-2">Bulk formats</h3>
                   <p className="text-sm text-muted-foreground leading-relaxed">
-                    PAC liquid, ferric chloride, caustic lye and sodium hypochlorite in 1,000 L IBCs or bulk; powders and
+                    Ferric chloride and sodium hypochlorite in 1,000 L IBCs or bulk; PAC liquid and caustic lye in 1,000 L
+                    IBCs, with bulk on request (ask with your quote); powders and
                     granules in 25 kg and 50 kg bags on pallets; antiscalants and membrane cleaners in 25 kg and 200 kg
                     drums or IBCs. Mixed loads across the range travel on the same truck.
                   </p>

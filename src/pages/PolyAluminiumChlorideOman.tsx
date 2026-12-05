@@ -1,4 +1,6 @@
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
+import hubAr from '@/i18n/locales/hub-pages-ar.json';
+import PolyAluminiumChlorideOmanAr from './PolyAluminiumChlorideOmanAr';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
 import { SEO } from '@/components/SEO';
@@ -45,7 +47,7 @@ const line = (p: P | undefined, re: RegExp) =>
 // (IBC / bulk; 25 kg bags), not in a spec line, so they are mapped here from
 // those pages. The general PAC page carries a spec line and is read directly.
 const PACKS: Record<string, string> = {
-  'pac-liquid': '1,000 L IBC, bulk',
+  'pac-liquid': '1,000 L IBC; bulk on request',
   'pac-powder': '25 kg bags',
 };
 
@@ -67,7 +69,7 @@ const compare = [
 const faqs = [
   {
     question: 'Where can I buy poly aluminium chloride (PAC) in Oman?',
-    answer: 'Global Chemicals LLC supplies poly aluminium chloride (PAC, CAS 1327-41-9) from Muscat stock as a liquid (10–11% Al2O3) in IBCs and bulk, and as a powder (28–30% Al2O3) in 25 kg bags, for drinking water, wastewater and industrial effluent treatment across Oman and the GCC.',
+    answer: 'Global Chemicals LLC supplies poly aluminium chloride (PAC, CAS 1327-41-9) from Muscat stock as a liquid (10–11% Al2O3) in IBCs, with bulk on request, and as a powder (28–30% Al2O3) in 25 kg bags, for drinking water, wastewater and industrial effluent treatment across Oman and the GCC.',
   },
   {
     question: 'Should I use PAC liquid or PAC powder?',
@@ -83,7 +85,7 @@ const faqs = [
   },
   {
     question: 'Do you deliver PAC across Oman and the GCC?',
-    answer: 'Yes. Orders ship from Muscat the same day within Muscat, next day to Sohar, and in two to three days to Salalah and Duqm. We also supply the UAE, Saudi Arabia, Qatar, Kuwait and Bahrain by road with a Certificate of Origin.',
+    answer: 'Yes. Orders ship from Muscat the same day within Muscat, next day to Sohar, and in two to three days to Salalah and Duqm. We also deliver to the UAE, Saudi Arabia, Qatar, Kuwait and Bahrain within 2–5 business days through our own logistics network, with the origin documents for the grade.',
   },
 ];
 
@@ -94,11 +96,17 @@ const breadcrumbItems = [
 ];
 
 const PolyAluminiumChlorideOman = () => {
+  // /ar renders a fully Arabic body (PolyAluminiumChlorideOmanAr.tsx); see its header.
+  const { pathname } = useLocation();
+  if (pathname.startsWith('/ar/')) return <PolyAluminiumChlorideOmanAr />;
+  const arMeta = hubAr.hubPages['poly-aluminium-chloride-oman'];
   return (
     <div className="min-h-screen bg-background">
       <SEO
         title="PAC Supplier Oman | Poly Aluminium Chloride Liquid & Powder"
         description="Poly aluminium chloride (PAC) from Muscat stock: liquid 10–11% Al2O3 in IBCs and bulk, powder 28–30% in 25 kg bags. Compared with alum and ferric chloride."
+        arTitle={arMeta.metaTitle}
+        arDescription={arMeta.metaDescription}
         keywords="PAC supplier Oman, poly aluminium chloride Oman, poly aluminium chloride supplier Muscat, PAC powder Oman, PAC liquid Oman, coagulant supplier Oman, water treatment coagulant Oman, PAC vs alum, PAC supplier UAE"
         ogTitle="Poly Aluminium Chloride (PAC) Supplier in Oman | Global Chemicals LLC"
         ogDescription="PAC liquid and powder from Muscat stock, with a comparison against alum and ferric chloride, and delivery across Oman and the GCC."
@@ -124,7 +132,7 @@ const PolyAluminiumChlorideOman = () => {
               <p className="text-lg md:text-xl text-muted-foreground mb-4 max-w-3xl mx-auto leading-relaxed speakable">
                 Poly aluminium chloride (PAC, CAS 1327-41-9) is a pre-polymerised aluminium coagulant used to clarify
                 drinking water, wastewater and industrial effluent. Global Chemicals LLC supplies it from stock in Muscat
-                as a liquid with 10–11% Al2O3 in IBCs and bulk, and as a powder with 28–30% Al2O3 in 25 kg bags, with
+                as a liquid with 10–11% Al2O3 in IBCs, with bulk on request, and as a powder with 28–30% Al2O3 in 25 kg bags, with
                 delivery across Oman and the GCC.
               </p>
               <p className="text-base text-muted-foreground mb-8">
@@ -221,8 +229,7 @@ const PolyAluminiumChlorideOman = () => {
             <div className="max-w-4xl mx-auto">
               <h2 className="text-2xl font-bold text-foreground mb-3">Delivery and further reading</h2>
               <p className="text-muted-foreground leading-relaxed">
-                Same day within Muscat, next day to Sohar, two to three days to Salalah and Duqm, and by road to the
-                UAE, Saudi Arabia, Qatar, Kuwait and Bahrain with a Certificate of Origin. For dosing tables and a
+                Same day within Muscat, next day to Sohar, two to three days to Salalah and Duqm, and within 2–5 business days through our own logistics network to the UAE, Saudi Arabia, Qatar, Kuwait and Bahrain with the origin documents for the grade. For dosing tables and a
                 fuller PAC-versus-alum comparison, read our{' '}
                 <Link to="/blog/pac-poly-aluminium-chloride-oman" className="text-primary hover:underline">PAC guide</Link>,
                 or see{' '}

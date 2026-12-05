@@ -1,4 +1,6 @@
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
+import hubAr from '@/i18n/locales/hub-pages-ar.json';
+import HydrochloricAcidOmanAr from './HydrochloricAcidOmanAr';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
 import { SEO } from '@/components/SEO';
@@ -34,18 +36,19 @@ import {
  * /products/water-treatment/hydrochloric-acid-industrial; the 36–38% ACS and
  * 0.1N/1N standardised solutions from /products/lab-chemicals/
  * hydrochloric-acid-lab. Locally held stock is on the owner's confirmation
- * (2026-10-05). No price, capacity or lead-time figure is published — those
- * were not supplied, and inventing them would be worse than omitting them.
+ * (2026-10-05). No price or capacity figure is published — those were not
+ * supplied, and inventing them would be worse than omitting them. GCC lead
+ * time is the owner's 2–5 business days via own logistics (2026-11-27).
  */
 
 const faqs = [
   {
     question: "How much does hydrochloric acid cost in Oman?",
-    answer: "Hydrochloric acid pricing in Oman depends on strength (30–33% technical vs 36–38% ACS), pack format and order volume — a bulk tanker load prices very differently from 35 kg carboys. Global Chemicals LLC holds stock in Muscat and quotes volume-tiered pricing. Contact info@gcoman.com or +968 9277 2305 with your strength, quantity and delivery location for a current quotation."
+    answer: "Hydrochloric acid pricing in Oman depends on strength (30–33% technical vs 36–38% laboratory), pack format and order volume — a bulk tanker load prices very differently from 35 kg carboys. Global Chemicals LLC holds stock in Muscat and quotes each order on request. Contact info@gcoman.com or +968 9277 2305 with your strength, quantity and delivery location for a current quotation."
   },
   {
     question: "What strengths and pack sizes of hydrochloric acid are available in Oman?",
-    answer: "Global Chemicals LLC supplies hydrochloric acid (HCl, CAS 7647-01-0) in two grades from Muscat stock: technical/commercial grade at 30–33% w/w for industrial duties, in 35 kg HDPE carboys, 200–220 L drums, 1,000 L IBC totes and bulk tanker; and laboratory grade at 36–38% ACS reagent, plus standardised 0.1N and 1N solutions, in 500 mL, 2.5 L and 5 L bottles."
+    answer: "Global Chemicals LLC supplies hydrochloric acid (HCl, CAS 7647-01-0) in two grades from Muscat stock: technical/commercial grade at 30–33% w/w for industrial duties, in 35 kg HDPE carboys, 200–220 L drums, 1,000 L IBC totes and bulk tanker; and laboratory grade at 36–38% (ACS reagent specification on request), plus standardised 0.1N and 1N solutions, in 500 mL, 2.5 L and 5 L bottles."
   },
   {
     question: "What is hydrochloric acid used for in industry?",
@@ -53,11 +56,11 @@ const faqs = [
   },
   {
     question: "Is hydrochloric acid the same as muriatic acid?",
-    answer: "Yes. Muriatic acid is an older commercial name for hydrochloric acid, still widely used in construction, pool maintenance and cleaning supply across the GCC. Both refer to an aqueous solution of hydrogen chloride (HCl, CAS 7647-01-0). The commercial grade sold as muriatic acid is typically the same 30–33% w/w technical strength we supply; laboratory-grade ACS reagent at 36–38% is a different, higher-purity specification."
+    answer: "Yes. Muriatic acid is an older commercial name for hydrochloric acid, still widely used in construction, pool maintenance and cleaning supply across the GCC. Both refer to an aqueous solution of hydrogen chloride (HCl, CAS 7647-01-0). The commercial grade sold as muriatic acid is typically the same 30–33% w/w technical strength we supply; laboratory-grade acid at 36–38% is a different, higher-purity specification."
   },
   {
     question: "Do you supply hydrochloric acid to Saudi Arabia, the UAE and Bahrain?",
-    answer: "Yes. Global Chemicals LLC exports hydrochloric acid across the GCC from Oman — to the UAE (Dubai, Abu Dhabi, Sharjah), Saudi Arabia (Dammam, Jeddah, Riyadh), Bahrain (Manama), Qatar (Doha) and Kuwait. Consignments move by road or via Sohar Port with a Certificate of Origin on request, and a GHS-compliant Safety Data Sheet in English (Arabic available) accompanies every shipment."
+    answer: "Yes. Global Chemicals LLC exports hydrochloric acid across the GCC from Oman — to the UAE (Dubai, Abu Dhabi, Sharjah), Saudi Arabia (Dammam, Jeddah, Riyadh), Bahrain (Manama), Qatar (Doha) and Kuwait — within 2–5 business days. Consignments are delivered through our own logistics network with a Certificate of Origin on request, and a GHS-compliant Safety Data Sheet in English (Arabic on request) accompanies every shipment."
   },
   {
     question: "Can you supply hydrochloric acid in bulk tanker loads?",
@@ -69,7 +72,7 @@ const faqs = [
   },
   {
     question: "What safety documentation comes with hydrochloric acid?",
-    answer: "Every consignment ships with a current GHS-compliant Safety Data Sheet in English, Arabic on request, plus a Certificate of Analysis for the batch and a Technical Data Sheet. Hydrochloric acid is corrosive and fumes at commercial strength: handle with full acid PPE (face shield, acid-resistant gloves and apron), use only in ventilated areas, store away from alkalis, oxidisers and metals, and use polyethylene or lined containment — never bare carbon steel."
+    answer: "Every consignment ships with a current GHS-compliant Safety Data Sheet in English, Arabic on request, plus a Certificate of Analysis for the batch and a Technical Data Sheet. Hydrochloric acid is corrosive and fumes at commercial strength: handle with full acid PPE (face shield, acid-resistant gloves and apron), use only in ventilated areas, store away from alkalis, oxidisers and metals, never with sodium hypochlorite (they release chlorine gas on contact), and use polyethylene or lined containment — never bare carbon steel."
   }
 ];
 
@@ -86,9 +89,9 @@ const gradeForms = [
   {
     icon: FlaskConical,
     title: "Hydrochloric Acid — Laboratory",
-    subtitle: "36–38% ACS",
-    description: "ACS reagent grade for analytical laboratories, QC facilities and research institutions, with standardised solutions for titration work.",
-    specs: ["Purity: 36–38% (concentrated), ACS reagent", "Standardised 0.1N and 1N available", "Low non-volatile residue", "500 mL · 2.5 L · 5 L bottles"],
+    subtitle: "36–38%",
+    description: "Concentrated laboratory grade for analytical laboratories, QC facilities and research institutions, with standardised solutions for titration work; ACS reagent specification on request.",
+    specs: ["Strength: 36–38% (concentrated), density about 1.18–1.19 g/mL", "Standardised 0.1N and 1N available", "Low non-volatile residue", "500 mL · 2.5 L · 5 L bottles"],
     uses: ["Acid-base titrations", "Metal dissolution & digestion", "Ore and mineral analysis", "Pharmaceutical testing & QC"],
     productLink: "/products/lab-chemicals/hydrochloric-acid-lab"
   }
@@ -100,7 +103,7 @@ const applications = [
   { icon: Shield, title: "Steel Pickling", desc: "Removing mill scale and oxide from steel surfaces ahead of galvanising, coating or further fabrication." },
   { icon: Factory, title: "Oilfield", desc: "Scale-dissolution and well-service treatments, plus brine acidification in completion and workover fluids." },
   { icon: Beaker, title: "Chemical Processing", desc: "Chloride source and pH control across general chemical manufacturing, and feedstock for chloride salt production." },
-  { icon: Package, title: "Laboratory & QC", desc: "Titration, sample digestion, ore analysis and pharmaceutical quality control using ACS-grade and standardised solutions." },
+  { icon: Package, title: "Laboratory & QC", desc: "Titration, sample digestion, ore analysis and pharmaceutical quality control using laboratory-grade acid and standardised solutions." },
 ];
 
 const breadcrumbItems = [
@@ -111,19 +114,25 @@ const breadcrumbItems = [
 
 const gccDelivery = [
   { country: 'Oman', leadTime: 'Same-day (Muscat) / next-day (Sohar)', notes: 'Home market — Ghala stock, no export documentation needed' },
-  { country: 'UAE', leadTime: '3–5 business days (Fujairah next day)', notes: 'Dubai, Abu Dhabi, Sharjah — Certificate of Origin + English/Arabic SDS', page: '/chemical-supplier/hydrochloric-acid-uae' },
-  { country: 'Saudi Arabia', leadTime: '4–7 business days', notes: 'Dammam, Jeddah, Riyadh — SASO documentation support', page: '/chemical-supplier/hydrochloric-acid-saudi-arabia' },
-  { country: 'Bahrain', leadTime: '3–5 business days', notes: 'Manama — GCC preferential Certificate of Origin available' },
-  { country: 'Qatar', leadTime: '3–5 business days', notes: 'Doha, Mesaieed — clearance documentation provided' },
-  { country: 'Kuwait', leadTime: '4–6 business days', notes: 'Full customs & Certificate of Origin documentation' },
+  { country: 'UAE', leadTime: '2–5 business days', notes: 'Dubai, Abu Dhabi, Sharjah — Certificate of Origin + SDS in English, Arabic on request', page: '/chemical-supplier/hydrochloric-acid-uae' },
+  { country: 'Saudi Arabia', leadTime: '2–5 business days', notes: 'Dammam, Jeddah, Riyadh — support with the conformity paperwork your importer files', page: '/chemical-supplier/hydrochloric-acid-saudi-arabia' },
+  { country: 'Bahrain', leadTime: '2–5 business days', notes: 'Manama — origin documents for the grade' },
+  { country: 'Qatar', leadTime: '2–5 business days', notes: 'Doha — clearance documentation provided' },
+  { country: 'Kuwait', leadTime: '2–5 business days', notes: 'Full customs & Certificate of Origin documentation' },
 ];
 
 const HydrochloricAcidOman = () => {
+  // /ar renders a fully Arabic body (HydrochloricAcidOmanAr.tsx); see its header.
+  const { pathname } = useLocation();
+  if (pathname.startsWith('/ar/')) return <HydrochloricAcidOmanAr />;
+  const arMeta = hubAr.hubPages['hydrochloric-acid-oman'];
   return (
     <div className="min-h-screen bg-background">
       <SEO
         title="Hydrochloric Acid Supplier Oman | HCl 30-33% & Muriatic"
         description="Hydrochloric acid (HCl) supplier in Oman. Technical 30–33% and ACS lab grade. 35kg carboys, drums, IBC and bulk tanker. Stock held in Muscat. JSRS certified. GCC export."
+        arTitle={arMeta.metaTitle}
+        arDescription={arMeta.metaDescription}
         keywords="hydrochloric acid Oman, hydrochloric acid supplier Oman, HCl Oman, muriatic acid Oman, hydrochloric acid Muscat, HCl 33% Oman, hydrochloric acid price Oman, industrial hydrochloric acid Oman, hydrochloric acid Sohar, hydrochloric acid Salalah, HCl supplier UAE, hydrochloric acid Saudi Arabia, hydrochloric acid Bahrain, steel pickling acid Oman, descaling acid Oman, ion exchange resin regeneration Oman, HCl bulk tanker Oman"
         ogTitle="Hydrochloric Acid Supplier in Oman | HCl 30-33% Technical & ACS Lab Grade"
         ogDescription="Hydrochloric acid (HCl, CAS 7647-01-0) supplier in Muscat, Oman. Technical 30–33% and ACS laboratory grade, from 35kg carboys to bulk tanker. Stock held locally, export across the GCC."
@@ -149,10 +158,10 @@ const HydrochloricAcidOman = () => {
                 Hydrochloric Acid Supplier in Oman
               </h1>
               <p className="text-lg md:text-xl text-muted-foreground mb-4 max-w-3xl mx-auto leading-relaxed speakable">
-                Hydrochloric acid (HCl, CAS 7647-01-0) — also known as muriatic acid — is a strong mineral acid supplied at 30–33% w/w for pH neutralisation, descaling, ion-exchange resin regeneration and steel pickling. Global Chemicals LLC holds stock in Muscat in technical and ACS laboratory grades, from 35 kg carboys and 200–220 L drums through 1,000 L IBC totes to bulk tanker loads, with same-day dispatch in Muscat and export across the GCC.
+                Hydrochloric acid (HCl, CAS 7647-01-0) — also known as muriatic acid — is a strong mineral acid supplied at 30–33% w/w for pH neutralisation, descaling, ion-exchange resin regeneration and steel pickling. Global Chemicals LLC holds stock in Muscat in technical and laboratory grades, from 35 kg carboys and 200–220 L drums through 1,000 L IBC totes to bulk tanker loads, with same-day dispatch in Muscat and export across the GCC.
               </p>
               <p className="text-base text-muted-foreground mb-8 max-w-2xl mx-auto">
-                <strong>CAS No.:</strong> 7647-01-0 &nbsp;|&nbsp; <strong>Formula:</strong> HCl &nbsp;|&nbsp; <strong>Strength:</strong> 30–33% w/w (36–38% ACS lab)
+                <strong>CAS No.:</strong> 7647-01-0 &nbsp;|&nbsp; <strong>Formula:</strong> HCl &nbsp;|&nbsp; <strong>Strength:</strong> 30–33% w/w (36–38% lab)
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button asChild size="lg" className="gap-2 text-lg px-8" onClick={() => trackSelectContent('cta_button', 'hcl_quote')}>
@@ -205,7 +214,7 @@ const HydrochloricAcidOman = () => {
             <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl mx-auto text-center">
               {[
                 { icon: Package, label: 'Carboy to Bulk Tanker', value: '✓' },
-                { icon: Award, label: 'Grades: Technical & ACS Lab', value: '2' },
+                { icon: Award, label: 'Grades: Technical & Lab', value: '2' },
                 { icon: Shield, label: 'JSRS · ISO 9001 · ICV', value: '✓' },
                 { icon: Globe2, label: 'Muscat Same-Day Dispatch', value: '✓' },
               ].map((stat, i) => {
@@ -227,7 +236,7 @@ const HydrochloricAcidOman = () => {
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto">
               <h2 className="text-3xl md:text-4xl font-bold text-center mb-4">What Grades of Hydrochloric Acid Are Available in Oman?</h2>
-              <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto">Technical grade for plant duties, ACS reagent grade for the laboratory — both from Muscat stock.</p>
+              <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto">Technical grade for plant duties, 36–38% laboratory grade for analysis — both from Muscat stock.</p>
               <div className="grid md:grid-cols-2 gap-8">
                 {gradeForms.map((form, i) => {
                   const Icon = form.icon;
@@ -290,7 +299,7 @@ const HydrochloricAcidOman = () => {
                     <tr>
                       <th className="text-left font-semibold text-foreground px-4 py-3">Property</th>
                       <th className="text-left font-semibold text-foreground px-4 py-3">Technical 30–33%</th>
-                      <th className="text-left font-semibold text-foreground px-4 py-3">Laboratory ACS</th>
+                      <th className="text-left font-semibold text-foreground px-4 py-3">Laboratory 36–38%</th>
                     </tr>
                   </thead>
                   <tbody>
@@ -299,7 +308,7 @@ const HydrochloricAcidOman = () => {
                       ['CAS number', '7647-01-0', '7647-01-0'],
                       ['Also known as', 'Muriatic acid', 'Hydrogen chloride solution'],
                       ['Strength', '30–33% w/w', '36–38% concentrated'],
-                      ['Specific gravity', '1.15–1.16 at 25°C', '—'],
+                      ['Specific gravity', '1.15–1.16 at 25°C', 'about 1.18–1.19'],
                       ['Appearance', 'Clear to pale-yellow fuming liquid', 'Clear, colourless liquid'],
                       ['Standardised solutions', '—', '0.1N · 1N'],
                       ['Pack formats', '35 kg carboy · 200–220 L drum · 1,000 L IBC · bulk tanker', '500 mL · 2.5 L · 5 L bottles'],
@@ -353,7 +362,7 @@ const HydrochloricAcidOman = () => {
               <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
                 {[
                   'Stock held in Muscat — not ordered in on receipt of your enquiry',
-                  'Technical 30–33% and ACS laboratory grade from one source',
+                  'Technical 30–33% and 36–38% laboratory grade from one source',
                   '35 kg carboys, 200–220 L drums, 1,000 L IBC and bulk tanker',
                   'Standardised 0.1N and 1N solutions for titration work',
                   'Same-day dispatch in Muscat from our Ghala warehouse',
@@ -361,9 +370,9 @@ const HydrochloricAcidOman = () => {
                   'GCC export with Certificate of Origin',
                   'GHS-compliant SDS in English, Arabic on request',
                   'Certificate of Analysis issued per batch',
-                  'JSRS registered — qualified for PDO and EPC contractors',
+                  'JSRS registered — documentation supports vendor qualification with oil and gas operators and EPC contractors',
                   'ISO 9001:2015 certified and ICV compliant',
-                  'Volume-tiered pricing for regular and bulk buyers'
+                  'Pricing for regular and bulk volumes: ask with your quote'
                 ].map((item, i) => (
                   <div key={i} className="flex items-start gap-3 p-4 bg-background rounded-lg border border-border">
                     <CheckCircle2 className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
@@ -404,7 +413,7 @@ const HydrochloricAcidOman = () => {
                 {[
                   { city: 'Muscat', note: 'Same-day' },
                   { city: 'Rusayl', note: 'Same-day' },
-                  { city: 'Sohar', note: '1–2 days' },
+                  { city: 'Sohar', note: 'Next-day' },
                   { city: 'Salalah', note: '2–3 days' },
                   { city: 'Duqm', note: '2–3 days' },
                   { city: 'Nizwa / Sur', note: '2–3 days' },
@@ -448,7 +457,7 @@ const HydrochloricAcidOman = () => {
                 Request a Hydrochloric Acid Quote
               </h2>
               <p className="text-lg text-muted-foreground mb-8">
-                Tell us your strength (30–33% technical / ACS laboratory), pack format, quantity and delivery location — our team responds within 24 hours with pricing.
+                Tell us your strength (30–33% technical / 36–38% laboratory), pack format, quantity and delivery location, and our team will reply with a quotation.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button asChild size="lg" className="gap-2" onClick={() => trackSelectContent('cta_button', 'hcl_quote_bottom')}>

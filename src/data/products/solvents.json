@@ -21,7 +21,7 @@
         "degreasing solvent Sohar",
         "mineral spirits supplier Muscat"
       ],
-      "longDescription": "Mineral spirits (white spirit, Stoddard solvent, CAS 64742-88-7) is a clear, water-white petroleum distillate with a boiling range of 150–200 °C, a flash point of 38–43 °C (Type I regular; the Type II high-flash grade is higher), a medium evaporation rate and a Kauri-butanol value of 30–33, supplied by Global Chemicals LLC to ASTM D235 in Type I regular, Type II high-flash and Type III odourless (low-aromatic) grades, in 1 L and 4 L cans, 20 L and 200 L drums and bulk, from stock in Muscat and Rusayl Industrial Area.\n\nIt is the general-purpose solvent of the coatings and maintenance trades across Oman. Painters thin alkyd and oil-based paints, varnishes, enamels and wood stains with it, and use it to clean brushes, rollers and spray equipment; workshops and factories use it to degrease metal parts, remove adhesive residue, wash components before painting and clean printing equipment; formulators use it as the carrier solvent in industrial cleaners, wood preservatives, polishes and rust-preventive oils. Compared with turpentine it is cheaper and milder in odour; compared with naphtha it evaporates more slowly and is safer to handle; compared with xylene or MEK it is much weaker, which is what a brush-applied coating needs for flow and open time.\n\nChoosing the type: Type III odourless for indoor painting and anywhere odour matters; Type I regular for general degreasing and thinning; Type II high-flash for parts washers and enclosed workshops where the fire classification matters. A certificate giving flash point, distillation range, density and aromatic content comes with every lot.\n\nHandling: regular mineral spirits (flash point 38–43 °C) is a flammable liquid (UN 1268, Class 3), and the high-flash grade still burns; store drums closed, cool and bunded, earth containers during transfer, and keep ignition sources away. The vapour is heavier than air and accumulates in enclosed spaces, so ventilate workshops and tank interiors and keep exposure within the workplace limit; it defats skin, so wear nitrile gloves and goggles. It may be fatal if swallowed and enters the airways, so never siphon it by mouth or store it in drink bottles. Rags soaked in it can self-heat when piled with oil-based paint; store them in closed metal bins. A GHS safety data sheet and technical data sheet ship with every pack.\n\nDelivery is same day within Muscat and Rusayl, next day to Sohar, 2–3 days to Salalah and Duqm, and by road across the GCC with a certificate of origin. Request a quote with the type, pack size and monthly volume.",
+      "longDescription": "Mineral spirits (white spirit, Stoddard solvent, CAS 64742-88-7) is a clear, water-white petroleum distillate with a boiling range of 150–200 °C, a flash point of 38–43 °C (Type I regular; the Type II high-flash grade is higher), a slow evaporation rate (about 0.1–0.2 relative to n-butyl acetate, typical) and a Kauri-butanol value of 30–33 (typical, regular grade), supplied by Global Chemicals LLC to ASTM D235 in Type I regular, Type II high-flash and Type III odourless (low-aromatic) grades, in 1 L and 4 L cans, 20 L and 200 L drums and bulk.\n\nIt is the general-purpose solvent of the coatings and maintenance trades across Oman. Painters thin alkyd and oil-based paints, varnishes, enamels and wood stains with it, and use it to clean brushes, rollers and spray equipment; workshops and factories use it to degrease metal parts, remove adhesive residue, wash components before painting and clean printing equipment; formulators use it as the carrier solvent in industrial cleaners, wood preservatives, polishes and rust-preventive oils. Compared with turpentine it is cheaper and milder in odour; compared with naphtha it evaporates more slowly and is safer to handle; compared with xylene or MEK it is much weaker, which is what a brush-applied coating needs for flow and open time.\n\nChoosing the type: Type III odourless for indoor painting and anywhere odour matters; Type I regular for general degreasing and thinning; Type II high-flash for parts washers and enclosed workshops where the fire classification matters. A certificate giving flash point, distillation range, density and aromatic content comes with every lot.\n\nHandling: regular mineral spirits (flash point 38–43 °C) is a flammable liquid (H226; UN 1268, Class 3, packing group III), and the high-flash grade still burns; store drums closed, cool and bunded, earth containers during transfer, and keep ignition sources away. The vapour is heavier than air and accumulates in enclosed spaces, so ventilate workshops and tank interiors and keep exposure within the workplace limit; it defats skin, so wear nitrile gloves and goggles. It may be fatal if swallowed and enters the airways (H304), so never siphon it by mouth or store it in drink bottles; the SDS also lists H336 (drowsiness or dizziness), H411 (toxic to aquatic life with long-lasting effects) and EUH066, so keep it out of drains. Rags soaked in it can self-heat when piled with oil-based paint; store them in closed metal bins. A GHS safety data sheet and technical data sheet ship with every pack.\n\nDelivery is same day within Muscat and Rusayl, next day to Sohar, 2–3 days to Salalah and Duqm, and across the GCC within 2–5 business days through our own logistics network. Request a quote with the type, pack size and monthly volume.",
       "applications": [
         "Oil-based paint and varnish thinning",
         "Paint spraying equipment cleaning",
@@ -37,19 +37,32 @@
         "Boiling range: 150-200°C",
         "Flash point: 38-43°C (Type I); higher for Type II high-flash",
         "Aromatic content: <1% (low odor grade)",
-        "KB value: 30-33",
-        "Evaporation rate: Medium",
-        "Available in 20L, 200L drums, bulk",
-        "Meets ASTM D235 specifications"
+        "KB value: 30-33 (typical, regular grade)",
+        "Evaporation rate: ~0.1-0.2 (n-butyl acetate = 1), typical — slow",
+        "Available in 1 L and 4 L cans, 20 L and 200 L drums, bulk",
+        "Meets ASTM D235 specifications",
+        "Hazard: H226, H304, H336, H411, EUH066 (regular grade, per SDS) — UN 1268, Class 3, PG III"
       ],
       "faqs": [
         {
-          "question": "What is mineral spirits and what are its main industrial uses in Oman?",
-          "answer": "Mineral spirits (also called white spirit, Stoddard solvent, or petroleum spirits) is a petroleum-derived solvent produced by distillation of crude oil in the naphtha range, typically with a boiling range of 140–200°C. It is primarily composed of aliphatic and alicyclic hydrocarbons (C7–C12) with low aromatic content in dearomatised grades. In Oman's industrial sector, mineral spirits is used as: a paint and varnish thinner and clean-up solvent for alkyd and oil-based coatings; a degreasing agent for metal parts, machinery, and workshop tools; a carrier solvent in polishes, lubricants, and rust preventives; and a cleaning solvent in printing, textiles, and automotive maintenance. It is the preferred solvent for cleaning spray guns, rollers, and brushes after oil-based paint application. The dearomatised grade (low benzene, low toluene content) is required for occupational exposure limit compliance in enclosed spaces. Global Chemicals LLC supplies mineral spirits in 5-litre cans to 200-litre drums and IBC for Oman industrial customers."
+          "question": "What is mineral spirits and what is it used for?",
+          "answer": "Mineral spirits (white spirit, Stoddard solvent, CAS 64742-88-7) is a petroleum distillate of mainly C9–C12 aliphatic and alicyclic hydrocarbons, distilling at about 150–200 °C. Painters use it to thin alkyd and oil-based paints, varnishes and wood stains and to clean brushes and spray guns; workshops use it to degrease metal parts and remove adhesive residue; formulators use it as the carrier solvent in cleaners, polishes, wood preservatives and rust-preventive oils."
         },
         {
-          "question": "What is the flash point of mineral spirits and is it safe to use in enclosed spaces in Oman?",
-          "answer": "Mineral spirits flash point varies by ASTM D235 type: Type I (regular) and Type III (odourless) grades flash at about 38–43°C, while Type II (high flash) grades flash at 60°C or above. For use in enclosed or confined spaces such as tank interiors, enclosed workshops, or poorly ventilated paint bays in Oman, the Type II high-flash grade (60°C or above) is recommended to reduce fire and explosion risk. Even with high-flash mineral spirits, adequate ventilation must be maintained to keep vapour concentrations below the Lower Explosive Limit (LEL) and below occupational exposure limits (OEL) for petroleum distillates (for example 100 ppm, about 525 mg/m³, as 8-hour TWA under the ACGIH TLV for Stoddard solvent). In Oman's hot climate, higher ambient temperatures accelerate solvent evaporation and reduce the safety margin relative to flash point, making ventilation requirements more stringent in summer. Personal protective equipment (nitrile gloves, chemical goggles, half-face respirator with organic vapour cartridges) is required. Global Chemicals LLC provides safety data sheets and application guidance for all solvent grades."
+          "question": "Which grades and pack sizes of mineral spirits do you supply?",
+          "answer": "We supply mineral spirits to ASTM D235 in Type I regular, Type II high-flash and Type III odourless (low-aromatic, under 1% aromatics) grades, in 1 L and 4 L cans, 20 L and 200 L drums and bulk. A certificate giving flash point, distillation range, density and aromatic content comes with every lot. Delivery is same day within Muscat and Rusayl, next day to Sohar, 2–3 days to Salalah and Duqm, and 2–5 business days across the GCC through our own logistics network."
+        },
+        {
+          "question": "What is the flash point of mineral spirits, and which grade suits enclosed spaces?",
+          "answer": "Type I regular and Type III odourless grades flash at about 38–43 °C; the ASTM D235 Type II high-flash grade flashes at 60 °C or above. For parts washers, enclosed workshops and tank interiors choose Type II, which lowers but does not remove the fire risk. Ventilate to keep vapour well below the lower explosive limit and the exposure limit (ACGIH TLV for Stoddard solvent: 100 ppm, about 525 mg/m³, 8-hour TWA). Summer heat in Oman narrows the margin to the flash point."
+        },
+        {
+          "question": "How is mineral spirits classified for hazards and transport?",
+          "answer": "Typical SDS classification for the regular grade is H226 (flammable liquid and vapour), H304 (may be fatal if swallowed and enters airways), H336 (may cause drowsiness or dizziness), H411 (toxic to aquatic life with long-lasting effects) and EUH066 (skin dryness or cracking); check the SDS for the grade you buy. It ships as UN 1268, Class 3, packing group III. Never siphon it by mouth, and if it is swallowed do not induce vomiting."
+        },
+        {
+          "question": "Mineral spirits, turpentine or naphtha: which should I use?",
+          "answer": "Mineral spirits is the mild, slow, low-odour choice: a Kauri-butanol value of about 30–33 (typical) and slow evaporation give brush-applied alkyds time to flow. Turpentine dissolves more strongly (KB typically around 55–65) and smells of pine, but it is a skin sensitiser and costs more. Light naphtha evaporates much faster and suits quick-drying cleaning. Xylene and MEK are far stronger and belong in industrial coatings rather than brush-applied decorative paint."
         }
       ],
       "wikiUrl": "https://en.wikipedia.org/wiki/White_spirit",
@@ -59,7 +72,7 @@
   {
     "id": "kerosene-industrial",
     "title": "Kerosene (Industrial Grade)",
-    "description": "Industrial-grade kerosene for cleaning, fuel applications, and manufacturing.",
+    "description": "Industrial kerosene, a 150–300 °C middle distillate with 38 °C minimum flash point, for degreasing, parts washing, solvent carriers and heater fuel.",
     "category": "solvents",
     "image": "https://gcoman.com/images/products/liquid-ibc-tank.webp",
     "iconName": "FlaskRound",
@@ -78,34 +91,55 @@
         "kerosene supplier Oman",
         "industrial fuel Muscat"
       ],
-      "longDescription": "Industrial kerosene (CAS 8008-20-6) is a clear to pale-yellow middle distillate with a boiling range of 150–300 °C, minimum flash point 38 °C, specific gravity 0.78–0.82, viscosity 1.2–2.0 cSt at 40 °C and sulphur below 0.25%, supplied by Global Chemicals LLC in 200 L drums, 1,000 L IBCs and bulk from stock in Muscat and Rusayl Industrial Area. It is the general-purpose solvent and light fuel of workshops, construction sites and factories; it is not aviation fuel, which is a separately certified product.\n\nAs a solvent, kerosene dissolves oil, grease, tar and wax, evaporates slowly enough to soak into deposits, and leaves a thin protective oil film on steel, which is why mechanics and maintenance crews use it to clean engine parts, gears, chains and tools, and why it is the base of parts-washer fluids and rust-loosening mixtures. It is the carrier for insecticides, pesticides and wood preservatives that must spread on surfaces, the diluent in concrete curing compounds and release agents, a component of cutting and honing oils for aluminium and stainless steel, and a cutback solvent for bitumen in road and roofing work. As a fuel it fires space heaters, lamps, burners, blowtorches and some furnaces and dryers on construction sites and in the interior.\n\nCompared with mineral spirits it evaporates more slowly and leaves more residue; compared with diesel it is lighter and cleaner-burning; compared with naphtha it is far less volatile and safer to store and use. Choose it where a slow, oily, economical solvent is wanted rather than a fast, residue-free one.\n\nHandling: kerosene is a flammable liquid (UN 1223, Class 3); store drums closed in a shaded, ventilated, bunded area away from ignition sources, earth containers during transfer, and keep rags in closed metal bins. It irritates skin with repeated contact and is harmful if swallowed, with a serious aspiration risk, so never siphon it by mouth or store it in drinking-water bottles; wear nitrile gloves and goggles. Every delivery carries a certificate of analysis giving flash point, distillation range and density, and a GHS safety data sheet.\n\nDelivery is same day within Muscat and Rusayl, next day to Sohar, 2–3 days to Salalah and Duqm, and by road across the GCC with a certificate of origin. Request a quote with the pack type and volume.",
+      "longDescription": "Industrial kerosene is a clear to pale-yellow middle distillate of C9–C16 hydrocarbons (typical) boiling at about 150–300 °C, with a minimum flash point of 38 °C, specific gravity 0.78–0.82, viscosity 1.2–2.0 cSt at 40 °C and sulphur below 0.25%. It is registered as kerosine (petroleum), CAS 8008-20-6, and in hydrotreated form as kerosine (petroleum), hydrodesulfurized, CAS 64742-81-0; the safety data sheet for each lot names the one that applies. Global Chemicals LLC supplies it in 200 L drums and 1,000 L IBCs. It is a general-purpose solvent and light fuel, not aviation fuel: Jet A-1 is a separately certified product with controls on freezing point, thermal stability and contamination that industrial kerosene does not carry.\n\nAs a solvent. Kerosene dissolves oil, grease, tar and wax, evaporates slowly enough to soak into deposits, and leaves a thin oily film that protects freshly cleaned steel from flash rust in humid air. Maintenance crews use it to clean engine parts, gears, chains and tools, and it is the base of many parts-washer fluids and rust-loosening mixtures. It carries insecticides and wood preservatives that must spread over surfaces, dilutes concrete form-release agents, is used in cutting and honing fluids for aluminium, and is the solvent in medium-curing cutback bitumen for road and roofing work.\n\nAs a fuel. It fires space heaters, lamps, burners, blowtorches and some dryers where gas is not available. Its net calorific value is about 43 MJ/kg (typical). Burn it only in appliances designed for kerosene and in ventilated spaces, because incomplete combustion produces carbon monoxide.\n\nCompared with white spirit it evaporates more slowly and leaves more residue; compared with naphtha it is far less volatile and safer to store. Choose it where a slow, oily, economical solvent is wanted rather than a fast, residue-free one.\n\nHazards and storage. Typical classification is Flam. Liq. 3 H226, Asp. Tox. 1 H304 (may be fatal if swallowed and enters the airways), Skin Irrit. 2 H315, STOT SE 3 H336 and Aquatic Chronic 2 H411. It ships as UN 1223, kerosene, Class 3, packing group III. In GCC summers a drum in the sun can sit above the flash point, so store drums closed, shaded and bunded in a ventilated area away from ignition sources, leave expansion space, earth containers during transfer, and keep oily rags in closed metal bins. Never siphon it by mouth or keep it in drinking-water bottles. Wear nitrile gloves and goggles. Every lot comes with a certificate of analysis giving flash point, distillation range and density, and a safety data sheet. We deliver across the GCC in 2–5 business days through our own logistics network.",
       "applications": [
-        "Industrial cleaning and degreasing",
-        "Space heater and burner fuel",
-        "Concrete curing compound carrier",
-        "Insecticide and pesticide solvent",
-        "Cutting fluid formulation",
-        "Metal processing and machining",
-        "Asphalt production and processing",
-        "Industrial parts washing"
+        "Degreasing engine parts, gears, chains and tools",
+        "Base solvent for parts-washer and rust-loosening fluids",
+        "Fuel for space heaters, lamps, burners and blowtorches",
+        "Carrier for insecticides and wood preservatives",
+        "Diluent for concrete form-release agents",
+        "Cutting and honing fluids for aluminium",
+        "Solvent for medium-curing cutback bitumen in road and roofing work",
+        "Temporary rust-preventive film on freshly cleaned steel"
       ],
       "technicalSpecs": [
-        "Appearance: Clear to pale yellow liquid",
-        "Boiling range: 150-300°C",
-        "Flash point: 38°C minimum",
-        "Specific gravity: 0.78-0.82",
-        "Viscosity: 1.2-2.0 cSt at 40°C",
-        "Sulfur content: <0.25%",
-        "Available in 200L drums, IBCs, bulk",
-        "Meets industrial grade specifications"
+        "Appearance: clear to pale-yellow liquid",
+        "CAS number: 8008-20-6 (or 64742-81-0, hydrodesulfurised) – as named on the lot SDS",
+        "Composition: C9–C16 hydrocarbons (typical)",
+        "Boiling range: 150–300 °C",
+        "Flash point: 38 °C minimum",
+        "Specific gravity: 0.78–0.82",
+        "Viscosity: 1.2–2.0 cSt at 40 °C",
+        "Sulphur content: below 0.25%",
+        "Net calorific value: about 43 MJ/kg (typical)",
+        "Packaging: 200 L drums, 1,000 L IBCs; larger bulk quantities – ask with your quote",
+        "Hazard: Flam. Liq. 3 H226; Asp. Tox. 1 H304; Skin Irrit. 2 H315; STOT SE 3 H336; Aquatic Chronic 2 H411",
+        "Transport: UN 1223, kerosene, Class 3, PG III"
       ],
       "faqs": [
         {
-          "question": "What is industrial kerosene used for in Oman and how does it differ from aviation fuel?",
-          "answer": "Industrial kerosene (CAS 8008-20-6) is a petroleum distillate fraction with a boiling range of 150–300°C used as a fuel, solvent, and process chemical. In Oman, industrial kerosene applications include: agricultural and marine engine fuel for fishing boats and small vessels in Oman's coastal governorates; heating fuel for industrial ovens, dryers, and process heaters where natural gas is unavailable; cutting fluid and thread-cutting oil in metalworking (kerosene's low viscosity and flash point above 38°C make it safe for light machining and tapping of non-ferrous metals); carrier and diluent in paints, wood preservatives, and agricultural crop sprays; and mosquito and pest control applications. Industrial (commercial) kerosene differs from aviation turbine fuel (Jet-A1) in its more variable specification — Jet-A1 has tighter controls on freeze point, flash point, acidity, and contaminant levels to meet ASTM D1655 requirements for aircraft safety. Industrial kerosene does not meet Jet-A1 specification and must not be used as aircraft fuel. Global Chemicals LLC supplies industrial kerosene in drums and IBC for Oman."
+          "question": "How does industrial kerosene differ from Jet A-1 aviation fuel?",
+          "answer": "Both are kerosene-range distillates, but Jet A-1 is made and certified to aviation specifications (such as ASTM D1655 and DEF STAN 91-091) with tight limits on freezing point, thermal stability, acidity, water and contamination, and a documented chain of custody. Industrial kerosene is sold for solvent and heating use without those controls. It must never be used as aircraft fuel, and it is not a substitute for diesel in engines designed for diesel."
+        },
+        {
+          "question": "How many kilograms are in a 200 litre drum?",
+          "answer": "Mass = volume × density. At a specific gravity of 0.78–0.82, a 200 L drum holds 200 × 0.78 = 156 kg to 200 × 0.82 = 164 kg, about 160 kg at 0.80. A 1,000 L IBC holds about 780–820 kg. Density falls as temperature rises, so for accurate invoicing or stock control use the density on the certificate of analysis and correct to the reference temperature."
+        },
+        {
+          "question": "How much kerosene does a heater burn per hour?",
+          "answer": "Divide the heat output by the calorific value. A heater delivering 10 kW uses 10 kJ/s × 3,600 s = 36 MJ per hour; at a net calorific value of about 43 MJ/kg (typical) that is 36 ÷ 43 ≈ 0.84 kg/h, or about 0.84 ÷ 0.80 ≈ 1.05 L/h. Real consumption is somewhat higher if the appliance is less than fully efficient. Use it only in kerosene appliances with ventilation, because incomplete combustion produces carbon monoxide."
+        },
+        {
+          "question": "Why should drums not be filled to the top in GCC summers?",
+          "answer": "Kerosene expands by roughly 0.1% for every 1 °C rise (typical). A drum filled with 200 L at 20 °C that reaches 55 °C in the sun expands by about 200 × 0.001 × 35 = 7 L, enough to bulge or leak a brim-full drum. At 55 °C the liquid is also well above its 38 °C minimum flash point, so the vapour in the drum can ignite. Leave expansion space, store drums shaded, bunded and ventilated, and keep ignition sources away."
+        },
+        {
+          "question": "What is the hazard classification and UN number of kerosene?",
+          "answer": "Typically Flam. Liq. 3 H226 (flammable liquid and vapour), Asp. Tox. 1 H304 (may be fatal if swallowed and it enters the airways), Skin Irrit. 2 H315, STOT SE 3 H336 (drowsiness or dizziness) and Aquatic Chronic 2 H411. It ships as UN 1223, kerosene, Class 3, packing group III. Never siphon it by mouth: aspiration into the lungs causes chemical pneumonitis. Wear nitrile gloves and goggles, and keep it out of drains."
         }
       ],
-      "wikiUrl": "https://en.wikipedia.org/wiki/Kerosene"
+      "wikiUrl": "https://en.wikipedia.org/wiki/Kerosene",
+      "seoDescription": "Industrial kerosene in Oman and the GCC: flash point 38 °C min, for degreasing, parts washing and heater fuel. 200 L drums and IBCs, CoA and SDS."
     }
   },
   {
@@ -130,7 +164,7 @@
         "turps Sohar",
         "turpentine supplier Muscat"
       ],
-      "longDescription": "Turpentine (CAS 8006-64-2) is the volatile oil distilled from pine resin, a clear, colourless to pale-yellow liquid made up mainly of alpha- and beta-pinene, with a boiling range of 150–180 °C, specific gravity 0.86–0.87, a flash point of 35 °C and the characteristic pine odour. Global Chemicals LLC supplies gum turpentine in technical grade from stock in Muscat in 1 L, 4 L and 20 L containers and 200 L drums for paint, furniture, printing and manufacturing customers across Oman.\n\nTurpentine is the traditional thinner for oil-based and alkyd paints, varnishes and enamels: it dissolves the binder cleanly, evaporates at a rate that lets brush marks flow out, and leaves no residue. Painters and furniture finishers use it to thin coatings, to clean brushes and spray equipment, and in wax polishes and wood-finishing blends; restorers prefer it over petroleum thinners on heritage woodwork because it was the original solvent of the finishes they are repairing. Artists' paints and mediums use a rectified grade. In manufacturing it is a solvent for resins and printing inks, a degreaser, and the raw material from which pinene-based aroma chemicals, synthetic camphor and polyterpene resins are made. Compared with mineral spirits it has stronger solvency and a faster, more fragrant evaporation; compared with naphtha it is slower and less aggressive on plastics.\n\nHandling: turpentine is flammable (flash point 35 °C) and a skin sensitiser, and its vapour irritates eyes and airways. Store it closed, cool and away from oxidisers and ignition sources; it oxidises slowly in air and thickens if left open. Earth drums during transfer, wear nitrile gloves and goggles, and ventilate spray and finishing areas. Every pack carries a specification sheet and a GHS safety data sheet.\n\nDelivery is same day within Muscat and Rusayl Industrial Area, next day to Sohar, 2–3 days to Salalah and Duqm, and by road across the GCC with a certificate of origin. Request a quote with the pack size and quantity; for petroleum thinners see our mineral spirits and naphtha pages.",
+      "longDescription": "Turpentine (CAS 8006-64-2) is the volatile oil distilled from pine resin, a clear, colourless to pale-yellow liquid made up mainly of alpha- and beta-pinene, with a boiling range of 150–180 °C, specific gravity 0.86–0.87, a flash point of 35 °C and the characteristic pine odour. Global Chemicals LLC supplies gum turpentine in technical grade in 1 L, 4 L and 20 L containers and 200 L drums for paint, furniture, printing and manufacturing customers across Oman.\n\nTurpentine is the traditional thinner for oil-based and alkyd paints, varnishes and enamels: it dissolves the binder cleanly, evaporates at a rate that lets brush marks flow out, and leaves no residue. Painters and furniture finishers use it to thin coatings, to clean brushes and spray equipment, and in wax polishes and wood-finishing blends; restorers prefer it over petroleum thinners on heritage woodwork because it was the original solvent of the finishes they are repairing. Artists' paints and mediums use a rectified grade. In manufacturing it is a solvent for resins and printing inks, a degreaser, and the raw material from which pinene-based aroma chemicals, synthetic camphor and polyterpene resins are made. Compared with mineral spirits it has stronger solvency (Kauri-butanol value typically around 55–65, against about 30–33) and a faster, more fragrant evaporation; compared with naphtha it is slower and less aggressive on plastics.\n\nHandling: turpentine is flammable (flash point 35 °C; H226; UN 1299, Class 3, packing group III), harmful if swallowed, in contact with skin or inhaled (H302, H312, H332), may be fatal if swallowed and enters the airways (H304), irritates skin and eyes (H315, H319), is a skin sensitiser (H317) and is toxic to aquatic life with long-lasting effects (H411). Store it closed, cool and away from oxidisers and ignition sources; it oxidises slowly in air and thickens if left open. Earth drums during transfer, wear nitrile gloves and goggles, and ventilate spray and finishing areas. Every pack carries a specification sheet and a GHS safety data sheet.\n\nDelivery is same day within Muscat and Rusayl Industrial Area, next day to Sohar, 2–3 days to Salalah and Duqm, and across the GCC within 2–5 business days through our own logistics network. Request a quote with the pack size and quantity; for petroleum thinners see our mineral spirits and naphtha pages.",
       "applications": [
         "Oil-based paint and varnish thinning",
         "Furniture finishing and restoration",
@@ -147,18 +181,32 @@
         "Boiling range: 150-180°C",
         "Flash point: 35°C",
         "Specific gravity: 0.86-0.87",
+        "KB value: ~55-65 (typical)",
         "Purity: Technical grade",
         "Characteristic pine odor",
-        "Available in 20L, 200L drums"
+        "Available in 1 L, 4 L, 20 L containers, 200 L drums",
+        "Hazard: H226, H302, H312, H332, H304, H315, H317, H319, H411 — UN 1299, Class 3, PG III"
       ],
       "faqs": [
         {
-          "question": "What grade and pack sizes of Turpentine (Industrial Grade) are available in Oman?",
-          "answer": "Global Chemicals LLC supplies Turpentine (Industrial Grade) in Oman — Purity: Technical grade — available in 20L, 200L drums, with same-day delivery in Muscat, next-day dispatch to Sohar, 2–3 days to Salalah, and export across the GCC. Contact us for current pricing and a Certificate of Analysis."
+          "question": "What grade and pack sizes of turpentine do you supply?",
+          "answer": "We supply technical-grade gum turpentine (CAS 8006-64-2), distilled from pine resin and made up mainly of alpha- and beta-pinene, in 1 L, 4 L and 20 L containers and 200 L drums. Every pack carries a specification sheet and a GHS safety data sheet. Delivery is same day within Muscat and Rusayl Industrial Area, next day to Sohar, 2–3 days to Salalah and Duqm, and 2–5 business days across the GCC through our own logistics network."
         },
         {
-          "question": "What is Turpentine (Industrial Grade) used for?",
-          "answer": "Turpentine (Industrial Grade) is commonly used for Oil-based paint and varnish thinning, Furniture finishing and restoration, and Paint brush and equipment cleaning. Global Chemicals LLC supplies Turpentine (Industrial Grade) across Oman and the wider GCC with full SDS documentation to support these applications."
+          "question": "What is industrial turpentine used for?",
+          "answer": "It thins oil-based and alkyd paints, varnishes and enamels and cleans brushes and spray equipment. Furniture finishers use it in wax polishes and wood-finishing blends, and restorers prefer it on heritage woodwork because it was the original solvent of those finishes. In manufacturing it is a solvent for resins and printing inks and the raw material for pinene-based aroma chemicals, synthetic camphor and polyterpene resins. Artists’ paints and mediums use a rectified grade."
+        },
+        {
+          "question": "What are the typical properties of turpentine?",
+          "answer": "Typical values: a clear, colourless to pale-yellow liquid with a pine odour; boiling range 150–180 °C; specific gravity 0.86–0.87; flash point about 35 °C; main components alpha-pinene and beta-pinene. It is practically insoluble in water but mixes with mineral spirits, alcohols and most organic solvents. It oxidises slowly in air and thickens if left open, so keep containers closed. The values for each lot are on its specification sheet."
+        },
+        {
+          "question": "How is turpentine classified for hazards and transport?",
+          "answer": "Turpentine is classified H226 (flammable liquid and vapour), H302, H312 and H332 (harmful if swallowed, in contact with skin or if inhaled), H304 (may be fatal if swallowed and enters airways), H315 and H319 (skin and eye irritation), H317 (may cause an allergic skin reaction) and H411 (toxic to aquatic life with long-lasting effects). It ships as UN 1299, Class 3, packing group III. The ACGIH exposure limit is 20 ppm (8-hour TWA)."
+        },
+        {
+          "question": "Turpentine or mineral spirits: what is the difference?",
+          "answer": "Turpentine is a natural pine distillate with stronger solvency (Kauri-butanol value typically around 55–65, against about 30–33 for regular mineral spirits) and a faster, fragrant evaporation. Mineral spirits is a petroleum distillate that is cheaper, milder in odour and not a skin sensitiser. Use turpentine where its solvency or tradition matters, such as restoration work and wax polishes, and mineral spirits for everyday thinning and cleaning."
         }
       ],
       "wikiUrl": "https://en.wikipedia.org/wiki/Turpentine"
@@ -167,7 +215,7 @@
   {
     "id": "naphtha-industrial",
     "title": "Naphtha (Industrial Grade)",
-    "description": "Industrial naphtha solvent for cleaning, dilution, and chemical processing.",
+    "description": "Industrial naphtha solvent in light, medium (VM&P type) and heavy grades for paint thinning, adhesives, rubber and degreasing.",
     "category": "solvents",
     "image": "https://gcoman.com/images/products/liquid-ibc-tank.webp",
     "iconName": "FlaskRound",
@@ -186,29 +234,53 @@
         "VM&P naphtha Oman",
         "naphtha supplier Muscat"
       ],
-      "longDescription": "Industrial naphtha (petroleum naphtha, CAS 64742-89-8) is a clear, colourless hydrocarbon solvent cut from crude distillation, supplied by Global Chemicals LLC in light, medium and heavy grades with boiling ranges within 30–200 °C, flash points from −4 °C to 38 °C and aromatic content of 10–25% depending on the grade, to ASTM specifications. It ships from stock in Muscat in 20 L and 200 L drums, 1,000 L IBCs, ISO tanks and bulk.\n\nChoosing the grade. Light naphtha evaporates fastest and is the cleaning and degreasing solvent of metal-fabrication shops, engine-component cleaning and manufacturing plants in Sohar, where it leaves no residue on parts. Medium grades (the VM&P naphtha of the paint trade) thin alkyd and oil-based coatings and are the diluent in adhesives, sealants and gravure printing inks. Heavy naphtha, slower and stronger, dissolves rubber, bitumen and asphalt in tyre and rubber compounding, roofing and road-material processing. Aromatic content sets solvency: higher aromatics dissolve more resin but carry more odour and a lower exposure limit. As a feedstock, naphtha is reformed into benzene, toluene and xylene and cracked into olefins at refinery and petrochemical complexes; our supply is the solvent grade for industrial users rather than refinery-scale feedstock. A separate oilfield grade is listed under solvent naphtha.\n\nHandling: naphtha is highly flammable (UN 1268, Class 3) and its vapour is heavier than air, so store drums closed in a ventilated, shaded, bunded area away from ignition sources, earth and bond containers during transfer, use explosion-proof pumps and wear nitrile gloves and goggles. Avoid skin contact and keep exposure within the workplace limit for the grade. Every delivery carries a certificate of analysis giving distillation range, flash point, density and aromatics, a technical data sheet and a GHS safety data sheet.\n\nDelivery is same day within Muscat and Rusayl Industrial Area, next day to Sohar, 2–3 days to Salalah and Duqm, and by road across the GCC with a certificate of origin. Request a quote with the grade, boiling range, pack type and monthly volume.",
+      "longDescription": "Industrial naphtha is a petroleum solvent: a distillation cut of mainly saturated hydrocarbons, specified by boiling range, flash point and aromatic content. The CAS number on this page, 64742-89-8 (solvent naphtha, petroleum, light aliphatic), covers hydrocarbons of predominantly C5 to C10 boiling between about 35 °C and 160 °C. Global Chemicals LLC supplies light, medium and heavy grades; medium and heavy cuts that boil above that range are registered under other CAS numbers, for example 64742-88-7 (medium aliphatic), and the safety data sheet for each grade gives the one that applies. Boiling range, flash point and aromatics for the grade you order are on its technical data sheet and certificate of analysis.\n\nChoosing the grade. Light naphtha evaporates fastest and leaves little residue, which suits quick degreasing of metal parts and fast-drying diluents. Medium grades, the VM&P (varnish makers' and painters') naphtha of the paint trade, thin alkyd and oil-based paints and varnishes and serve as the diluent in contact adhesives and some printing inks. Heavy grades evaporate slowly and dissolve rubber, bitumen and asphalt, for rubber solutions, roofing compounds and bitumen cut-backs. Aromatic content governs solvency: more aromatics dissolve more resin but bring more odour and a lower exposure limit.\n\nPaints, adhesives and cleaning. In paint and coatings plants naphtha adjusts viscosity and drying time. In GCC summer heat a fast solvent can flash off before a film levels, and in humid coastal weather fast evaporation chills the surface and causes blushing, so formulators often move to a slower grade in summer. Maintenance teams in refineries, petrochemical plants and workshops use naphtha to remove oil, grease and wax from equipment before inspection or painting.\n\nFeedstock is a different business. At refinery scale naphtha is reformed into aromatics and cracked into olefins; our supply is solvent-grade naphtha for industrial users, not refinery feedstock. A separate oilfield grade is listed under solvent naphtha.\n\nHazards. Naphtha is flammable to highly flammable depending on grade, and its vapour is heavier than air. Typical classification is Flam. Liq. 1, 2 or 3 (H224, H225 or H226) according to flash point and initial boiling point, Asp. Tox. 1 H304 (may be fatal if swallowed and it enters the airways), Skin Irrit. 2 H315, STOT SE 3 H336 and Aquatic Chronic 2 H411; grades containing n-hexane add Repr. 2 H361f and STOT RE 2 H373. Under the EU CLP harmonised entry for low-boiling-point naphtha, this CAS number is also classified Carc. 1B H350 and Muta. 1B H340 unless it contains less than 0.1% benzene (Note P), so check section 2 of the SDS for your grade. It normally ships as UN 1268 (petroleum distillates, n.o.s.), Class 3, with the packing group set by flash point and boiling point. Every lot comes with a certificate of analysis and a safety data sheet. We deliver across the GCC in 2–5 business days through our own logistics network.",
       "applications": [
-        "Rubber and tire manufacturing",
-        "Adhesive and sealant formulation",
-        "Printing ink production",
-        "Paint and coating manufacture",
-        "Petrochemical feedstock",
-        "Asphalt dilution and processing",
-        "Industrial cleaning and degreasing",
-        "Chemical synthesis intermediates"
+        "Thinning alkyd and oil-based paints and varnishes (VM&P type)",
+        "Diluent for contact adhesives and sealants",
+        "Solvent for some printing inks",
+        "Rubber solutions and rubber compounding",
+        "Bitumen cut-backs and roofing compounds",
+        "Degreasing metal parts and equipment before inspection or painting",
+        "Maintenance cleaning in refineries, petrochemical plants and workshops",
+        "Extraction and dilution in chemical processing"
       ],
       "technicalSpecs": [
-        "Grades: Light, medium, heavy naphtha",
-        "Boiling range: 30-200°C (grade dependent)",
-        "Flash point: -4°C to 38°C (grade dependent)",
-        "Aromatic content: 10-25%",
-        "Appearance: Clear, colorless liquid",
-        "Fast evaporation rate",
-        "Available in drums, IBCs, ISO tanks, bulk",
-        "Meets ASTM specifications"
+        "Grades: light, medium (VM&P type) and heavy naphtha",
+        "CAS 64742-89-8: light aliphatic, C5–C10, boiling about 35–160 °C; heavier grades carry other CAS numbers (see SDS)",
+        "Boiling range: about 30–200 °C across the grades (grade dependent, on the CoA)",
+        "Flash point: from below −20 °C for light grades to about 38 °C for heavy grades (typical, grade dependent)",
+        "Aromatic content: grade dependent, up to about 25%; stated on the CoA",
+        "Appearance: clear, colourless liquid",
+        "Density: about 0.65–0.78 g/mL at 15 °C, grade dependent (typical)",
+        "Packaging: 20 L and 200 L drums, 1,000 L IBCs; ISO tanks and bulk – ask with your quote",
+        "Hazard: Flam. Liq. 1–3 by grade; Asp. Tox. 1 H304; H315; H336; H411; Carc. 1B H350 and Muta. 1B H340 unless benzene <0.1% (Note P)",
+        "Transport: UN 1268 (petroleum distillates, n.o.s.), Class 3; packing group by flash point and boiling point"
+      ],
+      "faqs": [
+        {
+          "question": "Which naphtha grade do I need: light, medium or heavy?",
+          "answer": "Match evaporation rate to the job. Light naphtha flashes off in minutes and suits parts degreasing and quick-drying diluents, but it is the most flammable. Medium (VM&P type) naphtha is the standard thinner for alkyd and oil-based paints and varnishes and for contact adhesives. Heavy naphtha evaporates slowly and dissolves rubber and bitumen. Send us your current product data sheet or the boiling range and flash point you need, and we will match the grade."
+        },
+        {
+          "question": "Is industrial naphtha carcinogenic?",
+          "answer": "It depends on the benzene content. Under the EU CLP harmonised entry for low-boiling-point naphtha, CAS 64742-89-8 is classified Carc. 1B (H350) and Muta. 1B (H340), but Note P lets the carcinogen and mutagen classification be dropped when benzene is below 0.1% by mass, that is below 1,000 mg/kg. The aspiration hazard (H304) applies either way. Section 2 of the SDS for your grade shows which classification applies; ask for the benzene figure with your quote if your site requires it."
+        },
+        {
+          "question": "How much naphtha should I add to thin a paint?",
+          "answer": "Follow the paint manufacturer's data sheet first. As an example, a recommendation of 10% by volume means 2 L of naphtha to 20 L of paint, and 5% means 1 L to 20 L. Add the solvent in steps, stir, and check viscosity with a flow cup against the target time, because over-thinning reduces film thickness and coverage. In hot weather a slower (heavier) grade helps the film level before it dries."
+        },
+        {
+          "question": "How do I store naphtha drums safely in GCC heat?",
+          "answer": "Store drums closed, upright and shaded, in a ventilated, bunded area away from ignition sources and oxidisers. A common bunding rule is a capacity of at least 110% of the largest container. Light grades have flash points far below ambient temperature, and even the heaviest grades (about 38 °C) are near or below GCC summer temperatures, so treat any open container as giving off flammable vapour. Earth and bond drums during transfer and use explosion-proof pumps. At about 0.70 kg/L, a 200 L drum holds roughly 140 kg; the exact figure depends on grade."
+        },
+        {
+          "question": "What UN number and documents come with naphtha?",
+          "answer": "Solvent naphtha normally ships as UN 1268, petroleum distillates, n.o.s., Class 3, with packing group I, II or III according to its flash point and initial boiling point; section 14 of the SDS gives the entry for your grade. Every lot comes with a certificate of analysis, typically covering distillation range, flash point, density and aromatic content, together with a technical data sheet and a GHS safety data sheet."
+        }
       ],
       "wikiUrl": "https://en.wikipedia.org/wiki/Naphtha",
-      "seoDescription": "Industrial naphtha, light/medium/heavy grades (CAS 64742-89-8), ex-stock Muscat. Degreasing & petrochemical feedstock. Drums to bulk — get a quote."
+      "seoDescription": "Industrial naphtha, light, medium (VM&P) and heavy grades (CAS 64742-89-8), for paint thinning, adhesives and degreasing. Drums and IBCs. Get a quote."
     }
   },
   {
@@ -289,7 +361,7 @@
         "butanone Oman",
         "MEK industrial Muscat"
       ],
-      "longDescription": "Methyl ethyl ketone (MEK, 2-butanone, C4H8O, CAS 78-93-3) is a fast-evaporating ketone solvent with strong solvency for resins, supplied by Global Chemicals LLC at 99.5% minimum purity as a clear, colourless liquid with a boiling point of 80 °C and a flash point of −9 °C, in 1 L, 4 L and 20 L containers, 200 L drums and 1,000 L IBCs from stock in Muscat and Rusayl Industrial Area.\n\nWhat it dissolves. MEK is one of the strongest common solvents for vinyl, acrylic, nitrocellulose, epoxy and polyurethane resins, and it is miscible with most organic solvents, which makes it the active solvent in high-solids industrial coatings, automotive refinishing thinners, gravure and flexographic printing inks, contact adhesives for PVC and rubber, and paint strippers. It evaporates several times faster than xylene, so coatings and inks flash off quickly in the hot, dry conditions of Oman's workshops and presses, and it leaves no residue, which is why it is the degreasing and surface-preparation solvent for aluminium before bonding and painting. In manufacturing it is a dewaxing solvent, a reaction medium and an intermediate.\n\nHandling: MEK is highly flammable (UN 1193, Class 3) with vapour heavier than air, so store drums closed, cool and bunded in a ventilated area away from ignition sources and oxidisers, earth and bond containers during transfer, and use explosion-proof equipment. It defats skin and irritates eyes and airways; wear butyl or laminate gloves rather than nitrile, which MEK penetrates, plus goggles, and keep vapour within the workplace exposure limit. It softens many plastics, so use metal or HDPE containers, never PVC. Every delivery carries a certificate of analysis giving purity, water content and colour, a technical data sheet and a GHS safety data sheet.\n\nDelivery is same day within Muscat and Rusayl, next day to Sohar, 2–3 days to Salalah and Duqm, and by road across the GCC with a certificate of origin. Request a quote with the pack size and monthly volume; for slower, milder solvents see our mineral spirits and naphtha pages.",
+      "longDescription": "Methyl ethyl ketone (MEK, 2-butanone, C4H8O, CAS 78-93-3) is a fast-evaporating ketone solvent with strong solvency for resins, supplied by Global Chemicals LLC at 99.5% minimum purity as a clear, colourless liquid with a boiling point of 79.6 °C and a flash point of −9 °C, in 1 L, 4 L and 20 L containers, 200 L drums and 1,000 L IBCs.\n\nWhat it dissolves. MEK is one of the strongest common solvents for vinyl, acrylic, nitrocellulose, epoxy and polyurethane resins, and it is miscible with most organic solvents, which makes it the active solvent in high-solids industrial coatings, automotive refinishing thinners, gravure and flexographic printing inks, contact adhesives for PVC and rubber, and paint strippers. It evaporates several times faster than xylene, so coatings and inks flash off quickly in the hot, dry conditions of Oman's workshops and presses, and it leaves no residue, which is why it is the degreasing and surface-preparation solvent for aluminium before bonding and painting. In manufacturing it is a dewaxing solvent, a reaction medium and an intermediate.\n\nHandling: MEK is highly flammable (H225; UN 1193, Class 3, packing group II) with vapour heavier than air, so store drums closed, cool and bunded in a ventilated area away from ignition sources and oxidisers, earth and bond containers during transfer, and use explosion-proof equipment. It defats skin (EUH066), causes serious eye irritation (H319) and its vapour may cause drowsiness or dizziness (H336); wear butyl or laminate gloves rather than nitrile, which MEK penetrates, plus goggles, and keep vapour within the workplace exposure limit. It softens many plastics, so use metal or HDPE containers, never PVC. Every delivery carries a certificate of analysis giving purity, water content and colour, a technical data sheet and a GHS safety data sheet.\n\nDelivery is same day within Muscat and Rusayl, next day to Sohar, 2–3 days to Salalah and Duqm, and across the GCC within 2–5 business days through our own logistics network. Request a quote with the pack size and monthly volume; for slower, milder solvents see our mineral spirits and naphtha pages.",
       "applications": [
         "Paint and coating formulation",
         "Printing ink manufacture",
@@ -303,22 +375,34 @@
       "technicalSpecs": [
         "Purity: 99.5% minimum",
         "Appearance: Clear, colorless liquid",
-        "Boiling point: 80°C",
+        "Boiling point: 79.6°C",
         "Flash point: -9°C",
-        "Fast evaporation rate",
+        "Evaporation rate: ~3.8 (n-butyl acetate = 1), typical",
         "Strong solvency for resins",
         "Miscible with most organic solvents",
-        "Available in 200L drums, IBCs",
-        "Hazard: Highly flammable — UN 1193, Class 3"
+        "Available in 1 L, 4 L, 20 L containers, 200 L drums, 1,000 L IBCs",
+        "Hazard: H225, H319, H336, EUH066 — UN 1193, Class 3, PG II"
       ],
       "faqs": [
         {
-          "question": "What is MEK solvent and where is it used in Oman?",
-          "answer": "MEK (methyl ethyl ketone, butanone, CAS 78-93-3) is a fast-evaporating ketone solvent used in coatings, adhesives, printing inks, and chemical manufacturing. In Oman's construction and industrial sector, MEK is primarily used as: a surface preparation and cleaning solvent before epoxy or polyurethane coating application (solvent cleaning per SSPC-SP1 removes oil and grease from metal surfaces before coating); a solvent for contact cement and PVC adhesives (including UPVC pipe joining compound in plumbing and infrastructure projects); a diluent in industrial coatings, vinyl lacquers, and nitrocellulose coatings; and a solvent in printing inks for flexible packaging. MEK has excellent solvency for resins, oils, fats, and many polymer systems while evaporating quickly enough to let coatings dry rapidly. Its flash point is approximately −9°C (flammable liquid Class IB), requiring careful handling and ATEX-compliant equipment in Oman's industrial environments. Global Chemicals LLC supplies MEK in 20-litre cans, 200-litre drums, and IBCs for Oman industrial customers."
+          "question": "What is MEK used for in Oman?",
+          "answer": "MEK (methyl ethyl ketone, 2-butanone, CAS 78-93-3) is a fast-evaporating ketone with strong solvency for vinyl, acrylic, nitrocellulose, epoxy and polyurethane resins. It is used to solvent-clean steel before epoxy or polyurethane coating (SSPC-SP1), as the active solvent in industrial coatings, refinish thinners and printing inks, in PVC and rubber contact adhesives and paint strippers, and to degrease aluminium before bonding. It leaves no residue when it evaporates."
         },
         {
-          "question": "What grade and pack sizes of MEK (Methyl Ethyl Ketone) are available in Oman?",
-          "answer": "Global Chemicals LLC supplies MEK (Methyl Ethyl Ketone) in Oman — Purity: 99.5% minimum — available in 200L drums, IBCs, with same-day delivery in Muscat, next-day dispatch to Sohar, 2–3 days to Salalah, and export across the GCC. Contact us for current pricing and a Certificate of Analysis."
+          "question": "What purity and pack sizes of MEK do you supply?",
+          "answer": "We supply MEK at 99.5% minimum purity, clear and colourless, in 1 L, 4 L and 20 L containers, 200 L drums and 1,000 L IBCs. Every delivery carries a certificate of analysis giving purity, water content and colour, plus a technical data sheet and a GHS safety data sheet. Delivery is same day within Muscat and Rusayl, next day to Sohar, 2–3 days to Salalah and Duqm, and 2–5 business days across the GCC through our own logistics network."
+        },
+        {
+          "question": "How fast does MEK evaporate compared with other solvents?",
+          "answer": "Typical relative evaporation rates (n-butyl acetate = 1) are about 3.8 for MEK, 5.6 for acetone, 2.0 for toluene and 0.7 for xylene, so MEK flashes off roughly five times faster than xylene. That speed suits spray coatings and inks, but in humid coastal weather its evaporative cooling can cause blushing; formulators then add a slower solvent such as MIBK or butyl glycol to extend open time."
+        },
+        {
+          "question": "How is MEK classified for hazards and transport?",
+          "answer": "MEK is a highly flammable liquid: typical flash point −9 °C, boiling point 79.6 °C and explosive limits of about 1.4–11.4% in air. Under GHS/CLP it carries H225 (highly flammable), H319 (serious eye irritation), H336 (drowsiness or dizziness) and EUH066 (repeated exposure may cause skin dryness or cracking). It ships as UN 1193, Class 3, packing group II. The ACGIH limits are 200 ppm (8-hour TWA) and 300 ppm (STEL)."
+        },
+        {
+          "question": "Which gloves and containers are compatible with MEK?",
+          "answer": "Use butyl rubber or multilayer laminate gloves; MEK penetrates nitrile and natural rubber within minutes. Wear chemical goggles and keep vapour within the exposure limit. MEK attacks PVC, polystyrene, ABS and many paints, so store and transfer it in steel, stainless steel or HDPE containers, never PVC. Keep drums closed and bunded in a cool, ventilated area away from ignition sources and oxidisers, and earth them during transfer."
         }
       ],
       "wikiUrl": "https://en.wikipedia.org/wiki/Methyl_ethyl_ketone"

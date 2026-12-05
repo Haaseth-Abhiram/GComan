@@ -9,6 +9,7 @@ import { Badge } from '@/components/ui/badge';
 import { trackSelectContent } from '@/components/GoogleAnalytics';
 import { Phone, Mail, MessageCircle, Truck, Scale } from 'lucide-react';
 import hubAr from '@/i18n/locales/hub-pages-ar.json';
+import { arHubHref } from '@/lib/arHubs';
 
 /**
  * Arabic caustic soda hub — /ar/chemical-supplier/caustic-soda-oman
@@ -23,7 +24,7 @@ import hubAr from '@/i18n/locales/hub-pages-ar.json';
  *
  * Content rule: every fact restates CausticSodaOman.tsx, the caustic product
  * JSON (water-treatment + food-beverage) and CausticSodaCountry.tsx (UAE /
- * Saudi lanes). Nothing new is claimed and no price is published. Product
+ * Saudi pages). Nothing new is claimed and no price is published. Product
  * links go to the /ar product twins, which are indexable.
  */
 
@@ -56,10 +57,10 @@ const delivery = [
   { place: 'مسقط والرسيل', lead: 'في نفس اليوم للطلبات قبل الساعة 12 ظهراً' },
   { place: 'صحار', lead: 'في اليوم التالي' },
   { place: 'صلالة والدقم ونزوى وصور', lead: 'خلال يومين إلى ثلاثة أيام عمل' },
-  { place: 'الإمارات (أبوظبي ودبي والشارقة)', lead: '3–5 أيام عمل؛ الفجيرة في نفس اليوم أو اليوم التالي' },
-  { place: 'السعودية (الدمام والخبر والجبيل)', lead: '4–6 أيام عمل براً؛ الرياض 5–7' },
-  { place: 'قطر والبحرين', lead: '3–5 أيام عمل' },
-  { place: 'الكويت', lead: '4–6 أيام عمل' },
+  { place: 'الإمارات (أبوظبي ودبي والشارقة)', lead: '2–5 أيام عمل' },
+  { place: 'السعودية (الدمام والخبر والجبيل والرياض)', lead: '2–5 أيام عمل' },
+  { place: 'قطر والبحرين', lead: '2–5 أيام عمل' },
+  { place: 'الكويت', lead: '2–5 أيام عمل' },
 ];
 
 const faqs = [
@@ -86,7 +87,7 @@ const faqs = [
   {
     question: 'هل توردون الصودا الكاوية إلى الإمارات والسعودية؟',
     answer:
-      'نعم. تصل إلى أبوظبي ودبي والشارقة خلال 3–5 أيام عمل، وإلى الدمام والخبر والجبيل خلال 4–6 أيام عمل براً، والرياض خلال 5–7. ترافق كل شحنة شهادة تحليل، وصحيفة بيانات سلامة بالإنجليزية والعربية، وفاتورة تجارية برمز النظام المنسق، ومستندات المنشأ المناسبة للدرجة (شهادة منشأ خليجية للمنتج المصنوع في الخليج).',
+      'نعم. نوصل عبر شبكتنا اللوجستية الخاصة إلى أبوظبي ودبي والشارقة والدمام والخبر والجبيل والرياض خلال 2–5 أيام عمل. ترافق كل شحنة شهادة تحليل، وصحيفة بيانات سلامة بالإنجليزية والعربية، وفاتورة تجارية برمز النظام المنسق، ومستندات المنشأ المناسبة للدرجة (شهادة منشأ خليجية للمنتج المصنوع في الخليج).',
   },
 ];
 
@@ -219,9 +220,11 @@ const CausticSodaOmanAr = () => (
             </table>
           </div>
           <p className="text-sm text-muted-foreground mt-4">
-            التفاصيل بالإنجليزية:{' '}
-            <Link to="/chemical-supplier/caustic-soda-uae" className="text-primary hover:underline">الصودا الكاوية إلى الإمارات</Link>{' '}
-            و<Link to="/chemical-supplier/caustic-soda-saudi-arabia" className="text-primary hover:underline">إلى السعودية</Link>.
+            صفحات التصدير:{' '}
+            <Link to={arHubHref('caustic-soda-uae').to} className="text-primary hover:underline" hrefLang={arHubHref('caustic-soda-uae').en ? 'en' : undefined}>الصودا الكاوية إلى الإمارات</Link>
+            {arHubHref('caustic-soda-uae').en && ' (بالإنجليزية)'}{' '}
+            و<Link to={arHubHref('caustic-soda-saudi-arabia').to} className="text-primary hover:underline" hrefLang={arHubHref('caustic-soda-saudi-arabia').en ? 'en' : undefined}>إلى السعودية</Link>
+            {arHubHref('caustic-soda-saudi-arabia').en && ' (بالإنجليزية)'}.
           </p>
           <p className="text-sm text-muted-foreground mt-4 flex items-center gap-2">
             <Mail className="w-4 h-4" /> للاستفسارات: <a href="mailto:info@gcoman.com" className="text-primary hover:underline">info@gcoman.com</a>

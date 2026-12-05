@@ -13,9 +13,15 @@ import { test, expect } from '@playwright/test';
 //      received zero inbound links from any sibling page.
 
 // A product with a CAS number and NO details.seoDescription, so it exercises the
-// composer. Also one of the worst CTR offenders in the 2026-09-08 data:
-// 306 impressions at position 39.6 for "acetic acid supplier", zero clicks.
-const COMPOSED_PRODUCT = '/products/lab-chemicals/acetic-acid-lab';
+// composer. This was acetic-acid-lab (306 impressions at position 39.6 for
+// "acetic acid supplier", zero clicks, in the 2026-09-08 data) until that product
+// received a hand-written details.seoDescription and stopped using the composer
+// (found 2026-12-03). acetone-lab has a CAS (67-64-1) and no seoDescription; its
+// composed snippet is "Acetone (Laboratory Grade) (CAS 67-64-1) supplier in Oman &
+// GCC. Sample preparation for HPLC and GC. Ex-stock Muscat, export GCC. Request a
+// quote." (146 chars). If it ever gets a seoDescription, switch to another lab
+// product without one, e.g. hexane-lab.
+const COMPOSED_PRODUCT = '/products/lab-chemicals/acetone-lab';
 // A product that DOES carry a hand-written details.seoDescription; the override
 // must keep beating the composer.
 const HAND_WRITTEN_PRODUCT = '/products/lab-chemicals/tris-base-lab';
@@ -85,6 +91,27 @@ test.describe('Product page SEO surface', () => {
     expect(value).toContain('صودا الخبز');
     expect(value).toContain('التصدير لدول الخليج');
     expect(value.length).toBeLessThanOrEqual(155);
+  });
+
+  test('Arabic FAQs render visibly and the /ar FAQPage schema matches them (2026-12-03)', async ({ page }) => {
+    // Batches 28+ added `faqs` to products-ar.json. ProductDetail feeds the
+    // same array to the visible accordion and to FAQPage JSON-LD; schema that
+    // is not on the page is what Google treats as mismatched. Pin both.
+    await page.goto('/ar/products/lab-chemicals/tris-base-lab');
+    const ld = page.locator('script[type="application/ld+json"]');
+    await expect
+      .poll(async () => (await ld.allTextContents()).some((t) => t.includes('"FAQPage"')), { timeout: 10_000 })
+      .toBe(true);
+    const faqNode = (await ld.allTextContents())
+      .map((t) => JSON.parse(t))
+      .flatMap((n) => (Array.isArray(n) ? n : [n]))
+      .find((n) => n['@type'] === 'FAQPage');
+    const questions: string[] = faqNode.mainEntity.map((q: { name: string }) => q.name);
+    expect(questions).toHaveLength(5);
+    // Arabic, not the English fallback.
+    for (const q of questions) expect(q).toMatch(/[؀-ۿ]/);
+    const body = await page.locator('main').innerText();
+    for (const q of questions) expect(body).toContain(q);
   });
 
   test('related products rotate, so sibling pages do not all link to the same 3', async ({ page }) => {

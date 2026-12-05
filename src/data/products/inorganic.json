@@ -141,7 +141,7 @@
         "burnt lime Sohar",
         "quicklime supplier Muscat"
       ],
-      "longDescription": "Quicklime is calcium oxide (CaO, CAS 1305-78-8) made by calcining limestone, supplied by Global Chemicals LLC at 90–95% CaO as 10–50 mm lumps, pebbles or powder, in 25 kg bags, big bags and bulk from stock in Muscat and Rusayl. It is a highly concentrated, low-cost source of alkalinity per tonne, which is why water plants, steelworks, contractors and chemical plants buy it in preference to hydrated lime whenever they can slake it on site.\n\nSlaking is the first step for most users. Quicklime reacts with water to form calcium hydroxide and releases a great deal of heat, enough to boil the water and crack the lumps; a slaker or a lime-milk tank with controlled water addition turns one tonne of quicklime into about 1.3 tonnes of hydrated lime or into milk of lime for dosing. A highly reactive lime slakes in minutes, and the reactivity test on the certificate tells the operator what to expect. For users who want to skip the slaker, see our hydrated lime page.\n\nUses in Oman: pH adjustment and neutralisation of acidic effluent, lime softening to remove carbonate hardness, precipitation of heavy metals and phosphate, and conditioning of sewage sludge in water and wastewater treatment; soil stabilisation, where 2–6% by weight of quicklime dries wet clay subgrades and raises their bearing strength on road and infrastructure projects in the interior; a flux and desulphurising agent in steel and metallurgy; flue-gas desulphurisation; purification of sugar juice and the causticising cycle of pulp mills; mortars, plasters and lime binders in construction; and a raw material for calcium chemicals.\n\nHandling and storage: quicklime is corrosive to skin and eyes and reacts violently with water, so keep bags sealed, dry and off the floor, well away from any water or damp; it also absorbs moisture and carbon dioxide from the air and loses strength if left open. Wear gloves, goggles and a dust mask, and add lime to water slowly in a vessel that can take the heat. Every lot ships with a certificate of analysis giving CaO content, reactivity and sizing, and a GHS safety data sheet.\n\nDelivery is same day within Muscat, next day to Sohar, two to three days to Salalah and Duqm, and by road across the GCC with a certificate of origin. Request a quote with the form, sizing, tonnage and delivery point.",
+      "longDescription": "Quicklime is calcium oxide (CaO, CAS 1305-78-8) made by calcining limestone, supplied by Global Chemicals LLC at 90–95% CaO as 10–50 mm lumps, pebbles or powder, in 25 kg bags, big bags and bulk from stock in Muscat and Rusayl. It is a highly concentrated, low-cost source of alkalinity per tonne, which is why water plants, steelworks, contractors and chemical plants buy it in preference to hydrated lime whenever they can slake it on site.\n\nSlaking is the first step for most users. Quicklime reacts with water to form calcium hydroxide and releases a great deal of heat, enough to boil the water and crack the lumps; a slaker or a lime-milk tank with controlled water addition turns one tonne of quicklime into about 1.3 tonnes of hydrated lime or into milk of lime for dosing. The reaction needs 0.32 kg of water per kg of CaO and releases about 1.15 MJ of heat per kg (typical), which is why slakers run with several times that water. Because the alkalinity is more concentrated, 1 kg of pure CaO does the work of about 1.32 kg of pure calcium hydroxide. A highly reactive lime slakes in minutes, and the reactivity test on the certificate tells the operator what to expect. For users who want to skip the slaker, see our hydrated lime page.\n\nUses in Oman: pH adjustment and neutralisation of acidic effluent, lime softening to remove carbonate hardness, precipitation of heavy metals and phosphate, and conditioning of sewage sludge in water and wastewater treatment; soil stabilisation, where 2–6% by weight of quicklime (about 11 kg per square metre for a 200 mm layer at 3%, typical) dries wet clay subgrades and raises their bearing strength on road and infrastructure projects in the interior; a flux and desulphurising agent in steel and metallurgy; flue-gas desulphurisation; purification of sugar juice and the causticising cycle of pulp mills; mortars, plasters and lime binders in construction; and a raw material for calcium chemicals.\n\nHandling and storage: quicklime causes serious eye damage, irritates the skin and airways (H318, H315, H335) and reacts violently with water, so keep bags sealed, dry and off the floor, well away from any water or damp and from combustible materials, which the heat of accidental wetting can ignite; it also absorbs moisture and carbon dioxide from the air and loses strength if left open. Wear gloves, goggles and a dust mask, and add lime to water slowly in a vessel that can take the heat. Every lot ships with a certificate of analysis giving CaO content, reactivity and sizing, and a GHS safety data sheet.\n\nDelivery is same day within Muscat, next day to Sohar, two to three days to Salalah and Duqm, and across the GCC within 2–5 business days through our own logistics network, with a certificate of origin. Request a quote with the form, sizing, tonnage and delivery point.",
       "applications": [
         "Wastewater pH adjustment and neutralization",
         "Water softening and treatment",
@@ -153,26 +153,43 @@
         "Chemical manufacturing intermediate"
       ],
       "technicalSpecs": [
-        "CaO content: 90-95%",
-        "Forms: Lump, pebble, powder",
-        "Appearance: White to off-white",
-        "Reactivity: High (exothermic with water)",
-        "Available calcium: >90%",
-        "Typical sizing: 10-50mm lumps",
+        "CaO content: 90–95%",
+        "Forms: lump, pebble, powder",
+        "Appearance: white to off-white",
+        "Reactivity: high (exothermic with water)",
+        "Available calcium: more than 90%",
+        "Typical sizing: 10–50 mm lumps",
         "Store in dry conditions",
-        "Available in 25kg bags, bulk bags, bulk"
+        "Packaging: 25 kg bags, big bags, bulk",
+        "Slaking: CaO + H2O → Ca(OH)2; about 1.15 MJ of heat per kg CaO (typical)",
+        "Water to slake: 0.32 kg per kg CaO (theoretical)",
+        "Hydrated lime yield: about 1.3 t per t of quicklime",
+        "Hazard: H315, H318, H335; reacts violently with water – see SDS"
       ],
       "wikiUrl": "https://en.wikipedia.org/wiki/Calcium_oxide",
       "faqs": [
         {
-          "question": "What is the difference between quicklime and hydrated lime and when is each used in Oman?",
-          "answer": "Quicklime (calcium oxide, CaO) and hydrated lime (calcium hydroxide, Ca(OH)₂) are both produced from limestone (calcium carbonate) but at different stages of processing. Quicklime is produced by calcining (burning) limestone at 900–1,200°C, driving off CO₂ to leave CaO. It is a highly reactive material that generates intense heat when mixed with water (the slaking reaction: CaO + H₂O → Ca(OH)₂ + heat), requiring careful handling with full PPE. Hydrated lime is produced by controlled slaking of quicklime with a stoichiometric amount of water, producing a dry white powder of Ca(OH)₂ that is safer and easier to handle but less concentrated than quicklime. In Oman water treatment: hydrated lime (milk of lime slurry) is used for pH adjustment in acidic desalinated water, softening of hard water (lime softening), and stabilisation of wastewater sludge. Quicklime is used in larger industrial applications (flue gas treatment, steelmaking flux, sugar refining) where the slaking heat is beneficial or where bulk efficiency outweighs handling complexity. Global Chemicals LLC supplies both quicklime and hydrated lime for Oman industrial and water treatment applications."
+          "question": "Quicklime or hydrated lime: which should I use?",
+          "answer": "Both come from limestone. Quicklime (calcium oxide, CaO) is limestone burnt to drive off CO2; hydrated lime (calcium hydroxide, Ca(OH)2) is quicklime already slaked with water. Quicklime is more concentrated: 1 kg of pure CaO does the work of about 1.32 kg of pure calcium hydroxide, so it costs less to ship and store per unit of alkalinity. In exchange it must be slaked, it releases a lot of heat, and it needs dry storage and careful handling. Plants with a slaker, steelworks and soil-stabilisation contractors usually buy quicklime; smaller water and effluent plants without a slaker usually buy hydrated lime."
         },
         {
-          "question": "What grade and pack sizes of Quicklime (Calcium Oxide) are available in Oman?",
-          "answer": "Global Chemicals LLC supplies Quicklime (Calcium Oxide) in Oman — CaO content: 90-95% — available in 25kg bags, bulk bags, bulk, with same-day delivery in Muscat, next-day dispatch to Sohar, 2–3 days to Salalah, and export across the GCC. Contact us for current pricing and a Certificate of Analysis."
+          "question": "How much quicklime is needed to neutralise acid effluent?",
+          "answer": "By stoichiometry, 1 kg of sulphuric acid needs about 0.57 kg of pure CaO and 1 kg of hydrochloric acid (as HCl) about 0.77 kg. At 90% CaO that is about 0.64 kg and 0.85 kg of quicklime. Expressed as alkalinity, 1 mg/L of CaO equals about 1.78 mg/L as CaCO3. Real doses run higher, because metals, buffers and incomplete reaction use extra lime, and sulphuric acid forms gypsum that can coat lime particles; confirm the dose by titrating a sample of the effluent with milk of lime to the target pH."
+        },
+        {
+          "question": "How much quicklime is used for soil stabilisation?",
+          "answer": "Typically 2–6% by dry weight of soil, set by laboratory tests on the actual soil. As a worked example, a 200 mm layer at a dry density of about 1.8 t/m³ holds about 360 kg of soil per square metre, so 3% is about 11 kg of quicklime per square metre, or about 11 tonnes per 1,000 m². Quicklime dries wet clay quickly because slaking consumes water and its heat evaporates more, then it reacts with the clay to raise strength. Spread it in calm weather, mix it in promptly and keep workers' skin and eyes protected from the dust."
+        },
+        {
+          "question": "How do I slake quicklime safely?",
+          "answer": "Always add quicklime to water, never water onto a pile of quicklime, and use a slaker or an open, heat-resistant tank with mixing. The reaction needs 0.32 kg of water per kg of CaO and releases about 1.15 MJ of heat per kg, enough to boil water and throw out hot slurry, so slakers run with several times the theoretical water, add lime gradually and vent steam. Never slake in a closed vessel. The product is about 1.3 t of hydrated lime per tonne of quicklime, or a milk of lime that is pumped to the dosing point; remove grit and unburnt stone before it reaches pumps and nozzles. Wear goggles, a face shield, gloves and a dust mask."
+        },
+        {
+          "question": "Is quicklime hazardous, and how is it stored and delivered?",
+          "answer": "Quicklime causes serious eye damage and irritates the skin and airways (H318, H315, H335), and it reacts violently with water and acids. Store bags sealed, dry and off the floor, away from water, acids and combustible materials, because accidental wetting generates enough heat to ignite wood, paper and pallets. It also absorbs moisture and CO2 from the air and loses strength when left open. The transport classification is given in section 14 of the safety data sheet for each lot. Bags, big bags and bulk ship same day within Muscat, next day to Sohar, two to three days to Salalah and Duqm, and to the UAE, Saudi Arabia, Qatar, Kuwait and Bahrain within 2–5 business days through our own logistics network, with a certificate of analysis and a certificate of origin."
         }
-      ]
+      ],
+      "seoDescription": "Quicklime 90–95% CaO (calcium oxide, CAS 1305-78-8): lump, pebble or powder for water treatment, soil stabilisation and steel. Bags or bulk. GCC delivery."
     }
   },
   {
@@ -269,7 +286,7 @@
         "sodium silicate solution Sohar",
         "water glass supplier Muscat"
       ],
-      "longDescription": "Sodium silicate solution, or water glass (CAS 1344-09-8), is an alkaline solution of sodium silicate supplied by Global Chemicals LLC in SiO2:Na2O weight ratios of 2.0, 2.4, 3.22 and 3.75, at 35–50% solids, specific gravity 1.35–1.55 and pH 11–13, in 250 kg drums, 1,000 L IBCs and bulk from stock in Muscat and Rusayl Industrial Area.\n\nChoosing the ratio. The ratio sets the character of the product. Low ratios (2.0–2.4) carry more alkali: they are the builders and corrosion inhibitors in detergent and degreaser formulations, the deflocculant in clay slips and drilling fluids, and the alkali source in deinking and bleaching. High ratios (3.22–3.75) carry more silica: they are the binders and densifiers, forming a glassy silica film as they dry or a calcium silicate gel when they meet lime. Solids and viscosity are then chosen for the pump and the process.\n\nUses in Oman: as a concrete densifier and waterproofing treatment, where the solution penetrates the pores of concrete and masonry and reacts with calcium hydroxide to form insoluble calcium silicate, which matters on the coast, where salt and humidity drive moisture into structures; as an internal pipe-lining and corrosion inhibitor in water-distribution networks, where a silicate film stops iron dissolving into drinking water; as the binder in the carbon-dioxide process for foundry cores and moulds and in refractory mortars and castables; as the adhesive for corrugated board and paper tubes; as a lost-circulation and shut-off agent in drilling, where it gels on contact with calcium chloride brine or acid; in cement and soil grouting; and as an alkaline builder and anti-corrosion agent in powder and liquid detergents.\n\nHandling and storage: the solution is strongly alkaline, so wear gloves and goggles and keep it off skin and aluminium, which it attacks. It gels when it meets acid, carbon dioxide or hard water, and skins over in open containers, so keep drums sealed, rinse pumps and lines with warm water after use, and never let it dry in equipment; it is not flammable and not regulated for transport. Each lot carries a certificate of analysis giving ratio, solids, density and viscosity, plus a GHS safety data sheet.\n\nDelivery is same day within Muscat, next day to Sohar, two to three days to Salalah and Duqm, and by road across the GCC with a certificate of origin. Request a quote with the ratio, solids, pack type and volume.",
+      "longDescription": "Sodium silicate solution, or water glass (CAS 1344-09-8), is an alkaline solution of sodium silicate supplied by Global Chemicals LLC in SiO2:Na2O weight ratios of 2.0, 2.4, 3.22 and 3.75, at 35–50% solids, specific gravity 1.35–1.55 and pH 11–13, in 250 kg drums, 1,000 L IBCs and bulk from stock in Muscat and Rusayl Industrial Area.\n\nChoosing the ratio. The ratio sets the character of the product. Low ratios (2.0–2.4) carry more alkali: they are the builders and corrosion inhibitors in detergent and degreaser formulations, the deflocculant in clay slips and drilling fluids, and the alkali source in deinking and bleaching. High ratios (3.22–3.75) carry more silica: they are the binders and densifiers, forming a glassy silica film as they dry or a calcium silicate gel when they meet lime. Solids and viscosity are then chosen for the pump and the process. Ratios are quoted by weight; the molar ratio is about 1.03 times higher, so a 3.22 weight ratio is about 3.32 molar.\n\nReading the analysis. A 3.22 ratio solution at 37.5% solids (a typical example) contains about 8.9% Na2O and 28.6% SiO2. Its alkali is equivalent to about 0.115 kg of sodium hydroxide per kg of solution; this is the alkali an acid neutralises when it gels the silicate.\n\nUses in Oman: as a concrete densifier and waterproofing treatment, where the solution penetrates the pores of concrete and masonry and reacts with calcium hydroxide to form insoluble calcium silicate, which matters on the coast, where salt and humidity drive moisture into structures; as an internal pipe-lining and corrosion inhibitor in water-distribution networks, where a silicate film stops iron dissolving into drinking water; as the binder in the carbon-dioxide process for foundry cores and moulds and in refractory mortars and castables; as the adhesive for corrugated board and paper tubes; as a lost-circulation and shut-off agent in drilling, where it gels on contact with calcium chloride brine or acid; in cement and soil grouting; and as an alkaline builder and anti-corrosion agent in powder and liquid detergents.\n\nHandling and storage: the solution is strongly alkaline; depending on the ratio and solids, typical safety data sheets classify it as a skin irritant and as causing eye irritation or, for the more alkaline low-ratio grades, serious eye damage, so wear gloves and goggles and keep it off skin and aluminium, which it attacks. It gels when it meets acid, carbon dioxide or hard water, and skins over in open containers, so keep drums sealed, rinse pumps and lines with warm water after use, and never let it dry in equipment or on glass, which it bonds and etches; it is not flammable and not regulated for transport. Each lot carries a certificate of analysis giving ratio, solids, density and viscosity, plus a GHS safety data sheet.\n\nDelivery is same day within Muscat, next day to Sohar, two to three days to Salalah and Duqm, and to the UAE, Saudi Arabia, Qatar, Kuwait and Bahrain within 2–5 business days through our own logistics network, with a certificate of origin. Request a quote with the ratio, solids, pack type and volume.",
       "applications": [
         "Detergent and soap formulation",
         "Adhesives and binders",
@@ -281,32 +298,48 @@
         "Water treatment and sealing"
       ],
       "technicalSpecs": [
-        "Ratios: 2.0R, 2.4R, 3.22R, 3.75R",
-        "Solids: 35-50%",
-        "Appearance: Clear to slightly turbid",
-        "pH: 11-13 (highly alkaline)",
-        "Specific gravity: 1.35-1.55",
-        "Viscosity: Varies by ratio and concentration",
-        "Available in 250kg drums, IBCs, bulk",
-        "Meets industrial grade specifications"
+        "Ratios (SiO2:Na2O by weight): 2.0, 2.4, 3.22, 3.75",
+        "Solids: 35–50%",
+        "Appearance: clear to slightly turbid, viscous liquid",
+        "pH: 11–13 (highly alkaline)",
+        "Specific gravity: 1.35–1.55",
+        "Viscosity: varies by ratio and concentration",
+        "Packaging: 250 kg drums, 1,000 L IBCs, bulk",
+        "Meets industrial grade specifications",
+        "Molar ratio: about 1.03 × weight ratio (3.22 by weight = 3.32 molar)",
+        "Example: 3.22 ratio at 37.5% solids = about 8.9% Na2O, 28.6% SiO2 (typical)",
+        "Hazard: skin and eye irritant; low-ratio grades can cause serious eye damage – see SDS. Not regulated for transport"
       ],
       "faqs": [
         {
-          "question": "What grade and pack sizes of Sodium Silicate Solution (Water Glass) are available in Oman?",
-          "answer": "Global Chemicals LLC supplies Sodium Silicate Solution (Water Glass) in Oman — Ratios: 2.0R, 2.4R, 3.22R, 3.75R — available in 250kg drums, IBCs, bulk, with same-day delivery in Muscat, next-day dispatch to Sohar, 2–3 days to Salalah, and export across the GCC. Contact us for current pricing and a Certificate of Analysis."
+          "question": "Which sodium silicate ratio do I need?",
+          "answer": "The ratio is the weight of silica (SiO2) to sodium oxide (Na2O). Low ratios, 2.0 and 2.4, are more alkaline and more soluble: choose them for detergents, degreasers, deflocculating clay or drilling mud, and deinking. High ratios, 3.22 and 3.75, carry more silica and set harder: choose them for concrete densifying, adhesives for paper and board, foundry and refractory binders, and grouting. If a formulation or supplier quotes a molar ratio, divide by about 1.03 to get the weight ratio; 3.32 molar is 3.22 by weight."
         },
         {
-          "question": "What is Sodium Silicate Solution (Water Glass) used for?",
-          "answer": "Sodium Silicate Solution (Water Glass) is commonly used for Detergent and soap formulation, Adhesives and binders, and Concrete and cement additives. Global Chemicals LLC supplies Sodium Silicate Solution (Water Glass) across Oman and the wider GCC with full SDS documentation to support these applications."
+          "question": "What does the analysis on a sodium silicate certificate mean?",
+          "answer": "The certificate gives the ratio, total solids, Na2O, SiO2, density and viscosity. They are linked: for a 3.22 ratio at 37.5% solids (a typical example), Na2O is 37.5 ÷ 4.22, about 8.9%, and SiO2 is the rest of the solids, about 28.6%. The Na2O figure sets the alkalinity: 8.9% Na2O equals about 0.115 kg of sodium hydroxide per kg of solution. Viscosity rises steeply with solids and ratio, so a high-ratio, high-solids grade may need warming or dilution to pump."
+        },
+        {
+          "question": "How is sodium silicate used as a concrete densifier or sealer?",
+          "answer": "Applied to clean, cured, porous concrete or masonry, the solution soaks into the pores and reacts with the calcium hydroxide in the cement to form insoluble calcium silicate, which hardens the surface, reduces dusting and slows water and salt penetration. It is usually diluted with clean water before application, flooded on and kept wet for the dwell time, then the excess is removed before it dries, because dried silicate leaves a white, slippery residue. It does not form a membrane and does not bridge cracks. Dilution, coats and coverage depend on the grade and the concrete; follow the specification for the job or ask with your quote."
+        },
+        {
+          "question": "How is sodium silicate used in foundries and in drilling?",
+          "answer": "In the CO2 process for foundry cores and moulds, sand is mixed with sodium silicate, typically about 3–5% by weight of sand, rammed or blown into the core box and gassed with carbon dioxide, which gels the silicate and hardens the core in seconds. In drilling and well work, sodium silicate gels on contact with calcium chloride brine or acid, which is used to seal loss zones and shut off water; low-ratio grades also deflocculate clays. The gel time depends on ratio, dilution and temperature, so trial the mix before the job."
+        },
+        {
+          "question": "Is sodium silicate hazardous, and how is it stored and delivered?",
+          "answer": "It is strongly alkaline. Depending on ratio and solids, typical safety data sheets classify it as a skin irritant and as causing eye irritation or, for the more alkaline low-ratio grades, serious eye damage; wear goggles and gloves. It is not flammable and not regulated for transport. Keep containers sealed, because it gels with carbon dioxide and acid and skins over in air; keep it off aluminium, zinc and glass; and rinse pumps and lines with warm water before it dries. Each lot has a certificate of analysis and a GHS safety data sheet. Drums, IBCs and bulk ship same day within Muscat, next day to Sohar, two to three days to Salalah and Duqm, and to the UAE, Saudi Arabia, Qatar, Kuwait and Bahrain within 2–5 business days through our own logistics network, with a certificate of origin."
         }
       ],
-      "wikiUrl": "https://en.wikipedia.org/wiki/Sodium_silicate"
+      "wikiUrl": "https://en.wikipedia.org/wiki/Sodium_silicate",
+      "seoDescription": "Sodium silicate solution (water glass, CAS 1344-09-8), ratios 2.0–3.75: concrete densifier, detergents, foundry and drilling. Drums, IBCs, bulk. GCC delivery."
     }
   },
   {
     "id": "zinc-sulfate",
     "title": "Zinc Sulfate",
-    "description": "Industrial zinc sulfate for agriculture, water treatment, and manufacturing.",
+    "description": "Zinc sulphate heptahydrate (about 22% Zn) and monohydrate (about 33% Zn) for zinc-deficient soils, foliar sprays, cooling water, plating and rayon.",
     "category": "inorganic",
     "image": "https://gcoman.com/images/products/white-powder.webp",
     "iconName": "Microscope",
@@ -325,38 +358,53 @@
         "zinc sulfate fertilizer Sohar",
         "ZnSO4 Muscat"
       ],
-      "longDescription": "Zinc sulphate (ZnSO4; heptahydrate CAS 7446-20-0, monohydrate CAS 7446-19-7) is supplied by Global Chemicals LLC in two hydrates from stock in Muscat: the heptahydrate (ZnSO4·7H2O, 21–23% zinc, 98% minimum purity, the agricultural standard) and the monohydrate (about 33% zinc, used where a more concentrated, free-flowing granule is wanted), in 25 kg and 50 kg bags and big bags. Both are white crystalline powders or granules, highly soluble in water, with a 5% solution at pH 4–6.\n\nAgriculture is the main market. Zinc deficiency is widespread in Oman's alkaline, calcareous, low-organic-matter soils, where the available zinc is locked up at high pH, and it shows as small, narrow, chlorotic leaves and short internodes on date palm, citrus, mango, vegetables and wheat. Zinc sulphate corrects it three ways: a soil application of about 5–10 kg of zinc per hectare (roughly 25–45 kg of heptahydrate or 15–30 kg of monohydrate), worked in or banded, which lasts two to three seasons; a foliar spray of 0.2–0.5% with a little hydrated lime or a wetting agent to prevent leaf scorch, which acts within days; or fertigation, where it dissolves cleanly and can be injected with other sulphate fertilizers but not with phosphate or calcium concentrates. Feed mills use it as the zinc source in animal mineral premixes.\n\nIndustrial uses: a cathodic corrosion inhibitor in cooling-water programmes, where 1–3 mg/L of zinc forms a protective film on steel; a component of zinc phosphating baths and electroplating electrolytes; the coagulating bath of rayon fibre; wood preservation; a mordant in textile dyeing; and an intermediate for other zinc chemicals. Pharmaceutical zinc sulphate is a separate grade and is not what this page describes.\n\nHandling: zinc sulphate is harmful if swallowed, irritates eyes, and is toxic to aquatic life, so keep spills out of drains and watercourses. Store bags closed and dry; the heptahydrate loses water and cakes in heat, and the solution is mildly acidic to mild steel, so use plastic or stainless tanks. Every lot carries a certificate of analysis giving zinc content, purity and insolubles, and a GHS safety data sheet.\n\nDelivery is same day within Muscat, next day to Sohar, two to three days to Nizwa, Salalah and Duqm, and by road across the GCC with a certificate of origin. Request a quote with the hydrate, grade, tonnage and delivery point.",
+      "longDescription": "Zinc sulphate (ZnSO4) is supplied by Global Chemicals LLC in two hydrates: the heptahydrate (ZnSO4·7H2O, CAS 7446-20-0) at 98% minimum purity, and the monohydrate (ZnSO4·H2O, CAS 7446-19-7), used where a more concentrated, free-flowing product is wanted, in 25 kg and 50 kg bags and big bags. Both are white crystals, powders or granules that dissolve readily in water; a 5% solution has a pH of about 4–6.\n\nZinc content. The hydrate decides how much zinc you buy. Pure heptahydrate (287.56 g/mol) contains 22.7% zinc and 11.2% sulphur, so a 98% product carries about 22%; pure monohydrate (179.47 g/mol) contains 36.4% zinc and 17.9% sulphur, and agricultural monohydrate is usually sold at about 33% zinc. One kilogram of zinc therefore needs about 4.5 kg of heptahydrate or about 3 kg of 33% monohydrate. The certificate of analysis gives the zinc content of each lot.\n\nAgriculture. Zinc deficiency is common in the alkaline, calcareous, low-organic-matter soils of Oman and the GCC, where high pH locks up the zinc present. It shows as small, narrow, chlorotic leaves and short internodes on date palm, citrus, mango, vegetables and wheat. Zinc sulphate corrects it three ways: soil application of typically 5–10 kg of zinc per hectare (about 23–45 kg of heptahydrate or 15–30 kg of 33% monohydrate), banded or worked in, which often lasts two to three seasons; a foliar spray of typically 0.2–0.5% product with hydrated lime or a wetting agent to avoid leaf scorch, which acts within days; or fertigation, where it can share a tank with other sulphates but never with phosphate or calcium concentrates. Follow local agricultural advice for each crop. Feed mills use zinc sulphate as a zinc source in mineral premixes; for a feed-grade specification, ask with your quote.\n\nIndustry. In open cooling water, 1–3 mg/L of zinc acts as a cathodic inhibitor alongside phosphonate or phosphate. Zinc sulphate also goes into zinc electroplating and phosphating baths, the spinning bath of viscose rayon, wood preservatives, textile mordants and other zinc chemicals. Pharmaceutical grade is not what this page describes.\n\nHazards. Zinc sulphate is classified Acute Tox. 4 H302 (harmful if swallowed), Eye Dam. 1 H318 (causes serious eye damage), Aquatic Acute 1 H400 and Aquatic Chronic 1 H410. Wear tight-fitting goggles and gloves, and keep spills out of drains and watercourses. It ships as UN 3077, environmentally hazardous substance, solid, n.o.s. (zinc sulphate), Class 9, PG III. Store bags closed and dry: the heptahydrate loses water and cakes in heat, and the acidic solution attacks mild steel, so use plastic or stainless tanks. A certificate of analysis and a safety data sheet come with every lot. GCC delivery in 2–5 business days through our own logistics network. Request a quote with the hydrate, grade, tonnage and delivery point.",
       "applications": [
-        "Agricultural fertilizer (zinc deficiency correction)",
-        "Animal feed supplement",
-        "Rayon and fiber production",
-        "Wood preservative treatment",
-        "Textile dyeing mordant",
-        "Electroplating zinc coatings",
-        "Zinc chemicals intermediate",
-        "Water treatment additive"
+        "Soil correction of zinc deficiency (date palm, citrus, vegetables, wheat)",
+        "Foliar zinc sprays",
+        "Fertigation, injected separately from phosphate and calcium",
+        "Zinc source for animal mineral premixes (feed grade: ask with your quote)",
+        "Cathodic corrosion inhibitor in open cooling water",
+        "Zinc electroplating and phosphating baths",
+        "Viscose rayon spinning bath",
+        "Wood preservation, textile mordants and zinc chemicals"
       ],
       "technicalSpecs": [
-        "Form: Heptahydrate (ZnSO4·7H2O)",
-        "Zinc content: 21-23%",
-        "Appearance: White crystalline powder/granules",
-        "Purity: 98% minimum",
-        "Solubility: Highly soluble in water",
-        "pH: 4-6 (5% solution)",
-        "Available in 25kg bags, 50kg bags, bulk bags",
-        "Meets agricultural and industrial grades"
+        "Forms: heptahydrate ZnSO4·7H2O (CAS 7446-20-0) and monohydrate ZnSO4·H2O (CAS 7446-19-7)",
+        "Zinc content: heptahydrate about 22% (22.7% theoretical); monohydrate about 33% (36.4% theoretical); see CoA",
+        "Purity: 98% minimum (heptahydrate)",
+        "Sulphur: 11.2% (heptahydrate), 17.9% (monohydrate), theoretical",
+        "Appearance: white crystalline powder or granules",
+        "Solubility: readily soluble in water; pH about 4–6 (5% solution)",
+        "Hazard: Acute Tox. 4 H302; Eye Dam. 1 H318; Aquatic Acute 1 H400; Aquatic Chronic 1 H410",
+        "Transport: UN 3077, Class 9, PG III (environmentally hazardous substance, solid, n.o.s.)",
+        "Grades: agricultural and industrial; feed grade: ask with your quote",
+        "Packaging: 25 kg bags, 50 kg bags and big bags"
       ],
       "faqs": [
         {
-          "question": "What grade and pack sizes of Zinc Sulfate are available in Oman?",
-          "answer": "Global Chemicals LLC supplies Zinc Sulfate in Oman — Zinc content: 21-23% — available in 25kg bags, 50kg bags, bulk bags, with same-day delivery in Muscat, next-day dispatch to Sohar, 2–3 days to Salalah, and export across the GCC. Contact us for current pricing and a Certificate of Analysis."
+          "question": "What is the zinc content of zinc sulphate monohydrate versus heptahydrate?",
+          "answer": "Pure heptahydrate (ZnSO4·7H2O, 287.56 g/mol) contains 22.7% zinc, so a 98% product carries about 22%. Pure monohydrate (ZnSO4·H2O, 179.47 g/mol) contains 36.4% zinc; agricultural monohydrate is usually sold at about 33%. A 25 kg bag of 98% heptahydrate therefore carries about 5.6 kg of zinc and a 25 kg bag of 33% monohydrate about 8.25 kg. Compare offers on cost per kilogram of zinc, not per bag, and take the actual figure from the certificate of analysis."
         },
         {
-          "question": "What is Zinc Sulfate used for?",
-          "answer": "Zinc Sulfate is commonly used for Agricultural fertilizer (zinc deficiency correction), Animal feed supplement, and Rayon and fiber production. Global Chemicals LLC supplies Zinc Sulfate across Oman and the wider GCC with full SDS documentation to support these applications."
+          "question": "How much zinc sulphate per hectare, or per litre for a foliar spray?",
+          "answer": "For soil application, typically 5–10 kg of zinc per hectare: about 23–45 kg of heptahydrate (22% Zn) or 15–30 kg of 33% monohydrate per hectare, banded or worked in. For a foliar spray, a 0.5% solution is 5 g per litre, so a 400 L tank takes 2 kg of zinc sulphate; adding hydrated lime at about half that weight (1 kg), or a wetting agent, reduces the risk of leaf scorch. Spray in the cool part of the day, try it on a few plants first, and follow local agricultural advice for the crop."
+        },
+        {
+          "question": "How much zinc sulphate goes into animal feed?",
+          "answer": "The formulator sets zinc per kilogram of complete feed, within the legal maximum of the destination market; in the EU, for example, total zinc is capped at 120 mg/kg for most farm species and 150–180 mg/kg for a few. To add 80 mg of zinc per kg of feed: with 33% monohydrate, 80 ÷ 0.33 = about 242 g per tonne; with 22% heptahydrate, 80 ÷ 0.22 = about 364 g per tonne. Feed use needs a feed-grade specification with heavy-metal limits; ask with your quote."
+        },
+        {
+          "question": "Is zinc sulphate hazardous, and how does it ship?",
+          "answer": "Yes. It is classified Acute Tox. 4 H302 (harmful if swallowed), Eye Dam. 1 H318 (causes serious eye damage), Aquatic Acute 1 H400 and Aquatic Chronic 1 H410 (very toxic to aquatic life with long-lasting effects). Wear tight-fitting goggles, not just safety glasses, plus gloves, and keep dust and spills out of drains. It ships as UN 3077, environmentally hazardous substance, solid, n.o.s. (zinc sulphate), Class 9, packing group III. The safety data sheet supplied with the lot gives the details."
+        },
+        {
+          "question": "Can zinc sulphate be mixed with other fertilizers in a fertigation tank?",
+          "answer": "It is compatible with urea, potassium sulphate, magnesium sulphate, ammonium sulphate and potassium nitrate. It must not go in the same tank as phosphates (MAP, DAP, phosphoric acid or phosphate-rich NPK), which precipitate insoluble zinc phosphate, or as calcium nitrate, whose calcium forms gypsum with the sulphate; both block drip emitters. Inject it separately or apply it as a foliar spray, and jar-test any new mix at working concentration first."
         }
       ],
-      "wikiUrl": "https://en.wikipedia.org/wiki/Zinc_sulfate"
+      "wikiUrl": "https://en.wikipedia.org/wiki/Zinc_sulfate",
+      "seoDescription": "Zinc sulphate heptahydrate (22% Zn) and monohydrate (33% Zn) for zinc-deficient soils, foliar sprays and industry in Oman and the GCC. UN 3077, CoA, SDS."
     }
   },
   {
@@ -385,7 +433,7 @@
         "potassium hydroxide manufacturers supplier",
         "KOH for liquid soap"
       ],
-      "longDescription": "Caustic potash (potassium hydroxide, KOH, CAS 1310-58-3) is supplied here as white flakes of 90% minimum assay, industrial grade as standard, for liquid-soap and detergent makers, biodiesel producers, liquid-fertiliser formulators, electroplating and battery-electrolyte users and chemical manufacturers in Oman, the UAE, Saudi Arabia and the wider GCC.\n\nA major use is soap. Sodium hydroxide gives hard bar soaps; potassium hydroxide gives soft and liquid soaps, because potassium soaps stay soluble in water. Soap makers dose it against the saponification value of the oil blend, which is quoted in milligrams of KOH per gram of oil, dividing by 0.90 when using 90% flakes. In biodiesel it is the transesterification catalyst that dissolves quickly in methanol; in liquid NPK and other potassium fertilisers it supplies potassium and neutralises phosphoric or other acids; and it is the electrolyte base of alkaline batteries and an ingredient of alkaline cleaning and electroplating baths. It is also used for pH adjustment and neutralisation in chemical synthesis and to make potassium salts.\n\nCompared with caustic soda it is more soluble and more expensive per unit of alkalinity, so it is chosen where the potassium ion matters. The flakes are about 90% KOH; the balance is mostly water, with potassium carbonate held at 0.5% or less, chloride at 0.01% or less and iron at 10 ppm or less. Industrial grade is the standard supply; a food grade, the additive E525, is available on request for food-processing duties and should be confirmed with its specification and documents before ordering.\n\nHandling and storage: potassium hydroxide may be corrosive to metals, is harmful if swallowed and causes severe skin burns and eye damage (H290, H302, H314), and travels as Class 8 dangerous goods, UN 1813. The flakes are strongly hygroscopic and absorb carbon dioxide from the air, turning wet and then to carbonate in open bags, so keep bags sealed and dry and reseal part-used ones. Dissolving releases a great deal of heat: add flakes slowly to cold water with stirring, never water to flakes. Keep it away from acids, from aluminium, zinc, tin and galvanised fittings, which release hydrogen, and from ammonium salts. Wear chemical-resistant gloves, goggles and a face shield, and a dust mask when handling flakes.\n\nThe flakes are stocked in Muscat and packed in 25 kg bags on shrink-wrapped pallets, with 1,000 kg big bags on request. Every batch ships with a certificate of analysis (assay, carbonate, chloride, iron) and a GHS safety data sheet. Muscat orders are dispatched the same day, road delivery across the GCC takes 2–7 days, and container loads are exported from Sohar Port. Send your volume and destination for a quote.",
+      "longDescription": "Caustic potash (potassium hydroxide, KOH, CAS 1310-58-3) is supplied here as white flakes of 90% minimum assay, industrial grade as standard, for liquid-soap and detergent makers, biodiesel producers, liquid-fertiliser formulators, electroplating and battery-electrolyte users and chemical manufacturers in Oman, the UAE, Saudi Arabia and the wider GCC.\n\nA major use is soap. Sodium hydroxide gives hard bar soaps; potassium hydroxide gives soft and liquid soaps, because potassium soaps stay soluble in water. Soap makers dose it against the saponification value of the oil blend, which is quoted in milligrams of KOH per gram of oil, dividing by 0.90 when using 90% flakes. In biodiesel it is the transesterification catalyst that dissolves quickly in methanol; in liquid NPK and other potassium fertilisers it supplies potassium and neutralises phosphoric or other acids; and it is the electrolyte base of alkaline batteries and an ingredient of alkaline cleaning and electroplating baths. It is also used for pH adjustment and neutralisation in chemical synthesis and to make potassium salts.\n\nCompared with caustic soda it is more soluble and more expensive per unit of alkalinity, so it is chosen where the potassium ion matters. The flakes are about 90% KOH; the balance is mostly water, with potassium carbonate held at 0.5% or less, chloride at 0.01% or less and iron at 10 ppm or less. Industrial grade is the standard supply; a food grade, the additive E525, is available on request for food-processing duties and should be confirmed with its specification and documents before ordering.\n\nHandling and storage: potassium hydroxide may be corrosive to metals, is harmful if swallowed and causes severe skin burns and eye damage (H290, H302, H314), and travels as Class 8 dangerous goods, UN 1813, packing group II (the 45–50% solution ships as UN 1814). The flakes are strongly hygroscopic and absorb carbon dioxide from the air, turning wet and then to carbonate in open bags, so keep bags sealed and dry and reseal part-used ones. Dissolving releases a great deal of heat (about 57 kJ per mole, roughly 1,000 kJ per kg of KOH, typical): add flakes slowly to cold water with stirring, never water to flakes. Keep it away from acids, from aluminium, zinc, tin and galvanised fittings, which release hydrogen, and from ammonium salts. Wear chemical-resistant gloves, goggles and a face shield, and a dust mask when handling flakes.\n\nThe flakes are packed in 25 kg bags on shrink-wrapped pallets, with 1,000 kg big bags on request. Every batch ships with a certificate of analysis (assay, carbonate, chloride, iron) and a GHS safety data sheet. Muscat orders are dispatched the same day, and GCC delivery takes 2–5 business days through our own logistics network. Send your volume and destination for a quote.",
       "applications": [
         "Liquid soap and soft-soap manufacture (potassium soaps)",
         "Biodiesel transesterification catalyst",
@@ -401,24 +449,29 @@
         "Chloride: ≤0.01%",
         "Iron (Fe): ≤10 ppm",
         "Appearance: white flakes, hygroscopic",
-        "Packaging: 25 kg bags, 1,000 kg big bags on request"
+        "Packaging: 25 kg bags, 1,000 kg big bags on request",
+        "Hazard: H290, H302, H314 — Class 8, UN 1813, PG II"
       ],
       "faqs": [
         {
-          "question": "Who supplies caustic potash (potassium hydroxide) in Oman and the GCC?",
-          "answer": "Global Chemicals LLC stocks KOH flakes 90% in Muscat with same-day local dispatch, GCC road delivery in 2–7 days, and container-load export from Sohar Port. CoA (assay, carbonate, chloride, iron) and GHS SDS with every batch; 25 kg bags standard, big bags on request. Send your volume and destination for same-day pricing."
+          "question": "What grade and pack sizes of caustic potash do you supply?",
+          "answer": "We supply caustic potash (potassium hydroxide, KOH, CAS 1310-58-3) as white flakes of 90% minimum assay, industrial grade, with potassium carbonate ≤0.5%, chloride ≤0.01% and iron ≤10 ppm. Flakes come in 25 kg bags on shrink-wrapped pallets, with 1,000 kg big bags on request; a food grade (E525) is available on request against its own specification. Every lot ships with a CoA and an SDS. Muscat orders are dispatched the same day, and GCC delivery takes 2–5 business days through our own logistics network."
         },
         {
           "question": "What is the difference between caustic potash and caustic soda?",
-          "answer": "Caustic potash is potassium hydroxide (KOH); caustic soda is sodium hydroxide (NaOH). Both are strong alkalis, but KOH makes soft/liquid soaps (potassium soaps stay soluble) and is required where the potassium ion matters — liquid fertilisers, battery electrolyte, certain esters. NaOH is cheaper per unit of alkalinity and makes hard bar soaps. We stock both, in multiple grades."
+          "answer": "Caustic potash is potassium hydroxide (KOH); caustic soda is sodium hydroxide (NaOH). Both are strong alkalis, but KOH gives soft and liquid soaps because potassium soaps stay soluble, and it is chosen wherever the potassium ion matters: liquid fertilisers, alkaline-battery electrolyte, biodiesel catalysis and potassium salts. NaOH is cheaper per unit of alkalinity and gives hard bar soaps. KOH is also more soluble in water and in methanol."
+        },
+        {
+          "question": "How much caustic potash replaces 1 kg of caustic soda?",
+          "answer": "By molar mass (KOH 56.11 g/mol, NaOH 40.00 g/mol), 1 kg of pure NaOH equals 1.40 kg of pure KOH in neutralising power. With 90% flakes that becomes about 1.56 kg of flakes (1.40 ÷ 0.90). For soap, work from the oil blend’s saponification value, which is already given in mg KOH per gram of oil, and divide by 0.90 for flake assay before applying any lye discount."
         },
         {
           "question": "Which KOH grade is used for liquid soap production?",
-          "answer": "Industrial-grade KOH flakes at 90% assay are the standard for liquid and soft soap saponification, dosed against the saponification value of the oil blend. For personal-care and food-adjacent products, E525 food-grade KOH is available on request with compliance documentation. Our technical team can review your formulation and confirm grade and dose."
+          "answer": "Industrial-grade KOH flakes at 90% assay are the usual choice for liquid and soft-soap saponification, dosed against the saponification value of the oil blend and corrected for the 90% assay. Low carbonate and chloride help keep the finished soap clear. For personal-care or food-contact products, ask for the E525 food grade with your quote and confirm its specification and documents before ordering."
         },
         {
-          "question": "Do you export potassium hydroxide to the UAE and Saudi Arabia?",
-          "answer": "Yes — palletised 25 kg bags move by road to the UAE (Fujairah same or next day, Dubai/Abu Dhabi 3–5 days) and Saudi Arabia (Eastern Province 4–6 business days, Riyadh 5–7) with full export documentation from Muscat; the importer clears customs and accounts for VAT. Container-load sea freight from Sohar Port serves Jeddah, Yanbu and beyond."
+          "question": "How should caustic potash flakes be handled and dissolved?",
+          "answer": "Potassium hydroxide may be corrosive to metals, is harmful if swallowed and causes severe skin burns and eye damage (H290, H302, H314); it ships as UN 1813, Class 8, packing group II. Dissolving releases about 57 kJ per mole (typical), so add flakes slowly to cold water with stirring, never water to flakes. Keep bags sealed, as the flakes absorb moisture and CO2, and keep it away from acids, aluminium, zinc and galvanised metal. Wear gloves, goggles and a face shield."
         }
       ],
       "seoTitle": "Caustic Potash KOH Flakes Supplier in Oman"

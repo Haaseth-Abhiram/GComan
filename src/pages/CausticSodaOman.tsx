@@ -41,7 +41,7 @@ const faqs = [
   },
   {
     question: "Do you deliver caustic soda to Sohar, Salalah, and Duqm?",
-    answer: "Yes. Global Chemicals LLC delivers caustic soda across all of Oman: same-day delivery in Muscat and Rusayl Industrial Area (orders before 12 PM); next-day delivery to Sohar, Sohar Industrial Port, and Sohar Freezone; 2–3 business day delivery to Salalah, Duqm Special Economic Zone, Nizwa, Sur, Barka, and other locations. Export to UAE, Saudi Arabia, Qatar, Kuwait, and Bahrain also available."
+    answer: "Yes. Global Chemicals LLC delivers caustic soda across all of Oman: same-day delivery in Muscat and Rusayl Industrial Area (orders before 12 PM); next-day delivery to Sohar, Sohar Industrial Port, and Sohar Freezone; 2–3 business day delivery to Salalah, Duqm Special Economic Zone, Nizwa, Sur, Barka, and other locations. Export to UAE, Saudi Arabia, Qatar, Kuwait, and Bahrain is delivered through our own logistics network within 2–5 business days."
   },
   {
     question: "Is GHS-compliant Safety Data Sheet provided for caustic soda?",
@@ -102,11 +102,11 @@ const breadcrumbItems = [
 // corresponding /chemicals/<city> location pages, kept consistent site-wide.
 const gccDelivery = [
   { country: 'Oman', leadTime: 'Same-day (Muscat) / next-day (Sohar)', notes: 'Home market — full stock, no export documentation needed' },
-  { country: 'UAE', leadTime: '3–5 business days', notes: 'Certificate of Origin + Arabic/English SDS provided', page: '/chemical-supplier/caustic-soda-uae' },
-  { country: 'Saudi Arabia', leadTime: '4–7 business days (region-dependent)', notes: 'SASO-compliant documentation support for regulated grades', page: '/chemical-supplier/caustic-soda-saudi-arabia' },
-  { country: 'Qatar', leadTime: '3–5 business days', notes: 'Ras Laffan/Mesaieed delivery clearance documentation available' },
-  { country: 'Kuwait', leadTime: '4–6 business days', notes: 'Full customs & Certificate of Origin documentation' },
-  { country: 'Bahrain', leadTime: '3–5 business days', notes: 'GCC preferential Certificate of Origin available' },
+  { country: 'UAE', leadTime: '2–5 business days', notes: 'Certificate of Origin + Arabic/English SDS provided', page: '/chemical-supplier/caustic-soda-uae' },
+  { country: 'Saudi Arabia', leadTime: '2–5 business days', notes: 'SASO-compliant documentation support for regulated grades', page: '/chemical-supplier/caustic-soda-saudi-arabia' },
+  { country: 'Qatar', leadTime: '2–5 business days', notes: 'Customs clearance documentation available' },
+  { country: 'Kuwait', leadTime: '2–5 business days', notes: 'Full customs & Certificate of Origin documentation' },
+  { country: 'Bahrain', leadTime: '2–5 business days', notes: 'GCC preferential Certificate of Origin available' },
 ];
 
 const CausticSodaOman = () => {
@@ -140,7 +140,7 @@ const CausticSodaOman = () => {
         <section className="pt-28 md:pt-36 pb-16 bg-gradient-to-br from-primary/10 via-background to-secondary/5">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center">
-              <Badge className="mb-4 text-sm px-4 py-1.5">JSRS Certified • ISO 9001:2015 • Food-Grade Available</Badge>
+              <Badge className="mb-4 text-sm px-4 py-1.5">JSRS Registered • ISO 9001:2015 • Food-Grade Available</Badge>
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground mb-6 leading-tight">
                 Caustic Soda Supplier in Oman
               </h1>

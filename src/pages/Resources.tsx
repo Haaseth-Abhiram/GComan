@@ -1464,7 +1464,7 @@ const Resources = () => {
                           Our technical team provides guidance on product selection, dosing optimization, and troubleshooting.
                         </p>
                         <p>
-                         Contact us for competitive pricing, bulk orders, and customized chemical solutions. We deliver across Oman with same-day delivery in Muscat, and export to UAE, Saudi Arabia, Qatar, Kuwait & Bahrain with 3-7 day lead times.
+                         Contact us for competitive pricing, bulk orders, and customized chemical solutions. We deliver across Oman with same-day delivery in Muscat, and export to UAE, Saudi Arabia, Qatar, Kuwait & Bahrain within 2–5 business days through our own logistics network.
                         </p>
                       </div>
                     </div>

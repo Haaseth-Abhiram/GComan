@@ -15,23 +15,23 @@ import {
 const faqs = [
   {
     question: "Does Global Chemicals LLC supply chemicals to the UAE?",
-    answer: "Yes, Global Chemicals LLC exports chemicals to all UAE Emirates — Dubai, Abu Dhabi, Sharjah, Fujairah, Ras Al Khaimah, and Ajman. We supply water treatment chemicals, industrial lubricants, laboratory reagents, and oilfield chemicals. Orders are typically fulfilled within 3-5 business days via road freight or air freight for urgent requirements. Fujairah is our fastest UAE delivery — same-day possible given the shared Oman-UAE border."
+    answer: "Yes, Global Chemicals LLC exports chemicals to all UAE Emirates — Dubai, Abu Dhabi, Sharjah, Fujairah, Ras Al Khaimah, and Ajman. We supply water treatment chemicals, industrial lubricants, laboratory reagents, and oilfield chemicals. Orders are delivered through our own logistics network within 2–5 business days to every emirate."
   },
   {
     question: "Can Global Chemicals supply chemicals to Saudi Arabia?",
-    answer: "Absolutely. We supply chemicals to Saudi Arabia including Riyadh, Jeddah, Dammam, Al Khobar, Jubail Industrial City, and KAEC. Our portfolio covers water treatment chemicals, oil & gas production chemicals, industrial lubricants, and laboratory reagents suited for Saudi Arabia's petrochemical and manufacturing sectors. Standard lead time is 5-7 business days. Full SASO and Saudi customs documentation provided."
+    answer: "Absolutely. We supply chemicals to Saudi Arabia including Riyadh, Jeddah, Dammam, Al Khobar, Jubail Industrial City, and KAEC. Our portfolio covers water treatment chemicals, oil & gas production chemicals, industrial lubricants, and laboratory reagents suited for Saudi Arabia's petrochemical and manufacturing sectors. Delivery is within 2–5 business days through our own logistics network. Full SASO and Saudi customs documentation provided."
   },
   {
     question: "Do you export chemicals to Qatar, Kuwait, and Bahrain?",
-    answer: "Yes, we serve the entire GCC region. We supply chemicals to Doha (Qatar), Kuwait City (Kuwait), and Manama (Bahrain) with lead times of 4-7 business days. We quote in USD, handle all export documentation including MSDS, Certificate of Origin, and commercial invoices, and can arrange both road freight and sea freight depending on order size and urgency."
+    answer: "Yes, we serve the entire GCC region. We supply chemicals to Doha (Qatar), Kuwait City (Kuwait), and Manama (Bahrain) within 2–5 business days through our own logistics network. We quote in USD and handle all export documentation including MSDS, Certificate of Origin, and commercial invoices."
   },
   {
     question: "Do you export chemicals to Iraq, Jordan, and Egypt?",
-    answer: "Yes. Beyond the GCC, we export chemicals to Iraq (Baghdad, Basra — particularly oilfield chemicals for Iraq's upstream sector), Jordan (Amman, Zarqa, Aqaba — pharmaceutical and water treatment chemicals), and Egypt (Cairo, Alexandria — industrial, food-grade, and agricultural chemicals). Air freight is available for urgent requirements. Arabic SDS and documentation are provided for all non-GCC destinations."
+    answer: "Yes. Beyond the GCC, we export chemicals to Iraq (Baghdad, Basra — particularly oilfield chemicals for Iraq's upstream sector), Jordan (Amman, Zarqa, Aqaba — pharmaceutical and water treatment chemicals), and Egypt (Cairo, Alexandria — industrial, food-grade, and agricultural chemicals). Delivery is within 2–5 business days through our own logistics network. Arabic SDS and documentation are provided for all non-GCC destinations."
   },
   {
     question: "What certifications make Global Chemicals LLC qualified for Middle East supply?",
-    answer: "Global Chemicals LLC holds ISO 9001:2015 certification, JSRS (Joint Supplier Registration System) certification for oil & gas supply, and ICV compliance. We provide full documentation including Safety Data Sheets in Arabic and English, Certificates of Analysis, Technical Data Sheets, Halal certificates (where applicable), and Certificate of Origin attested by Oman Chamber of Commerce — all required for GCC and wider Middle East import clearance."
+    answer: "Global Chemicals LLC holds ISO 9001:2015 certification, JSRS (Joint Supplier Registration System) registration for oil & gas supply, and ICV compliance. We provide full documentation including Safety Data Sheets in Arabic and English, Certificates of Analysis, Technical Data Sheets, Halal certificates (where applicable), and the origin documents for the grade (a GCC Certificate of Origin for GCC-made product) — all required for GCC and wider Middle East import clearance."
   },
   {
     question: "What chemicals does Global Chemicals supply across the Middle East?",
@@ -43,7 +43,7 @@ const faqs = [
   },
   {
     question: "Which regulatory registrations do imported chemicals need in GCC countries?",
-    answer: "Each market has its own import-control regime, and we prepare the required documentation for all of them: SASO/SABER product registration for Saudi Arabia, MOIAT/ESMA conformity for the UAE, KUCAS verification for Kuwait, QatarEnergy vendor qualification for Qatar, and GOEIC/Nafeza pre-clearance for Egypt. Our export team supplies SABER-ready test reports, GCC preferential-origin certificates, and Arabic SDS packs so your consignment clears customs without delays."
+    answer: "Each market has its own import-control regime, and we prepare the required documentation for all of them: SASO/SABER product registration for Saudi Arabia, MOIAT/ESMA conformity for the UAE, KUCAS verification for Kuwait, QatarEnergy vendor qualification for Qatar, and GOEIC/Nafeza pre-clearance for Egypt. Our export team supplies SABER-ready test reports, GCC preferential-origin certificates for eligible goods, and Arabic SDS packs so your consignment clears customs without delays."
   }
 ];
 
@@ -127,7 +127,7 @@ const sections = [
   {
     icon: Fuel,
     title: "Oil & Gas Chemical Solutions — Middle East",
-    content: "The Middle East hosts some of the world's largest oil and gas operations. Global Chemicals LLC is an ISO 9001 and JSRS-certified supplier of oilfield chemicals including corrosion inhibitors, scale inhibitors, demulsifiers, H2S scavengers, drilling chemicals, completion fluids, and production chemicals. We serve upstream exploration, midstream processing, and downstream refining operations across Oman (PDO, OQ), Saudi Arabia (Saudi Aramco contractors), Qatar (QatarEnergy contractors), and UAE (ADNOC contractors)."
+    content: "The Middle East hosts some of the world's largest oil and gas operations. Global Chemicals LLC is an ISO 9001-certified, JSRS-registered supplier of oilfield chemicals including corrosion inhibitors, scale inhibitors, demulsifiers, H2S scavengers, drilling chemicals, completion fluids, and production chemicals. We serve upstream exploration, midstream processing, and downstream refining operations across Oman (PDO, OQ), Saudi Arabia (Saudi Aramco contractors), Qatar (QatarEnergy contractors), and UAE (ADNOC contractors)."
   },
   {
     icon: Factory,
@@ -151,7 +151,7 @@ const ChemicalSuppliersMiddleEast = () => {
     <div className="min-h-screen bg-background">
       <SEO
         title="GCC Chemical Exporter Oman | UAE, Saudi & Middle East Supply"
-        description="GCC chemical exporter from Oman to UAE, Saudi Arabia, Qatar, Kuwait & Bahrain. 3–7 day road freight, Arabic SDS, CoA, CoO & SASO/SABER documentation."
+        description="GCC chemical exporter from Oman to UAE, Saudi Arabia, Qatar, Kuwait & Bahrain in 2–5 business days. Arabic SDS, CoA, CoO & SASO/SABER documentation."
         keywords="GCC chemical exporter, industrial chemical supplier UAE Saudi Arabia, chemical exporter Oman UAE, chemical supplier Middle East, chemical supplier Oman to Dubai, chemical exporter Oman Saudi Arabia, chemical supplier Oman Qatar Kuwait Bahrain, chemical supplier Iraq Baghdad Basra, chemical supplier Jordan Amman, chemical supplier Egypt Cairo Alexandria, chemical export from Oman GCC, water treatment chemicals Middle East, oilfield chemicals Middle East, industrial chemicals export Oman, caustic soda exporter Oman UAE"
         ogTitle="Chemical Supplier & Exporter to the Middle East | Global Chemicals LLC"
         ogDescription="ISO 9001 & JSRS certified — Global Chemicals LLC exports water treatment, industrial, oilfield & lab chemicals from Oman across the Middle East, with full Arabic documentation."
@@ -227,8 +227,8 @@ const ChemicalSuppliersMiddleEast = () => {
                 Export Lead Times, Incoterms &amp; Documentation
               </h2>
               <p className="text-muted-foreground text-center mb-10 max-w-2xl mx-auto speakable">
-                What a procurement team needs before raising a PO: typical road-freight transit
-                from our Muscat warehouse, the incoterms we quote on, and the customs paperwork
+                What a procurement team needs before raising a PO: delivery time through our own
+                logistics network from our Muscat warehouse, the incoterms we quote on, and the customs paperwork
                 shipped with every consignment.
               </p>
 
@@ -240,19 +240,19 @@ const ChemicalSuppliersMiddleEast = () => {
                   <thead className="bg-muted/50">
                     <tr>
                       <th scope="col" className="px-4 py-3 font-semibold">Destination</th>
-                      <th scope="col" className="px-4 py-3 font-semibold">Road freight lead time</th>
+                      <th scope="col" className="px-4 py-3 font-semibold">Lead time</th>
                       <th scope="col" className="px-4 py-3 font-semibold">Incoterms quoted</th>
                       <th scope="col" className="px-4 py-3 font-semibold">Notes</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y">
                     {[
-                      ['UAE — Dubai, Abu Dhabi, Sharjah', '3–5 business days', 'FOB Muscat / CIF / DAP', 'Air freight to Dubai or Abu Dhabi within 24 hours for urgent orders; Fujairah can be same-day'],
-                      ['Saudi Arabia — Riyadh, Jeddah, Dammam, Jubail', '5–7 business days', 'FOB Muscat / CIF / DAP', 'SASO compliance where applicable; CoO attested by Oman Chamber of Commerce'],
-                      ['Qatar — Doha, Ras Laffan', '3–5 business days', 'FOB / CIF / DAP, QAR or USD', 'Experience with Ras Laffan Security Clearance and QatarEnergy vendor qualification'],
-                      ['Kuwait — Kuwait City, Shuaiba, Ahmadi', '4–6 business days', 'FOB Muscat / CIF Shuwaikh, KWD or USD', 'KOC and KNPC contractor documentation supported'],
-                      ['Bahrain — Manama, Hidd, Sitra', '4–7 business days', 'FOB / CIF / DAP, USD', 'Sea freight option for bulk volumes'],
-                      ['Iraq, Jordan, Egypt', 'Quoted per consignment', 'FOB / CIF / DAP, USD', 'Air freight available for urgent requirements; Arabic SDS supplied'],
+                      ['UAE — Dubai, Abu Dhabi, Sharjah, Fujairah', '2–5 business days', 'FOB Muscat / CIF / DAP', 'Free-zone gate documentation prepared before dispatch'],
+                      ['Saudi Arabia — Riyadh, Jeddah, Dammam, Jubail', '2–5 business days', 'FOB Muscat / CIF / DAP', 'SASO compliance where applicable; origin documents for the grade (GCC Certificate of Origin for GCC-made product)'],
+                      ['Qatar — Doha, Ras Laffan', '2–5 business days', 'FOB / CIF / DAP, QAR or USD', 'Experience with Ras Laffan Security Clearance and QatarEnergy vendor qualification'],
+                      ['Kuwait — Kuwait City, Shuaiba, Ahmadi', '2–5 business days', 'FOB Muscat / CIF, KWD or USD', 'KOC and KNPC contractor documentation supported'],
+                      ['Bahrain — Manama, Hidd, Sitra', '2–5 business days', 'FOB / CIF / DAP, USD', 'GCC preferential Certificate of Origin where eligible'],
+                      ['Iraq, Jordan, Egypt', '2–5 business days', 'FOB / CIF / DAP, USD', 'Arabic SDS supplied'],
                     ].map(([dest, lead, incoterm, notes]) => (
                       <tr key={dest} className="align-top">
                         <th scope="row" className="px-4 py-3 font-medium text-foreground">{dest}</th>
@@ -273,7 +273,7 @@ const ChemicalSuppliersMiddleEast = () => {
                       'Certificate of Analysis (CoA) per batch',
                       'Safety Data Sheet (SDS/MSDS) in Arabic and English',
                       'Technical Data Sheet (TDS)',
-                      'Certificate of Origin attested by Oman Chamber of Commerce',
+                      'Origin documents for the grade (a GCC Certificate of Origin for GCC-made product)',
                       'Commercial invoice and packing list',
                       'Halal certificate where applicable',
                     ].map((doc) => (
@@ -337,10 +337,10 @@ const ChemicalSuppliersMiddleEast = () => {
                   <tbody className="divide-y">
                     {[
                       ['UAE', 'MOIAT / ESMA conformity, Dubai Municipality registration for regulated chemicals', 'Emirates-compliant labeling, product certificates, and CoA packs prepared for JAFZA, KIZAD, and Sharjah industrial clearances'],
-                      ['Saudi Arabia', 'SASO / SABER product registration, SFDA for applicable products', 'SABER-ready test reports and conformity documents; CoO attested by Oman Chamber of Commerce'],
+                      ['Saudi Arabia', 'SASO / SABER product registration, SFDA for applicable products', 'SABER-ready test reports and conformity documents; origin documents for the grade (GCC Certificate of Origin for GCC-made product)'],
                       ['Qatar', 'QatarEnergy vendor qualification, Ras Laffan Security Clearance (RLSC)', 'Pre-qualified documentation packs for Ras Laffan and Doha industrial deliveries'],
                       ['Kuwait', 'KUCAS conformity assessment, KOC / KNPC contractor documentation', 'Verification certificates and technical files formatted to KOC and KNPC requirements'],
-                      ['Bahrain', 'Bahrain customs declaration via King Fahd Causeway, ALBA / BAPCO contractor qualification', 'GCC preferential-origin paperwork to reduce import duties where eligible'],
+                      ['Bahrain', 'Bahrain customs declaration, ALBA / BAPCO contractor qualification', 'GCC preferential-origin paperwork to reduce import duties where eligible'],
                       ['Egypt', 'GOEIC import registration, Nafeza single-window pre-clearance (ACID number)', 'Nafeza-compatible documentation and Halal certification for food-grade shipments'],
                       ['Jordan', 'JFDA requirements for pharma-grade materials, Aqaba free-zone processing', 'Full Arabic SDS and tariff-code guidance under the Jordan–GCC trade agreements'],
                       ['Iraq', 'Iraqi import licensing for hazardous and non-hazardous chemicals', 'LC (letter of credit) support and Arabic documentation packs for Baghdad and Basra consignees'],
@@ -473,7 +473,7 @@ const ChemicalSuppliersMiddleEast = () => {
                 <div className="md:col-span-11">
                   <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-4">Chemical Supplier in Dubai &amp; Abu Dhabi, UAE</h2>
                   <p className="text-muted-foreground leading-relaxed text-lg mb-4">
-                    Global Chemicals LLC is a trusted chemical supplier exporting to Dubai, Abu Dhabi, Sharjah, Fujairah, and all UAE Emirates. Our Muscat-to-UAE supply chain delivers water treatment chemicals, industrial lubricants (Shell, Mobil, Castrol), laboratory reagents, oilfield chemicals, and construction chemicals within 3–5 business days via road freight. For urgent requirements, air freight from Muscat delivers to Dubai or Abu Dhabi within 24 hours.
+                    Global Chemicals LLC is a trusted chemical supplier exporting to Dubai, Abu Dhabi, Sharjah, Fujairah, and all UAE Emirates. Our Muscat-to-UAE supply chain delivers water treatment chemicals, industrial lubricants (Shell, Mobil, Castrol), laboratory reagents, oilfield chemicals, and construction chemicals within 2–5 business days through our own logistics network.
                   </p>
                   <p className="text-muted-foreground leading-relaxed text-lg mb-4">
                     We regularly supply to clients in Jebel Ali Free Zone (JAFZA), Dubai Industrial City, KIZAD (Khalifa Industrial Zone Abu Dhabi), Abu Dhabi Industrial City, and Sharjah industrial areas. Products are exported with full UAE customs documentation: Certificate of Analysis (CoA), Safety Data Sheet (SDS/MSDS), Certificate of Origin, commercial invoice, and packing list. FOB Muscat and CIF Dubai/Abu Dhabi pricing available.
@@ -501,10 +501,10 @@ const ChemicalSuppliersMiddleEast = () => {
                 <div className="md:col-span-11">
                   <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-4">Chemical Supplier in Saudi Arabia — Riyadh, Jeddah, Dammam</h2>
                   <p className="text-muted-foreground leading-relaxed text-lg mb-4">
-                    We export industrial and specialty chemicals to all regions of Saudi Arabia, including Riyadh, Jeddah, Dammam, Al Khobar, Jubail Industrial City, and KAEC. Our chemical portfolio serves Saudi Aramco-approved contractors, SABIC facilities, National Water Company (NWC) water treatment plants, pharmaceutical manufacturers, and general industry across the Kingdom. Saudi Arabia delivery typically takes 5–7 business days by road freight.
+                    We export industrial and specialty chemicals to all regions of Saudi Arabia, including Riyadh, Jeddah, Dammam, Al Khobar, Jubail Industrial City, and KAEC. Our chemical portfolio serves Saudi Aramco-approved contractors, SABIC facilities, National Water Company (NWC) water treatment plants, pharmaceutical manufacturers, and general industry across the Kingdom. Saudi Arabia delivery takes 2–5 business days through our own logistics network.
                   </p>
                   <p className="text-muted-foreground leading-relaxed text-lg mb-4">
-                    We provide full Saudi import documentation: Certificate of Origin (attested by Oman Chamber of Commerce), Safety Data Sheet in Arabic and English, Certificate of Analysis, SASO compliance where applicable, commercial invoice, and packing list. Products include PAC, caustic soda, antiscalants, corrosion inhibitors, demulsifiers, H2S scavengers, and 1,000+ other chemicals.
+                    We provide full Saudi import documentation: the origin documents for the grade (a GCC Certificate of Origin for GCC-made product), Safety Data Sheet in Arabic and English, Certificate of Analysis, SASO compliance where applicable, commercial invoice, and packing list. Products include PAC, caustic soda, antiscalants, corrosion inhibitors, demulsifiers, H2S scavengers, and 1,000+ other chemicals.
                   </p>
                   <div className="flex flex-wrap gap-x-6 gap-y-2">
                     <Link to="/chemicals/saudi-arabia" className="inline-flex items-center gap-1 text-primary font-medium hover:underline">
@@ -532,7 +532,7 @@ const ChemicalSuppliersMiddleEast = () => {
                 <div className="md:col-span-11">
                   <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-4">Chemical Supplier in Qatar — Doha &amp; Ras Laffan</h2>
                   <p className="text-muted-foreground leading-relaxed text-lg mb-4">
-                    Qatar's LNG and petrochemical sector is among the world's largest, and Global Chemicals LLC is positioned to serve QatarEnergy contractors and industrial operators in Ras Laffan Industrial City, Doha, and across Qatar. We supply oilfield chemicals (corrosion inhibitors, hydrate inhibitors, scale inhibitors, demulsifiers), water treatment chemicals, industrial lubricants, and laboratory reagents. Road freight from Muscat to Doha takes 3–5 business days.
+                    Qatar's LNG and petrochemical sector is among the world's largest, and Global Chemicals LLC is positioned to serve QatarEnergy contractors and industrial operators in Ras Laffan Industrial City, Doha, and across Qatar. We supply oilfield chemicals (corrosion inhibitors, hydrate inhibitors, scale inhibitors, demulsifiers), water treatment chemicals, industrial lubricants, and laboratory reagents. Delivery from Muscat to Doha takes 2–5 business days through our own logistics network.
                   </p>
                   <p className="text-muted-foreground leading-relaxed text-lg mb-4">
                     Our team has experience navigating Ras Laffan Security Clearance (RLSC) requirements and QatarEnergy vendor qualification documentation. We provide full CoA, SDS, TDS, and Certificate of Origin documentation for Qatar customs. Competitive QAR and USD pricing available with FOB, CIF, and DAP incoterms.
@@ -549,10 +549,10 @@ const ChemicalSuppliersMiddleEast = () => {
                 <div className="md:col-span-11">
                   <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-4">Chemical Supplier in Kuwait — Kuwait City &amp; Shuaiba</h2>
                   <p className="text-muted-foreground leading-relaxed text-lg mb-4">
-                    Kuwait's oil refining (KNPC), desalination, and manufacturing sectors require a reliable chemical supply chain. Global Chemicals LLC exports water treatment chemicals, refinery production chemicals, industrial lubricants, and laboratory reagents to Kuwait City, Shuaiba Industrial Area, and Ahmadi. We have experience with Kuwait Oil Company (KOC) contractor documentation requirements and KNPC supply qualification processes. Road freight delivery is 4–6 business days.
+                    Kuwait's oil refining (KNPC), desalination, and manufacturing sectors require a reliable chemical supply chain. Global Chemicals LLC exports water treatment chemicals, refinery production chemicals, industrial lubricants, and laboratory reagents to Kuwait City, Shuaiba Industrial Area, and Ahmadi. We have experience with Kuwait Oil Company (KOC) contractor documentation requirements and KNPC supply qualification processes. Delivery is within 2–5 business days through our own logistics network.
                   </p>
                   <p className="text-muted-foreground leading-relaxed text-lg mb-4">
-                    Products available include Poly Aluminium Chloride (PAC), caustic soda, sodium hypochlorite, antiscalants for Kuwait's desalination plants, corrosion inhibitors for refinery operations, and Shell/Mobil lubricants. We offer FOB Muscat and CIF Shuwaikh Port pricing in KWD and USD. Full Arabic and English documentation provided for Kuwait customs clearance.
+                    Products available include Poly Aluminium Chloride (PAC), caustic soda, sodium hypochlorite, antiscalants for Kuwait's desalination plants, corrosion inhibitors for refinery operations, and Shell/Mobil lubricants. We offer FOB Muscat and CIF pricing in KWD and USD. Full Arabic and English documentation provided for Kuwait customs clearance.
                   </p>
                   <Link to="/chemicals/kuwait-city" className="inline-flex items-center gap-1 text-primary font-medium hover:underline">
                     Chemical suppliers in Kuwait City <ArrowRight className="w-4 h-4" />
@@ -566,7 +566,7 @@ const ChemicalSuppliersMiddleEast = () => {
                 <div className="md:col-span-11">
                   <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-4">Chemical Supplier in Bahrain — Manama, Hidd &amp; Sitra</h2>
                   <p className="text-muted-foreground leading-relaxed text-lg mb-4">
-                    Bahrain's industrial sectors — led by ALBA (Aluminium Bahrain), BAPCO refinery, and Hidd/Sitra industrial areas — require high-quality specialty chemicals. Global Chemicals LLC exports aluminum processing chemicals, refinery chemicals, water treatment solutions, industrial lubricants, and laboratory reagents to Bahrain. Road freight via Saudi Arabia delivers within 3–5 business days to Manama and surrounding industrial zones.
+                    Bahrain's industrial sectors — led by ALBA (Aluminium Bahrain), BAPCO refinery, and Hidd/Sitra industrial areas — require high-quality specialty chemicals. Global Chemicals LLC exports aluminum processing chemicals, refinery chemicals, water treatment solutions, industrial lubricants, and laboratory reagents to Bahrain. Our own logistics network delivers within 2–5 business days to Manama and surrounding industrial zones.
                   </p>
                   <p className="text-muted-foreground leading-relaxed text-lg mb-4">
                     We support ALBA and BAPCO contractor qualification with full documentation: Certificate of Analysis, Safety Data Sheet (Arabic and English), Certificate of Origin, Halal certificates where applicable, and commercial documentation for Bahrain customs. GCC preferential origin applies where eligible, reducing import duties for Bahrain customers.
@@ -583,10 +583,10 @@ const ChemicalSuppliersMiddleEast = () => {
                 <div className="md:col-span-11">
                   <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-4">Chemical Supplier in Iraq — Baghdad, Basra &amp; Kirkuk</h2>
                   <p className="text-muted-foreground leading-relaxed text-lg mb-4">
-                    Iraq is one of the world's largest oil producers, and its upstream sector — centred around Basra, Kirkuk, and the southern oil fields — demands a reliable supply of oilfield chemicals. Global Chemicals LLC exports corrosion inhibitors, scale inhibitors, H2S scavengers, demulsifiers, and drilling chemicals to Iraq, alongside water treatment chemicals and industrial process chemicals for Baghdad and other urban centres. Air freight from Muscat or road freight via Kuwait provides flexible logistics options with lead times of 5–8 business days.
+                    Iraq is one of the world's largest oil producers, and its upstream sector — centred around Basra, Kirkuk, and the southern oil fields — demands a reliable supply of oilfield chemicals. Global Chemicals LLC exports corrosion inhibitors, scale inhibitors, H2S scavengers, demulsifiers, and drilling chemicals to Iraq, alongside water treatment chemicals and industrial process chemicals for Baghdad and other urban centres. Our own logistics network delivers to Iraq within 2–5 business days.
                   </p>
                   <p className="text-muted-foreground leading-relaxed text-lg mb-4">
-                    We provide full Arabic-language documentation for Iraqi customs compliance: Safety Data Sheet in Arabic, Certificate of Origin attested by Oman Chamber of Commerce, Certificate of Analysis, and commercial invoice. USD pricing is standard; we can accommodate letters of credit (LC) for Iraqi importers. Our team is experienced in navigating Iraqi import procedures for hazardous and non-hazardous chemicals.
+                    We provide full Arabic-language documentation for Iraqi customs compliance: Safety Data Sheet in Arabic, the origin documents for the grade, Certificate of Analysis, and commercial invoice. USD pricing is standard; we can accommodate letters of credit (LC) for Iraqi importers. Our team is experienced in navigating Iraqi import procedures for hazardous and non-hazardous chemicals.
                   </p>
                   <Link to="/chemicals/baghdad" className="inline-flex items-center gap-1 text-primary font-medium hover:underline">
                     Chemical suppliers in Baghdad &amp; Iraq <ArrowRight className="w-4 h-4" />
@@ -600,7 +600,7 @@ const ChemicalSuppliersMiddleEast = () => {
                 <div className="md:col-span-11">
                   <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-4">Chemical Supplier in Jordan — Amman, Zarqa &amp; Aqaba</h2>
                   <p className="text-muted-foreground leading-relaxed text-lg mb-4">
-                    Jordan's diverse industrial base — pharmaceutical manufacturing in Amman, heavy industry in Zarqa, and port-linked trade through Aqaba — creates demand for a broad range of specialty chemicals. Global Chemicals LLC exports pharmaceutical-grade reagents, water treatment chemicals (PAC, antiscalants, biocides), laboratory chemicals, agricultural chemicals, and mining process chemicals to Jordan. Aqaba's free zone offers efficient import processing, and road freight from Oman via Saudi Arabia delivers within 5–7 business days.
+                    Jordan's diverse industrial base — pharmaceutical manufacturing in Amman, heavy industry in Zarqa, and port-linked trade through Aqaba — creates demand for a broad range of specialty chemicals. Global Chemicals LLC exports pharmaceutical-grade reagents, water treatment chemicals (PAC, antiscalants, biocides), laboratory chemicals, agricultural chemicals, and mining process chemicals to Jordan. Our own logistics network delivers within 2–5 business days.
                   </p>
                   <p className="text-muted-foreground leading-relaxed text-lg mb-4">
                     We provide full documentation for Jordanian customs: Certificate of Origin, Safety Data Sheet in Arabic, Certificate of Analysis, and commercial invoice. Jordan has a Free Trade Agreement with several GCC states that may reduce duties for eligible Omani-origin goods. Our team can advise on applicable tariff codes and duty exemptions for your specific chemicals.
@@ -617,10 +617,10 @@ const ChemicalSuppliersMiddleEast = () => {
                 <div className="md:col-span-11">
                   <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-4">Chemical Supplier in Egypt — Cairo, Alexandria &amp; Suez</h2>
                   <p className="text-muted-foreground leading-relaxed text-lg mb-4">
-                    Egypt is the largest non-GCC chemical market in the Middle East, with strong demand from food and beverage manufacturing, pharmaceuticals, textiles, petrochemicals, and agriculture. Global Chemicals LLC exports food-grade chemicals, pharmaceutical API intermediates and excipients, water treatment chemicals, agricultural inputs (fertilizers and crop protection), and industrial process chemicals to Egypt. Sea freight from Salalah or air freight from Muscat to Cairo or Alexandria provides flexible delivery options, with typical lead times of 7–12 business days.
+                    Egypt is the largest non-GCC chemical market in the Middle East, with strong demand from food and beverage manufacturing, pharmaceuticals, textiles, petrochemicals, and agriculture. Global Chemicals LLC exports food-grade chemicals, pharmaceutical API intermediates and excipients, water treatment chemicals, agricultural inputs (fertilizers and crop protection), and industrial process chemicals to Egypt. Our own logistics network delivers to Cairo or Alexandria within 2–5 business days.
                   </p>
                   <p className="text-muted-foreground leading-relaxed text-lg mb-4">
-                    We provide full Arabic documentation for Egyptian customs and GOEIC (General Organization for Export and Import Control) clearance: Certificate of Analysis, Safety Data Sheet, Certificate of Origin attested by the Oman Chamber of Commerce, Halal certificates for food-grade products, and commercial invoice. We can arrange CIF Alexandria, CIF Port Said, or FOB Salalah/Muscat pricing in USD or EGP-equivalent quotes.
+                    We provide full Arabic documentation for Egyptian customs and GOEIC (General Organization for Export and Import Control) clearance: Certificate of Analysis, Safety Data Sheet, the origin documents for the grade, Halal certificates for food-grade products, and commercial invoice. We can arrange CIF or FOB Muscat pricing in USD or EGP-equivalent quotes.
                   </p>
                   <Link to="/chemicals/cairo" className="inline-flex items-center gap-1 text-primary font-medium hover:underline">
                     Chemical suppliers in Cairo, Egypt <ArrowRight className="w-4 h-4" />
@@ -666,7 +666,7 @@ const ChemicalSuppliersMiddleEast = () => {
               <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {[
                   'ISO 9001:2015 certified quality management',
-                  'JSRS certified for oil & gas sector',
+                  'JSRS registered for oil & gas sector',
                   'ICV compliant — Oman-registered exporter',
                   '1,000+ products from global manufacturers',
                   'Export documentation: CoA, SDS, Certificate of Origin',

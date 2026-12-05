@@ -1,0 +1,21 @@
+/*
+ * HR, Projects and Settings pages in the admin panel use the same look as Lead
+ * Management: no blue, the website's orange for accents. body.admin-hr is set by
+ * pages/Admin.tsx on those pages only. Dialogs and menus are included.
+ */
+body.admin-hr :is(main, [role="dialog"][data-state], [role="alertdialog"], [data-radix-popper-content-wrapper]) {
+  --secondary: var(--primary);
+  --secondary-foreground: var(--primary-foreground);
+}
+/* Panels that were a blue gradient (the end colour is fixed, so replace the whole gradient). */
+body.admin-hr :is(main, [role="dialog"][data-state]) .from-secondary,
+body.admin-hr [role="dialog"][data-state].from-secondary {
+  background-image: linear-gradient(hsl(var(--primary)), hsl(var(--primary)));
+}
+/* Fixed blue and sky shades. */
+body.admin-hr :is(.bg-blue-50, .bg-sky-50) { background-color: hsl(var(--primary) / 0.06); }
+body.admin-hr :is(.bg-blue-100, .bg-sky-100, .bg-blue-500\/10) { background-color: hsl(var(--primary) / 0.12); }
+body.admin-hr :is(.bg-blue-500, .bg-sky-500) { background-color: hsl(var(--primary)); }
+body.admin-hr .from-blue-500\/10 { --tw-gradient-from: hsl(var(--primary) / 0.1) var(--tw-gradient-from-position); }
+body.admin-hr :is(.text-blue-600, .text-blue-700, .text-sky-600, .text-sky-700, .text-sky-800, .text-sky-900) { color: hsl(var(--primary)); }
+body.admin-hr :is(.border-blue-200, .border-sky-200, .border-sky-300) { border-color: hsl(var(--primary) / 0.3); }

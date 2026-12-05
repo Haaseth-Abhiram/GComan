@@ -34,64 +34,64 @@ export const locationIndex: LocationCountry[] = [
     country: 'United Arab Emirates',
     countryArabic: 'الإمارات العربية المتحدة',
     locations: [
-      { slug: 'dubai', city: 'Dubai', cityArabic: 'دبي', region: 'Dubai', deliveryTime: '3–5 business days by road, 1–2 days by air' },
-      { slug: 'abu-dhabi', city: 'Abu Dhabi', cityArabic: 'أبوظبي', region: 'Abu Dhabi', deliveryTime: '3–5 business days by road' },
-      { slug: 'sharjah', city: 'Sharjah', cityArabic: 'الشارقة', region: 'Sharjah', deliveryTime: '3–5 business days by road' },
-      { slug: 'fujairah', city: 'Fujairah', cityArabic: 'الفجيرة', region: 'Fujairah', deliveryTime: 'same or next day by road from Muscat — our fastest GCC lane' },
-      { slug: 'ras-al-khaimah', city: 'Ras Al Khaimah', cityArabic: 'رأس الخيمة', region: 'Ras Al Khaimah', deliveryTime: '3–5 business days by road' },
+      { slug: 'dubai', city: 'Dubai', cityArabic: 'دبي', region: 'Dubai', deliveryTime: '2–5 business days' },
+      { slug: 'abu-dhabi', city: 'Abu Dhabi', cityArabic: 'أبوظبي', region: 'Abu Dhabi', deliveryTime: '2–5 business days' },
+      { slug: 'sharjah', city: 'Sharjah', cityArabic: 'الشارقة', region: 'Sharjah', deliveryTime: '2–5 business days' },
+      { slug: 'fujairah', city: 'Fujairah', cityArabic: 'الفجيرة', region: 'Fujairah', deliveryTime: '2–5 business days' },
+      { slug: 'ras-al-khaimah', city: 'Ras Al Khaimah', cityArabic: 'رأس الخيمة', region: 'Ras Al Khaimah', deliveryTime: '2–5 business days' },
     ],
   },
   {
     country: 'Saudi Arabia',
     countryArabic: 'المملكة العربية السعودية',
     locations: [
-      { slug: 'riyadh', city: 'Riyadh', cityArabic: 'الرياض', region: 'Riyadh Region', deliveryTime: '5–7 business days by road or sea' },
-      { slug: 'jeddah', city: 'Jeddah', cityArabic: 'جدة', region: 'Makkah Province', deliveryTime: '5–7 days by road, or by sea via Port of Sohar (quoted per sailing)' },
-      { slug: 'dammam', city: 'Dammam', cityArabic: 'الدمام', region: 'Eastern Province', deliveryTime: '4–6 business days by road' },
-      { slug: 'jubail', city: 'Jubail', cityArabic: 'الجبيل', region: 'Eastern Province', deliveryTime: '4–6 business days by road via Dammam' },
-      { slug: 'yanbu', city: 'Yanbu', cityArabic: 'ينبع', region: 'Al Madinah Province', deliveryTime: '6–8 days by road, 5–7 days by sea' },
+      { slug: 'riyadh', city: 'Riyadh', cityArabic: 'الرياض', region: 'Riyadh Region', deliveryTime: '2–5 business days' },
+      { slug: 'jeddah', city: 'Jeddah', cityArabic: 'جدة', region: 'Makkah Province', deliveryTime: '2–5 business days' },
+      { slug: 'dammam', city: 'Dammam', cityArabic: 'الدمام', region: 'Eastern Province', deliveryTime: '2–5 business days' },
+      { slug: 'jubail', city: 'Jubail', cityArabic: 'الجبيل', region: 'Eastern Province', deliveryTime: '2–5 business days' },
+      { slug: 'yanbu', city: 'Yanbu', cityArabic: 'ينبع', region: 'Al Madinah Province', deliveryTime: '2–5 business days' },
     ],
   },
   {
     country: 'Qatar',
     countryArabic: 'قطر',
     locations: [
-      { slug: 'doha', city: 'Doha', cityArabic: 'الدوحة', region: 'Doha', deliveryTime: '3–5 business days by road' },
+      { slug: 'doha', city: 'Doha', cityArabic: 'الدوحة', region: 'Doha', deliveryTime: '2–5 business days' },
     ],
   },
   {
     country: 'Kuwait',
     countryArabic: 'الكويت',
     locations: [
-      { slug: 'kuwait-city', city: 'Kuwait City', cityArabic: 'مدينة الكويت', region: 'Kuwait City', deliveryTime: '4–6 business days by road' },
+      { slug: 'kuwait-city', city: 'Kuwait City', cityArabic: 'مدينة الكويت', region: 'Kuwait City', deliveryTime: '2–5 business days' },
     ],
   },
   {
     country: 'Bahrain',
     countryArabic: 'البحرين',
     locations: [
-      { slug: 'bahrain', city: 'Bahrain', cityArabic: 'البحرين', region: 'Manama', deliveryTime: '3–5 business days by road via Saudi Arabia' },
+      { slug: 'bahrain', city: 'Bahrain', cityArabic: 'البحرين', region: 'Manama', deliveryTime: '2–5 business days' },
     ],
   },
   {
     country: 'Iraq',
     countryArabic: 'العراق',
     locations: [
-      { slug: 'baghdad', city: 'Baghdad', cityArabic: 'بغداد', region: 'Baghdad & Southern Iraq', deliveryTime: '7–10 days by road, 3–5 days by air for urgent orders' },
+      { slug: 'baghdad', city: 'Baghdad', cityArabic: 'بغداد', region: 'Baghdad & Southern Iraq', deliveryTime: '2–5 business days' },
     ],
   },
   {
     country: 'Jordan',
     countryArabic: 'الأردن',
     locations: [
-      { slug: 'amman', city: 'Amman', cityArabic: 'عمّان', region: 'Amman & Northern Jordan', deliveryTime: '5–8 business days by road via Saudi Arabia' },
+      { slug: 'amman', city: 'Amman', cityArabic: 'عمّان', region: 'Amman & Northern Jordan', deliveryTime: '2–5 business days' },
     ],
   },
   {
     country: 'Egypt',
     countryArabic: 'مصر',
     locations: [
-      { slug: 'cairo', city: 'Cairo', cityArabic: 'القاهرة', region: 'Cairo, Alexandria & Greater Egypt', deliveryTime: '7–12 days by sea via Alexandria Port' },
+      { slug: 'cairo', city: 'Cairo', cityArabic: 'القاهرة', region: 'Cairo, Alexandria & Greater Egypt', deliveryTime: '2–5 business days' },
     ],
   },
 ];

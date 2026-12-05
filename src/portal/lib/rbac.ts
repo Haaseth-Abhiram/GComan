@@ -89,7 +89,7 @@ export interface AssignableRole { key: string; name: string; description: string
 export const RBAC_KEY = ['admin', 'rbac'];
 
 // Roles (four fixed ones: only their permissions can change)
-/** Set per person on the Employees page, not through roles or exceptions. */
+/** Proposal Tracker is not part of this app: its permission is hidden from Settings. */
 const PERSON_SWITCHES = ['proposal.tracker.view'];
 export const fetchRbacOverview = async () => {
   const ov = await rpc<RbacOverview>('rbac_admin_overview');

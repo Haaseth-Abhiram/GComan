@@ -29,3 +29,52 @@ test.describe('Calcium hypochlorite country pages', () => {
     });
   }
 });
+
+// Arabic country pages (CalciumHypochloriteCountryAr.tsx, 2026-11-27): a full
+// Arabic body, so the /ar render is indexable — self canonical, reciprocal
+// hreflang, and an FAQPage schema that matches the visible Arabic FAQs one for one.
+const AR_PAGES = [
+  { slug: 'uae', h1: 'مورد هيبوكلوريت الكالسيوم في الإمارات', enH1: 'Calcium Hypochlorite Supplier in the UAE' },
+  { slug: 'bahrain', h1: 'مورد هيبوكلوريت الكالسيوم في البحرين', enH1: 'Calcium Hypochlorite Supplier in Bahrain' },
+];
+
+test.describe('Calcium hypochlorite country pages — Arabic', () => {
+  for (const p of AR_PAGES) {
+    const enUrl = `https://gcoman.com/chemical-supplier/calcium-hypochlorite-${p.slug}`;
+    const arUrl = `https://gcoman.com/ar/chemical-supplier/calcium-hypochlorite-${p.slug}`;
+
+    test(`/ar ${p.slug}: indexable, self canonical, hreflang, Arabic H1, FAQ schema = visible FAQs`, async ({ page }) => {
+      await page.goto(`/ar/chemical-supplier/calcium-hypochlorite-${p.slug}`);
+      await expect(page.locator('h1')).toHaveText(p.h1);
+      await expect
+        .poll(async () => page.locator('link[rel="canonical"]').last().getAttribute('href'))
+        .toBe(arUrl);
+      const robots = await page.locator('meta[name="robots"]').last().getAttribute('content');
+      expect(robots ?? '').toMatch(/index, follow/);
+      expect(robots ?? '').not.toContain('noindex');
+      await expect(page.locator('link[rel="alternate"][hreflang="ar"]').last()).toHaveAttribute('href', arUrl);
+      await expect(page.locator('link[rel="alternate"][hreflang="en"]').last()).toHaveAttribute('href', enUrl);
+      await expect(page).toHaveTitle(/هيبوكلوريت الكالسيوم/);
+
+      await expect
+        .poll(async () => (await page.locator('script[type="application/ld+json"]').allTextContents()).join('\n'))
+        .toContain('"FAQPage"');
+      const blocks = await page.locator('script[type="application/ld+json"]').allTextContents();
+      const faqBlock = blocks.find((b) => b.includes('"FAQPage"') && b.includes('هيبوكلوريت الكالسيوم')) ?? '';
+      const questions: string[] = (JSON.parse(faqBlock).mainEntity ?? []).map((q: { name: string }) => q.name);
+      expect(questions.length).toBeGreaterThan(0);
+      const triggers = page.locator('main button[aria-controls][aria-expanded]');
+      await expect(triggers).toHaveCount(questions.length);
+      expect((await triggers.allTextContents()).map((t) => t.trim())).toEqual(questions);
+    });
+
+    test(`English ${p.slug} keeps its English H1 and points to the Arabic twin`, async ({ page }) => {
+      await page.goto(`/chemical-supplier/calcium-hypochlorite-${p.slug}`);
+      await expect(page.locator('h1')).toHaveText(p.enH1);
+      await expect
+        .poll(async () => page.locator('link[rel="alternate"][hreflang="ar"]').last().getAttribute('href'))
+        .toBe(arUrl);
+      await expect(page.locator('link[rel="canonical"]').last()).toHaveAttribute('href', enUrl);
+    });
+  }
+});

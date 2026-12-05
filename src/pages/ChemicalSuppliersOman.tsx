@@ -31,7 +31,7 @@ const faqs = [
   },
   {
     question: "What certifications does Global Chemicals LLC hold?",
-    answer: "Global Chemicals LLC holds ISO 9001:2015 certification for quality management, JSRS (Joint Supplier Registration System) certification for Oman's oil & gas sector, and is ICV (In-Country Value) compliant. These certifications demonstrate our commitment to quality, safety, and contributing to Oman's local economy."
+    answer: "Global Chemicals LLC holds ISO 9001:2015 certification for quality management, JSRS (Joint Supplier Registration System) registration for Oman's oil & gas sector, and is ICV (In-Country Value) compliant. These certifications demonstrate our commitment to quality, safety, and contributing to Oman's local economy."
   },
   {
     question: "Can Global Chemicals provide technical support for chemical applications?",
@@ -88,7 +88,7 @@ const sections = [
   {
     icon: Fuel,
     title: "Oil & Gas Chemical Solutions in Oman",
-    content: "As a JSRS-certified chemical supplier, Global Chemicals LLC is qualified to serve Oman's oil and gas sector including PDO, OQ, and international operators. We supply corrosion inhibitors, scale inhibitors, demulsifiers, H2S scavengers, drilling chemicals, and production chemicals. Our products are used in upstream exploration, midstream processing, and downstream refining operations. With strategic warehousing near key oil fields, we ensure rapid delivery and emergency supply capability across Oman's concession areas."
+    content: "As a JSRS-registered chemical supplier, Global Chemicals LLC is qualified to serve Oman's oil and gas sector including PDO, OQ, and international operators. We supply corrosion inhibitors, scale inhibitors, demulsifiers, H2S scavengers, drilling chemicals, and production chemicals. Our products are used in upstream exploration, midstream processing, and downstream refining operations. With strategic warehousing near key oil fields, we ensure rapid delivery and emergency supply capability across Oman's concession areas."
   }
 ];
 
@@ -195,7 +195,7 @@ const ChemicalSuppliersOman = () => {
               <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {[
                   'ISO 9001:2015 certified quality management',
-                  'JSRS certified for oil & gas sector',
+                  'JSRS registered for oil & gas sector',
                   'ICV compliant — supporting Oman economy',
                   '1,000+ products from global manufacturers',
                   'Same-day delivery in Muscat area',
@@ -298,7 +298,7 @@ const ChemicalSuppliersOman = () => {
                   { label: 'Chemical Suppliers Middle East', path: '/chemical-suppliers-middle-east', note: 'Export to UAE, KSA, Qatar & GCC' },
                   { label: 'Water Treatment Chemicals', path: '/products/water-treatment', note: 'PAC, Hypochlorite, Antiscalants' },
                   { label: 'Shell / Mobil / Castrol Lubricants', path: '/products/lubricants', note: 'Authorised Oman Distributor' },
-                  { label: 'Oilfield Chemicals — JSRS Certified', path: '/products/oilfield', note: 'PDO, OQ, OPAL Approved' },
+                  { label: 'Oilfield Chemicals — JSRS Registered', path: '/products/oilfield', note: 'PDO, OQ, OPAL Approved' },
                   { label: 'Swimming Pool Chemicals Oman', path: '/products/swimming-pool', note: 'Muscat Hotel & Villa Pools' },
                 ].map((item) => (
                   <Link key={item.path} to={item.path} className="p-4 logo-gradient-border rounded-lg hover:shadow-sm transition-all group">
@@ -307,6 +307,21 @@ const ChemicalSuppliersOman = () => {
                   </Link>
                 ))}
               </div>
+              {/* GCC export pages — shipped from Muscat, one page per product + market. */}
+              <p className="text-sm text-muted-foreground mt-6">
+                Exporting from Oman to the GCC: nitric acid 68% to the{' '}
+                <Link to="/chemical-supplier/nitric-acid-uae" className="text-primary hover:underline">UAE</Link>,{' '}
+                <Link to="/chemical-supplier/nitric-acid-saudi-arabia" className="text-primary hover:underline">Saudi Arabia</Link>,{' '}
+                <Link to="/chemical-supplier/nitric-acid-qatar" className="text-primary hover:underline">Qatar</Link>,{' '}
+                <Link to="/chemical-supplier/nitric-acid-kuwait" className="text-primary hover:underline">Kuwait</Link> and{' '}
+                <Link to="/chemical-supplier/nitric-acid-bahrain" className="text-primary hover:underline">Bahrain</Link>; calcium hypochlorite to the{' '}
+                <Link to="/chemical-supplier/calcium-hypochlorite-uae" className="text-primary hover:underline">UAE</Link> and{' '}
+                <Link to="/chemical-supplier/calcium-hypochlorite-bahrain" className="text-primary hover:underline">Bahrain</Link>; caustic soda to the{' '}
+                <Link to="/chemical-supplier/caustic-soda-uae" className="text-primary hover:underline">UAE</Link> and{' '}
+                <Link to="/chemical-supplier/caustic-soda-saudi-arabia" className="text-primary hover:underline">Saudi Arabia</Link>; hydrochloric acid to the{' '}
+                <Link to="/chemical-supplier/hydrochloric-acid-uae" className="text-primary hover:underline">UAE</Link> and{' '}
+                <Link to="/chemical-supplier/hydrochloric-acid-saudi-arabia" className="text-primary hover:underline">Saudi Arabia</Link>.
+              </p>
             </div>
           </div>
         </section>

@@ -219,7 +219,7 @@ export const TeamOverview = ({ access }: { access: MyAccess }) => {
   return (
     <div className="space-y-6">
       <Hero eyebrow={dayOff ? `${longDate} · ${dayOff}` : longDate} title={inAdmin ? 'HR Dashboard' : 'Employee Portal'} subtitle={`${status}.`}>
-        <Button size="sm" className="gap-2 bg-white text-secondary hover:bg-white/90" onClick={() => void qc.invalidateQueries({ queryKey: OVERVIEW_KEY })} disabled={refreshing}>
+        <Button size="sm" variant={inAdmin ? 'outline' : 'default'} className={inAdmin ? 'gap-2' : 'gap-2 bg-white text-secondary hover:bg-white/90'} onClick={() => void qc.invalidateQueries({ queryKey: OVERVIEW_KEY })} disabled={refreshing}>
           <RefreshCw className={`h-4 w-4 ${refreshing ? 'animate-spin' : ''}`} />Refresh
         </Button>
       </Hero>

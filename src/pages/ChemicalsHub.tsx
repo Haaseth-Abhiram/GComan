@@ -6,7 +6,7 @@ import { LocalizedLink as Link } from '@/components/LocalizedLink';
 import { Card } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { locationIndex, allLocations } from '@/data/locationIndex';
-import { MapPin, Truck, ArrowRight, Ship, Clock } from 'lucide-react';
+import { MapPin, Truck, ArrowRight, Clock } from 'lucide-react';
 
 // Hub for the /chemicals/:location cluster. Before this page existed the
 // cluster had no parent: location breadcrumbs jumped Home -> "Chemicals Dubai"
@@ -21,7 +21,7 @@ const ChemicalsHub = () => {
     <div className="min-h-screen bg-background">
       <SEO
         title="Chemical Delivery Locations | Oman, GCC & Middle East"
-        description="Industrial chemical supply from Muscat to 22 cities across Oman, UAE, Saudi Arabia, Qatar, Kuwait, Bahrain, Iraq, Jordan and Egypt. Same-day delivery in Muscat; scheduled road, sea and air freight across the GCC."
+        description="Chemical supply from Muscat to 22 cities in Oman, the GCC, Iraq, Jordan and Egypt. Same-day delivery in Muscat; 2–5 business days across the GCC."
         keywords="chemical supplier GCC, chemical delivery Middle East, industrial chemicals Oman, chemical exporter Muscat, GCC chemical logistics"
         ogUrl={canonical}
         canonical={canonical}
@@ -60,9 +60,8 @@ const ChemicalsHub = () => {
             <p className="text-lg text-muted-foreground max-w-3xl">
               Global Chemicals LLC ships industrial, water-treatment, oilfield, food-grade and laboratory
               chemicals from our Muscat warehouse to {allLocations.length} cities in {locationIndex.length} countries.
-              Every lane below runs on a scheduled freight service — same-day trucks inside Muscat, cross-border
-              road freight into the UAE and Saudi Arabia, and sea freight via the Ports of Sohar and Duqm for
-              Red Sea and Egyptian destinations.
+              Same-day delivery inside Muscat, and delivery through our own logistics network to every
+              country below within 2–5 business days.
             </p>
           </div>
         </section>
@@ -70,22 +69,13 @@ const ChemicalsHub = () => {
         {/* How delivery works */}
         <section className="py-12">
           <div className="container mx-auto px-4">
-            <div className="grid md:grid-cols-3 gap-6 mb-4">
+            <div className="grid md:grid-cols-2 gap-6 mb-4">
               <Card className="p-6">
                 <Truck className="w-8 h-8 text-primary mb-3" aria-hidden="true" />
-                <h2 className="font-semibold text-lg mb-2">Road freight — Oman &amp; GCC</h2>
+                <h2 className="font-semibold text-lg mb-2">Our own logistics network</h2>
                 <p className="text-sm text-muted-foreground">
-                  Daily dispatch inside Oman and scheduled cross-border trucking into the UAE, Saudi Arabia,
-                  Qatar, Kuwait and Bahrain under GCC customs transit. Fujairah is our fastest export lane at
-                  2–4 hours from Muscat.
-                </p>
-              </Card>
-              <Card className="p-6">
-                <Ship className="w-8 h-8 text-primary mb-3" aria-hidden="true" />
-                <h2 className="font-semibold text-lg mb-2">Sea freight — Red Sea &amp; Egypt</h2>
-                <p className="text-sm text-muted-foreground">
-                  Container and IBC shipments from the Ports of Sohar and Duqm to Jeddah, Yanbu and Alexandria —
-                  the economical route for bulk caustic soda, PAC and hypochlorite orders.
+                  Daily dispatch inside Oman, and delivery through our own logistics network to the UAE, Saudi
+                  Arabia, Qatar, Kuwait, Bahrain and the wider Middle East within 2–5 business days.
                 </p>
               </Card>
               <Card className="p-6">
@@ -93,7 +83,7 @@ const ChemicalsHub = () => {
                 <h2 className="font-semibold text-lg mb-2">Documentation included</h2>
                 <p className="text-sm text-muted-foreground">
                   Every consignment ships with CoA, SDS and packing list; hazardous classes move under ADR-compliant
-                  transport with trained drivers. ISO 9001:2015, JSRS and ICV credentials cover cross-border supply.
+                  transport with trained drivers. ISO 9001:2015 certified, JSRS-registered, with ICV credentials.
                 </p>
               </Card>
             </div>
@@ -160,9 +150,8 @@ const ChemicalsHub = () => {
               Don&apos;t see your city?
             </h2>
             <p className="text-muted-foreground max-w-2xl mx-auto mb-6">
-              These are our scheduled lanes — we quote ad-hoc deliveries anywhere in the GCC and wider Middle East.
-              Send us the product, quantity and destination and we&apos;ll confirm lead time and freight cost within
-              one business day.
+              These are the cities we serve most often — we deliver anywhere in the GCC and wider Middle East.
+              Send us the product, quantity and destination and we&apos;ll confirm lead time and freight cost.
             </p>
             <div className="flex flex-wrap justify-center gap-3">
               <Button asChild size="lg">

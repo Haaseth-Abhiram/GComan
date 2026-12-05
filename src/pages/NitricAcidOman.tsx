@@ -42,7 +42,7 @@ const BULK_WHATSAPP =
  *
  * Every specification below is taken from content already published on
  * gcoman.com — the 68% concentration, the 35 kg carboy / 60 kg drum / 1,000 L
- * IBC pack range, Ghala stock, same-day Muscat dispatch and the 2–7 day GCC
+ * IBC pack range, Ghala stock, same-day Muscat dispatch and the 2–5 business day GCC
  * export window all come from the existing
  * /products/food-beverage/nitric-acid-68 long description; the 68–70% ACS and
  * SG 1.42 figures from /products/lab-chemicals/nitric-acid-lab.
@@ -89,11 +89,11 @@ const faqs = [
   },
   {
     question: "What is nitric acid used for in industry?",
-    answer: "Nitric acid (HNO3) is a strong mineral acid used across industry for metal pickling and passivation — particularly stainless steel surface treatment ahead of galvanising — for descaling and mineral deposit removal, as a nitration feedstock in chemical synthesis, as an intermediate in fertilizer production, for pH correction and effluent neutralisation in water treatment, in electronics etching, and as the acid step in food and beverage CIP (clean-in-place) programmes, where it removes milk stone and beer stone and re-passivates stainless steel after caustic cleaning."
+    answer: "Nitric acid (HNO3) is a strong mineral acid used across industry for metal pickling and passivation — particularly stainless steel surface treatment — for descaling and mineral deposit removal, as a nitration feedstock in chemical synthesis, as an intermediate in fertilizer production, for pH correction and effluent neutralisation in water treatment, in electronics etching, and as the acid step in food and beverage CIP (clean-in-place) programmes, where it removes milk stone and beer stone and re-passivates stainless steel after caustic cleaning."
   },
   {
     question: "Do you supply nitric acid to Saudi Arabia, the UAE and Bahrain?",
-    answer: "Yes. Global Chemicals LLC exports nitric acid across the GCC from Oman, typically within 2–7 days depending on destination — to the UAE (Dubai, Abu Dhabi, Sharjah), Saudi Arabia (Dammam, Jeddah, Riyadh), Bahrain (Manama), Qatar (Doha) and Kuwait. Consignments move by road or via Sohar Port with a Certificate of Origin on request, and a GHS-compliant Safety Data Sheet in English (Arabic available) accompanies every shipment."
+    answer: "Yes. Global Chemicals LLC exports nitric acid across the GCC from Oman, within 2–5 business days — to the UAE (Dubai, Abu Dhabi, Sharjah), Saudi Arabia (Dammam, Jeddah, Riyadh), Bahrain (Manama), Qatar (Doha) and Kuwait. Consignments are delivered through our own logistics network with a Certificate of Origin on request, and a GHS-compliant Safety Data Sheet in English (Arabic available) accompanies every shipment."
   },
   {
     question: "What concentration of nitric acid do you supply?",
@@ -156,9 +156,9 @@ const gradeForms = [
 ];
 
 const applications = [
-  { icon: Wrench, title: "Metal Pickling & Passivation", desc: "Removing scale and free iron from stainless steel, restoring the chromium-oxide passive layer ahead of galvanising, fabrication handover or food-contact service." },
+  { icon: Wrench, title: "Metal Pickling & Passivation", desc: "Removing scale and free iron from stainless steel, restoring the chromium-oxide passive layer ahead of fabrication handover or food-contact service." },
   { icon: Droplets, title: "Water Treatment", desc: "pH correction, acid cleaning of membranes and heat exchangers, and neutralisation of alkaline industrial effluent before discharge." },
-  { icon: Factory, title: "Oil & Gas", desc: "Acidising and descaling duties, process-line cleaning, and laboratory digestion for petroleum product testing across Oman's upstream and downstream operations." },
+  { icon: Factory, title: "Oil & Gas", desc: "Descaling duties, process-line cleaning, and laboratory digestion for petroleum product testing across Oman's upstream and downstream operations." },
   { icon: Package, title: "Food & Beverage CIP", desc: "The acid stage of clean-in-place programmes in dairies, breweries and juice plants — milk stone and beer stone removal, then stainless passivation." },
   { icon: Beaker, title: "Chemical Synthesis", desc: "Nitration feedstock, oxidising agent, and intermediate in the manufacture of nitrates, fertilizer precursors and specialty chemicals." },
   { icon: Shield, title: "Electronics & Laboratory", desc: "Etching and substrate cleaning in electronics, and ICP-MS/AAS sample digestion and trace-metal analysis in QC and research laboratories." },
@@ -176,10 +176,10 @@ const breadcrumbItems = [
 const gccDelivery: { country: string; slug?: string; leadTime: string; notes: string }[] = [
   { country: 'Oman', leadTime: 'Same-day (Muscat) / next-day (Sohar)', notes: 'Home market — Ghala stock, no export documentation needed' },
   { country: 'UAE', slug: 'nitric-acid-uae', leadTime: '2–5 business days', notes: 'Dubai, Abu Dhabi, Sharjah — Certificate of Origin + English/Arabic SDS' },
-  { country: 'Saudi Arabia', slug: 'nitric-acid-saudi-arabia', leadTime: '4–7 business days', notes: 'Dammam, Jeddah, Riyadh — SASO documentation support' },
-  { country: 'Bahrain', slug: 'nitric-acid-bahrain', leadTime: '3–5 business days', notes: 'Manama — GCC preferential Certificate of Origin available' },
-  { country: 'Qatar', slug: 'nitric-acid-qatar', leadTime: '3–5 business days', notes: 'Doha, Mesaieed — clearance documentation provided' },
-  { country: 'Kuwait', slug: 'nitric-acid-kuwait', leadTime: '4–6 business days', notes: 'Full customs & Certificate of Origin documentation' },
+  { country: 'Saudi Arabia', slug: 'nitric-acid-saudi-arabia', leadTime: '2–5 business days', notes: 'Dammam, Jeddah, Riyadh — SASO documentation support' },
+  { country: 'Bahrain', slug: 'nitric-acid-bahrain', leadTime: '2–5 business days', notes: 'Manama — GCC preferential Certificate of Origin available' },
+  { country: 'Qatar', slug: 'nitric-acid-qatar', leadTime: '2–5 business days', notes: 'Doha — clearance documentation provided' },
+  { country: 'Kuwait', slug: 'nitric-acid-kuwait', leadTime: '2–5 business days', notes: 'Full customs & Certificate of Origin documentation' },
 ];
 
 const NitricAcidOman = () => {
@@ -191,7 +191,7 @@ const NitricAcidOman = () => {
     <div className="min-h-screen bg-background">
       <SEO
         title="Nitric Acid Supplier Oman & GCC | 68% HNO3 Manufacturer"
-        description="Nitric acid 68% (HNO3) manufacturer in Oman, exporting to the UAE, Saudi Arabia, Qatar, Kuwait & Bahrain in 2–7 days. Industrial, food & lab grades, 35 kg carboys to bulk tanker. JSRS certified."
+        description="Nitric acid 68% (HNO3) manufacturer in Oman, exporting to the UAE, Saudi Arabia, Qatar, Kuwait & Bahrain in 2–5 days. Industrial, food & lab grades, 35 kg carboys to bulk tanker. JSRS certified."
         keywords="nitric acid Oman, nitric acid supplier Oman, nitric acid supplier UAE, nitric acid supplier Dubai, nitric acid supplier Saudi Arabia, nitric acid supplier Qatar, nitric acid supplier Kuwait, nitric acid supplier Bahrain, nitric acid exporter Middle East, HNO3 supplier GCC, nitric acid 68% Oman, HNO3 Oman, nitric acid Muscat, nitric acid price Oman, industrial nitric acid Oman, nitric acid manufacturer Oman, nitric acid Sohar, nitric acid Salalah, nitric acid UAE, nitric acid Saudi Arabia, nitric acid Bahrain, nitric acid Abu Dhabi, stainless steel passivation acid Oman, metal pickling acid Oman, CIP acid Oman, nitric acid supplier GCC"
         ogTitle="Nitric Acid Manufacturer & Supplier in Oman | 68% HNO3 | GCC Export"
         ogDescription="Nitric acid 68% (HNO3) manufacturer and supplier in Muscat, Oman. Own production unit, stock held locally. Industrial, food-contact and laboratory grades, 35kg carboys to bulk. Export across the GCC."
@@ -454,7 +454,7 @@ const NitricAcidOman = () => {
                   'Three grades from one source: industrial, food-contact and laboratory',
                   'Same-day dispatch in Muscat from our Ghala warehouse',
                   'Next-day to Sohar, 2–3 days to Salalah and Duqm',
-                  'GCC export in 2–7 days with Certificate of Origin',
+                  'GCC delivery in 2–5 business days with Certificate of Origin',
                   'GHS-compliant SDS in English, Arabic on request',
                   'Certificate of Analysis issued per batch',
                   'JSRS registered — qualified for PDO and EPC contractors',
@@ -485,13 +485,13 @@ const NitricAcidOman = () => {
                 Global Chemicals LLC supplies 68% nitric acid in bulk from its own production unit in Oman: full 1,000 L IBC
                 loads and bulk tanker deliveries for plants, with standing orders and scheduled monthly deliveries for
                 regular users. Because the acid is made locally, bulk buyers in Oman get short lead times and no import
-                cost, and GCC buyers receive it by road in 2–7 days.
+                cost, and GCC buyers receive it through our own logistics network within 2–5 business days.
               </p>
               <div className="grid md:grid-cols-3 gap-6 mb-10">
                 <Card className="p-6">
                   <h3 className="font-semibold text-foreground mb-2">Who buys in bulk</h3>
                   <p className="text-sm text-muted-foreground leading-relaxed">
-                    Steel pickling and galvanising lines, stainless-steel fabricators and passivation shops, fertilizer
+                    Stainless-steel pickling lines, fabricators and passivation shops, fertilizer
                     and chemical producers using nitric acid as a feedstock, dairies and beverage plants running daily
                     CIP, water-treatment and effluent plants, and refinery and oil and gas contractors.
                   </p>

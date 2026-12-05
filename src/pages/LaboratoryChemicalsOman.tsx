@@ -1,4 +1,6 @@
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
+import hubAr from '@/i18n/locales/hub-pages-ar.json';
+import LaboratoryChemicalsOmanAr from './LaboratoryChemicalsOmanAr';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
 import { SEO } from '@/components/SEO';
@@ -80,19 +82,19 @@ const faqs = [
   },
   {
     question: 'What grades are available — ACS, HPLC or molecular biology?',
-    answer: 'Most reagents are supplied to ACS reagent specifications. Methanol, acetone, hexane, dichloromethane and ethyl acetate are also available in HPLC grade for chromatography. Tris base, disodium EDTA, calcium chloride and absolute ethanol are supplied in molecular-biology grade, nitric acid in ACS / trace-metal grade for ICP and digestion work, glucose in cell-culture grade and agar in bacteriological grade. The grade and purity for each reagent are listed in the table.',
+    answer: 'Most reagents are supplied to ACS reagent specifications. Methanol and acetone are supplied in HPLC grade for chromatography; for hexane, dichloromethane and ethyl acetate an HPLC / low-UV specification is available on request — ask with your quote. Disodium EDTA and absolute ethanol are supplied in molecular-biology grade (DNase/RNase-free), nitric acid in ACS / trace-metal grade for ICP and digestion work, and agar in bacteriological grade. For Tris base and calcium chloride, nuclease-free / molecular-biology testing is available on request, and for anhydrous glucose a cell-culture tested specification is available on request — state it with your quote. The grade and purity for each reagent are listed in the table.',
   },
   {
     question: 'What pack sizes do laboratory chemicals come in?',
-    answer: 'Liquids are supplied in bottles from 500 mL to 5 L depending on the reagent, typically 500 mL, 1 L, 2.5 L and 4 L for solvents and 500 mL, 2.5 L and 5 L for concentrated acids. Solids come in 100 g, 500 g, 1 kg and 5 kg containers. Larger quantities for teaching laboratories or production QC are quoted on request.',
+    answer: 'Liquids are supplied in bottles from 100 mL to 5 L depending on the reagent: typically 500 mL, 1 L, 2.5 L and 4 L for solvents, 500 mL, 2.5 L and 5 L for concentrated acids, and 100 mL and 500 mL for indicator solutions. Solids typically come in 500 g, 1 kg and 5 kg containers for most salts, the hydroxide pellets and glucose, and in 100 g, 500 g and 1 kg for Tris base, EDTA, agar, calcium chloride and potassium permanganate, with smaller packs for high-value reagents — silver nitrate from 25 g. The pack sizes for each reagent are listed in the table. Larger quantities for teaching laboratories or production QC are quoted on request.',
   },
   {
     question: 'Do you supply a certificate of analysis and safety data sheet?',
-    answer: 'Yes. Every laboratory reagent is supplied with a batch certificate of analysis and a GHS safety data sheet in English, with Arabic SDS available. Global Chemicals LLC is ISO 9001:2015 certified and JSRS registered, which oil and gas and government laboratories in Oman typically require from a supplier.',
+    answer: 'Yes. Every laboratory reagent is supplied with a batch certificate of analysis and a GHS safety data sheet in English (Arabic on request). Global Chemicals LLC is ISO 9001:2015 certified and JSRS registered, which oil and gas and government laboratories in Oman typically require from a supplier.',
   },
   {
     question: 'How fast can you deliver laboratory chemicals in Oman and the GCC?',
-    answer: 'Orders ship from the Muscat warehouse the same day within Muscat, next day to Sohar, and in two to three days to Salalah and Duqm. Laboratories in the UAE, Saudi Arabia, Qatar, Kuwait and Bahrain are supplied by road with a Certificate of Origin. Flammable and toxic solvents travel as dangerous goods, so tell us the destination when you order and we will confirm the lead time.',
+    answer: 'Orders ship from the Muscat warehouse the same day within Muscat, next day to Sohar, and in two to three days to Salalah and Duqm. Laboratories in the UAE, Saudi Arabia, Qatar, Kuwait and Bahrain are supplied within 2–5 business days through our own logistics network, with the origin documents for the grade (a GCC Certificate of Origin for GCC-made product). Flammable and toxic solvents travel as dangerous goods, so tell us the destination when you order and we will confirm the lead time.',
   },
 ];
 
@@ -103,14 +105,20 @@ const breadcrumbItems = [
 ];
 
 const LaboratoryChemicalsOman = () => {
+  // /ar renders a fully Arabic body (LaboratoryChemicalsOmanAr.tsx); see its header.
+  const { pathname } = useLocation();
+  if (pathname.startsWith('/ar/')) return <LaboratoryChemicalsOmanAr />;
+  const arMeta = hubAr.hubPages['laboratory-chemicals-oman'];
   return (
     <div className="min-h-screen bg-background">
       <SEO
         title="Laboratory Chemicals Supplier Oman | ACS & HPLC Reagents"
         description={`${REAGENT_COUNT} lab reagents stocked in Muscat: ACS, HPLC and molecular-biology grades. Acids, solvents, Tris, EDTA, agar. CoA & SDS, GCC delivery.`}
+        arTitle={arMeta.metaTitle}
+        arDescription={arMeta.metaDescription}
         keywords="laboratory chemicals supplier Oman, lab chemicals Muscat, laboratory reagents Oman, ACS reagent Oman, HPLC solvents Oman, molecular biology reagents Oman, Tris base Oman, lab chemicals UAE, laboratory chemicals GCC, analytical reagents supplier Oman"
         ogTitle="Laboratory Chemicals Supplier in Oman | Global Chemicals LLC"
-        ogDescription={`${REAGENT_COUNT} laboratory reagents in Muscat stock — ACS, HPLC and molecular-biology grades, 500 mL to 5 L, with CoA and SDS. Delivery across Oman and the GCC.`}
+        ogDescription={`${REAGENT_COUNT} laboratory reagents in Muscat stock — ACS, HPLC and molecular-biology grades, 100 mL to 5 L, with CoA and SDS. Delivery across Oman and the GCC.`}
         ogUrl="https://gcoman.com/chemical-supplier/laboratory-chemicals-oman"
         canonical="https://gcoman.com/chemical-supplier/laboratory-chemicals-oman"
       />
@@ -133,9 +141,9 @@ const LaboratoryChemicalsOman = () => {
               <p className="text-lg md:text-xl text-muted-foreground mb-8 max-w-3xl mx-auto leading-relaxed speakable">
                 Global Chemicals LLC supplies {REAGENT_COUNT} laboratory reagents from stock in Muscat for university,
                 hospital, oil and gas, water and food-testing laboratories across Oman and the GCC. Most are supplied
-                to ACS reagent specifications, with HPLC-grade solvents for chromatography and molecular-biology grades
-                for life-science work, in bottles from 500 mL to 5 L and containers from 100 g to 5 kg, each with a
-                batch certificate of analysis and safety data sheet.
+                to ACS reagent specifications, with HPLC-grade methanol and acetone for chromatography and
+                molecular-biology grade EDTA and absolute ethanol for life-science work, in bottles from 100 mL to 5 L
+                and containers from 25 g to 5 kg, each with a batch certificate of analysis and safety data sheet.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button asChild size="lg" className="gap-2 text-lg px-8" onClick={() => trackSelectContent('cta_button', 'lab_chemicals_quote')}>
@@ -230,8 +238,7 @@ const LaboratoryChemicalsOman = () => {
             <div className="max-w-4xl mx-auto">
               <h2 className="text-2xl font-bold text-foreground mb-3">How fast are laboratory chemicals delivered across Oman and the GCC?</h2>
               <p className="text-muted-foreground leading-relaxed mb-6">
-                Same day within Muscat, next day to Sohar, two to three days to Salalah and Duqm, and by road to the
-                UAE, Saudi Arabia, Qatar, Kuwait and Bahrain with a Certificate of Origin. See the city pages for{' '}
+                Same day within Muscat, next day to Sohar, two to three days to Salalah and Duqm, and within 2–5 business days through our own logistics network to the UAE, Saudi Arabia, Qatar, Kuwait and Bahrain with the origin documents for the grade (a GCC Certificate of Origin for GCC-made product). See the city pages for{' '}
                 <Link to="/chemicals/muscat" className="text-primary hover:underline">Muscat</Link>,{' '}
                 <Link to="/chemicals/sohar" className="text-primary hover:underline">Sohar</Link>,{' '}
                 <Link to="/chemicals/uae" className="text-primary hover:underline">the UAE</Link> and{' '}
@@ -241,8 +248,10 @@ const LaboratoryChemicalsOman = () => {
                 Need the same acids in industrial volumes? See{' '}
                 <Link to="/chemical-supplier/nitric-acid-oman" className="text-primary hover:underline">nitric acid</Link> and{' '}
                 <Link to="/chemical-supplier/hydrochloric-acid-oman" className="text-primary hover:underline">hydrochloric acid</Link>{' '}
-                in carboys to bulk tanker, or the full{' '}
+                in carboys, drums and IBCs, with bulk on request, or the full{' '}
                 <Link to="/products/lab-chemicals" className="text-primary hover:underline">laboratory chemicals catalogue</Link>.
+                For beakers, flasks and volumetric glassware, see our{' '}
+                <Link to="/products/lab-equipment/lab-equipment" className="text-primary hover:underline">laboratory glassware and handling equipment</Link>.
               </p>
             </div>
           </div>

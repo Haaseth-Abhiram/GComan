@@ -1,14 +1,13 @@
 /**
  * Employee Portal, mounted at /portal/*. Every active employee lands here after
  * signing in on /login. Home, attendance (punch in/out, corrections), leave,
- * profile, password, and the way into the Proposal Tracker for proposal
- * engineers. Daily reports and notifications are added by later steps.
+ * profile and password.
  */
 import { createContext, useCallback, useContext, useEffect, useRef, useState } from 'react';
 import { Link, Navigate, Route, Routes, useNavigate } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import { useQuery } from '@tanstack/react-query';
-import { ArrowRight, CalendarCheck, ClipboardList, Clock, IdCard, Loader2, NotebookPen, Plane, User, Users } from 'lucide-react';
+import { CalendarCheck, Clock, IdCard, Loader2, NotebookPen, Plane, User, Users } from 'lucide-react';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
@@ -23,6 +22,7 @@ import { AttendancePage, PunchInGate, TodayAttendanceCard, useAttendanceMe } fro
 import { LeavePage } from '@/portal/components/Leave';
 import { PortalShell } from '@/portal/components/PortalShell';
 import { TeamOverview } from '@/portal/components/TeamOverview';
+import { RoleSwitcher } from '@/portal/components/RoleSwitcher';
 import { DailyReportPage } from '@/portal/components/DailyReport';
 import { NoticeList, NotificationsPage } from '@/portal/components/Notifications';
 import { MyProjectsPage, ProjectPage, Progress, TaskLine } from '@/portal/components/Projects';
@@ -249,17 +249,6 @@ const HomePage = () => {
       <HomePanels />
       <div className="grid gap-6 md:grid-cols-2">
         {can(access, 'emp.attendance.create') && <TodayAttendanceCard />}
-        {can(access, 'proposal.tracker.view') && (
-          <Card className="border-primary/40">
-            <CardHeader>
-              <CardTitle className="text-base flex items-center gap-2"><ClipboardList className="h-4 w-4" />Proposal Tracker</CardTitle>
-              <CardDescription>Your RFQs, tasks, follow-ups and daily updates.</CardDescription>
-            </CardHeader>
-            <CardContent>
-              <Button asChild><Link to="/proposal-tracker">Open Proposal Tracker<ArrowRight className="h-4 w-4 ml-2" /></Link></Button>
-            </CardContent>
-          </Card>
-        )}
         <Card>
           <CardHeader>
             <CardTitle className="text-base flex items-center gap-2"><User className="h-4 w-4" />My details</CardTitle>
@@ -326,7 +315,9 @@ const Shell = () => {
   const portal = <PortalShell access={access} employee={employee} signOut={signOut} view={view} onSwitchRole={switchRole}>{routes}</PortalShell>;
   if (!can(access, 'emp.attendance.create')) return portal;
   return (
-    <PunchInGate name={employee.full_name} onSignOut={() => void signOut()} adminPages={!!access.admin_pages}>{portal}</PunchInGate>
+    <PunchInGate name={employee.full_name} onSignOut={() => void signOut()} adminPages={!!access.admin_pages}
+      // The chosen role hides some roles' permissions, but the person still holds them all.
+      switcher={view ? <RoleSwitcher roles={access.roles} current={view} onPick={switchRole} /> : undefined}>{portal}</PunchInGate>
   );
 };
 
@@ -368,7 +359,7 @@ const PortalApp = () => {
   // Someone with two or more roles sees the screens of the role chosen in the top bar.
   const roleView = useRoleView(load.state === 'ready' ? load.access : null);
   const switchRole = (role: RoleKey) => {
-    if (!isPortalRole(role)) return navigate('/admin');
+    if (!isPortalRole(role)) return navigate(role === 'hr' ? '/admin/employee-portal' : '/admin');
     roleView.setView(role);
     navigate('/portal');   // the open page may not belong to the new role
   };
