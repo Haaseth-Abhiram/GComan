@@ -6,7 +6,7 @@
 import { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useQueryClient } from '@tanstack/react-query';
-import { Bell, CalendarCheck, CheckCheck, ClipboardList, Clock, FolderKanban, Inbox, Loader2, Mail, PenSquare, Send, type LucideIcon } from 'lucide-react';
+import { Bell, CalendarCheck, CheckCheck, ClipboardList, Clock, FolderKanban, Boxes, Inbox, Loader2, Mail, PenSquare, Send, type LucideIcon } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
@@ -22,6 +22,7 @@ const LOOK: Record<NoticeKind, { icon: LucideIcon; tile: string }> = {
   leave: { icon: CalendarCheck, tile: 'bg-violet-50 text-violet-600' },
   attendance: { icon: Clock, tile: 'bg-emerald-50 text-emerald-600' },
   project: { icon: FolderKanban, tile: 'bg-sky-50 text-sky-600' },
+  asset: { icon: Boxes, tile: 'bg-primary/10 text-primary' },
 };
 
 const HrInbox = ({ access }: { access: MyAccess | undefined }) => {

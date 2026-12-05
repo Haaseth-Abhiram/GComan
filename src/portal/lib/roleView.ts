@@ -26,7 +26,7 @@ export const currentView = (access: MyAccess, chosen?: PortalView | null): Porta
 };
 
 // Personal pages left to the Employee role. Punching in stays in both roles.
-const OWN_WORK = ['emp.leave.create', 'emp.reports.create', 'emp.projects.view', 'proposal.tracker.view'];
+const OWN_WORK = ['emp.leave.create', 'emp.reports.create', 'emp.projects.view', 'emp.assets.view', 'proposal.tracker.view'];
 
 /** What the screens may show in one role. */
 export const accessForView = (access: MyAccess, view: PortalView): MyAccess => ({

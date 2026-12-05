@@ -73,6 +73,7 @@ const UserDetail = () => {
   const readOnly = !ov || !u || !detail ? 'Loading' :
     u.is_self ? 'This is you. Nobody can change their own access; ask another administrator.' :
       !ov.can_edit_users ? 'You can view people but not change their access.' :
+        u.dashboard ? 'This is a dashboard login without an employee record. Change its roles with “Edit roles” on the Users list.' :
         !u.employee_id ? 'This login has no employee record, so it holds no roles. Add them on the Employees page first.' : null;
   const exceptionsLocked = readOnly ?? (detail?.is_super_admin ? 'A Super Admin already has every permission.'
     : !ov?.is_super_admin ? 'Only a Super Admin can change personal permissions.' : null);

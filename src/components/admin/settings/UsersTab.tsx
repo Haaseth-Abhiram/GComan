@@ -4,7 +4,7 @@
  */
 import { useMemo, useState } from 'react';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
-import { Crown, KeyRound, Loader2, Lock, Mail, Pencil, Search, ShieldCheck, Users } from 'lucide-react';
+import { Crown, KeyRound, Loader2, Lock, Mail, Pencil, Search, ShieldCheck, UserPlus, Users } from 'lucide-react';
 import { Card } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
@@ -13,6 +13,7 @@ import { useToast } from '@/hooks/use-toast';
 import { MY_ACCESS_QUERY } from '@/portal/lib/useMyAccess';
 import { EMPLOYEES_QUERY } from '@/portal/lib/employees';
 import { RBAC_KEY, changeUserEmail, fetchRbacUsers, setSuperAdmin, setUserRoles, type RbacOverview, type RbacUser } from '@/portal/lib/rbac';
+import { AddUser } from '@/components/admin/settings/AddUser';
 import { RoleChip } from '@/portal/theme/ui';
 
 /** Every role the person has, assigned or automatic. */
@@ -38,6 +39,8 @@ const RoleButtons = ({ u, ov, onClose }: { u: RbacUser; ov: RbacOverview; onClos
   const managerChanged = manager !== u.roles.includes('manager');
   const hasTeam = u.automatic.includes('manager');
   const iAmSuper = ov.is_super_admin;
+  // Admin and HR need an employee record or a dashboard login.
+  const mayHold = !!u.employee_id || !!u.dashboard;
 
   const save = useMutation({
     // Two separate database calls: the Admin role first, then Super Admin.
@@ -62,10 +65,10 @@ const RoleButtons = ({ u, ov, onClose }: { u: RbacUser; ov: RbacOverview; onClos
   const buttons = [
     { key: 'super_admin', on: superAdmin, toggle: () => setSuper(!superAdmin), locked: iAmSuper ? null : 'Only a Super Admin can change this.' },
     { key: 'admin', on: admin, toggle: () => setAdmin(!admin),
-      locked: !u.employee_id ? 'Add this person on the Employees page first.' : iAmSuper ? null : 'Only a Super Admin can change this.' },
+      locked: !mayHold ? 'Add this person on the Employees page first.' : iAmSuper ? null : 'Only a Super Admin can change this.' },
     // Listed once the database has the HR role (migration 20261204100000_hr_role).
     ...(ov.roles.some((r) => r.key === 'hr') ? [{ key: 'hr', on: hr, toggle: () => setHr(!hr),
-      locked: !u.employee_id ? 'Add this person on the Employees page first.' : null }] : []),
+      locked: !mayHold ? 'Add this person on the Employees page first.' : null }] : []),
     { key: 'manager', on: manager || hasTeam, toggle: () => setManager(!manager),
       locked: !u.employee_id ? 'Add this person on the Employees page first.'
         : hasTeam ? 'Automatic: people report to this person (change “Reports to” on the Employees page).' : null },
@@ -100,7 +103,7 @@ const RoleButtons = ({ u, ov, onClose }: { u: RbacUser; ov: RbacOverview; onClos
       </div>
       <p className="text-xs text-muted-foreground">
         Employee is always on for an active employee. Anyone chosen under “Reports to” on the Employees page is a Manager too.
-        {!u.employee_id && ' This login has no employee record, so it can only be a Super Admin.'}
+        {!u.employee_id && (u.dashboard ? ' This is a dashboard login without an employee record.' : ' This login has no employee record, so it can only be a Super Admin.')}
       </p>
       {(superChanged || adminChanged || hrChanged || managerChanged) && (
         <p role="alert" className="rounded-lg border border-amber-300 bg-amber-50 px-3 py-2 text-xs text-amber-900">
@@ -173,6 +176,7 @@ const UsersTab = ({ ov }: { ov: RbacOverview }) => {
   const { data: users = [], isLoading, error } = useQuery({ queryKey: [...RBAC_KEY, 'users'], queryFn: fetchRbacUsers });
   const [q, setQ] = useState('');
   const [filter, setFilter] = useState<Filter>('all');
+  const [adding, setAdding] = useState(false);
   // Only one panel is open at a time.
   const [open, setOpen] = useState<{ id: string; panel: 'roles' | 'email' } | null>(null);
   const isOpen = (id: string, panel: 'roles' | 'email') => open?.id === id && open.panel === panel;
@@ -197,13 +201,19 @@ const UsersTab = ({ ov }: { ov: RbacOverview }) => {
         <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary ring-1 ring-inset ring-primary/25">
           <KeyRound className="h-[18px] w-[18px]" aria-hidden="true" />
         </span>
-        <div>
+        <div className="min-w-0 flex-1">
           <h2 className="text-[15px] font-bold text-foreground">Users</h2>
           <p className="text-xs text-muted-foreground">
             {ov.can_edit_users ? 'Click “Edit roles” to change someone’s roles.' : 'You can see roles but not change them.'}
           </p>
         </div>
+        {ov.can_edit_users && (
+          <Button size="sm" className="shrink-0" aria-expanded={adding} onClick={() => setAdding(!adding)}>
+            <UserPlus className="mr-2 h-4 w-4" aria-hidden="true" />Add user
+          </Button>
+        )}
       </div>
+      {adding && <AddUser ov={ov} onClose={() => setAdding(false)} />}
 
       <div className="flex flex-col gap-3 border-b border-border bg-muted/50 px-5 py-3 sm:flex-row sm:items-center sm:justify-between">
         <div className="flex flex-wrap gap-1.5" role="group" aria-label="Show">

@@ -20,6 +20,7 @@ import { ChangePasswordForm } from '@/portal/components/ChangePasswordForm';
 import { ForcedPasswordChange } from '@/portal/components/ForcedPasswordChange';
 import { AttendancePage, PunchInGate, TodayAttendanceCard, useAttendanceMe } from '@/portal/components/Attendance';
 import { LeavePage } from '@/portal/components/Leave';
+import { MyAssetsPage } from '@/portal/components/Assets';
 import { PortalShell } from '@/portal/components/PortalShell';
 import { TeamOverview } from '@/portal/components/TeamOverview';
 import { RoleSwitcher } from '@/portal/components/RoleSwitcher';
@@ -304,6 +305,7 @@ const Shell = () => {
       )}
       {can(access, 'emp.projects.view') && <Route path="projects" element={<MyProjectsPage />} />}
       {can(access, 'emp.projects.view') && <Route path="projects/:projectId" element={<ProjectPage />} />}
+      {can(access, 'emp.assets.view') && <Route path="assets" element={<MyAssetsPage />} />}
       <Route path="notifications" element={<NotificationsPage />} />
       {showReports && (
         <Route path="reports" element={<DailyReportPage canWrite={can(access, 'emp.reports.create')} isManager={can(access, 'team.reports.view')} />} />
@@ -382,7 +384,7 @@ const PortalApp = () => {
   if (load.state === 'signed-out') return <Navigate to={wasSignedIn.current ? '/login' : '/login?next=/portal'} replace />;
   if (load.state === 'not-employee') {
     // Website admins without an employee record belong in the admin dashboard.
-    return <Navigate to={load.access.is_super_admin ? '/admin' : '/'} replace />;
+    return <Navigate to={load.access.admin_pages ? '/admin' : '/'} replace />;
   }
 
   const { access, employee } = load;

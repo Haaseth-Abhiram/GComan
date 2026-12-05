@@ -7,6 +7,7 @@ const LeaveAdmin = lazyRetry(() => import('@/components/admin/LeaveAdmin'));
 const LeaveRequestsAdmin = lazyRetry(() => import('@/components/admin/LeaveAdmin').then((m) => ({ default: m.LeaveRequestsAdmin })));
 const SettingsAdmin = lazyRetry(() => import('@/components/admin/SettingsAdmin'));
 const ReportsAdmin = lazyRetry(() => import('@/components/admin/ReportsAdmin'));
+const AssetsAdmin = lazyRetry(() => import('@/components/admin/AssetsAdmin'));
 const ProjectsAdmin = lazyRetry(() => import('@/components/admin/ProjectsAdmin'));
 const NotificationsAdmin = lazyRetry(() => import('@/components/admin/NotificationsAdmin'));
 const HrNotifications = lazyRetry(() => import('@/components/admin/HrNotifications'));
@@ -24,7 +25,7 @@ const ADMIN_PAGES: [string, string][] = [
   ['website.downloads.view', '/admin/downloads'], ['website.newsletter.view', '/admin/newsletter'],
   ['website.indexing.view', '/admin/ar-indexing'], ['portal.employees.view', '/admin/employees'],
   ['portal.attendance.view', '/admin/attendance'], ['portal.leave.view', '/admin/leave'],
-  ['portal.reports.view', '/admin/reports'], ['portal.projects.view', '/admin/projects'],
+  ['portal.assets.view', '/admin/assets'], ['portal.reports.view', '/admin/reports'], ['portal.projects.view', '/admin/projects'],
   ['portal.notifications.create', '/admin/notifications'],
 ];
 const firstAdminPage = (a: MyAccess | undefined) =>
@@ -86,6 +87,8 @@ import { can, type MyAccess } from '@/portal/lib/access';
 import { SidebarProvider, SidebarTrigger } from '@/components/ui/sidebar';
 import { AdminSidebar } from '@/components/admin/AdminSidebar';
 import { AdminAccountControls } from '@/components/admin/AdminAccountControls';
+import { ForcedPasswordChange } from '@/portal/components/ForcedPasswordChange';
+import { useAuth } from '@/contexts/AuthContext';
 import { DatabaseNotice } from '@/portal/components/DatabaseNotice';
 import { ContactSubmissionsTable } from '@/components/admin/ContactSubmissionsTable';
 import { DownloadLeadsTable } from '@/components/admin/DownloadLeadsTable';
@@ -631,7 +634,7 @@ const AdminOverview = () => {
 };
 
 /** HR, Projects and Settings pages (styled by components/admin/admin-hr.css). */
-const HR_PAGES = /^\/admin\/(employee-portal|employees|attendance|alerts|leave|time-off|reports|projects|notifications|settings)(\/|$)/;
+const HR_PAGES = /^\/admin\/(employee-portal|employees|attendance|alerts|leave|time-off|reports|assets|projects|notifications|settings)(\/|$)/;
 
 const Admin = () => {
   const navigate = useNavigate();
@@ -642,7 +645,8 @@ const Admin = () => {
   }, [pathname]);
   // Super Admins (website admins) see everything; anyone else whose roles give an
   // admin-area permission sees only the pages those permissions allow.
-  const { data: access, isLoading } = useMyAccess();
+  const { data: access, isLoading, refetch } = useMyAccess();
+  const { signOut } = useAuth();
   const isAdmin = !!access?.admin_pages;
   const isSuper = !!access?.is_super_admin;
 
@@ -665,6 +669,11 @@ const Admin = () => {
 
   if (!isAdmin) {
     return null;
+  }
+
+  // A user added in Settings chooses their own password before anything else.
+  if (access?.account?.must_change_password) {
+    return <ForcedPasswordChange name={access.account.full_name} onDone={() => void refetch()} onSignOut={() => void signOut()} />;
   }
 
   return (
@@ -764,6 +773,14 @@ const Admin = () => {
                   element={can(access, 'portal.reports.view') ? (
                     <Suspense fallback={<Loader2 className="h-6 w-6 animate-spin text-primary" />}>
                       <ReportsAdmin />
+                    </Suspense>
+                  ) : <NoAccess />}
+                />
+                <Route
+                  path="/assets"
+                  element={can(access, 'portal.assets.view') ? (
+                    <Suspense fallback={<Loader2 className="h-6 w-6 animate-spin text-primary" />}>
+                      <AssetsAdmin />
                     </Suspense>
                   ) : <NoAccess />}
                 />

@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { FileText, Briefcase, Download, LayoutDashboard, Home, BarChart3, Mail, FolderOpen, Globe, Search, Languages, Users, NotebookPen, Send, UserCog, CalendarClock, CalendarDays, Settings, FolderKanban, Bell, CalendarCheck } from 'lucide-react';
+import { FileText, Briefcase, Download, LayoutDashboard, Home, BarChart3, Mail, FolderOpen, Globe, Search, Languages, Users, NotebookPen, Send, UserCog, CalendarClock, CalendarDays, Settings, FolderKanban, Bell, CalendarCheck, Boxes } from 'lucide-react';
 import { useLocation, Link } from 'react-router-dom';
 import {
   Sidebar,
@@ -44,6 +44,10 @@ const peopleItems = [
 // Sales pages.
 const salesItems = [
   { title: 'Projects', url: '/admin/projects', icon: FolderKanban, perms: ['portal.projects.view'] },
+];
+// Its own module, separate from the HR Portal.
+const assetItems = [
+  { title: 'Asset Tracker', url: '/admin/assets', icon: Boxes, perms: ['portal.assets.view'] },
 ];
 const adminItems = [
   { title: 'Settings', url: '/admin/settings', icon: Settings, perms: ['settings.users.view', 'settings.roles.view', 'settings.audit.view'] },
@@ -130,10 +134,10 @@ export function AdminSidebar() {
         </Link>
       </div>
 
-      <SidebarContent className="px-2 py-4">
+      <SidebarContent className="gap-0 px-2 py-2">
         {mainItems.length > 0 && (<>
-        <SidebarGroup>
-          <SidebarGroupLabel className="text-xs uppercase tracking-wider text-muted-foreground mb-2">
+        <SidebarGroup className="py-1">
+          <SidebarGroupLabel className="text-xs uppercase tracking-wider text-muted-foreground">
             Lead Management
           </SidebarGroupLabel>
           <SidebarGroupContent>
@@ -165,12 +169,12 @@ export function AdminSidebar() {
           </SidebarGroupContent>
         </SidebarGroup>
 
-        <SidebarSeparator className="my-4" />
+        <SidebarSeparator className="my-1" />
         </>)}
 
         {visible(peopleItems).length > 0 && (<>
-                <SidebarGroup>
-          <SidebarGroupLabel className="text-xs uppercase tracking-wider text-muted-foreground mb-2">
+                <SidebarGroup className="py-1">
+          <SidebarGroupLabel className="text-xs uppercase tracking-wider text-muted-foreground">
             HR Portal
           </SidebarGroupLabel>
           <SidebarGroupContent>
@@ -197,12 +201,12 @@ export function AdminSidebar() {
           </SidebarGroupContent>
         </SidebarGroup>
 
-        <SidebarSeparator className="my-4" />
+        <SidebarSeparator className="my-1" />
         </>)}
 
         {visible(salesItems).length > 0 && (<>
-        <SidebarGroup>
-          <SidebarGroupLabel className="text-xs uppercase tracking-wider text-muted-foreground mb-2">
+        <SidebarGroup className="py-1">
+          <SidebarGroupLabel className="text-xs uppercase tracking-wider text-muted-foreground">
             Sales
           </SidebarGroupLabel>
           <SidebarGroupContent>
@@ -226,12 +230,41 @@ export function AdminSidebar() {
           </SidebarGroupContent>
         </SidebarGroup>
 
-        <SidebarSeparator className="my-4" />
+        <SidebarSeparator className="my-1" />
+        </>)}
+
+        {visible(assetItems).length > 0 && (<>
+        <SidebarGroup className="py-1">
+          <SidebarGroupLabel className="text-xs uppercase tracking-wider text-muted-foreground">
+            Asset Management
+          </SidebarGroupLabel>
+          <SidebarGroupContent>
+            <SidebarMenu className="space-y-1">
+              {visible(assetItems).map((item) => (
+                <SidebarMenuItem key={item.title}>
+                  <SidebarMenuButton
+                    asChild
+                    isActive={location.pathname.startsWith(item.url)}
+                    className="h-10 rounded-lg transition-all duration-200"
+                    tooltip={item.title}
+                  >
+                    <Link to={item.url} className="flex items-center gap-3">
+                      <item.icon className="h-4 w-4" />
+                      <span className="font-medium flex-1">{item.title}</span>
+                    </Link>
+                  </SidebarMenuButton>
+                </SidebarMenuItem>
+              ))}
+            </SidebarMenu>
+          </SidebarGroupContent>
+        </SidebarGroup>
+
+        <SidebarSeparator className="my-1" />
         </>)}
 
         {visible(adminItems).length > 0 && (<>
-        <SidebarGroup>
-          <SidebarGroupLabel className="text-xs uppercase tracking-wider text-muted-foreground mb-2">
+        <SidebarGroup className="py-1">
+          <SidebarGroupLabel className="text-xs uppercase tracking-wider text-muted-foreground">
             Administration
           </SidebarGroupLabel>
           <SidebarGroupContent>
@@ -255,12 +288,12 @@ export function AdminSidebar() {
           </SidebarGroupContent>
         </SidebarGroup>
 
-        <SidebarSeparator className="my-4" />
+        <SidebarSeparator className="my-1" />
         </>)}
 
         {isSuper && (<>
-        <SidebarGroup>
-          <SidebarGroupLabel className="text-xs uppercase tracking-wider text-muted-foreground mb-2">
+        <SidebarGroup className="py-1">
+          <SidebarGroupLabel className="text-xs uppercase tracking-wider text-muted-foreground">
             Analytics
           </SidebarGroupLabel>
           <SidebarGroupContent>
@@ -277,11 +310,11 @@ export function AdminSidebar() {
           </SidebarGroupContent>
         </SidebarGroup>
 
-        <SidebarSeparator className="my-4" />
+        <SidebarSeparator className="my-1" />
         </>)}
 
-        <SidebarGroup>
-          <SidebarGroupLabel className="text-xs uppercase tracking-wider text-muted-foreground mb-2">
+        <SidebarGroup className="py-1">
+          <SidebarGroupLabel className="text-xs uppercase tracking-wider text-muted-foreground">
             Quick Links
           </SidebarGroupLabel>
           <SidebarGroupContent>

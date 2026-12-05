@@ -38,6 +38,8 @@ export interface MyAccess {
   /** Data scope per resource: none | own | team | department | all. */
   scopes?: Record<string, 'none' | 'own' | 'team' | 'department' | 'all'>;
   employee: MyEmployee | null;
+  /** Set for a dashboard-only login (added in Settings, no employee record). */
+  account?: { full_name: string; must_change_password: boolean } | null;
 }
 
 export const NO_ACCESS: MyAccess = { is_super_admin: false, roles: [], permissions: [], employee: null };
@@ -64,6 +66,8 @@ export async function destinationForUser(userId: string): Promise<'/admin' | '/a
     if (!access.employee.active) return 'disabled';
     return access.roles.some((r) => r.key === 'hr') ? '/admin/employee-portal' : '/portal';
   }
+  // A dashboard-only login (Admin or HR without an employee record).
+  if (access?.admin_pages) return access.roles.some((r) => r.key === 'hr') ? '/admin/employee-portal' : '/admin';
   return null;
 }
 

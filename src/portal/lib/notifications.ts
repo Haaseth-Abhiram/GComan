@@ -1,9 +1,9 @@
 /** Notifications and messages (migration 20261127120000_notifications.sql). */
 import { DATABASE_UPDATE_NEEDED, rpc } from '@/portal/lib/rpc';
 
-export type NoticeKind = 'message' | 'report' | 'leave' | 'attendance' | 'project';
+export type NoticeKind = 'message' | 'report' | 'leave' | 'attendance' | 'project' | 'asset';
 export const KIND_TEXT: Record<NoticeKind, string> = {
-  project: 'Projects', leave: 'Leave', attendance: 'Attendance', report: 'Daily reports', message: 'Messages',
+  project: 'Projects', asset: 'Assets', leave: 'Leave', attendance: 'Attendance', report: 'Daily reports', message: 'Messages',
 };
 
 export interface Notice {

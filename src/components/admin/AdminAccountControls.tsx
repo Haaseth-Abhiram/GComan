@@ -20,7 +20,7 @@ export const AdminAccountControls = ({ access }: { access: MyAccess | undefined 
   };
   return (
     <div className="ml-auto flex min-w-0 items-center gap-2">
-      <span className="hidden max-w-[14rem] truncate text-sm text-muted-foreground lg:inline">{employee?.full_name ?? user?.email}</span>
+      <span className="hidden max-w-[14rem] truncate text-sm text-muted-foreground lg:inline">{employee?.full_name ?? access?.account?.full_name ?? user?.email}</span>
       {canSwitch ? (
         <RoleSwitcher plain roles={access.roles} current={current?.key ?? access.roles[0].key} onPick={switchRole} />
       ) : employee && (

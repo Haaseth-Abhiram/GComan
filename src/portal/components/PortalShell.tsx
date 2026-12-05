@@ -5,7 +5,7 @@
 import { useState, type ReactNode } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import {
-  Bell, CalendarClock, CalendarDays, ClipboardList, Clock, ExternalLink, FolderKanban, Home, Loader2, LogIn, LogOut, Menu, NotebookPen, ShieldCheck, User, X,
+  Bell, Boxes, CalendarClock, CalendarDays, ClipboardList, Clock, ExternalLink, FolderKanban, Home, Loader2, LogIn, LogOut, Menu, NotebookPen, ShieldCheck, User, X,
   type LucideIcon,
 } from 'lucide-react';
 import { can, type MyAccess, type MyEmployee, type RoleKey } from '@/portal/lib/access';
@@ -36,6 +36,7 @@ const sectionsFor = (access: MyAccess, view: PortalView | null): { label: string
     label: 'My work',
     items: [
       { to: '/portal/projects', label: 'My projects', icon: FolderKanban, show: can(access, 'emp.projects.view') },
+      { to: '/portal/assets', label: 'My assets', icon: Boxes, show: can(access, 'emp.assets.view') },
       { to: '/portal/attendance', label: 'Attendance', icon: CalendarClock, show: can(access, 'emp.attendance.create') },
       { to: '/portal/reports', label: 'Daily report', icon: NotebookPen, show: can(access, 'emp.reports.create') || can(access, 'team.reports.view') },
       { to: '/portal/leave', label: 'Leave', icon: CalendarDays, show: can(access, 'emp.leave.create') || can(access, 'team.leave.view') },

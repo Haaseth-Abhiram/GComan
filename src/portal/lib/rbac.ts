@@ -51,6 +51,8 @@ export interface RbacUser {
   full_name: string;
   active: boolean;
   proposal_code: string | null;
+  /** A dashboard-only login (no employee record). */
+  dashboard?: boolean;
   is_super_admin: boolean;
   is_self: boolean;
   roles: string[];
@@ -104,6 +106,7 @@ export const saveRoleAccess = (role: string, perms: string[], scopes: Record<str
 export const fetchRbacUsers = () => rpc<RbacUser[]>('rbac_admin_users');
 export const fetchUserDetail = (userId: string) => rpc<RbacUserDetail>('rbac_admin_user_detail', { _user: userId });
 export const setUserRoles = (userId: string, roles: string[]) => rpc<void>('rbac_admin_set_user_roles', { _user: userId, _roles: roles });
+export const addDashboardUser = (p: { full_name: string; email: string; password: string; roles: string[] }) => rpc<string>('rbac_admin_add_user', { _p: p });
 export const setSuperAdmin = (userId: string, on: boolean) => rpc<void>('rbac_admin_set_super_admin', { _user: userId, _on: on });
 export const setUserOverrides = (userId: string, overrides: UserOverride[], scopes: Record<string, Scope | ''>) =>
   rpc<void>('rbac_admin_set_user_overrides', { _user: userId, _overrides: overrides, _scopes: scopes });
