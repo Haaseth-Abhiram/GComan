@@ -1,11 +1,11 @@
-/** Local demo only: Zoho CRM data served by scripts/zoho-report-demo.mjs (website admins only). */
+/** Zoho CRM data (website admins only): api/crm on Vercel, scripts/zoho-report-demo.mjs locally. On only when VITE_ZOHO_CRM_URL is set. */
 import { supabase } from '@/integrations/supabase/client';
 
 export interface CrmLead { id: string; name: string; company: string; email: string; phone: string; status: string }
 export interface CrmRecord { id: string; values: Record<string, string> }
 export interface CrmData { company: string; orgId: string; modules: Record<string, Record<string, string>[]>; records: Record<string, CrmRecord[]>; leads: CrmLead[] }
 
-export const zohoCrmOn = import.meta.env.DEV && !!import.meta.env.VITE_ZOHO_CRM_URL;
+export const zohoCrmOn = !!import.meta.env.VITE_ZOHO_CRM_URL;
 export const ZOHO_CRM_KEY = ['portal', 'zoho-crm'];
 
 const call = async (path: string, body?: unknown) => {

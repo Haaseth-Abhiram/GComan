@@ -255,7 +255,7 @@ const App = () => (
                     <Admin />
                   </AdminRoute>
                 } />
-                {import.meta.env.DEV && import.meta.env.VITE_ZOHO_CRM_URL && <Route path="/portal/crm" element={<ZohoCrmPage />} />}
+                {import.meta.env.VITE_ZOHO_CRM_URL && <Route path="/portal/crm" element={<ZohoCrmPage />} />}
                 <Route path="/portal/*" element={<PortalApp />} />
                 <Route path="/blog" element={<Blog />} />
                 <Route path="/blog/:slug" element={<BlogPost />} />

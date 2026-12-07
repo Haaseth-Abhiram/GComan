@@ -54,7 +54,7 @@ const sectionsFor = (access: MyAccess, view: PortalView | null): { label: string
   { label: 'Admin', items: [
     { to: '/admin', label: 'Admin panel', icon: ShieldCheck, show: !!access.admin_pages && !(view && access.roles.some((r) => r.area === 'admin')) },
     // Local demo only: set by scripts/zoho-report-demo.mjs.
-    { to: '/portal/crm', label: 'Zoho CRM', icon: ClipboardList, show: import.meta.env.DEV && !!import.meta.env.VITE_ZOHO_CRM_URL && access.is_super_admin },
+    { to: '/portal/crm', label: 'Zoho CRM', icon: ClipboardList, show: !!import.meta.env.VITE_ZOHO_CRM_URL && access.is_super_admin },
   ] },
 ];
 

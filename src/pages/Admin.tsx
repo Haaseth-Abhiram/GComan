@@ -713,8 +713,8 @@ const Admin = () => {
                 <Route path="/ar-indexing" element={can(access, 'website.indexing.view') ? <ArabicIndexingMonitor /> : <NoAccess />} />
                 {/* Search Console pages run through Super-Admin-only edge functions. */}
                 {isSuper && (<>
-                {/* Local demo only: set by scripts/zoho-report-demo.mjs. */}
-                {import.meta.env.DEV && import.meta.env.VITE_ZOHO_CRM_URL && (
+                {/* Set by vercel.json, or by scripts/zoho-report-demo.mjs locally. */}
+                {import.meta.env.VITE_ZOHO_CRM_URL && (
                   <Route path="/zoho-crm" element={<Suspense fallback={<Loader2 className="h-6 w-6 animate-spin text-primary" />}><ZohoCrm /></Suspense>} />
                 )}
                 <Route path="/search-console" element={<SearchConsoleDashboard />} />

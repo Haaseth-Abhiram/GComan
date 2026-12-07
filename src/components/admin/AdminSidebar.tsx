@@ -118,7 +118,7 @@ export function AdminSidebar() {
     { title: 'Index Coverage',   url: '/admin/ar-indexing', icon: Globe,          count: 0, perms: ['website.indexing.view'] },
     { title: 'AR vs EN SEO',     url: '/admin/seo-languages', icon: Languages,    count: 0, perms: [] as string[] },
     // Local demo only (Super Admins).
-    ...(import.meta.env.DEV && import.meta.env.VITE_ZOHO_CRM_URL
+    ...(import.meta.env.VITE_ZOHO_CRM_URL
       ? [{ title: 'Zoho CRM', url: '/admin/zoho-crm', icon: Users, count: 0, perms: [] as string[] }] : []),
   ].filter((i) => isSuper || i.perms.some((p) => can(access, p)));
 
