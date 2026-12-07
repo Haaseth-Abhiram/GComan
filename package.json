@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "dev:zoho": "node --env-file=.env --env-file=zoho.local --env-file=zoho-crm.local scripts/zoho-report-demo.mjs",
     "build": "vite build",
     "build:dev": "vite build --mode development",
     "lint": "eslint .",

@@ -28,14 +28,21 @@ export const ProjectBadge = ({ status }: { status: Project['status'] }) => (
   <Badge variant="outline" className={PROJECT_STATUS_STYLE[status]}>{PROJECT_STATUS_TEXT[status]}</Badge>
 );
 
-export const Progress = ({ done, total }: { done: number; total: number }) => (
-  <div>
-    <div className="h-2 overflow-hidden rounded-full bg-muted">
-      <div className="h-full rounded-full bg-secondary" style={{ width: `${total ? (done / total) * 100 : 0}%` }} />
+export const Progress = ({ done, total, status }: { done: number; total: number; status?: ProjectStatus }) => {
+  // A completed project reads as 100% even if its tasks were never ticked off one by one.
+  const complete = status === 'completed';
+  const pct = complete ? 100 : total ? (done / total) * 100 : 0;
+  return (
+    <div>
+      <div className="h-2 overflow-hidden rounded-full bg-muted">
+        <div className={`h-full rounded-full ${complete ? 'bg-emerald-500' : 'bg-secondary'}`} style={{ width: `${pct}%` }} />
+      </div>
+      <p className={`mt-1 text-xs ${complete ? 'font-semibold text-emerald-700' : 'text-muted-foreground'}`}>
+        {complete ? `Project completed${total ? ` · ${done} of ${total} tasks marked done` : ''}` : total ? `${done} of ${total} tasks done` : 'No tasks yet'}
+      </p>
     </div>
-    <p className="mt-1 text-xs text-muted-foreground">{total ? `${done} of ${total} tasks done` : 'No tasks yet'}</p>
-  </div>
-);
+  );
+};
 
 export const ProjectCard = ({ p, to }: { p: Project; to: string }) => (
   <Link to={to} className="block rounded-lg border border-border bg-white p-4 shadow-sm transition-all hover:-translate-y-0.5 hover:border-primary/30">
@@ -51,7 +58,7 @@ export const ProjectCard = ({ p, to }: { p: Project; to: string }) => (
       {p.end_date && <span className={`inline-flex items-center gap-1 ${p.overdue ? 'font-semibold text-red-600' : ''}`}><CalendarDays className="h-3.5 w-3.5" />Due {fmtDate(p.end_date)}</span>}
       <Badge variant="outline" className={PRIORITY_STYLE[p.priority]}>{PRIORITY_TEXT[p.priority]}</Badge>
     </div>
-    <Progress done={p.tasks_done} total={p.tasks_total} />
+    <Progress done={p.tasks_done} total={p.tasks_total} status={p.status} />
   </Link>
 );
 
@@ -156,7 +163,7 @@ export const ProjectView = ({ id, back, watchOnly = false }: { id: string; back:
             </Select>
           </div>
         )}
-        <div className="mt-3 max-w-md"><Progress done={p.tasks_done} total={p.tasks_total} /></div>
+        <div className="mt-3 max-w-md"><Progress done={p.tasks_done} total={p.tasks_total} status={p.status} /></div>
       </div>
 
       <Card>

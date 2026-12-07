@@ -90,7 +90,7 @@ const List = () => {
                           <TableCell><div className="font-medium">{p.name}</div><div className="font-mono text-xs text-muted-foreground">{p.code}</div></TableCell>
                           <TableCell>{p.manager ?? '—'}</TableCell>
                           <TableCell>{p.members}</TableCell>
-                          <TableCell>{p.tasks_done} / {p.tasks_total}</TableCell>
+                          <TableCell>{p.tasks_done} / {p.tasks_total}{p.status === 'completed' && <span className="ml-2 text-xs font-semibold text-emerald-700">✓ Completed</span>}</TableCell>
                           <TableCell className={`whitespace-nowrap ${p.overdue ? 'font-semibold text-red-600' : ''}`}>{p.end_date ? fmtDate(p.end_date) : '—'}</TableCell>
                           <TableCell><ProjectBadge status={p.status} /></TableCell>
                           <TableCell className="whitespace-nowrap text-right">
